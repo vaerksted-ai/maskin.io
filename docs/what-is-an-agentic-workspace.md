@@ -30,7 +30,7 @@ Insights, bets, and tasks are first-class typed objects owned jointly by humans 
 This is the structural difference from a task tracker with a summariser bolted on: the **object of work** is shared, so everyone — human or agent — sees the same state.
 
 ## How it fits a product team
-Small teams operate many agents through an abstraction layer and get pulled in only for decisions that need a human. Pre-built closed loops handle the rest (see [AI product management tool](/docs/ai-product-management-tool/) and [Bet-based product planning](/docs/bet-based-product-planning/)):
+Small teams operate many agents through an abstraction layer and get pulled in only for decisions that need a human. Pre-built Flows handle the rest (see [AI product management tool](/docs/ai-product-management-tool/) and [Bet-based product planning](/docs/bet-based-product-planning/)):
 - **[Customer feedback](/loops/ai-customer-feedback-loop/)** — feedback from Slack/Intercom becomes an insight, then a bet, then a shipped change, with the customer notified.
 - **Market signals** — Reddit, X, LinkedIn and forums are monitored, synthesised into insights and turned into bets.
 - **Churn & expansion** — usage drops and error spikes are watched; [at-risk account alerts](/docs/at-risk-account-alerts/) arrive with full context and a prepared recovery plan.
@@ -48,7 +48,7 @@ The field splits into three tiers:
 Maskin’s edge is the loop itself on one shared object model — MCP-native, Apache-2.0. Inside the field there is a second cut, between products that make a persona the unit of work and products that make a typed object the unit of work; [the two camps of AI employees and composable agents](/docs/composable-ai-agents-vs-ai-employees/) are compared in full. Buyers who start from a vendor product often search for an [open-source alternative to Claude Cowork](/alternatives/claude-cowork/) or an [open-source alternative to Codex](/alternatives/open-source-alternative-to-codex/); those pages compare the options directly.
 
 ## Getting started
-Self-host the open-source repo or go managed — either way the loop runs on the same object model. The [get-started guide](/docs/get-started/) walks through it end to end, and the [self-hosted AI workspace](/docs/self-hosted-ai-workspace/) guide covers running the closed loop on your own infrastructure with bring-your-own-model. Product teams can also start with the [product-team getting-started sequence](/solutions/product-teams/), which walks through what day one in the workspace looks like for a PM or CPO.
+Self-host the open-source repo or go managed — either way the Flow runs on the same object model. The [get-started guide](/docs/get-started/) walks through it end to end, and the [self-hosted AI workspace](/docs/self-hosted-ai-workspace/) guide covers running the closed loop on your own infrastructure with bring-your-own-model. Product teams can also start with the [product-team getting-started sequence](/solutions/product-teams/), which walks through what day one in the workspace looks like for a PM or CPO.
 
 ## FAQ
 
