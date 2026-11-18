@@ -24,7 +24,6 @@ Maskin’s core loop has four moves:
 3. **Task** — the bet breaks into work the team and agents execute.
 4. **Shipped + validated** — when it goes live the loop closes: outcomes are measured and the customer or requester who prompted it is notified.
 The loop repeats. Nothing is a one-shot session. Teams that want to stand this loop up on their own work start with [a free 60 minute onboarding](/onboarding/) — we set up your first self-learning loop with you, live, on your own stack. For the short buyer version of this page, with prices and when Maskin is the wrong pick, read [what is Maskin](/docs/what-is-maskin/).
-
 ## The object model: humans and agents share the same objects
 Insights, bets, and tasks are first-class typed objects owned jointly by humans and agents — not chat history. Memory persists across sessions, threads attach to the work (not to a Slack channel), and an agent’s blocker sits next to the approval needed on the same object.
 This is the structural difference from a task tracker with a summariser bolted on: the **object of work** is shared, so everyone — human or agent — sees the same state.
