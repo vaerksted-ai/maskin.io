@@ -877,7 +877,7 @@ Maskin wires auth, MCP servers, and object-graph emissions directly — agents c
 > Source: https://maskin.io/docs/llm/
 
 # LLM & models
-Maskin defaults to Claude. On the hosted service, trial, Pro and Team workspaces run on a Maskin-funded route, and Enterprise workspaces supply their own credential. For every agent run it resolves a model through a fixed priority order, so you can set a default and override it where you need to.
+Maskin defaults to Claude. On the hosted service, Free, Starter, Pro and Ultra workspaces run on a Maskin-funded route, and Enterprise workspaces supply their own credential. For every agent run it resolves a model through a fixed priority order, so you can set a default and override it where you need to.
 
 ## Routing priority
 When a session starts, Maskin picks the first option that's configured, in this order:
@@ -1073,7 +1073,7 @@ This piece is the tier-2 leg of the [three tiers of AI-native work](/docs/three-
 > **Incumbent suites bolt generative-AI summaries onto task trackers; the object model never changes.** Atlassian, Notion, and [Linear](/alternatives/open-source-linear-alternative/) have all pivoted toward agent orchestration, but the tracker-with-narrator pattern still dominates what most tools ship.
 > **Maskin’s unit of work is the bet** — a testable hypothesis with a clear win condition, shaped from raw insight and jointly owned by a human and agents.
 > **The category is a small, fast-forming wedge:** ~60 native-AI-in-product-management companies, ~$500M raised, one unicorn, with 2026 funding up ~170% year-over-year.
-> **Maskin is open source under Apache 2.0**, self-host free, with hosted Pro at $20/seat.
+> **Maskin is open source under Apache 2.0**, self-host free, with hosted plans per user from 349 kr a month, excluding VAT.
 
 ## What product teams actually need
 Product management is a learning loop, not a list of tasks. A team captures signal, decides what matters, does the work, and measures whether it worked. That loop has four stages, and an AI product management tool should cover all four:
@@ -1116,7 +1116,7 @@ The incumbents’ pivot is the clearest validation of the thesis. In 2026, Atlas
 | Open source | Rarely | Apache 2.0, auditable and self-hostable |
 
 ## Why open source matters here
-An AI product management tool is a tool of record for how your team decides and works, so it should not be a black box you cannot inspect or leave. Maskin is open source under the Apache 2.0 license, so the improvement path is auditable and testable rather than a vendor you have to trust on faith. Self-hosting is always free — your data, your infra, your model choice. Hosted Pro starts at $20/seat/month (agent credits included) and Team at $200/workspace/month with unlimited seats. The positioning is straightforward: a small team can run many agents and get pulled in only for the decisions that need a human.
+An AI product management tool is a tool of record for how your team decides and works, so it should not be a black box you cannot inspect or leave. Maskin is open source under the Apache 2.0 license, so the improvement path is auditable and testable rather than a vendor you have to trust on faith. Self-hosting is always free — your data, your infra, your model choice. Hosted plans are per user, with a free plan for up to 3 users, then Starter at 349 kr and Pro at 995 kr per user a month, excluding VAT. The positioning is straightforward: a small team can run many agents and get pulled in only for the decisions that need a human.
 
 ## FAQ
 
@@ -1133,7 +1133,7 @@ Structurally. A tracker with AI changes the prose around tasks — it writes sum
 Yes. The bet object is the operational expression of the anti-backlog doctrine popularised by Shape Up — a bounded piece of work with a clear win condition, planned in a loop rather than a queue. Maskin makes that doctrine’s bet a first-class, machine-readable object that agents can work, which is what lets the loop close automatically. See our companion piece, [Bet-based product planning: the anti-backlog doctrine](/docs/bet-based-product-planning/), for the full story.
 
 ### Can I try Maskin without a commitment?
-Yes. Self-hosting is always free, and a hosted trial is available if you do not want to run infrastructure. Hosted Pro is $20/seat/month with agent credits included; Team is $200/workspace/month with unlimited seats. There is no lock-in beyond your own data, because the core is Apache 2.0 and runs on your infrastructure if you want it to.
+Yes. Self-hosting is always free, and the hosted plan is free for up to 3 users. Paid plans are per user, in kroner excluding VAT: Starter at 349 kr and Pro at 995 kr per user a month, Ultra at 4,995 kr a month plus 1,295 kr per extra user, and Enterprise on a call. There is no lock-in beyond your own data, because the core is Apache 2.0 and runs on your infrastructure if you want it to.
 
 ### What does Maskin’s AI actually do?
 The AI runs the mechanical parts of the loop so humans do not have to. It captures signal from your connected sources via triggers, synthesises raw insight, drafts shaped bets, executes the work with agents, and gathers evidence for validation. Humans keep the taste decisions — which bets deserve the cycle, which outcomes actually matter, which moves get approved. The split is deliberate: agents do the closing, humans keep the judgement.
@@ -1278,7 +1278,7 @@ Often. A coding agent on the code, a tracker for the queue of coding tasks, a kn
 
 ### Does Maskin replace any of the three tiers?
 No, and it usually shouldn’t. Maskin is a fourth tier: an agentic workspace where the object of work is a shaped bet with a win condition. It sits above the coding-agent tier, alongside the tracker tier for the queue of tasks under a bet, and downstream of the knowledge space where prior context lives. The common stack is one of each, wired together, with the decision loop running in the workspace that models a decision.
-*Maskin is open source under Apache 2.0. Self-hosting is free; hosted Pro is $20/seat/month; Team is $200/workspace/month with unlimited seats.*
+*Maskin is open source under Apache 2.0. Self-hosting is free; hosted pricing is per user, with a free plan for up to 3 users, Starter at 349 kr and Pro at 995 kr per user a month, excluding VAT.*
 Read next
 
 ## Getting started is free
@@ -1982,7 +1982,7 @@ Almost always yes. Most product teams that run a closed-loop workspace also run 
 ## Where to go next
 The full shape of a closed-loop workspace — the loop mechanics, the bounded-and-human-gated safety model, the shared typed object graph agents and humans work, the pricing — is in the [cornerstone on agentic workspaces](/docs/what-is-an-agentic-workspace/). This spoke is the diagnostic-frame entry point; the cornerstone is the end-to-end walk.
 The three sibling spokes complete the trilogy: [tier 1 on coding agents](/docs/ai-product-workspace-vs-coding-agent/), [tier 2 on task trackers](/docs/ai-product-management-tool/), [tier 3 on knowledge spaces](/docs/agentic-workspace-vs-knowledge-space/). Read together, they run the closure diagnostic in both directions across the full stack.
-*Maskin is open source under Apache 2.0. Self-hosting is free; hosted Pro is $20/seat/month; Team is $200/workspace/month with unlimited seats.*
+*Maskin is open source under Apache 2.0. Self-hosting is free; hosted pricing is per user, with a free plan for up to 3 users, Starter at 349 kr and Pro at 995 kr per user a month, excluding VAT.*
 Read next
 
 ## Close the loop on your work
@@ -5671,7 +5671,7 @@ The flow — not a pipeline that ends at publish.
 ## What this flow is built with
 Named the same on every flow page so the shape is portable. Below the fold on purpose — the flow is what closes; the primitives are just the parts. Inside a flow listing, agents / MCPs / skills appear as “built with” components of the flow, never as top-level marketplace sections of their own.
 Flow
-A closed cycle: something fires it (a signal, a schedule, a click), agents do the work, a human gates the taste-sensitive parts, and it ends on a concrete outcome — not on *done for now*. Every listing on the Marketplace is a flow. Maskin flows carry typed outcomes and verdicts that persist across tools, not a scheduled run inside one product.
+A closed cycle: something fires it (a signal, a schedule, a click), agents do the work, each is accountable for its own job, and it ends on a concrete outcome — not on *done for now*. Every listing on the Marketplace is a flow. Maskin flows carry typed outcomes and verdicts that persist across tools, not a scheduled run inside one product.
 Agent
 A named role a model performs — an SEO analyst, a discovery synthesizer, an outbound writer. Not an *AI teammate*: a role with a job description, tools it can use, and gates it has to pass before its work leaves the workspace.
 MCP
@@ -5724,7 +5724,7 @@ Amber steps are human approvals. The blue step is the close condition.
 ## What this flow is built with
 Named the same on every flow page so the shape is portable. Below the fold on purpose — the flow is what closes; the primitives are just the parts. Inside a flow listing, agents / MCPs / skills appear as “built with” components of the flow, never as top-level marketplace sections of their own.
 Flow
-A closed cycle: something fires it (a signal, a schedule, a click), agents do the work, a human gates the taste-sensitive parts, and it ends on a concrete outcome — not on *done for now*. Every listing on the Marketplace is a flow. Maskin flows carry typed outcomes and verdicts that persist across tools, not a scheduled run inside one product.
+A closed cycle: something fires it (a signal, a schedule, a click), agents do the work, each is accountable for its own job, and it ends on a concrete outcome — not on *done for now*. Every listing on the Marketplace is a flow. Maskin flows carry typed outcomes and verdicts that persist across tools, not a scheduled run inside one product.
 Agent
 A named role a model performs — an SEO analyst, a discovery synthesizer, an outbound writer. Not an *AI teammate*: a role with a job description, tools it can use, and gates it has to pass before its work leaves the workspace.
 MCP
@@ -5842,7 +5842,7 @@ It works with the CRM or inbox you already use, so nobody switches systems.
 
 ## What this flow is built with
 Flow
-A closed cycle: something fires it (a signal, a schedule, a click), agents do the work, a human gates the taste-sensitive parts, and it ends on a concrete outcome — not on *done for now*. Every listing on the Marketplace is a flow. Maskin flows carry typed outcomes and verdicts that persist across tools, not a scheduled run inside one product.
+A closed cycle: something fires it (a signal, a schedule, a click), agents do the work, each is accountable for its own job, and it ends on a concrete outcome — not on *done for now*. Every listing on the Marketplace is a flow. Maskin flows carry typed outcomes and verdicts that persist across tools, not a scheduled run inside one product.
 Agent
 A named role a model performs — an SEO analyst, a discovery synthesizer, an outbound writer. Not an *AI teammate*: a role with a job description, tools it can use, and gates it has to pass before its work leaves the workspace.
 MCP
@@ -5958,7 +5958,7 @@ Example Monday briefing for a fictional company, Brightlane (project software fo
 ## What this flow is built with
 Named the same on every flow page so the shape is portable. Below the fold on purpose — the flow is what closes; the primitives are just the parts. Inside a flow listing, agents / MCPs / skills appear as “built with” components of the flow, never as top-level marketplace sections of their own.
 Flow
-A closed cycle: something fires it (a signal, a schedule, a click), agents do the work, a human gates the taste-sensitive parts, and it ends on a concrete outcome — not on *done for now*. Every listing on the Marketplace is a flow. Maskin flows carry typed outcomes and verdicts that persist across tools, not a scheduled run inside one product.
+A closed cycle: something fires it (a signal, a schedule, a click), agents do the work, each is accountable for its own job, and it ends on a concrete outcome — not on *done for now*. Every listing on the Marketplace is a flow. Maskin flows carry typed outcomes and verdicts that persist across tools, not a scheduled run inside one product.
 Agent
 A named role a model performs — an SEO analyst, a discovery synthesizer, an outbound writer. Not an *AI teammate*: a role with a job description, tools it can use, and gates it has to pass before its work leaves the workspace.
 MCP
@@ -6013,7 +6013,7 @@ Amber steps are human approvals. The blue step is the close condition.
 
 ## What’s inside the flow
 Flow
-A closed cycle: something fires it (a signal, a schedule, a click), agents do the work, a human gates the taste-sensitive parts, and it ends on a concrete outcome, not on *done for now*. Every listing on the Marketplace is a flow.
+A closed cycle: something fires it (a signal, a schedule, a click), agents do the work, each is accountable for its own job, and it ends on a concrete outcome, not on *done for now*. Every listing on the Marketplace is a flow.
 **Maskin flows carry typed outcomes and verdicts that persist across tools, not a scheduled run inside one product.**
 Agent
 A named role a model performs: an SEO analyst, a discovery synthesizer, an outbound writer. Not an *AI teammate*: a role with a job description, tools it can use, and gates it has to pass before its work leaves the workspace.
@@ -6093,7 +6093,7 @@ Start with made-up coffee-roaster example data or a blank calendar; changes stay
 
 ## What this flow is built with
 Flow
-A closed cycle: something fires it (a signal, a schedule, a click), agents do the work, a human gates the taste-sensitive parts, and it ends on a concrete outcome, not on *done for now*. Every listing on the Marketplace is a flow.
+A closed cycle: something fires it (a signal, a schedule, a click), agents do the work, each is accountable for its own job, and it ends on a concrete outcome, not on *done for now*. Every listing on the Marketplace is a flow.
 **Maskin flows carry typed outcomes and verdicts that persist across tools, not a scheduled run inside one product.**
 Agent
 A named role a model performs: an SEO analyst, a discovery synthesizer, an outbound writer. Not an *AI teammate*: a role with a job description, tools it can use, and gates it has to pass before its work leaves the workspace.
@@ -6137,41 +6137,48 @@ Include buyer, topics, channels and the posts the team can review, sourced ideas
 > Source: https://maskin.io/marketplace/product-delivery/
 
 # Bets in. Verified code out.
-Run agentic software development in Maskin so your team owns the bet and the final call, while Maskin plans the work, builds it, reviews every change, and checks the result against the success criteria you wrote first.
-This flow can't be installed yet. In the meantime, [try Maskin](/signup).
+Hire four digital employees for the job of taking a shaped bet to shipped, checked code. They plan the work, build it, review every change, prove the result against the bet’s own success criteria, and tell you whether it worked.
 ![The product delivery flow — bets in, verified code out.](/og-image-product-delivery.png)
-A shaped bet goes in, code checked against the bet’s own success criteria comes out, and a human approves the one step that deploys.
+A shaped bet goes in. Code that has been built, reviewed and checked against the bet’s own success criteria comes out.
 
 ## The job
 A bet is only done when the change is live and the numbers say it worked. Most teams lose that second half. The ticket closes when the code merges, nobody goes back to check the result, and the next planning meeting starts from memory.
-This flow keeps both halves attached. Success criteria are written and checked for measurability before any work starts. The work is planned into tasks with an owner each. Every change gets reviewed against its task. The release gets a final check before it can reach main. After it ships, the flow reads your product data and your customer feedback and posts a verdict on the bet. If you also want a weekly read of how people use the product, outside any one bet, the [product usage flow](/marketplace/product-usage/) files what changed or contradicts what your team believes. Your team keeps the shaping taste, the merge approval, and the last word on whether the bet won. The six stages and the three decisions a person keeps are laid out in [agentic SDLC explained](/docs/learn/agentic-sdlc/).
+This flow keeps both halves attached. A bet moves to define and the Delivery Lead checks its Won and Lost criteria can be measured with the data you already collect, and proposes them in numbers. Each task has an owner and a branch. The Developer builds every change and opens the pull request, the Reviewer checks it against its task, and the Delivery Lead merges when the checks pass. After it ships, the flow reads your product data and your customer feedback and posts a verdict on the bet. If you also want a weekly read of how people use the product, outside any one bet, the [product usage flow](/marketplace/product-usage/) files what changed or contradicts what your team believes. The six stages are laid out in [agentic SDLC explained](/docs/learn/agentic-sdlc/).
 It is the output side of the [product discovery flow](/marketplace/product-discovery/): discovery turns customer signal into a shaped bet, delivery turns that bet into shipped, verified code. The [bet-based planning](/docs/bet-based-product-planning/) method sits underneath both. Once a change is merged, the [product release flow](/marketplace/product-release/) bundles it into a release, prepares the notes and reads back that they are really live.
 **Replaces:** sprint-planning ceremonies · a delivery lead chasing status across tickets and pull requests · hand-run release checklists · close-out reviews nobody gets round to.
-**Stays human:** which bets are worth shaping · approving the merge to main · the final call on every bet (succeeded, failed, paused, archived).
+**Your team owns:** which bets are worth shaping · the product calls the flow cannot make · what goes back into discovery · how the work fits the roadmap.
 
 ## Your team and Maskin: who does what
 | Your team keeps | Maskin runs |
 | --- | --- |
-| The taste on which bets are worth shaping | Checking the success criteria can actually be measured before work starts |
-| Approving the merge to main | Breaking the bet into tasks, with an owner and a branch for each |
-| The final call on the bet | Building each task and opening the pull request |
-| What goes back into discovery | Reviewing every change against the task it came from |
-| The decision to pause or kill a bet | Checking the release, then reading product data and customer feedback after it ships |
+| The taste on which bets are worth shaping | The Delivery Lead sets measurable success criteria and owns the verdict after release |
+| The product calls the flow cannot make | The Developer builds each task, runs the change and opens the pull request |
+| What goes back into discovery | The Reviewer checks every change against the task it came from |
+| How the work fits the roadmap | The Coordinator keeps tasks moving and dispatches the final review when the last one passes |
+| Which bets you stop or reshape | The release check scores risk and the merge runs under the rules below |
 
 ## How the flow runs
-1. A bet is shaped and ready to build. Maskin checks that its Won and Lost criteria can be measured with the data you already collect, and flags any that can’t.
-2. Maskin locks the spec, breaks the bet into tasks, gives each task an owner and sets up the branch the work lands on.
-3. Each task goes to the agent that owns it. For code, a developer agent writes the change and opens a pull request.
-4. A reviewer agent checks each pull request against its task’s acceptance criteria and merges it into the bet’s branch.
-5. When the last task passes review, Maskin runs one review across the whole bet.
-6. A release check scores the risk of the bet’s pull request. A human approves the merge to main. Nothing deploys without that approval.
-7. After it is live, Maskin reads your product data and posts a Won, Lost or Inconclusive verdict on the bet.
-8. It then reads what customers and your own team said and posts a second verdict next to the first.
-9. You make the final call. Anything that came up outside the bet’s scope goes back into discovery as a new signal, so the next bet starts from what this one learned.
-Amber steps are human approvals. The blue step is the close condition.
+1. A bet moves to define. The Delivery Lead checks its Won and Lost criteria can be measured with the data you already collect, proposes them in numbers, and flags any that cannot be measured.
+2. A task under the bet is ready to build. The Developer reads the task and the bet’s spec, builds the change, runs it, and opens a pull request against the bet’s branch.
+3. The Reviewer checks the pull request against the task’s acceptance criteria at the current commit, runs the change, and posts a verdict with a risk level.
+4. A change that passes goes to the Delivery Lead, who merges it when CI is green and the risk is low or medium, or turns on auto-merge while CI finishes.
+5. A three-hourly sweep picks up any passed pull request left unmerged, and any bet branch already merged with open tasks behind it.
+6. When the last task under a bet passes review, the Coordinator dispatches the bet’s final review.
+7. The bet’s branch gets one review across the whole change, then the same merge check.
+8. When the bet reaches live, the Delivery Lead reads your product data and posts a Won, Lost or Inconclusive verdict.
+9. It then reads what customers and your own team said and posts a second verdict next to the first. The bet is live and its verdict is posted, which is where the flow closes.
+10. Outside any one bet, a daily sweep watches your analytics for error spikes and drop-offs, and a weekly briefing says what shipped and what is stuck.
+The blue step is the close condition.
+
+## What you need to run it
+- **What you get:** four digital employees (a Delivery Lead, a Developer, a Reviewer and a Coordinator), ten automated steps, and two skills (the merge gate and the task handoff rules).
+- **Connect your own code host.** The flow opens pull requests there, has them reviewed, and merges them under the rules on this page. Until it is connected, the steps that need it say so once and stop.
+- **Connect your own product analytics tool** if you want the verdict after release read from real usage. The daily sweep and the verdict switch themselves off until it is connected.
+- **It starts when a bet moves to define or active, or when a task under an active bet is ready to build.** It closes when the bet is live and its verdict is posted. Shaping the bet and sizing it stay in your own process.
+- **No targets ship with it.** You add the ones you want to track in your own workspace.
 
 ## What you can rely on
-- **Human gates:** you approve the merge to main, and you make the final call on every bet. Agents never close a bet themselves.
+- **Merge rules you can read:** the Delivery Lead merges only when the Reviewer has passed the change at its current commit, CI is green and the risk is low or medium. A high-risk change goes to the person who owns the repository. Passed changes are swept up every three hours, so none sits waiting.
 - **Your code stays yours:** Maskin works through your repository and your pull requests. The history lives in your repo and on the bet, not in a shadow system.
 - **Fails safely:** if a change fails review or the release check, it stops there and goes back to the task. A safety-net sweep also catches any merged pull request whose bet was left open.
 
@@ -6181,33 +6188,40 @@ You don’t have to move everything. Run this flow on the bets that suit it, suc
 ## Frequently asked questions
 
 ### What is agentic software development?
-Software work where AI agents each own a step: planning, building, reviewing, checking the release. In Maskin they work from a shaped bet and its success criteria, and a person approves what reaches main.
+Software work where digital employees each own a step: checking the success criteria, building, reviewing, merging and judging the result. In Maskin they work inside a flow, from a shaped bet, and the result is checked against what the bet said success would look like.
 
 ### Does it replace my engineers?
-No. Your team decides which bets are worth shaping, approves the merge to main, and makes the final call on every bet. The agents take the planning, building and review steps in between.
+No. You hire the flow for the job of taking a bet to shipped, checked code. Your team still decides which bets are worth shaping and owns the product calls the flow cannot make.
 
 ### Do I have to leave Jira or Linear?
 No. Pick per bet. Run this flow on the bets that suit it and keep the rest in Jira or Linear. Both read from the same shaped bet and write the result back to the same place.
 
-### Can anything reach production without a person?
-No. A release check scores the risk of the bet’s pull request, and a person approves the merge to main. Nothing deploys without that approval.
+### What happens when a change fails review?
+It goes back to the task with the reason, and the Developer picks it up again. A high-risk change is the one case that goes to the person who owns the repository.
+
+### What do I need to connect?
+Your own code host, and a product analytics tool if you want the verdict read from real usage. The steps that need one switch off until it is connected.
 
 ### Where does my code live?
 In your repository. Maskin works through your repo and your pull requests, so the history stays there and on the bet.
 
 ### How do I know the bet worked?
-You write the Won and Lost criteria first, and Maskin checks they can be measured with data you already collect. After release it reads your product data and posts a Won, Lost or Inconclusive verdict, then reads customer and team feedback and posts a second one. You make the final call.
+You write the Won and Lost criteria first, and Maskin checks they can be measured with data you already collect. After release it reads your product data and posts a Won, Lost or Inconclusive verdict, then reads customer and team feedback and posts a second one. Both verdicts sit on the bet with the evidence behind them.
 
 ## Proof
-The Maskin Team ships Maskin through this flow. Shaping, planning, building, review, release check and verdict all run inside the product described on this page.
+The Maskin Team runs its own product delivery on Maskin, live at maskin.io. Planning, building, review, release check and verdict all run inside the product described on this page.
 
 ## Run it
 See the flow run, then decide whether to run it on your repo. Or [start your workspace](https://maskin.io/signup).
 
+## Install this flow in your workspace
+Sign in or sign up, then confirm the flow in the Maskin app.
+[Install this flow](/install/product-delivery-loop)
+
 ## What this flow is built with
 Named the same on every flow page so the shape is portable. Below the fold on purpose — the flow is what closes; the primitives are just the parts. Inside a flow listing, agents / MCPs / skills appear as “built with” components of the flow, never as top-level marketplace sections of their own.
 Flow
-A closed cycle: something fires it (a signal, a schedule, a click), agents do the work, a human gates the taste-sensitive parts, and it ends on a concrete outcome — not on *done for now*. Every listing on the Marketplace is a flow. Maskin flows carry typed outcomes and verdicts that persist across tools, not a scheduled run inside one product.
+A closed cycle: something fires it (a signal, a schedule, a click), agents do the work, each is accountable for its own job, and it ends on a concrete outcome — not on *done for now*. Every listing on the Marketplace is a flow. Maskin flows carry typed outcomes and verdicts that persist across tools, not a scheduled run inside one product.
 Agent
 A named role a model performs — an SEO analyst, a discovery synthesizer, an outbound writer. Not an *AI teammate*: a role with a job description, tools it can use, and gates it has to pass before its work leaves the workspace.
 MCP
