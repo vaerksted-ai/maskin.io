@@ -6,6 +6,9 @@
 ## Opgaven
 Drop sorteringen af kvitteringer i hånden. Upload dem, og Maskin gemmer dem som udkast i dit eget bogføringssystem. Du beholder dit system og vælger det i den første chat med forløbet. Det, Maskin er usikker på, bliver markeret til dig.
 
+## Se det køre
+Optagelse af webinaret 25. november. På dansk, 15 minutter.
+
 ## Vælg dit system
 Du bruger ét forløb og vælger dit eget bogføringssystem i den første chat. Her kan du se status for hvert system og den opsætning, der kræves.
 | System | Status | Hvad du gør |
