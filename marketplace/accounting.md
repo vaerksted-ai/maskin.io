@@ -6,6 +6,9 @@
 ## The task
 Skip sorting receipts by hand. Upload them, and Maskin saves them as drafts in your own bookkeeping system. You keep your system and choose it in the first chat in the flow. Maskin marks anything it is unsure about.
 
+## See it run
+Recording of the 25 November webinar. In Danish, 15 minutes.
+
 ## Choose your system
 You use one flow and choose your own bookkeeping system in the first chat. Here you can see the status of each system and what setup is required.
 | System | Status | What you do |
