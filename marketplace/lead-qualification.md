@@ -39,7 +39,7 @@ See the flow running on the Maskin Team’s own inbound, then decide whether to 
 > The SDR hour is the operational constraint. The flow’s job is to pre-clear the queue so the rep only works leads a human has confirmed.
 > Every rejection updates the ICP hypothesis the next lead is read against — the reject side is what makes it a flow, not a filter.
 > BANT, MEDDIC, and any other framework fit inside the flow as typed fields. The flow is framework-agnostic and survives framework changes.
-> The qualifier agent runs on your own model keys and is inspectable end to end — not a black-box score returned from a vendor’s API.
+> The qualifier agent is inspectable end to end — not a black-box score returned from a vendor’s API.
 
 ## What lead qualification actually is (and where teams get burned)
 Lead qualification is the process of evaluating whether an inbound or outbound prospect fits your ideal customer profile (ICP) and has the budget, authority, need, and timeline to buy — before a sales rep spends time on outreach. It is the gate between the traffic your marketing spend produces and the hours your sales team can actually work.
@@ -61,7 +61,7 @@ The qualification flow is agnostic to which framework you pick. The framework fi
 
 ## AI lead qualification tools versus the qualification flow
 “AI lead qualification” and “lead qualification tools” are search terms with real buyer intent — the CPC on the AI-frame is around $39, on the tools-frame around $35, per Ubersuggest’s US pull for September 2026. What the SERP is largely selling under those queries is a black-box scoring API: give it your CRM, get a score back, trust the vendor’s model. Salesforce Einstein and HubSpot Predictive Lead Scoring are the incumbent versions of this shape; Clay and Instantly.ai are the newer specialist versions.
-The flow is a different shape. Instead of a score, you get a typed transition (`new_lead` → `qualified` or `rejected`) with a reason on the object. Instead of trusting a vendor’s model, you can inspect and edit the qualifier agent’s prompt and the ICP fields it reads. Instead of paying a per-lead API bill priced against the vendor’s cost of goods plus their margin, the agents run on your own model keys — Claude, GPT, or a fine-tuned local model routed through your own inference stack. If the qualifier agent gets a call wrong, the reason is on the record, the human can flip the status in a click, and the correction feeds the next lead’s read. A closed-box score doesn’t have that surface at all — you can override, but you can’t teach it what you overrode and why.
+The flow is a different shape. Instead of a score, you get a typed transition (`new_lead` → `qualified` or `rejected`) with a reason on the object. Instead of trusting a vendor’s model, you can inspect and edit the qualifier agent’s prompt and the ICP fields it reads. On hosted plans we pick and run the model. Enterprise teams can bring their own Claude subscription, key or model endpoint. If the qualifier agent gets a call wrong, the reason is on the record, the human can flip the status in a click, and the correction feeds the next lead’s read. A closed-box score doesn’t have that surface at all — you can override, but you can’t teach it what you overrode and why.
 If the step after qualification is outreach, [Open source AI SDR: six GitHub repos compared](/alternatives/open-source-ai-sdr/) covers the open source repos that research, draft and send, with their licences and upkeep.
 
 ## How rejected leads feed ICP refinement
