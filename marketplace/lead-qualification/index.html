@@ -54,7 +54,7 @@
       "url": "https://maskin.io/marketplace/lead-qualification/",
       "inLanguage": "en",
       "datePublished": "2026-10-25T00:00:00Z",
-      "dateModified": "2026-10-26T00:00:00Z",
+      "dateModified": "2026-12-01T00:00:00Z",
       "image": [
         "https://maskin.io/og-image-lead-qualification.png"
       ],
@@ -241,7 +241,7 @@
           <li>The SDR hour is the operational constraint. The flow&rsquo;s job is to pre-clear the queue so the rep only works leads a human has confirmed.</li>
           <li>Every rejection updates the ICP hypothesis the next lead is read against &mdash; the reject side is what makes it a flow, not a filter.</li>
           <li>BANT, MEDDIC, and any other framework fit inside the flow as typed fields. The flow is framework-agnostic and survives framework changes.</li>
-          <li>The qualifier agent runs on your own model keys and is inspectable end to end &mdash; not a black-box score returned from a vendor&rsquo;s API.</li>
+          <li>The qualifier agent is inspectable end to end &mdash; not a black-box score returned from a vendor&rsquo;s API.</li>
         </ul>
       </div>
     </div>
@@ -271,7 +271,7 @@
   <section class="mp-sec">
     <h2 id="ai-lead-qualification-tools-versus-the-q">AI lead qualification tools versus the qualification flow</h2>
     <p>&ldquo;AI lead qualification&rdquo; and &ldquo;lead qualification tools&rdquo; are search terms with real buyer intent &mdash; the CPC on the AI-frame is around $39, on the tools-frame around $35, per Ubersuggest&rsquo;s US pull for September 2026. What the SERP is largely selling under those queries is a black-box scoring API: give it your CRM, get a score back, trust the vendor&rsquo;s model. Salesforce Einstein and HubSpot Predictive Lead Scoring are the incumbent versions of this shape; Clay and Instantly.ai are the newer specialist versions.</p>
-    <p>The flow is a different shape. Instead of a score, you get a typed transition (<code>new_lead</code> &rarr; <code>qualified</code> or <code>rejected</code>) with a reason on the object. Instead of trusting a vendor&rsquo;s model, you can inspect and edit the qualifier agent&rsquo;s prompt and the ICP fields it reads. Instead of paying a per-lead API bill priced against the vendor&rsquo;s cost of goods plus their margin, the agents run on your own model keys &mdash; Claude, GPT, or a fine-tuned local model routed through your own inference stack. If the qualifier agent gets a call wrong, the reason is on the record, the human can flip the status in a click, and the correction feeds the next lead&rsquo;s read. A closed-box score doesn&rsquo;t have that surface at all &mdash; you can override, but you can&rsquo;t teach it what you overrode and why.</p>
+    <p>The flow is a different shape. Instead of a score, you get a typed transition (<code>new_lead</code> &rarr; <code>qualified</code> or <code>rejected</code>) with a reason on the object. Instead of trusting a vendor&rsquo;s model, you can inspect and edit the qualifier agent&rsquo;s prompt and the ICP fields it reads. On hosted plans we pick and run the model. Enterprise teams can bring their own Claude subscription, key or model endpoint. If the qualifier agent gets a call wrong, the reason is on the record, the human can flip the status in a click, and the correction feeds the next lead&rsquo;s read. A closed-box score doesn&rsquo;t have that surface at all &mdash; you can override, but you can&rsquo;t teach it what you overrode and why.</p>
     <p>If the step after qualification is outreach, <a href="/alternatives/open-source-ai-sdr/">Open source AI SDR: six GitHub repos compared</a> covers the open source repos that research, draft and send, with their licences and upkeep.</p>
   </section>
   <section class="mp-sec">

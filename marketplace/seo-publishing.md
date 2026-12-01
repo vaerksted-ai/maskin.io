@@ -49,6 +49,6 @@ One naming note: HubSpot's *Loop Marketing* is a framework for marketing teams. 
 Prompting a chat model for a blog post gets you a page. Running the flow gets you a page that’s indexed, snippet-eligible, tracked, and re-audited weekly by an agent that already knows the site’s conventions. The gap between the two shows up around week six, when the chat-model pages are quietly de-indexed for thin content and the flow-shaped pages are pulling traffic that compounds. The [override rate](/docs/learn/human-in-the-loop-ai/) at the approval gate is the only honest signal that the flow is real and not theatre.
 
 ## Read next
-- [The outbound flow](/marketplace/outbound/): Signal → research → draft → approval → send → reply routing → close, on your own keys.
+- [The outbound flow](/marketplace/outbound/): Signal → research → draft → approval → send → reply routing → close.
 - [The LLM knowledge wiki flow](/marketplace/knowledge-wiki/): Turn scattered team knowledge into an LLM-native wiki agents cite instead of hallucinate.
 - [Ambient agent workspace](/docs/ambient-agent-workspace/): The workspace-graph substrate every Maskin flow runs on.

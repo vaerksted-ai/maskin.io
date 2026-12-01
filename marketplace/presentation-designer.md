@@ -19,7 +19,7 @@ Presentation Designer takes on the deck-building job inside your workspace. It o
 ## What it needs from you
 - A style, if it finds none: a link, a file, or a few words.
 - An answer on how dense the slides should be.
-- It needs a model key if your workspace has none (it says so in its first message) and a computer of its own to open the deck. Without a computer, the deck arrives marked “not visually checked”.
+- It needs a computer of its own to open the deck, and a model key only if your workspace runs on its own model key and has none (it says so in its first message). Without a computer, the deck arrives marked “not visually checked”.
 
 ## Key takeaways
 - A digital employee hired for one job: building decks.
