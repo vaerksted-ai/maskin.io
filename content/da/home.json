@@ -83,7 +83,7 @@
     "example.1.line": "Agenten åbner dit regnskabsværktøj og finder de 6 fakturaer, der er forfaldne.",
     "example.2.line": "Den skriver en høflig påmindelse til hver enkelt i din tone.",
     "example.3.line": "Den spørger: &ldquo;Skal jeg sende de 6 påmindelser?&rdquo; Du siger ja til 5 og retter 1.",
-    "example.4.line": "Sendt.",
+    "example.4.row": "\n      <li><span class=\"example-steps__time\">08:11</span><span>Sendt.</span></li>",
     "example.after": "Du brugte to minutter. Agenten klarede resten.",
     "charge.tag": "Du bestemmer",
     "charge.title": "Intet bliver sendt uden dit ja.",
