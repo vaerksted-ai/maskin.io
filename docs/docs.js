@@ -23,6 +23,7 @@
       { label: "The LinkedIn content loop", href: "/marketplace/linkedin-content/", nested: true },
       { label: "The content calendar", href: "/marketplace/content-calendar/", nested: true },
       { label: "Presentation Designer", href: "/marketplace/presentation-designer/", nested: true },
+      { label: "Supplier Watch", href: "/marketplace/supplier-watch/", nested: true },
       { label: "The product delivery loop", href: "/marketplace/product-delivery/", nested: true },
       { label: "Månedens bilag (dansk)", href: "/marketplace/accounting/", nested: true },
       { label: "AI customer feedback loop", href: "/loops/ai-customer-feedback-loop/", nested: true },

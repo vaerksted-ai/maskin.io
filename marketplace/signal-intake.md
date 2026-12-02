@@ -5,7 +5,7 @@ Run weekly customer and market listening in Maskin so your team stays close to w
 
 ## The job
 Signal Intake reads public discussions, public posts from people you name, and open-source projects and releases in your area. For example, it files a note when buyers discuss a recurring problem, such as architects retyping site-visit notes into three tools, or when a new project points to a useful pattern.
-**Replaces:** relying on a forwarded thread, a screenshot or a chance mention to hear what is being discussed.
+**Replaces:** relying on a forwarded thread, a screenshot or a chance mention to hear what is being discussed. For changes your own suppliers make to their products, see [Supplier Watch](/marketplace/supplier-watch/).
 **Stays with your team:** deciding what matters and what to do about it, such as whether a customer problem should shape the roadmap.
 
 ## What your team keeps, what Maskin runs

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Supplier Watch, a flow in the Maskin Marketplace">
+  <defs>
+    <pattern id="grid-flow-sw" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#e8eaee" stroke-width="1" opacity="0.04"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0d0f13"/>
+  <rect width="1200" height="630" fill="url(#grid-flow-sw)"/>
+  <text x="80" y="112" font-family="'JetBrains Mono'" font-size="20" font-weight="500" fill="#6a8cff" letter-spacing="0.18em">FLOW &#183; OPERATIONS</text>
+  <path d="M 80 150 L 660 150" stroke="#23272e" stroke-width="1"/>
+  <text x="80" y="250" font-family="'Schibsted Grotesk'" font-size="52" font-weight="600" fill="#e8eaee" letter-spacing="-0.015em">Keep supplier product</text>
+  <text x="80" y="310" font-family="'Schibsted Grotesk'" font-size="52" font-weight="600" fill="#e8eaee" letter-spacing="-0.015em">information current.</text>
+  <text x="80" y="374" font-family="'Newsreader'" font-style="italic" font-size="27" fill="#8a93a0">One digital employee, one job: the Supplier Manager</text>
+  <g>
+    <rect x="760" y="196" width="340" height="250" rx="14" fill="none" stroke="#373d47" stroke-width="2.5"/>
+    <rect x="786" y="224" width="140" height="16" rx="4" fill="#6a8cff"/>
+    <rect x="786" y="264" width="288" height="10" rx="4" fill="#373d47"/>
+    <rect x="786" y="288" width="288" height="10" rx="4" fill="#373d47"/>
+    <rect x="786" y="318" width="288" height="44" rx="8" fill="#23272e" stroke="#6a8cff" stroke-width="1.5"/>
+    <rect x="800" y="336" width="90" height="10" rx="4" fill="#8a93a0"/>
+    <path d="M 902 341 L 934 341" stroke="#6a8cff" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M 926 334 L 934 341 L 926 348" fill="none" stroke="#6a8cff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="946" y="336" width="110" height="10" rx="4" fill="#e8eaee"/>
+    <rect x="786" y="384" width="288" height="10" rx="4" fill="#373d47"/>
+    <rect x="786" y="408" width="200" height="10" rx="4" fill="#373d47"/>
+  </g>
+  <text x="930" y="500" text-anchor="middle" font-family="'JetBrains Mono'" font-size="16" letter-spacing="0.16em" fill="#8a93a0">OLD VALUE &#183; NEW VALUE &#183; SOURCE</text>
+  <g transform="translate(1068 78) scale(0.65)">
+    <rect width="80" height="80" rx="14" fill="#e8eaee"/>
+    <path d="M17 60 L17 20 L40 46 L63 20 L63 60" stroke="#0d0f13" stroke-width="10" fill="none" stroke-linecap="square" stroke-linejoin="miter"/>
+  </g>
+  <text x="80" y="582" text-anchor="start" font-family="'JetBrains Mono'" font-size="16" fill="#8a93a0">maskin.io/marketplace/supplier-watch</text>
+</svg>
