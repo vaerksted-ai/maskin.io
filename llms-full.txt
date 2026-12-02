@@ -6309,7 +6309,6 @@ På dansk: [Konkurrentanalyse som ugentlig rutine](/da/konkurrentanalyse/)
 
 # Hear what customers are saying before it gets forwarded.
 Run weekly customer and market listening in Maskin so your team stays close to what buyers need while Maskin reads public conversations and files short notes with sources.
-[Get the flow when it ships](#get-it) [Book a walkthrough](https://meshfirm.com/bookmagnus)
 
 ## The job
 Signal Intake reads public discussions, public posts from people you name, and open-source projects and releases in your area. For example, it files a note when buyers discuss a recurring problem, such as architects retyping site-visit notes into three tools, or when a new project points to a useful pattern.
@@ -6348,9 +6347,9 @@ Amber steps are human approvals.
 - **Your data stays yours:** Maskin reads public sources only. It does not dig into private data or engage anywhere.
 - **Fails safely:** if a source is blocked or unreachable, Maskin names it and says why instead of treating it as a quiet week. Some sites cannot be read.
 
-## Get it
-Signal Intake is not installable yet. Leave your email to hear when it ships, or book a walkthrough.
-Get the flow when it ships [Book a walkthrough](https://meshfirm.com/bookmagnus)
+## Install this flow in your workspace
+Sign in or sign up, then confirm the flow in the Maskin app.
+[Install this flow](/install/signal-intake-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
 
 ## Example week
 Example summary, Monday sweep, for a fictional company, Brightlane (project software for architects).
