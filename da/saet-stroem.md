@@ -13,14 +13,6 @@ Bliv mere synlig uden at bruge hele dagen på sociale medier.
 Få hjælp til at finde på idéer, skrive opslag og planlægge indhold. Så bliver det nemmere at holde din virksomhed synlig og være top of mind hos dine kunder.
 En digital medarbejder står for indholdsopgaven: idéer, udkast og plan for ugens opslag.
 Tilmelding åbner snart. [Tilmeld dig serien](#tilmeld-serien), så får du besked.
-Onsdag 9. december 2026, 15.00 til 16.00
-
-### Sæt strøm til salget
-Find nye kunder og kom hurtigere i dialog med dem.
-En digital medarbejder finder relevante kunder.
-Se, hvordan du kan finde relevante virksomheder og blive klogere på dem. Agenterne hjælper med kontakt til mulige kunder.
-Den digitale medarbejder har salgsopgaven: at finde kunder og forberede kontakten. Den har ansvaret for, at beskeden til kunden er skrevet og klar.
-Tilmelding åbner snart. [Tilmeld dig serien](#tilmeld-serien), så får du besked.
 Onsdag 16. december 2026, 15.00 til 16.00
 
 ### Sæt strøm til kundeservicen
@@ -28,6 +20,14 @@ Giv kunderne hurtigere svar, uden at sidde i indbakken hele dagen.
 Kundeservice med AI: delt indbakke eller Slack?
 Få hjælp til at håndtere kundehenvendelser, besvare de typiske spørgsmål og holde styr på dialogen. Så kan du give kunderne en god oplevelse, samtidig med at du får mere ro til andre opgaver.
 Se to måder at bruge en AI-agent til kundeservice på, i en delt indbakke og i Slack, vist side om side.
+Onsdag 20. januar 2027, 15.00 til 16.00
+
+### Sæt strøm til salget
+Find nye kunder og kom hurtigere i dialog med dem.
+En digital medarbejder finder relevante kunder.
+Se, hvordan du kan finde relevante virksomheder og blive klogere på dem. Agenterne hjælper med kontakt til mulige kunder.
+Den digitale medarbejder har salgsopgaven: at finde kunder og forberede kontakten. Den har ansvaret for, at beskeden til kunden er skrevet og klar.
+Tilmelding åbner snart. [Tilmeld dig serien](#tilmeld-serien), så får du besked.
 
 ## Afholdt
 Afholdt onsdag 25. november 2026
