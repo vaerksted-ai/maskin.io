@@ -15,20 +15,20 @@ Keep a founder-voice LinkedIn presence going from the moments already happening 
 | The voice each post is written in | Planning the calendar and drafting the whole fortnight in one pass, in the right voice per account |
 | The owner's call on each post | An editor agent checking every draft before it reaches you |
 | The judgement to kill a weak draft | Reworking the drafts that get sent back |
-| On some accounts, pasting the approved post into LinkedIn | Posting for you on the others, then a retro every two weeks that reads how posts did |
+| On some accounts, pasting the confirmed post into LinkedIn | Posting for you on the others, then a retro every two weeks that reads how posts did |
 
 ## How the flow runs
 1. Every two weeks, Maskin reads the last fortnight: what shipped, what feedback came in, and how recent posts did.
 2. From that, it writes interview questions for each account owner, so every post starts from something true.
 3. The account owners answer. The real stories, opinions, and numbers only they hold are the raw material, and this is the human step the whole fortnight hangs on.
 4. Once the answers are in, Maskin plans [a calendar](/marketplace/content-calendar/) of up to 10 posts across personal accounts and the company page, and drafts all of them in one pass, each in that account’s voice, with media noted where a visual helps.
-5. An editor agent reads every draft the way a busy follower would and sends weak ones back for rework. Then the account owner reads each post, tweaks or kills it, and approves it.
-6. Approved posts go live on their scheduled day. On some accounts Maskin posts for you, and on others the owner pastes the approved text into LinkedIn.
+5. An editor agent reads every draft the way a busy follower would and sends weak ones back for rework. Then the account owner reads each post, edits or drops it, and confirms it.
+6. Posts the owner has confirmed go live on their scheduled day. On some accounts Maskin posts for you, and on others the owner pastes the confirmed text into LinkedIn.
 7. Two weeks later, the retro reads how the posts did and files what to do more and less of, and the next plan starts from it.
-Amber steps are human approvals. The blue step is the close condition.
+A person confirms the amber steps. The blue step marks the close condition.
 
 ## Trust surface
-- **Voice is a [workspace skill](/docs/learn/agent-skills/), not a prompt.** Each account (a founder’s personal profile, a teammate’s, the company page) has a voice skill the flow applies. If an account has no voice skill yet, one is drafted and approved by its owner first. Nobody posts in a voice its owner hasn’t signed off.
+- **Voice is a [workspace skill](/docs/learn/agent-skills/), not a prompt.** Each account (a founder’s personal profile, a teammate’s, the company page) has a voice skill the flow applies. If an account has no voice skill yet, one is drafted and its owner confirms it first. Nobody posts in a voice its owner has not confirmed.
 - **An editor agent checks every draft.** The account owner [decides what goes live](/docs/learn/human-in-the-loop-ai/).
 - **Weak drafts get killed, not shipped.** The editor sends weak drafts back for rework, and a draft that can’t be saved is dropped instead of posted.
 
@@ -58,4 +58,4 @@ A post written from a prompt alone has nothing real behind it, so it reads like 
 ## Read next
 - [The LLM knowledge wiki flow](/marketplace/knowledge-wiki/)The source substrate for what a post should be about: team memory agents read before they answer.
 - [The product discovery flow](/marketplace/product-discovery/)Shipped bets become post-worthy moments: customer signal to shipped bet, on one graph.
-- [The outbound flow](/marketplace/outbound/)LinkedIn presence and outreach run in the same workspace: approved sends, routed replies.
+- [The outbound flow](/marketplace/outbound/)LinkedIn presence and outreach run in the same workspace: researched first messages, routed replies.
