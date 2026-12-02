@@ -1144,7 +1144,7 @@ The two sibling spokes run the closure diagnostic against the other tiers. The t
 Read next
 
 ## Getting started is free
-Self-host Maskin today, or take a hosted trial — and read the [bet-based product planning guide](/docs/bet-based-product-planning/) or the [agentic-workspace walkthrough](/docs/what-is-an-agentic-workspace/) while you decide. The loop is the product, and you can run it on your own infrastructure in minutes.
+Self-host Maskin today, or start on a hosted plan — and read the [bet-based product planning guide](/docs/bet-based-product-planning/) or the [agentic-workspace walkthrough](/docs/what-is-an-agentic-workspace/) while you decide. The loop is the product, and you can run it on your own infrastructure in minutes.
 
 
 ---
@@ -1213,7 +1213,7 @@ No — hosted plans run them for you; self-host keeps everything on your infrast
 Read next
 
 ## Getting started is free
-Self-host today, or take a hosted trial and read the [MCP-native guide](/docs/what-is-mcp-native/) while you decide.
+Self-host today, or start on a hosted plan and read the [MCP-native guide](/docs/what-is-mcp-native/) while you decide.
 
 
 ---
@@ -1282,7 +1282,7 @@ No, and it usually shouldn’t. Maskin is a fourth tier: an agentic workspace wh
 Read next
 
 ## Getting started is free
-Self-host Maskin today, or take a hosted trial. The three tier-comparison spokes — [tier 1](/docs/ai-product-workspace-vs-coding-agent/), [tier 2](/docs/ai-product-management-tool/), [tier 3](/docs/agentic-workspace-vs-knowledge-space/) — run the diagnostic in detail against each incumbent stack. The [agentic-workspace cornerstone](/docs/what-is-an-agentic-workspace/) and the [bet-based product planning](/docs/bet-based-product-planning/) guide walk the positive shape end to end.
+Self-host Maskin today, or start on a hosted plan. The three tier-comparison spokes — [tier 1](/docs/ai-product-workspace-vs-coding-agent/), [tier 2](/docs/ai-product-management-tool/), [tier 3](/docs/agentic-workspace-vs-knowledge-space/) — run the diagnostic in detail against each incumbent stack. The [agentic-workspace cornerstone](/docs/what-is-an-agentic-workspace/) and the [bet-based product planning](/docs/bet-based-product-planning/) guide walk the positive shape end to end.
 
 
 ---
@@ -1482,7 +1482,7 @@ Both are gated by the plan or API account you sign in with. We found no fixed nu
 Read next
 
 ## Getting started is free
-Self-host Maskin today, or take a hosted trial. Run Claude Code, Codex or both on the work, and keep one record of what was decided. The [agentic-workspace cornerstone](/docs/what-is-an-agentic-workspace/) and the [self-hosted AI workspace](/docs/self-hosted-ai-workspace/) guide are the two best next reads.
+Self-host Maskin today, or start on a hosted plan. Run Claude Code, Codex or both on the work, and keep one record of what was decided. The [agentic-workspace cornerstone](/docs/what-is-an-agentic-workspace/) and the [self-hosted AI workspace](/docs/self-hosted-ai-workspace/) guide are the two best next reads.
 
 
 ---
@@ -1592,7 +1592,7 @@ No. Maskin runs its agent sessions on the Claude Code CLI or the Codex CLI. This
 Read next
 
 ## Getting started is free
-Self-host Maskin today, or take a hosted trial. Run Claude Code, Codex or both on the work, and keep one record of what was decided. The [agentic-workspace cornerstone](/docs/what-is-an-agentic-workspace/) and the [self-hosted AI workspace](/docs/self-hosted-ai-workspace/) guide are the two best next reads.
+Self-host Maskin today, or start on a hosted plan. Run Claude Code, Codex or both on the work, and keep one record of what was decided. The [agentic-workspace cornerstone](/docs/what-is-an-agentic-workspace/) and the [self-hosted AI workspace](/docs/self-hosted-ai-workspace/) guide are the two best next reads.
 
 
 ---
@@ -1710,7 +1710,7 @@ No. Maskin runs its agent sessions on the Claude Code CLI or the Codex CLI. This
 Read next
 
 ## Getting started is free
-Self-host Maskin today, or take a hosted trial. Run Claude Code, Codex or both on the work, and keep one record of what was decided. The [agentic-workspace cornerstone](/docs/what-is-an-agentic-workspace/) and the [self-hosted AI workspace](/docs/self-hosted-ai-workspace/) guide are the two best next reads.
+Self-host Maskin today, or start on a hosted plan. Run Claude Code, Codex or both on the work, and keep one record of what was decided. The [agentic-workspace cornerstone](/docs/what-is-an-agentic-workspace/) and the [self-hosted AI workspace](/docs/self-hosted-ai-workspace/) guide are the two best next reads.
 
 
 ---
@@ -1823,7 +1823,7 @@ Not sessions. Anthropic’s help article lists “no session sharing” as a lim
 Read next
 
 ## Getting started is free
-Self-host Maskin today, or take a hosted trial. Run Claude Code or Codex on the work, and keep one record of what was decided. The [agentic-workspace cornerstone](/docs/what-is-an-agentic-workspace/) and the [self-hosted AI workspace](/docs/self-hosted-ai-workspace/) guide are the two best next reads.
+Self-host Maskin today, or start on a hosted plan. Run Claude Code or Codex on the work, and keep one record of what was decided. The [agentic-workspace cornerstone](/docs/what-is-an-agentic-workspace/) and the [self-hosted AI workspace](/docs/self-hosted-ai-workspace/) guide are the two best next reads.
 
 
 ---
@@ -1986,7 +1986,7 @@ The three sibling spokes complete the trilogy: [tier 1 on coding agents](/docs/a
 Read next
 
 ## Close the loop on your work
-Self-host Maskin under Apache 2.0, or take a hosted trial. Run a knowledge space and a tracker where you already do; put the decision loop on a tier that models it.
+Self-host Maskin under Apache 2.0, or start on a hosted plan. Run a knowledge space and a tracker where you already do; put the decision loop on a tier that models it.
 
 
 ---
@@ -2669,7 +2669,7 @@ Same primitive, different angle. The cornerstone describes the shared typed-obje
 Read next
 
 ## Self-host the substrate, bring your own model
-Maskin is the typed-object graph shape of the substrate — Apache 2.0, MCP-native, bring-your-own-model. Run it yourself, or take a hosted trial.
+Maskin is the typed-object graph shape of the substrate — Apache 2.0, MCP-native, bring-your-own-model. Run it yourself, or start on a hosted plan.
 
 
 ---
@@ -2765,11 +2765,11 @@ The cornerstone [What is an agentic workspace](/docs/what-is-an-agentic-workspac
 
 ## Own the substrate, not the telemetry
 Agent observability is not going to resolve into one vendor over the next cycle. The purpose-built platforms will keep sharpening their traces and evals; the APM incumbents will keep extending their agent-span coverage; OpenTelemetry conventions will keep hardening. Any of those choices is compatible with a workspace-graph substrate. What the substrate gives you is the one thing none of the vendor tiers can: an audit trail that is not a separate system to keep in sync with the work, because it *is* the work. That audit-trail-as-substrate property is also what the [governance framework for AI agents](/docs/learn/ai-agent-governance/) hinges on — approvals live on the same graph the work runs on.
-Maskin is the open-source, MCP-native, Apache-2.0 version of that substrate. Self-host free forever, or start a hosted trial. The workspace is the trace layer.
+Maskin is the open-source, MCP-native, Apache-2.0 version of that substrate. Self-host free forever, or start on a hosted plan. The workspace is the trace layer.
 Read next
 
 ## Own the substrate, not the telemetry
-Maskin is the open-source, MCP-native, Apache-2.0 version of the workspace-graph substrate. Self-host free forever, or take a hosted trial.
+Maskin is the open-source, MCP-native, Apache-2.0 version of the workspace-graph substrate. Self-host free forever, or start on a hosted plan.
 
 
 ---
@@ -2860,7 +2860,7 @@ It can be safer than human-*in*-the-loop for background work, because the altern
 Three signals: your AI feature takes longer than the user will politely wait for; the trigger for the feature is an event (a message, a metric, a schedule) rather than a keystroke; the outcome needs a human’s taste before it ships. If two of those three are true, the shape of the UX is ambient, not chat — and the specific question then is which of the five patterns fits the object of work. If the work is one artefact per invocation, delegated-agent is likely right; if the work spans multiple hand-offs and needs to carry state, workspace-graph is probably the shape.
 
 ## Own the loop, not the chat
-If chat is the wrong default and your team’s work spans more than one hand-off, the shape of the UX is a workspace graph — a typed object model humans and agents share, with ambient agents running on triggers and the human on-the-loop. Maskin is the open-source, MCP-native, self-hostable version of that shape. Open source under Apache 2.0. Technical teams can run it on their own infrastructure, or start a hosted trial.
+If chat is the wrong default and your team’s work spans more than one hand-off, the shape of the UX is a workspace graph — a typed object model humans and agents share, with ambient agents running on triggers and the human on-the-loop. Maskin is the open-source, MCP-native, self-hostable version of that shape. Open source under Apache 2.0. Technical teams can run it on their own infrastructure, or start on a hosted plan.
 
 ## Sources
 1. **Tianpan**, *Async Agents Need an Inbox, Not a Chat* (2026-04-23) and *Ambient AI Design: When the Chat Interface Is the Wrong Abstraction* (2026-04-15). [tianpan.co/blog/2026-04-23-async-agents-inbox-not-chat](https://tianpan.co/blog/2026-04-23-async-agents-inbox-not-chat) and [tianpan.co/blog/2026-04-15-ambient-ai-design-chat-interface](https://tianpan.co/blog/2026-04-15-ambient-ai-design-chat-interface). Named the ~30s / ~2min UX-inversion numbers and the four failure modes of ambient agents. [↩](#fnref1)
@@ -3713,7 +3713,7 @@ Five things to know:
 - The referee has three parts: close condition, verdict, human gate.
 - A verdict stuck in a chat thread dies there, so store it with the work.
 - You do not need engineers; you need a written definition of done.
-Ready to run a loop with a written finish line on your own work? [Self-host Maskin free or start a hosted trial](https://maskin.io/?utm_source=maskin.io&utm_medium=article&utm_campaign=agentic-loops-for-knowledge-workers&utm_content=cta-top).
+Ready to run a loop with a written finish line on your own work? [Self-host Maskin free or start on a hosted plan](https://maskin.io/?utm_source=maskin.io&utm_medium=article&utm_campaign=agentic-loops-for-knowledge-workers&utm_content=cta-top).
 
 ## Coders got verification for free. The rest of us have to manufacture the referee.
 When a developer hands work to an agent, verification is built in. A test either passes or it does not. The compiler either accepts the code or refuses it. The build is green or red. The developer never has to ask "how do I know this is right?" The environment answers immediately and without argument.
@@ -3764,7 +3764,7 @@ You do not need engineers to do this. You need four things written down.
 4. **Put the human gate at the outcome, not the steps.** Let the loop run; have the person approve the result and its verdict, not every action along the way.
 Then store the verdict where the work lives. A verdict that stays inside the agent's chat thread is lost the moment the thread scrolls away. A verdict attached to the record it describes becomes [team memory](/docs/closed-loop-workspace/): the next agent, the next reviewer, and the next hire all start from proof instead of guesswork.
 In Maskin, a loop's close condition is written in plain language when the loop is created, work items carry an owner, and closed bets carry a verdict. Loop-level verdicts are not shipped yet: today a person reads and judges a loop's close condition.
-If you want to try this on one recurring task, [self-host Maskin free or start a hosted trial](https://maskin.io/?utm_source=maskin.io&utm_medium=article&utm_campaign=agentic-loops-for-knowledge-workers&utm_content=cta-mid) and write the close condition first.
+If you want to try this on one recurring task, [self-host Maskin free or start on a hosted plan](https://maskin.io/?utm_source=maskin.io&utm_medium=article&utm_campaign=agentic-loops-for-knowledge-workers&utm_content=cta-mid) and write the close condition first.
 
 ## Frequently asked questions
 
@@ -3905,7 +3905,7 @@ No. Loop Marketing is a go-to-market framework HubSpot introduced in September 2
 The phrase surfaced in independent places within weeks of each other in mid-2026. Marily Nika's June–July 2026 posts ("Prompt Engineering Is Dead" → "Loop engineering is your new job") named the shift from the PM side.[1](#fn1) Addy Osmani's ["Loop Engineering"](https://addyosmani.com/blog/loop-engineering/) essay named it from the coding-agent side, with quotes from Peter Steinberger and Boris Cherny that carried it into practitioner discourse.[2](#fn2) LangChain and Prefect then wired it into the graph-engineering literature.[4](#fn4)[5](#fn5)
 
 ## Own the loop, not the prompt
-If the frame lands — the human's job is the system that prompts the agent, not the prompt itself — the shape of the tool you want is a workspace where the loop, the tools, the memory, the stopping condition, and the human gate all live as typed objects you can inspect, swap, and hand off. That is what Maskin is: an open-source, MCP-native, self-hostable workspace where loops are first-class objects a team configures rather than code an engineer writes. Open source under Apache 2.0. Technical teams can run it on their own infrastructure, or start a hosted trial.
+If the frame lands — the human's job is the system that prompts the agent, not the prompt itself — the shape of the tool you want is a workspace where the loop, the tools, the memory, the stopping condition, and the human gate all live as typed objects you can inspect, swap, and hand off. That is what Maskin is: an open-source, MCP-native, self-hostable workspace where loops are first-class objects a team configures rather than code an engineer writes. Open source under Apache 2.0. Technical teams can run it on their own infrastructure, or start on a hosted plan.
 
 ## Sources
 1. Marily Nika, *[Prompt Engineering Is Dead](https://marily.substack.com/p/prompt-engineering-is-dead-good)* (2026-06-22) and *[Loop engineering is your new job: how to design for silence](https://marily.substack.com/p/loop-engineering-is-your-new-job)* (2026-07-01), AI Product Academy on Substack. The PM-side framing of the shift from prompt to loop and the "design for silence" thesis on stopping conditions.
@@ -4246,7 +4246,7 @@ The default in-process mode works in any terminal. Split-pane mode needs tmux or
 Read next
 
 ## Getting started is free
-Self-host Maskin today, or take a hosted trial. Run Claude Code, Codex or both on the work, and keep one record of what was decided. The [agentic-workspace cornerstone](/docs/what-is-an-agentic-workspace/) and the [self-hosted AI workspace](/docs/self-hosted-ai-workspace/) guide are the two best next reads.
+Self-host Maskin today, or start on a hosted plan. Run Claude Code, Codex or both on the work, and keep one record of what was decided. The [agentic-workspace cornerstone](/docs/what-is-an-agentic-workspace/) and the [self-hosted AI workspace](/docs/self-hosted-ai-workspace/) guide are the two best next reads.
 
 
 ---
@@ -5320,7 +5320,7 @@ Yes. The churn & expansion loop runs both directions. At-risk detection keeps ac
 Read next
 
 ## Make churn a decision, not a surprise
-You already have the usage and error data. The question is whether it reaches you as a blinking dashboard or as a prepared bet you can act on in the seconds it takes to read it. Stand the churn & expansion loop up on Maskin, where signals become bets with full context and human taste gates. [Self-host free](https://maskin.io/), or run a hosted trial for a team, and get the next at-risk account alert as a plan, not a ping.
+You already have the usage and error data. The question is whether it reaches you as a blinking dashboard or as a prepared bet you can act on in the seconds it takes to read it. Stand the churn & expansion loop up on Maskin, where signals become bets with full context and human taste gates. [Self-host free](https://maskin.io/), or start on a hosted plan for a team, and get the next at-risk account alert as a plan, not a ping.
 
 
 ---
@@ -5403,7 +5403,7 @@ Often yes — for quick synchronous questions, verb-surface commands, and solo-o
 Stable enough that renaming is a mistake. Every 2026 piece on ambient-agent UX cites Chase’s LangChain post as the definitional source, and downstream implementations — including Superhuman’s shipped features[2](#fn2) and the reference UI on GitHub — use the same three names.
 
 ## Own the interrupts, not the chat
-If your agents run on events and your team supervises more than one loop at a time, the shape of the UX is an inbox, a workspace-graph, or both — not a chat window. [Maskin](/) is the open-source, [MCP-native](/docs/mcp-native-workspace/), self-hostable workspace-graph. If Claude Cowork is the vendor-hosted answer, Maskin is the open-source alternative where the object model, the model, and the loop all live inside your own boundary. Open source under Apache 2.0. Technical teams can run it on their own infrastructure, or start a hosted trial.
+If your agents run on events and your team supervises more than one loop at a time, the shape of the UX is an inbox, a workspace-graph, or both — not a chat window. [Maskin](/) is the open-source, [MCP-native](/docs/mcp-native-workspace/), self-hostable workspace-graph. If Claude Cowork is the vendor-hosted answer, Maskin is the open-source alternative where the object model, the model, and the loop all live inside your own boundary. Open source under Apache 2.0. Technical teams can run it on their own infrastructure, or start on a hosted plan.
 
 ## Sources
 1. **Harrison Chase / LangChain**, *Introducing Ambient Agents* (Jan 2025). [langchain.com/blog/introducing-ambient-agents](https://www.langchain.com/blog/introducing-ambient-agents). Plus the Sequoia *Training Data* podcast appearance on *Ambient Agents and the Agent Inbox*, [sequoiacap.com/podcast/training-data-harrison-chase-2](https://sequoiacap.com/podcast/training-data-harrison-chase-2). Definitional citations for the Agent Inbox, the three interrupt types (`notify`, `question`, `review`), and the human-on-the-loop vs human-in-the-loop shift. [↩](#fnref1)
@@ -5510,7 +5510,7 @@ They are sibling arguments. The [ambient agent workspace](/docs/ambient-agent-wo
 Composable, and the reason is the audit obligation. Maskin is built for teams putting agents on real product work — insights, bets, tasks, validated outcomes on a shared typed backend — where “what did the agent do, on what trigger, at what state?” is a question you have to be able to answer without reconstructing a chat log. The [cornerstone](/docs/what-is-an-agentic-workspace/) covers the full object model; the [MCP-native](/docs/what-is-mcp-native/) piece covers why the protocol layer matters; the [self-hosted AI workspace](/docs/self-hosted-ai-workspace/) piece covers the deployment side. Composable is the substrate all three of those rest on.
 
 ## Own the substrate, not the org chart
-If the audit obligation, the multi-team coordination, and the multi-hour loop are all real for your team, the shape of the workspace is composable — typed objects under the personas, event triggers under the meetings, per-action gates under the persona-level trust. Maskin is the open-source, MCP-native, self-hostable version of that shape. Open source under Apache 2.0. Technical teams can run it on their own infrastructure, or start a hosted trial.
+If the audit obligation, the multi-team coordination, and the multi-hour loop are all real for your team, the shape of the workspace is composable — typed objects under the personas, event triggers under the meetings, per-action gates under the persona-level trust. Maskin is the open-source, MCP-native, self-hostable version of that shape. Open source under Apache 2.0. Technical teams can run it on their own infrastructure, or start on a hosted plan.
 
 ## Sources
 1. Sebastian Krumhausen, “The AI agent workspace market is splitting” — LinkedIn post, 10 April 2026. [linkedin.com/posts/krumhausen — market-camps post](https://www.linkedin.com/posts/krumhausen_the-ai-agent-workspace-market-is-splitting-activity-7448474897564975104-O7Nq). [↩](#fnref1)
@@ -5544,7 +5544,7 @@ The output of this guide is a working AI SDR loop — not a chatbot, not a scrip
 Every step lands as a state transition on a typed object — insights, tasks, events — on the workspace graph. That’s the difference between an SDR loop you can audit and one that lives in a chat window nobody reopens. If the workspace-graph frame is new, the [ambient agent workspace](/docs/ambient-agent-workspace/) piece has the full argument for why the graph is the fifth post-chat pattern and what it buys you over a queue of discrete approvals.
 
 ## Prerequisites
-- A running Maskin instance (self-hosted under Apache 2.0 or a hosted trial — [Get started](/docs/get-started/)).
+- A running Maskin instance (self-hosted under Apache 2.0 or on a hosted plan — [Get started](/docs/get-started/)).
 - A model key configured on the workspace (your own Anthropic or OpenAI access — see [LLM & models](/docs/llm/)).
 - A Unipile account for the LinkedIn sender lane, or a Postmark/Resend account plus a warmed email domain for email.
 - An enrichment provider your account already uses (Apollo, Clay, or Tavily are the common shapes) — wired in as an MCP tool the research step can call.
@@ -5632,7 +5632,7 @@ The companion page, [Open source AI SDR: the honest map](/alternatives/open-sour
 Read next
 
 ## Run the loop on your own object graph
-An AI SDR is a loop, not a product. If you want the loop — signal, research, draft, human approval, send, reply, close — on typed objects you can audit end-to-end, running on your own model keys and your own sender lane, that’s what Maskin is aimed at. Open source under Apache 2.0. Technical teams can run it on their own infrastructure, or start a hosted trial.
+An AI SDR is a loop, not a product. If you want the loop — signal, research, draft, human approval, send, reply, close — on typed objects you can audit end-to-end, running on your own model keys and your own sender lane, that’s what Maskin is aimed at. Open source under Apache 2.0. Technical teams can run it on their own infrastructure, or start on a hosted plan.
 
 
 ---

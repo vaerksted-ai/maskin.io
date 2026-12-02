@@ -73,4 +73,4 @@ More so, by design, than a full-company simulation. Composability maps directly 
 Read next
 
 ## Self-host, bring your own model
-The workspace is model-agnostic at the protocol layer. Self-host free, or take a hosted trial and pick the model that fits your team.
+The workspace is model-agnostic at the protocol layer. Self-host free, or start on a hosted plan and pick the model that fits your team.

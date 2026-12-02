@@ -69,4 +69,4 @@ The three sibling spokes complete the trilogy: [tier 1 on coding agents](/docs/a
 Read next
 
 ## Close the loop on your work
-Self-host Maskin under Apache 2.0, or take a hosted trial. Run a knowledge space and a tracker where you already do; put the decision loop on a tier that models it.
+Self-host Maskin under Apache 2.0, or start on a hosted plan. Run a knowledge space and a tracker where you already do; put the decision loop on a tier that models it.

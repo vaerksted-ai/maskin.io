@@ -62,4 +62,4 @@ No — hosted plans run them for you; self-host keeps everything on your infrast
 Read next
 
 ## Getting started is free
-Self-host today, or take a hosted trial and read the [MCP-native guide](/docs/what-is-mcp-native/) while you decide.
+Self-host today, or start on a hosted plan and read the [MCP-native guide](/docs/what-is-mcp-native/) while you decide.

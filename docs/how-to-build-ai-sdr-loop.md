@@ -16,7 +16,7 @@ The output of this guide is a working AI SDR loop — not a chatbot, not a scrip
 Every step lands as a state transition on a typed object — insights, tasks, events — on the workspace graph. That’s the difference between an SDR loop you can audit and one that lives in a chat window nobody reopens. If the workspace-graph frame is new, the [ambient agent workspace](/docs/ambient-agent-workspace/) piece has the full argument for why the graph is the fifth post-chat pattern and what it buys you over a queue of discrete approvals.
 
 ## Prerequisites
-- A running Maskin instance (self-hosted under Apache 2.0 or a hosted trial — [Get started](/docs/get-started/)).
+- A running Maskin instance (self-hosted under Apache 2.0 or on a hosted plan — [Get started](/docs/get-started/)).
 - A model key configured on the workspace (your own Anthropic or OpenAI access — see [LLM & models](/docs/llm/)).
 - A Unipile account for the LinkedIn sender lane, or a Postmark/Resend account plus a warmed email domain for email.
 - An enrichment provider your account already uses (Apollo, Clay, or Tavily are the common shapes) — wired in as an MCP tool the research step can call.
@@ -104,4 +104,4 @@ The companion page, [Open source AI SDR: the honest map](/alternatives/open-sour
 Read next
 
 ## Run the loop on your own object graph
-An AI SDR is a loop, not a product. If you want the loop — signal, research, draft, human approval, send, reply, close — on typed objects you can audit end-to-end, running on your own model keys and your own sender lane, that’s what Maskin is aimed at. Open source under Apache 2.0. Technical teams can run it on their own infrastructure, or start a hosted trial.
+An AI SDR is a loop, not a product. If you want the loop — signal, research, draft, human approval, send, reply, close — on typed objects you can audit end-to-end, running on your own model keys and your own sender lane, that’s what Maskin is aimed at. Open source under Apache 2.0. Technical teams can run it on their own infrastructure, or start on a hosted plan.
