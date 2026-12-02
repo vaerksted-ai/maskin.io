@@ -42,7 +42,7 @@ Amber steps are human approvals.
 
 ## Install this flow in your workspace
 Sign in or sign up, then confirm the flow in the Maskin app.
-[Install this flow](/install/signal-intake-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+[Install this flow](/install/signal-intake-flow) [Book a walkthrough](https://meshfirm.com/bookmagnus)
 
 ## Example week
 Example summary, Monday sweep, for a fictional company, Brightlane (project software for architects).
