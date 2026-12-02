@@ -4,7 +4,7 @@
 Run Knowledge Wiki in Maskin so your team can make decisions with confidence while Maskin keeps your knowledge pages current.
 
 ## The job
-A new note about pricing lands on the page that already covers pricing instead of becoming a near-duplicate, and old drafts get merged or retired, so what people read is current. The Flow keeps the wiki current.
+A new note about pricing lands on the page that already covers pricing instead of becoming a near-duplicate, and old drafts get merged or retired, so what people read is current. The Flow keeps the wiki current. For product facts that change at your suppliers, see [Supplier Watch](/marketplace/supplier-watch/).
 **Replaces:** Manual wiki cleanup, searching for duplicate notes, and checking for stale pages.
 **Stays with your team:** Decisions about what the business claims and anything Maskin cannot verify.
 
