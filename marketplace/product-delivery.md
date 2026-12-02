@@ -2,7 +2,6 @@
 
 # Bets in. Verified code out.
 Hire four digital employees for the job of taking a shaped bet to shipped, checked code. They plan the work, build it, review every change, prove the result against the bet’s own success criteria, and tell you whether it worked.
-![The product delivery flow — bets in, verified code out.](/og-image-product-delivery.png)
 A shaped bet goes in. Code that has been built, reviewed and checked against the bet’s own success criteria comes out.
 
 ## The job
@@ -94,6 +93,6 @@ Skill
 A packaged capability you attach to an agent — *draft a follow-up in our voice*, *summarize a customer call against our discovery template*. Skills are the reusable pieces of judgment your team is already building without realising it.
 
 ## Read next
-- [The product discovery flow](/marketplace/product-discovery/): What feeds this flow.
-- [The LLM knowledge wiki flow](/marketplace/knowledge-wiki/): The context agents read before they plan.
-- [The SEO publishing flow](/marketplace/seo-publishing/): Another shaped bet turned into a shipped page.
+- [The product discovery flow](/marketplace/product-discovery/)What feeds this flow.
+- [The LLM knowledge wiki flow](/marketplace/knowledge-wiki/)The context agents read before they plan.
+- [The SEO publishing flow](/marketplace/seo-publishing/)Another shaped bet turned into a shipped page.

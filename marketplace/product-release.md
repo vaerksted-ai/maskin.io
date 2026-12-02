@@ -2,7 +2,6 @@
 
 # Get merged work to customers with notes that are really live.
 Run Product release in Maskin so your team gets merged work out to customers with notes that are really live while Maskin bundles changes and checks release status.
-![Get merged work to customers with notes that are really live. The product release flow.](/og-image-product-release.png)
 
 ## The job
 Your release is live on every surface it covers, its change log is written, and notable releases have their in-app note and public entry live and read back.
@@ -59,8 +58,8 @@ Sign in or sign up, then confirm the flow in the Maskin app.
 [Install this flow](/install/product-release-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
 
 ## Read next
-- [Product delivery flow](/marketplace/product-delivery/): Bets in, verified code out.
-- [Customer voice flow](/marketplace/customer-voice/): Customer messages filed as written findings, never replied to.
-- [Product discovery flow](/marketplace/product-discovery/): What customers and the market say, grouped into opportunities with the evidence behind each.
-- [Product Analytics flow](/marketplace/product-usage/): A weekly read and a daily check of real usage, filing what changes what your team believes.
-- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone read on the workspace these flows run in.
+- [Product delivery flow](/marketplace/product-delivery/)Bets in, verified code out.
+- [Customer voice flow](/marketplace/customer-voice/)Customer messages filed as written findings, never replied to.
+- [Product discovery flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.
+- [Product Analytics flow](/marketplace/product-usage/)A weekly read and a daily check of real usage, filing what changes what your team believes.
+- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these flows run in.

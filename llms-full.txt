@@ -5642,7 +5642,6 @@ An AI SDR is a loop, not a product. If you want the loop — signal, research, d
 # Ship SEO pages that end when they rank, not when they publish.
 One flow takes a keyword bracket through research, drafting, publishing and rank tracking, from the first keyword to indexed rank.
 This flow can't be installed yet. In the meantime, [try Maskin](/signup).
-![A SERP for ‘seo publishing loop’: two generic AI-content results bracket a featured Maskin result whose voice is recognisably the team’s — not a generic paste. Editorial hero: ‘Rank on your voice, not a generic paste.’](/hero-seo-publishing.png)
 The SEO publishing flow closes on the outcome (a page in the target rank range), not the activity (a Notion doc marked done). Research fires the flow against a query bracket; agents draft to the winning intent; the brief owner decides the intent and whether to publish; agents track index and rank until the close condition is met. Every artifact — the query bracket, the draft, the published URL, the rank checks — lives on the same typed graph, so the next page inherits everything the last one learned.
 For product teams who own their own growth pages and are done losing weeks to *draft in Notion, publish somewhere else, forget who owns rank checks*.
 
@@ -5688,9 +5687,9 @@ One naming note: HubSpot's *Loop Marketing* is a framework for marketing teams. 
 Prompting a chat model for a blog post gets you a page. Running the flow gets you a page that’s indexed, snippet-eligible, tracked, and re-audited weekly by an agent that already knows the site’s conventions. The gap between the two shows up around week six, when the chat-model pages are quietly de-indexed for thin content and the flow-shaped pages are pulling traffic that compounds. The [override rate](/docs/learn/human-in-the-loop-ai/) at the approval gate is the only honest signal that the flow is real and not theatre.
 
 ## Read next
-- [The outbound flow](/marketplace/outbound/): Signal → research → draft → approval → send → reply routing → close.
-- [The LLM knowledge wiki flow](/marketplace/knowledge-wiki/): Turn scattered team knowledge into an LLM-native wiki agents cite instead of hallucinate.
-- [Ambient agent workspace](/docs/ambient-agent-workspace/): The workspace-graph substrate every Maskin flow runs on.
+- [The outbound flow](/marketplace/outbound/)Signal → research → draft → approval → send → reply routing → close.
+- [The LLM knowledge wiki flow](/marketplace/knowledge-wiki/)Turn scattered team knowledge into an LLM-native wiki agents cite instead of hallucinate.
+- [Ambient agent workspace](/docs/ambient-agent-workspace/)The workspace-graph substrate every Maskin flow runs on.
 
 
 ---
@@ -5700,7 +5699,6 @@ Prompting a chat model for a blog post gets you a page. Running the flow gets yo
 # Run outbound that closes on a booked call, not a queue drained.
 Prospect research, personalized draft, reply-handling as one flow — humans gate the send, agents wire the rest.
 This flow can't be installed yet. In the meantime, [try Maskin](/signup).
-![](/og-image-outbound.png)
 The outbound flow closes on the outcome (call booked, or a clean disqualify), not the activity (emails queued). A signal fires it — an in-ICP hire, a funding round, a jobs post. Agents research the account, draft the sequence, wait for a human send-gate, track replies, and either book or archive. Every touchpoint stays typed against the same account object, so nothing is retyped between the enrichment tool, the sender, and the CRM.
 For product-led teams whose first sales motion is founder-run or PM-run and can’t afford a rep-shaped stack yet.
 There is no walkthrough video for this flow yet.
@@ -5737,9 +5735,9 @@ Full concept map: [Agent skills vs MCP vs cursor rules vs workflows](/docs/agent
 An AI SDR without a human approval gate is one bad prompt away from your domain being blacklisted. If your team doesn’t have the GTM engineering to own deliverability, sender-reputation, and prompt-quality tuning, the closed bill is a service contract, not a rip-off — and 11x, Artisan, Qualified, SalesForge, and AiSDR are all reasonable answers. The flow wins when the team already runs its own outbound stack and would rather own the state than rent it. Both answers are defensible; pretending otherwise is what makes most OSS-alt content read as sales copy. Outbound also assumes someone has already decided which accounts are worth a message; for the inbound side of the same question, the [lead qualification flow](/marketplace/lead-qualification/) gates each lead with a human call before a rep touches it.
 
 ## Read next
-- [How to build an AI SDR flow](/docs/how-to-build-ai-sdr-loop/): The seven-step concrete build for running an AI SDR flow on Maskin's typed object graph.
-- [Open source AI SDR](/alternatives/open-source-ai-sdr/): Honest map of the six OSS AI SDR repos and the cost split against closed SaaS.
-- [The SEO publishing flow](/marketplace/seo-publishing/): Keyword bracket to indexed rank on your own site, without hand-writing HTML.
+- [How to build an AI SDR flow](/docs/how-to-build-ai-sdr-loop/)The seven-step concrete build for running an AI SDR flow on Maskin's typed object graph.
+- [Open source AI SDR](/alternatives/open-source-ai-sdr/)Honest map of the six OSS AI SDR repos and the cost split against closed SaaS.
+- [The SEO publishing flow](/marketplace/seo-publishing/)Keyword bracket to indexed rank on your own site, without hand-writing HTML.
 
 
 ---
@@ -5749,7 +5747,6 @@ An AI SDR without a human approval gate is one bad prompt away from your domain 
 # Lead qualification on a flow, not a spreadsheet
 Run lead qualification in Maskin so your team owns your ICP and the rep conversations — while Maskin reads every inbound lead, gates the noise, and hands only the ones worth working to your team.
 This flow can't be installed yet. In the meantime, [try Maskin](/signup).
-![](/og-image-lead-qualification.png)
 Stop burning SDR hours on inbound leads that never convert. Every form-fill, demo request, and pricing-page bounce is read the moment it lands and cleared against what your team has learned from every deal that closed and every one that didn’t — so your reps only ever work leads a human has confirmed. Every rejection stamps a reason on the record, and next week’s leads are read against a sharper definition than last week’s.
 **Replaces:** third-party lead-scoring SaaS · manual SDR triage on inbound queues · custom CRM scoring that rots between quarters · agency-run BDR retainers
 **Stays human:** what your ICP actually is · which leads are worth a rep’s time · the read on why a lead was wrong · the change to how future leads are read
@@ -5851,9 +5848,9 @@ Skill
 A packaged capability you attach to an agent — *draft a follow-up in our voice*, *summarize a customer call against our discovery template*. Skills are the reusable pieces of judgment your team is already building without realising it.
 
 ## Read next
-- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The shared object model this flow sits on.
-- [The outbound flow](/marketplace/outbound/): Where a qualified lead goes next when the sales motion is founder- or PM-run outbound.
-- [Open source AI SDR: the honest map](/alternatives/open-source-ai-sdr/): How OSS AI-SDR stacks compare to the closed SaaS incumbents, and where the flow framing fits into the top-of-funnel stack.
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/)The shared object model this flow sits on.
+- [The outbound flow](/marketplace/outbound/)Where a qualified lead goes next when the sales motion is founder- or PM-run outbound.
+- [Open source AI SDR: the honest map](/alternatives/open-source-ai-sdr/)How OSS AI-SDR stacks compare to the closed SaaS incumbents, and where the flow framing fits into the top-of-funnel stack.
 
 
 ---
@@ -5914,11 +5911,11 @@ Sign in or sign up, then confirm the flow in the Maskin app.
 [Install this flow](/install/knowledge-wiki-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
 
 ## Read next
-- [Product discovery flow](/marketplace/product-discovery/): What customers and the market say, grouped into opportunities with the evidence behind each.
-- [Meeting insights flow](/marketplace/meeting-loop/): Every meeting turned into filed tasks, decisions and findings.
-- [Customer voice flow](/marketplace/customer-voice/): Customer messages filed as written findings, never replied to.
-- [Competitor watch flow](/marketplace/competitor-watch/): A weekly sourced briefing on what changed in your market.
-- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone read on the workspace these flows run in.
+- [Product discovery flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.
+- [Meeting insights flow](/marketplace/meeting-loop/)Every meeting turned into filed tasks, decisions and findings.
+- [Customer voice flow](/marketplace/customer-voice/)Customer messages filed as written findings, never replied to.
+- [Competitor watch flow](/marketplace/competitor-watch/)A weekly sourced briefing on what changed in your market.
+- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these flows run in.
 
 
 ---
@@ -5927,7 +5924,6 @@ Sign in or sign up, then confirm the flow in the Maskin app.
 
 # Continuous product discovery from customer signal to a shipped bet
 Maskin reads customer calls, requests and market news against your strategy, so you know what to build next, with evidence behind every opportunity.
-![The product discovery flow — customer signal, typed insight, shaped bet.](/og-image-product-discovery.png)
 You decide which opportunities to take on. Nothing moves forward without your call.
 *Where this is going:* opportunities shown sized and ranked, and a product brief and prototype before you commit. Neither is available yet.
 The goal is a shipped bet tied back to what customers said, not an interview scheduled. Maskin takes in customer calls, sales meetings, and customer and community feedback, and watches competitors and the market, on a set schedule rather than in real time. An agent keeps your written-down strategy up to date. Maskin checks what it hears against that strategy, then groups it into opportunities with the evidence behind each one. Strong opportunities become bets staged at the opportunity status in your workspace, and custom views let you shape how results look for your team. A person decides what moves forward. Checking, after a bet ships, whether it eased the problem is where this flow is heading. For the usage side, the [product usage flow](/marketplace/product-usage/) reads real human usage each Monday and files findings that challenge what your team believes. The same approach applies on the retention side, with [the same signal-to-bet pattern applied to churn](/docs/at-risk-account-alerts/). Shipped bets are also the raw material for the [LinkedIn content flow](/marketplace/linkedin-content/), which turns what shipped this fortnight into posts the account owner approves, and for the [content calendar](/marketplace/content-calendar/), where every idea comes with its source. Once a bet is shaped, the [product delivery flow](/marketplace/product-delivery/) can take it from there: it plans the work, builds and reviews every change, and checks the result against the success criteria you wrote first. If you synthesize research in Claude Code today, [Claude Code for product managers](/docs/learn/claude-code-for-product-managers/) covers what that setup does well and where a team record takes over. One more read feeds the same opportunities: the [customer voice flow](/marketplace/customer-voice/) files what customers write as findings. If you’re weighing this flow against Productboard, a separate page sorts [Productboard alternatives by the job you’re missing](/alternatives/productboard/).
@@ -5977,7 +5973,6 @@ Sign in or sign up, then confirm the flow in the Maskin app.
 
 # LinkedIn content in your voice, planned and shipped on time
 This flow can't be installed yet. In the meantime, [try Maskin](/signup).
-![The LinkedIn content flow: a seven-step cycle from interview to approved post to retro.](/og-image-linkedin-content.png)
 
 ## The job
 Keep a founder-voice LinkedIn presence going from the moments already happening inside your business: a shipped feature, a customer win, a competitor move, a hard lesson. The result is a steady posting rhythm, planned two weeks at a time, and founder time back for the work only founders can do, instead of writing posts cold at 11pm on Sunday. The work is done when the post is live on LinkedIn and the next retro has read how it did, not when a draft is generated.
@@ -6032,9 +6027,9 @@ Yes, as long as the substance is yours. In this flow the account owner answers i
 A post written from a prompt alone has nothing real behind it, so it reads like every other one. This flow starts from the other end: what your team shipped, what feedback came in, and what the account owners say in their interview. An editor agent checks every draft, and the owner can drop any draft that falls short before it goes live. If you run the [product release flow](/marketplace/product-release/) or the [customer voice flow](/marketplace/customer-voice/), their release notes and written findings are the kind of shipped work and feedback this flow reads.
 
 ## Read next
-- [The LLM knowledge wiki flow](/marketplace/knowledge-wiki/): The source substrate for what a post should be about: team memory agents read before they answer.
-- [The product discovery flow](/marketplace/product-discovery/): Shipped bets become post-worthy moments: customer signal to shipped bet, on one graph.
-- [The outbound flow](/marketplace/outbound/): LinkedIn presence and outreach run in the same workspace: approved sends, routed replies.
+- [The LLM knowledge wiki flow](/marketplace/knowledge-wiki/)The source substrate for what a post should be about: team memory agents read before they answer.
+- [The product discovery flow](/marketplace/product-discovery/)Shipped bets become post-worthy moments: customer signal to shipped bet, on one graph.
+- [The outbound flow](/marketplace/outbound/)LinkedIn presence and outreach run in the same workspace: approved sends, routed replies.
 
 
 ---
@@ -6042,7 +6037,6 @@ A post written from a prompt alone has nothing real behind it, so it reads like 
 > Source: https://maskin.io/marketplace/content-calendar/
 
 # A content calendar template for a month of posts
-![](/og-image-content-calendar.png)
 Run your content calendar in Maskin so your team decides what to say while Maskin plans the month, drafts to the plan and keeps every post’s status in one place.
 [Want the posts written too?](/marketplace/linkedin-content/)
 ![A month calendar with posts marked published, owner’s go, checked and draft, and empty slots left empty.](/marketplace/content-calendar/content-calendar-hero.png)
@@ -6127,9 +6121,9 @@ Reach and visits by channel.
 Include buyer, topics, channels and the posts the team can review, sourced ideas, a weekly day to plan, review and publish, a team check then the owner’s go, and a weekly read of reach and visits by channel. The list above shows all seven for a made-up coffee roaster.
 
 ## Read next
-- [The LinkedIn content flow](/marketplace/linkedin-content/): The posts themselves: interview, draft, editor check and your approval on every one.
-- [The product discovery flow](/marketplace/product-discovery/): Shipped work and customer signal become the ideas worth putting on the calendar.
-- [The SEO publishing flow](/marketplace/seo-publishing/): For the web pages on your calendar: one keyword per page, written, approved and published.
+- [The LinkedIn content flow](/marketplace/linkedin-content/)The posts themselves: interview, draft, editor check and your approval on every one.
+- [The product discovery flow](/marketplace/product-discovery/)Shipped work and customer signal become the ideas worth putting on the calendar.
+- [The SEO publishing flow](/marketplace/seo-publishing/)For the web pages on your calendar: one keyword per page, written, approved and published.
 
 
 ---
@@ -6138,7 +6132,6 @@ Include buyer, topics, channels and the posts the team can review, sourced ideas
 
 # Bets in. Verified code out.
 Hire four digital employees for the job of taking a shaped bet to shipped, checked code. They plan the work, build it, review every change, prove the result against the bet’s own success criteria, and tell you whether it worked.
-![The product delivery flow — bets in, verified code out.](/og-image-product-delivery.png)
 A shaped bet goes in. Code that has been built, reviewed and checked against the bet’s own success criteria comes out.
 
 ## The job
@@ -6230,9 +6223,9 @@ Skill
 A packaged capability you attach to an agent — *draft a follow-up in our voice*, *summarize a customer call against our discovery template*. Skills are the reusable pieces of judgment your team is already building without realising it.
 
 ## Read next
-- [The product discovery flow](/marketplace/product-discovery/): What feeds this flow.
-- [The LLM knowledge wiki flow](/marketplace/knowledge-wiki/): The context agents read before they plan.
-- [The SEO publishing flow](/marketplace/seo-publishing/): Another shaped bet turned into a shipped page.
+- [The product discovery flow](/marketplace/product-discovery/)What feeds this flow.
+- [The LLM knowledge wiki flow](/marketplace/knowledge-wiki/)The context agents read before they plan.
+- [The SEO publishing flow](/marketplace/seo-publishing/)Another shaped bet turned into a shipped page.
 
 
 ---
@@ -6241,7 +6234,6 @@ A packaged capability you attach to an agent — *draft a follow-up in our voice
 
 # Know what changed in your market every week.
 Competitor watch runs competitor monitoring every Sunday across the competitors you name, personal agents and your wider category, then rewrites one sourced briefing.
-![Know what changed in your market every week. The competitor watch flow.](/og-image-market-watch.png)
 
 ## The job
 Every Sunday, one page is rewritten with a quick read, what needs action, recent storylines, this week’s moves, what matters for the long view, what to watch, and the last four weeks at a glance. Each move has a source link, date and confidence rating, so you can check a price change, such as a new free tier, at its source. Maskin files each real move as an insight. It never creates bets or tasks, so what to do about a move stays with your team.
@@ -6303,11 +6295,11 @@ Sign in or sign up, then confirm the flow in the Maskin app.
 [Install this flow](/install/market-competitor-watch-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
 
 ## Read next
-- [Product discovery flow](/marketplace/product-discovery/): Interviews, tickets, and reviews land as typed insight, and the flow closes when a shaped bet ships against them.
-- [Knowledge wiki flow](/marketplace/knowledge-wiki/): Team memory that new hires and new agents bootstrap from.
-- [SEO publishing flow](/marketplace/seo-publishing/): One flow from keyword bracket to indexed rank, with humans gating the intent read and the send-to-publish.
-- [Outbound flow](/marketplace/outbound/): Prospect research, personalized draft, and reply-handling as one flow, with humans gating the send.
-- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone read on the workspace these flows run in.
+- [Product discovery flow](/marketplace/product-discovery/)Interviews, tickets, and reviews land as typed insight, and the flow closes when a shaped bet ships against them.
+- [Knowledge wiki flow](/marketplace/knowledge-wiki/)Team memory that new hires and new agents bootstrap from.
+- [SEO publishing flow](/marketplace/seo-publishing/)One flow from keyword bracket to indexed rank, with humans gating the intent read and the send-to-publish.
+- [Outbound flow](/marketplace/outbound/)Prospect research, personalized draft, and reply-handling as one flow, with humans gating the send.
+- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these flows run in.
 På dansk: [Konkurrentanalyse som ugentlig rutine](/da/konkurrentanalyse/)
 
 
@@ -6369,11 +6361,11 @@ Example summary, Monday sweep, for a fictional company, Brightlane (project soft
 **Open source:** a trending project turns site photos into checklists (source link). Worth a look as a pattern, not a rival.
 
 ## Read next
-- [Product discovery flow](/marketplace/product-discovery/): Interviews, tickets, and reviews land as typed insight, and the flow closes when a shaped bet ships against them.
-- [Competitor watch flow](/marketplace/competitor-watch/): One sourced briefing page rewritten every week from the competitors you name and the wider category.
-- [Customer voice flow](/marketplace/customer-voice/): Requests, complaints, objections and praise from your own inboxes, filed once each as written findings.
-- [AI customer feedback loop](/loops/ai-customer-feedback-loop/): How customer signal becomes a shipped bet on one graph.
-- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone read on the workspace these flows run in.
+- [Product discovery flow](/marketplace/product-discovery/)Interviews, tickets, and reviews land as typed insight, and the flow closes when a shaped bet ships against them.
+- [Competitor watch flow](/marketplace/competitor-watch/)One sourced briefing page rewritten every week from the competitors you name and the wider category.
+- [Customer voice flow](/marketplace/customer-voice/)Requests, complaints, objections and praise from your own inboxes, filed once each as written findings.
+- [AI customer feedback loop](/loops/ai-customer-feedback-loop/)How customer signal becomes a shipped bet on one graph.
+- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these flows run in.
 
 
 ---
@@ -6436,11 +6428,11 @@ Sign in or sign up, then confirm the flow in the Maskin app.
 [Install this flow](/install/meeting-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
 
 ## Read next
-- [Customer voice flow](/marketplace/customer-voice/): Customer messages filed as written findings, never replied to.
-- [Product discovery flow](/marketplace/product-discovery/): What customers and the market say, grouped into opportunities with the evidence behind each.
-- [Knowledge wiki flow](/marketplace/knowledge-wiki/): Knowledge pages kept current, merged or retired.
-- [Product release flow](/marketplace/product-release/): Merged work bundled into a release with notes confirmed live.
-- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone read on the workspace these flows run in.
+- [Customer voice flow](/marketplace/customer-voice/)Customer messages filed as written findings, never replied to.
+- [Product discovery flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.
+- [Knowledge wiki flow](/marketplace/knowledge-wiki/)Knowledge pages kept current, merged or retired.
+- [Product release flow](/marketplace/product-release/)Merged work bundled into a release with notes confirmed live.
+- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these flows run in.
 
 
 ---
@@ -6496,10 +6488,10 @@ Sign in or sign up, then confirm the agent in the Maskin app. Or [start your wor
 [Install this agent](/install/presentation-designer) [Book a walkthrough](https://meshfirm.com/bookmagnus)
 
 ## Read next
-- [Content calendar flow](/marketplace/content-calendar/): Plan a month of posts in one calendar and read what each one did.
-- [LinkedIn content flow](/marketplace/linkedin-content/): Founder-voice LinkedIn posts, planned two weeks ahead.
-- [The Maskin deck](/deck/): The intro deck, web-native, as an example of a finished deck.
-- [How agent skills work in Maskin](/docs/agent-skills-marketplace/): The packaged judgment an agent like this one carries.
+- [Content calendar flow](/marketplace/content-calendar/)Plan a month of posts in one calendar and read what each one did.
+- [LinkedIn content flow](/marketplace/linkedin-content/)Founder-voice LinkedIn posts, planned two weeks ahead.
+- [The Maskin deck](/deck/)The intro deck, web-native, as an example of a finished deck.
+- [How agent skills work in Maskin](/docs/agent-skills-marketplace/)The packaged judgment an agent like this one carries.
 
 
 ---
@@ -6508,7 +6500,6 @@ Sign in or sign up, then confirm the agent in the Maskin app. Or [start your wor
 
 # Hear your customers without reading every inbox.
 Run Customer voice in Maskin so your team can make product decisions from customer feedback while Maskin reads and files messages without replying.
-![Hear your customers without reading every inbox. The customer voice flow.](/og-image-customer-voice.png)
 
 ## The job
 After a week, distinct customer requests, complaints, objections, and praise are filed as written findings with evidence for product decisions. Each finding includes the customer’s words, a source link, whether it was first-hand or second-hand, and a link to the company or contact. Each Monday, the Results tab shows up to three briefs backed by linked evidence, or says which sources were read and when.
@@ -6562,11 +6553,11 @@ Sign in or sign up, then confirm the flow in the Maskin app.
 [Install this flow](/install/customer-voice-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
 
 ## Read next
-- [Product discovery flow](/marketplace/product-discovery/): What customers and the market say, grouped into opportunities with the evidence behind each.
-- [Meeting insights flow](/marketplace/meeting-loop/): Every meeting turned into filed tasks, decisions and findings.
-- [Product Analytics flow](/marketplace/product-usage/): A weekly read and a daily check of real usage, filing what changes what your team believes.
-- [Competitor watch flow](/marketplace/competitor-watch/): A weekly sourced briefing on what changed in your market.
-- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone read on the workspace these flows run in.
+- [Product discovery flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.
+- [Meeting insights flow](/marketplace/meeting-loop/)Every meeting turned into filed tasks, decisions and findings.
+- [Product Analytics flow](/marketplace/product-usage/)A weekly read and a daily check of real usage, filing what changes what your team believes.
+- [Competitor watch flow](/marketplace/competitor-watch/)A weekly sourced briefing on what changed in your market.
+- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these flows run in.
 
 
 ---
@@ -6575,7 +6566,6 @@ Sign in or sign up, then confirm the flow in the Maskin app.
 
 # Get merged work to customers with notes that are really live.
 Run Product release in Maskin so your team gets merged work out to customers with notes that are really live while Maskin bundles changes and checks release status.
-![Get merged work to customers with notes that are really live. The product release flow.](/og-image-product-release.png)
 
 ## The job
 Your release is live on every surface it covers, its change log is written, and notable releases have their in-app note and public entry live and read back.
@@ -6632,11 +6622,11 @@ Sign in or sign up, then confirm the flow in the Maskin app.
 [Install this flow](/install/product-release-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
 
 ## Read next
-- [Product delivery flow](/marketplace/product-delivery/): Bets in, verified code out.
-- [Customer voice flow](/marketplace/customer-voice/): Customer messages filed as written findings, never replied to.
-- [Product discovery flow](/marketplace/product-discovery/): What customers and the market say, grouped into opportunities with the evidence behind each.
-- [Product Analytics flow](/marketplace/product-usage/): A weekly read and a daily check of real usage, filing what changes what your team believes.
-- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone read on the workspace these flows run in.
+- [Product delivery flow](/marketplace/product-delivery/)Bets in, verified code out.
+- [Customer voice flow](/marketplace/customer-voice/)Customer messages filed as written findings, never replied to.
+- [Product discovery flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.
+- [Product Analytics flow](/marketplace/product-usage/)A weekly read and a daily check of real usage, filing what changes what your team believes.
+- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these flows run in.
 
 
 ---
@@ -6645,7 +6635,6 @@ Sign in or sign up, then confirm the flow in the Maskin app.
 
 # Read your product usage every week without opening analytics.
 Run Product Analytics in Maskin so your team can decide what to improve while Maskin checks the feed every day and files findings, each with a recommended action, that challenge what you believe.
-![Read your product usage every week without opening analytics. The Product Analytics flow.](/og-image-product-usage.png)
 
 ## The job
 Your team gets a written finding when product usage changes what it believes, and no update when nothing changed. Each Monday, Maskin reads the last 7 days of real human usage from the analytics tool you connect and files each result that changed or contradicts what your team believes, with the count behind every number and a recommended action. Every day it also compares yesterday with the usual level and files an anomaly once.
@@ -6701,10 +6690,10 @@ Sign in or sign up, then confirm the flow in the Maskin app.
 [Install this flow](/install/product-usage-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
 
 ## Read next
-- [Product discovery flow](/marketplace/product-discovery/): What customers and the market say, grouped into opportunities with the evidence behind each.
-- [Customer voice flow](/marketplace/customer-voice/): Customer messages filed as written findings, never replied to.
-- [Product release flow](/marketplace/product-release/): Merged work bundled into a release with notes confirmed live.
-- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone read on the workspace these flows run in.
+- [Product discovery flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.
+- [Customer voice flow](/marketplace/customer-voice/)Customer messages filed as written findings, never replied to.
+- [Product release flow](/marketplace/product-release/)Merged work bundled into a release with notes confirmed live.
+- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these flows run in.
 
 
 ---

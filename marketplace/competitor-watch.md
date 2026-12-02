@@ -2,7 +2,6 @@
 
 # Know what changed in your market every week.
 Competitor watch runs competitor monitoring every Sunday across the competitors you name, personal agents and your wider category, then rewrites one sourced briefing.
-![Know what changed in your market every week. The competitor watch flow.](/og-image-market-watch.png)
 
 ## The job
 Every Sunday, one page is rewritten with a quick read, what needs action, recent storylines, this week’s moves, what matters for the long view, what to watch, and the last four weeks at a glance. Each move has a source link, date and confidence rating, so you can check a price change, such as a new free tier, at its source. Maskin files each real move as an insight. It never creates bets or tasks, so what to do about a move stays with your team.
@@ -64,9 +63,9 @@ Sign in or sign up, then confirm the flow in the Maskin app.
 [Install this flow](/install/market-competitor-watch-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
 
 ## Read next
-- [Product discovery flow](/marketplace/product-discovery/): Interviews, tickets, and reviews land as typed insight, and the flow closes when a shaped bet ships against them.
-- [Knowledge wiki flow](/marketplace/knowledge-wiki/): Team memory that new hires and new agents bootstrap from.
-- [SEO publishing flow](/marketplace/seo-publishing/): One flow from keyword bracket to indexed rank, with humans gating the intent read and the send-to-publish.
-- [Outbound flow](/marketplace/outbound/): Prospect research, personalized draft, and reply-handling as one flow, with humans gating the send.
-- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone read on the workspace these flows run in.
+- [Product discovery flow](/marketplace/product-discovery/)Interviews, tickets, and reviews land as typed insight, and the flow closes when a shaped bet ships against them.
+- [Knowledge wiki flow](/marketplace/knowledge-wiki/)Team memory that new hires and new agents bootstrap from.
+- [SEO publishing flow](/marketplace/seo-publishing/)One flow from keyword bracket to indexed rank, with humans gating the intent read and the send-to-publish.
+- [Outbound flow](/marketplace/outbound/)Prospect research, personalized draft, and reply-handling as one flow, with humans gating the send.
+- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these flows run in.
 På dansk: [Konkurrentanalyse som ugentlig rutine](/da/konkurrentanalyse/)

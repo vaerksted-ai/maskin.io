@@ -3,7 +3,6 @@
 # Ship SEO pages that end when they rank, not when they publish.
 One flow takes a keyword bracket through research, drafting, publishing and rank tracking, from the first keyword to indexed rank.
 This flow can't be installed yet. In the meantime, [try Maskin](/signup).
-![A SERP for ‘seo publishing loop’: two generic AI-content results bracket a featured Maskin result whose voice is recognisably the team’s — not a generic paste. Editorial hero: ‘Rank on your voice, not a generic paste.’](/hero-seo-publishing.png)
 The SEO publishing flow closes on the outcome (a page in the target rank range), not the activity (a Notion doc marked done). Research fires the flow against a query bracket; agents draft to the winning intent; the brief owner decides the intent and whether to publish; agents track index and rank until the close condition is met. Every artifact — the query bracket, the draft, the published URL, the rank checks — lives on the same typed graph, so the next page inherits everything the last one learned.
 For product teams who own their own growth pages and are done losing weeks to *draft in Notion, publish somewhere else, forget who owns rank checks*.
 
@@ -49,6 +48,6 @@ One naming note: HubSpot's *Loop Marketing* is a framework for marketing teams. 
 Prompting a chat model for a blog post gets you a page. Running the flow gets you a page that’s indexed, snippet-eligible, tracked, and re-audited weekly by an agent that already knows the site’s conventions. The gap between the two shows up around week six, when the chat-model pages are quietly de-indexed for thin content and the flow-shaped pages are pulling traffic that compounds. The [override rate](/docs/learn/human-in-the-loop-ai/) at the approval gate is the only honest signal that the flow is real and not theatre.
 
 ## Read next
-- [The outbound flow](/marketplace/outbound/): Signal → research → draft → approval → send → reply routing → close.
-- [The LLM knowledge wiki flow](/marketplace/knowledge-wiki/): Turn scattered team knowledge into an LLM-native wiki agents cite instead of hallucinate.
-- [Ambient agent workspace](/docs/ambient-agent-workspace/): The workspace-graph substrate every Maskin flow runs on.
+- [The outbound flow](/marketplace/outbound/)Signal → research → draft → approval → send → reply routing → close.
+- [The LLM knowledge wiki flow](/marketplace/knowledge-wiki/)Turn scattered team knowledge into an LLM-native wiki agents cite instead of hallucinate.
+- [Ambient agent workspace](/docs/ambient-agent-workspace/)The workspace-graph substrate every Maskin flow runs on.
