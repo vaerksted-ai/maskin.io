@@ -60,7 +60,7 @@
     "parts.1.title": "For You",
     "parts.1.body": "Det eneste sted, hvor du bliver bedt om at tage stilling. En kort, prioriteret liste over det, der venter på dig, for eksempel &ldquo;godkend dette svar, før det bliver sendt&rdquo;.",
     "parts.2.title": "Flows",
-    "parts.2.body": "De gentagne opgaver, der kører i baggrunden, fra et signal kommer ind, til et resultat er klar. For eksempel læser et support-Flow en henvendelse, skriver et udkast til svar og venter på dit ja.",
+    "parts.2.body": "De gentagne opgaver, der kører i baggrunden, fra et signal kommer ind, til et resultat er klar. For eksempel læser et support-Flow en henvendelse og skriver et udkast til svar.",
     "parts.3.title": "Chat",
     "parts.3.body": "Tal med en agent, der allerede kender dit arbejde og dine Items. Spørg, hvorfor den gjorde noget, eller ændr, hvad den skal gøre næste gang. Det er forskellen fra en almindelig chatbot, der starter fra bunden hver gang.",
     "parts.4.title": "Items",
