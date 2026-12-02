@@ -1,7 +1,7 @@
 > Source: https://maskin.io/marketplace/lead-qualification/
 
 # Lead qualification on a flow, not a spreadsheet
-Run lead qualification in Maskin so your team owns your ICP and the rep conversations — while Maskin reads every inbound lead, gates the noise, and hands only the ones worth working to your team.
+Run lead qualification in Maskin so your team owns your ICP and the rep conversations — while Maskin reads every inbound lead, filters out the noise, and hands only the ones worth working to your team.
 This flow can't be installed yet. In the meantime, [try Maskin](/signup).
 Stop burning SDR hours on inbound leads that never convert. Every form-fill, demo request, and pricing-page bounce is read the moment it lands and cleared against what your team has learned from every deal that closed and every one that didn’t — so your reps only ever work leads a human has confirmed. Every rejection stamps a reason on the record, and next week’s leads are read against a sharper definition than last week’s.
 **Replaces:** third-party lead-scoring SaaS · manual SDR triage on inbound queues · custom CRM scoring that rots between quarters · agency-run BDR retainers
@@ -23,8 +23,8 @@ Stop burning SDR hours on inbound leads that never convert. Every form-fill, dem
 4. Only leads that clear all three land in the queue for a rep to look at.
 5. Your rep confirms and promotes, or rejects with a reason.
 6. Every rejection stamps the reason on the record; the qualifier clusters those reasons weekly and drafts an ICP update.
-7. Your team approves the ICP change — the next lead is read against the sharper definition.
-Amber steps are human approvals. The blue step is the close condition.
+7. Your team confirms the ICP change. The next lead is read against the sharper definition.
+A person confirms the amber steps. The blue step marks the close condition.
 
 ## Trust surface
 - **Human gates:** every promote-to-rep and every reject-with-reason is a human call; the ICP definition only changes when your team says so.
@@ -48,7 +48,7 @@ The flow framing corrects for that. Qualification is not a step in a spreadsheet
 ## Lead qualification in sales: gating the SDR hour
 An SDR hour is the most expensive minute in an early-stage go-to-market motion. If your SDR spends it on a lead that never converts, you didn’t just lose the hour — you lost the outreach that a real ICP-fit lead would have gotten instead. The qualification flow gates the SDR hour by name.
 The move is: every inbound lead lands as a typed contact object with status `new_lead`. Agents run three reads before an SDR ever sees it. Is this account in the ICP shape (industry, size band, buying stage)? Is the human on the form the right role (buyer, user, or gatekeeper)? Is the intent signal real (demo booked, pricing page, integration doc, comparison page) or noise (blog subscribe, event RSVP, competitor content download)? Only leads that clear all three get promoted to `qualified` for a human gate. Everything else lands on `rejected` with a reason stamped on the record — the human never has to sort through the false positives, but the rejection is legible, countable, and re-readable later.
-The result is that the SDR only ever works leads a human has confirmed. The rep’s calendar shifts from “chase every form fill” to “work the queue of pre-cleared handoffs”. That’s the sales-side outcome the flow is built to close on. Once a lead is qualified, the next step is the [outbound flow](/marketplace/outbound/), which runs the researched, human-approved first touch.
+The result is that the SDR only ever works leads a human has confirmed. The rep’s calendar shifts from “chase every form fill” to “work the queue of pre-cleared handoffs”. That’s the sales-side outcome the flow is built to close on. Once a lead is qualified, the next step is the [outbound flow](/marketplace/outbound/), which researches the account and writes the first message.
 
 ## Lead qualification in marketing: MQL to SQL without the guessing
 The classic marketing move is a lead scoring model — every action worth some points, one threshold hands off as an MQL, a higher threshold becomes an SQL. It works for a while, then the ICP drifts, the scoring stays fixed, and the sales team stops trusting the handoff. The qualification flow replaces the scoring model with a running conversation between what marketing sent and what sales rejected.
@@ -89,7 +89,7 @@ In marketing, lead qualification is the MQL-to-SQL handoff — but reframed as a
 BANT — Budget, Authority, Need, Timeline — is a four-axis rubric for qualifying a lead. It’s still the dominant practitioner vocabulary in sales. In the flow framing, BANT (or MEDDIC, CHAMP, or a custom rubric) isn’t the constraint. It fits inside the flow as typed fields on the contact object — the flow, not the checklist, is what does the work.
 
 ## AI lead follow up for small business
-A new enquiry comes in through a form or an email, and the reply arrives hours later, or never. For a small business, that gap is where the sale goes. In this flow Maskin reads each new enquiry the moment it lands, looks the lead up in your CRM or inbox history, drafts a reply that answers what they asked, and proposes the next step, such as a time to talk. A person approves every reply before it is sent.
+A new enquiry comes in through a form or an email, and the reply arrives hours later, or never. For a small business, that gap is where the sale goes. In this flow Maskin reads each new enquiry the moment it lands, looks the lead up in your CRM or inbox history, drafts a reply that answers what they asked, and proposes the next step, such as a time to talk. You keep every enquiry moving without writing every reply yourself.
 This is for people who came to you. Reaching out to people who have not is the [outbound flow](/marketplace/outbound/).
 It works with the CRM or inbox you already use, so nobody switches systems.
 
