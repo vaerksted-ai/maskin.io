@@ -104,6 +104,7 @@
   .job { margin: 0 0 1rem; }
   .job-status { font-style: normal; display: inline-block; font-family: var(--ff-mono); font-size: .72rem; font-weight: 500; letter-spacing: .02em; padding: .05rem .5rem; border: 1px solid var(--rule); border-radius: 999px; color: var(--ink-2); white-space: nowrap; }
   .job-status--available { color: var(--ink); border-color: var(--ink); }
+  .job-status--built { color: var(--ink); border-color: var(--ink-2); }
 </style>
 </head>
 <body>
@@ -143,19 +144,19 @@
           <tr><th>System</th><th>Status</th><th>What you do</th></tr>
         </thead>
         <tbody>
-          <tr><td>Dinero</td><td>Needs setup</td><td>You need Pro or Total and sign in to Dinero once with your own Dinero user. It takes a few minutes. The first run tests the connection and tells you what to fix.</td></tr>
-          <tr><td>Numina</td><td>Not yet</td><td>Connection is not possible yet.</td></tr>
-          <tr><td>Uniconta</td><td>Not yet</td><td>Connection is not possible yet.</td></tr>
-          <tr><td>Odoo 20</td><td>Not yet</td><td>Connection is not possible yet.</td></tr>
-          <tr><td>Business Central</td><td>Not yet</td><td>Connection is not possible yet.</td></tr>
-          <tr><td>e-conomic</td><td>Not yet</td><td>Connection is not possible yet.</td></tr>
-          <tr><td>Billy</td><td>Not yet</td><td>Connection is not possible yet.</td></tr>
-          <tr><td>Zenegy</td><td>Not yet</td><td>Connection is not possible yet.</td></tr>
+          <tr><td>Dinero</td><td>Needs setup</td><td>Use Dinero Pro or Total. Sign in once; the first run tests the link and says what to fix.</td></tr>
+          <tr><td>Billy</td><td>Not yet</td><td>The connection saved one draft bill on a test company. You cannot pick it when you install yet.</td></tr>
+          <tr><td>Numina</td><td>Not yet</td><td>The connection is built, but has not been confirmed on a test company.</td></tr>
+          <tr><td>Uniconta</td><td>Not yet</td><td>Sign-in is built but switched off. It is read-only for now and saves no drafts.</td></tr>
+          <tr><td>e-conomic</td><td>Not yet</td><td>Waiting for a test company with write access.</td></tr>
+          <tr><td>Business Central</td><td>Not yet</td><td>Still being built. It needs an app set up in your Microsoft account.</td></tr>
+          <tr><td>Odoo 20</td><td>Not yet</td><td>Work has not started.</td></tr>
+          <tr><td>Zenegy</td><td>Not yet</td><td>Still being built.</td></tr>
           <tr><td>Appelsin</td><td>Not yet</td><td>There is no open connection to build on.</td></tr>
         </tbody>
       </table>
     </div></div>
-    <p>Needs setup means you take the step shown in your own system. Not yet means nothing can be connected yet. The list in the first chat always shows the current status.</p>
+    <p>Ready means it works end to end and outside owners have confirmed it. Needs setup means it works, but you take one step in your own system first. Not yet means it cannot be connected today, so there is nothing to install. No system is Ready yet. The list in the first chat always shows the current status.</p>
     <p>The button opens the setup for your flow.</p>
     <div class="post-cta__actions">
       <span data-loop-install="accounting-loop" data-install-position="bottom"><a class="btn-primary" href="/install/accounting-loop" data-install-link data-install-slug="accounting-loop">Install the flow</a></span>
@@ -173,16 +174,16 @@
   </section>
   <section class="mp-sec">
     <h2 id="does">What the flow does</h2>
-    <p>The flow is built to handle the full finance job for any owner and bookkeeping system; today, only Dinero connects with setup, while the table above marks others Not yet. Today only Dinero returns bank lines and reports, so the jobs that need them (daily receipt check, monthly close, VAT report, tax instalment check and weekly money briefing) work with Dinero only until other systems connect. Some jobs work today. Others are in build and do not work yet. Available means it works today. In build means we are building it and it does not work yet.</p>
+    <p>The flow is built to handle the full finance job for any owner and bookkeeping system; today, only Dinero connects with setup, while the table above marks others Not yet. Today only Dinero returns bank lines and reports, so the jobs that need them (daily receipt check, monthly close, VAT report, tax instalment check and weekly money briefing) work with Dinero only until other systems connect. Some jobs work today. Built means the job is in production but has not yet run on a real company. In build means we are building it and it does not work yet. Available means it works today.</p>
     <p class="job"><strong>Receipts: send by chat.</strong> Upload a photo or PDF of a receipt in the flow's chat. The flow saves it as a draft in your own accounting system and flags anything that looks wrong. <em class="job-status job-status--available">Available</em></p>
     <p class="job"><strong>Receipts: send by email.</strong> Forward receipts to an email address that belongs to the flow. <em class="job-status job-status--in-build">In build</em></p>
-    <p class="job"><strong>Receipts: daily check.</strong> Every day, the flow looks for new receipts, drafts them, and lists bank payments that still have no receipt. It stays quiet when nothing is new. <em class="job-status job-status--in-build">In build</em></p>
+    <p class="job"><strong>Receipts: daily check.</strong> Every day, the flow looks for new receipts, drafts them, and lists bank payments that still have no receipt. It stays quiet when nothing is new. <em class="job-status job-status--built">Built</em></p>
     <p class="job"><strong>Rule check.</strong> Every draft is checked against Danish bookkeeping and VAT rules before you see it. If a draft fails a rule, the flow flags the rule and gives one plain line why. <em class="job-status job-status--in-build">In build</em></p>
-    <p class="job"><strong>Monthly close.</strong> Each month, the flow matches bank lines to receipts, lists missing receipts, flags doubles and private costs, drafts accruals, checks the VAT draft, and makes one close note with open items. <em class="job-status job-status--in-build">In build</em></p>
-    <p class="job"><strong>VAT report and VAT return check.</strong> For a period, the flow prepares a VAT report and an export file, and checks the VAT figures before the return is due. These are drafts for checking. <em class="job-status job-status--in-build">In build</em></p>
-    <p class="job"><strong>Deadline watch.</strong> Every Monday, the flow checks the next VAT, payroll tax, corporate tax and annual report dates on the pages of Skat and the Danish Business Authority, with the source for each date. It tells you when a date is within 30 days. <em class="job-status job-status--in-build">In build</em></p>
-    <p class="job"><strong>Tax instalment check.</strong> In the months when corporate tax on account is due, the flow compares it with the year so far and drafts a recommendation in kroner. <em class="job-status job-status--in-build">In build</em></p>
-    <p class="job"><strong>Year-end.</strong> The flow prepares a year-end draft pack: closing the year, a draft annual report, and a corporate tax calculation. <em class="job-status job-status--in-build">In build</em></p>
+    <p class="job"><strong>Monthly close.</strong> Each month, the flow matches bank lines to receipts, lists missing receipts, flags doubles and private costs, drafts accruals, checks the VAT draft, and makes one close note with open items. <em class="job-status job-status--built">Built</em></p>
+    <p class="job"><strong>VAT report and VAT return check.</strong> For a period, the flow prepares a VAT report and an export file, and checks the VAT figures before the return is due. These are drafts for checking. <em class="job-status job-status--built">Built</em></p>
+    <p class="job"><strong>Deadline watch.</strong> Every Monday, the flow checks the next VAT, payroll tax, corporate tax and annual report dates on the pages of Skat and the Danish Business Authority, with the source for each date. It tells you when a date is within 30 days. <em class="job-status job-status--built">Built</em></p>
+    <p class="job"><strong>Tax instalment check.</strong> In the months when corporate tax on account is due, the flow compares it with the year so far and drafts a recommendation in kroner. <em class="job-status job-status--built">Built</em></p>
+    <p class="job"><strong>Year-end.</strong> The flow prepares a year-end draft pack: closing the year, a draft annual report, and a corporate tax calculation. <em class="job-status job-status--built">Built</em></p>
     <p class="job"><strong>Weekly money briefing.</strong> Every Monday, the flow makes one short page with cash and runway, margin against last week, books status, deadlines in 30 days, and questions only you can answer. <em class="job-status job-status--in-build">In build</em></p>
     <p class="job"><strong>One review screen.</strong> One screen shows everything the flow did and what it flagged. <em class="job-status job-status--available">Available</em></p>
     <p>You sign, file and pay VAT, the annual report and corporate tax yourself with the authorities. The flow only prepares drafts.</p>
