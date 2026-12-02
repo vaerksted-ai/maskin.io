@@ -6808,18 +6808,11 @@ Talk to the Maskin team about how the flow fits into your day-to-day work.
 > Source: https://maskin.io/da/saet-stroem/
 
 # Webinar: Sæt strøm til din forretning
-Tre webinarer tilbage. Tre måder at få mere ud af arbejdsdagen.
+To webinarer tilbage. To måder at få mere ud af arbejdsdagen.
 Fra bogføring og kundeservice til markedsføring og salg. Vi viser dig, hvordan du kan gøre hverdagen lettere, få mere fra hånden og skabe mere værdi i din virksomhed.
 **Næste webinar: onsdag 16. december 2026, 15.00.** [Tilmeld dig serien](#tilmeld-serien)
 
-## De tre kommende webinarer
-Onsdag 2. december 2026, 15.00 til 16.00
-
-### Ugentligt indhold med AI-agenter i din virksomhed
-Bliv mere synlig uden at bruge hele dagen på sociale medier.
-Få hjælp til at finde på idéer, skrive opslag og planlægge indhold. Så bliver det nemmere at holde din virksomhed synlig og være top of mind hos dine kunder.
-En digital medarbejder står for indholdsopgaven: idéer, udkast og plan for ugens opslag.
-Tilmelding åbner snart. [Tilmeld dig serien](#tilmeld-serien), så får du besked.
+## De to kommende webinarer
 Onsdag 16. december 2026, 15.00 til 16.00
 
 ### Sæt strøm til kundeservicen
@@ -6836,6 +6829,12 @@ Se, hvordan du kan finde relevante virksomheder og blive klogere på dem. Agente
 Den digitale medarbejder har salgsopgaven: at finde kunder og forberede kontakten. Den har ansvaret for, at beskeden til kunden er skrevet og klar.
 
 ## Afholdt
+Afholdt onsdag 2. december 2026
+
+### Ugentligt indhold med AI-agenter i din virksomhed
+Bliv mere synlig uden at bruge hele dagen på sociale medier.
+Få hjælp til at finde på idéer, skrive opslag og planlægge indhold. Så bliver det nemmere at holde din virksomhed synlig og være top of mind hos dine kunder.
+En digital medarbejder står for indholdsopgaven: idéer, udkast og plan for ugens opslag.
 Afholdt onsdag 25. november 2026
 
 ### Lad din AI-bogholder gøre regnskabet klar: bilag, moms, årsrapport
