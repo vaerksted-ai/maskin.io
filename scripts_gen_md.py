@@ -74,6 +74,7 @@ ORDER = [
   "marketplace/product-delivery/index.html",
   "marketplace/competitor-watch/index.html",
   "marketplace/signal-intake/index.html",
+  "marketplace/supplier-watch/index.html",
   "marketplace/meeting-loop/index.html",
   "marketplace/presentation-designer/index.html",
   "marketplace/customer-voice/index.html",

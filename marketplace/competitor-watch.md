@@ -5,7 +5,7 @@ Competitor watch runs competitor monitoring every Sunday across the competitors 
 
 ## The job
 Every Sunday, one page is rewritten with a quick read, what needs action, recent storylines, this week’s moves, what matters for the long view, what to watch, and the last four weeks at a glance. Each move has a source link, date and confidence rating, so you can check a price change, such as a new free tier, at its source. Maskin files each real move as an insight. It never creates bets or tasks, so what to do about a move stays with your team.
-**Replaces:** manual competitor checks and a dashboard nobody reads twice.
+**Replaces:** manual competitor checks and a dashboard nobody reads twice. It watches competitors. For changes your suppliers make to the products you buy from them, see the [Supplier Watch flow](/marketplace/supplier-watch/).
 **Stays with your team:** deciding whether a move changes who you sell to, what you claim, or what you charge.
 
 ## What your team keeps, what Maskin runs
