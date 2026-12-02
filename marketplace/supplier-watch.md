@@ -8,7 +8,7 @@ You hire a digital employee, the Supplier Manager, for one job: keep what you kn
 2. Give it your product records through a link to your ERP or product system, an export, or a plain list.
 3. Name a mailbox if you want supplier product mail read on weekdays, and that part stays off if you don’t.
 4. Every week, it reads supplier websites and data sheets on public pages and saves each read with a date and hash.
-5. It proposes each change for your product records with the old value, new value, source link, and date, then tells you when a change touches one of your products.
+5. It lines up each change against your product records, with the source and page, and shows the old value, new value, and date. It tells you when a change touches one of your products.
 
 ## What the flow does
 - **Tracks supplier changes.** It tells you when changes touch approvals, standards, ingredients, certificate expiry, lead time, or end of life, and mentions price only if you ask for it.
