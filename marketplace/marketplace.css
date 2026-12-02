@@ -99,7 +99,7 @@
 .mp-cta a:not(.mp-btn) { color: inherit; text-decoration: underline; }
 
 /* read next */
-.mp-next { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: .75rem; }
+.mp .mp-next { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: .75rem; }
 .mp .mp-next li { position: relative; display: block; margin: 0; padding: .9rem; border-radius: 16px; box-shadow: inset 0 0 0 1px var(--rule); transition: box-shadow .15s; }
 .mp .mp-next li:hover, .mp .mp-next li:focus-within { box-shadow: inset 0 0 0 1px var(--ink); }
 .mp-next__name { display: block; font-size: 1rem; font-weight: 700; color: var(--ink); }

@@ -3,7 +3,6 @@
 # Run outbound that closes on a booked call, not a queue drained.
 Prospect research, personalized draft, reply-handling as one flow — humans gate the send, agents wire the rest.
 This flow can't be installed yet. In the meantime, [try Maskin](/signup).
-![](/og-image-outbound.png)
 The outbound flow closes on the outcome (call booked, or a clean disqualify), not the activity (emails queued). A signal fires it — an in-ICP hire, a funding round, a jobs post. Agents research the account, draft the sequence, wait for a human send-gate, track replies, and either book or archive. Every touchpoint stays typed against the same account object, so nothing is retyped between the enrichment tool, the sender, and the CRM.
 For product-led teams whose first sales motion is founder-run or PM-run and can’t afford a rep-shaped stack yet.
 There is no walkthrough video for this flow yet.
@@ -40,6 +39,6 @@ Full concept map: [Agent skills vs MCP vs cursor rules vs workflows](/docs/agent
 An AI SDR without a human approval gate is one bad prompt away from your domain being blacklisted. If your team doesn’t have the GTM engineering to own deliverability, sender-reputation, and prompt-quality tuning, the closed bill is a service contract, not a rip-off — and 11x, Artisan, Qualified, SalesForge, and AiSDR are all reasonable answers. The flow wins when the team already runs its own outbound stack and would rather own the state than rent it. Both answers are defensible; pretending otherwise is what makes most OSS-alt content read as sales copy. Outbound also assumes someone has already decided which accounts are worth a message; for the inbound side of the same question, the [lead qualification flow](/marketplace/lead-qualification/) gates each lead with a human call before a rep touches it.
 
 ## Read next
-- [How to build an AI SDR flow](/docs/how-to-build-ai-sdr-loop/): The seven-step concrete build for running an AI SDR flow on Maskin's typed object graph.
-- [Open source AI SDR](/alternatives/open-source-ai-sdr/): Honest map of the six OSS AI SDR repos and the cost split against closed SaaS.
-- [The SEO publishing flow](/marketplace/seo-publishing/): Keyword bracket to indexed rank on your own site, without hand-writing HTML.
+- [How to build an AI SDR flow](/docs/how-to-build-ai-sdr-loop/)The seven-step concrete build for running an AI SDR flow on Maskin's typed object graph.
+- [Open source AI SDR](/alternatives/open-source-ai-sdr/)Honest map of the six OSS AI SDR repos and the cost split against closed SaaS.
+- [The SEO publishing flow](/marketplace/seo-publishing/)Keyword bracket to indexed rank on your own site, without hand-writing HTML.

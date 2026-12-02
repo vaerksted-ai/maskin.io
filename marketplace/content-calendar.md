@@ -1,7 +1,6 @@
 > Source: https://maskin.io/marketplace/content-calendar/
 
 # A content calendar template for a month of posts
-![](/og-image-content-calendar.png)
 Run your content calendar in Maskin so your team decides what to say while Maskin plans the month, drafts to the plan and keeps every post’s status in one place.
 [Want the posts written too?](/marketplace/linkedin-content/)
 ![A month calendar with posts marked published, owner’s go, checked and draft, and empty slots left empty.](/marketplace/content-calendar/content-calendar-hero.png)
@@ -86,6 +85,6 @@ Reach and visits by channel.
 Include buyer, topics, channels and the posts the team can review, sourced ideas, a weekly day to plan, review and publish, a team check then the owner’s go, and a weekly read of reach and visits by channel. The list above shows all seven for a made-up coffee roaster.
 
 ## Read next
-- [The LinkedIn content flow](/marketplace/linkedin-content/): The posts themselves: interview, draft, editor check and your approval on every one.
-- [The product discovery flow](/marketplace/product-discovery/): Shipped work and customer signal become the ideas worth putting on the calendar.
-- [The SEO publishing flow](/marketplace/seo-publishing/): For the web pages on your calendar: one keyword per page, written, approved and published.
+- [The LinkedIn content flow](/marketplace/linkedin-content/)The posts themselves: interview, draft, editor check and your approval on every one.
+- [The product discovery flow](/marketplace/product-discovery/)Shipped work and customer signal become the ideas worth putting on the calendar.
+- [The SEO publishing flow](/marketplace/seo-publishing/)For the web pages on your calendar: one keyword per page, written, approved and published.

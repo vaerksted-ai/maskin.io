@@ -2,7 +2,6 @@
 
 # Read your product usage every week without opening analytics.
 Run Product Analytics in Maskin so your team can decide what to improve while Maskin checks the feed every day and files findings, each with a recommended action, that challenge what you believe.
-![Read your product usage every week without opening analytics. The Product Analytics flow.](/og-image-product-usage.png)
 
 ## The job
 Your team gets a written finding when product usage changes what it believes, and no update when nothing changed. Each Monday, Maskin reads the last 7 days of real human usage from the analytics tool you connect and files each result that changed or contradicts what your team believes, with the count behind every number and a recommended action. Every day it also compares yesterday with the usual level and files an anomaly once.
@@ -58,7 +57,7 @@ Sign in or sign up, then confirm the flow in the Maskin app.
 [Install this flow](/install/product-usage-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
 
 ## Read next
-- [Product discovery flow](/marketplace/product-discovery/): What customers and the market say, grouped into opportunities with the evidence behind each.
-- [Customer voice flow](/marketplace/customer-voice/): Customer messages filed as written findings, never replied to.
-- [Product release flow](/marketplace/product-release/): Merged work bundled into a release with notes confirmed live.
-- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone read on the workspace these flows run in.
+- [Product discovery flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.
+- [Customer voice flow](/marketplace/customer-voice/)Customer messages filed as written findings, never replied to.
+- [Product release flow](/marketplace/product-release/)Merged work bundled into a release with notes confirmed live.
+- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these flows run in.

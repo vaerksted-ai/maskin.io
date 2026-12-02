@@ -54,8 +54,8 @@ Example summary, Monday sweep, for a fictional company, Brightlane (project soft
 **Open source:** a trending project turns site photos into checklists (source link). Worth a look as a pattern, not a rival.
 
 ## Read next
-- [Product discovery flow](/marketplace/product-discovery/): Interviews, tickets, and reviews land as typed insight, and the flow closes when a shaped bet ships against them.
-- [Competitor watch flow](/marketplace/competitor-watch/): One sourced briefing page rewritten every week from the competitors you name and the wider category.
-- [Customer voice flow](/marketplace/customer-voice/): Requests, complaints, objections and praise from your own inboxes, filed once each as written findings.
-- [AI customer feedback loop](/loops/ai-customer-feedback-loop/): How customer signal becomes a shipped bet on one graph.
-- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone read on the workspace these flows run in.
+- [Product discovery flow](/marketplace/product-discovery/)Interviews, tickets, and reviews land as typed insight, and the flow closes when a shaped bet ships against them.
+- [Competitor watch flow](/marketplace/competitor-watch/)One sourced briefing page rewritten every week from the competitors you name and the wider category.
+- [Customer voice flow](/marketplace/customer-voice/)Requests, complaints, objections and praise from your own inboxes, filed once each as written findings.
+- [AI customer feedback loop](/loops/ai-customer-feedback-loop/)How customer signal becomes a shipped bet on one graph.
+- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these flows run in.

@@ -2,7 +2,6 @@
 
 # LinkedIn content in your voice, planned and shipped on time
 This flow can't be installed yet. In the meantime, [try Maskin](/signup).
-![The LinkedIn content flow: a seven-step cycle from interview to approved post to retro.](/og-image-linkedin-content.png)
 
 ## The job
 Keep a founder-voice LinkedIn presence going from the moments already happening inside your business: a shipped feature, a customer win, a competitor move, a hard lesson. The result is a steady posting rhythm, planned two weeks at a time, and founder time back for the work only founders can do, instead of writing posts cold at 11pm on Sunday. The work is done when the post is live on LinkedIn and the next retro has read how it did, not when a draft is generated.
@@ -57,6 +56,6 @@ Yes, as long as the substance is yours. In this flow the account owner answers i
 A post written from a prompt alone has nothing real behind it, so it reads like every other one. This flow starts from the other end: what your team shipped, what feedback came in, and what the account owners say in their interview. An editor agent checks every draft, and the owner can drop any draft that falls short before it goes live. If you run the [product release flow](/marketplace/product-release/) or the [customer voice flow](/marketplace/customer-voice/), their release notes and written findings are the kind of shipped work and feedback this flow reads.
 
 ## Read next
-- [The LLM knowledge wiki flow](/marketplace/knowledge-wiki/): The source substrate for what a post should be about: team memory agents read before they answer.
-- [The product discovery flow](/marketplace/product-discovery/): Shipped bets become post-worthy moments: customer signal to shipped bet, on one graph.
-- [The outbound flow](/marketplace/outbound/): LinkedIn presence and outreach run in the same workspace: approved sends, routed replies.
+- [The LLM knowledge wiki flow](/marketplace/knowledge-wiki/)The source substrate for what a post should be about: team memory agents read before they answer.
+- [The product discovery flow](/marketplace/product-discovery/)Shipped bets become post-worthy moments: customer signal to shipped bet, on one graph.
+- [The outbound flow](/marketplace/outbound/)LinkedIn presence and outreach run in the same workspace: approved sends, routed replies.

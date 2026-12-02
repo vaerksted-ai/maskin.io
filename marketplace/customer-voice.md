@@ -2,7 +2,6 @@
 
 # Hear your customers without reading every inbox.
 Run Customer voice in Maskin so your team can make product decisions from customer feedback while Maskin reads and files messages without replying.
-![Hear your customers without reading every inbox. The customer voice flow.](/og-image-customer-voice.png)
 
 ## The job
 After a week, distinct customer requests, complaints, objections, and praise are filed as written findings with evidence for product decisions. Each finding includes the customer’s words, a source link, whether it was first-hand or second-hand, and a link to the company or contact. Each Monday, the Results tab shows up to three briefs backed by linked evidence, or says which sources were read and when.
@@ -56,8 +55,8 @@ Sign in or sign up, then confirm the flow in the Maskin app.
 [Install this flow](/install/customer-voice-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
 
 ## Read next
-- [Product discovery flow](/marketplace/product-discovery/): What customers and the market say, grouped into opportunities with the evidence behind each.
-- [Meeting insights flow](/marketplace/meeting-loop/): Every meeting turned into filed tasks, decisions and findings.
-- [Product Analytics flow](/marketplace/product-usage/): A weekly read and a daily check of real usage, filing what changes what your team believes.
-- [Competitor watch flow](/marketplace/competitor-watch/): A weekly sourced briefing on what changed in your market.
-- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone read on the workspace these flows run in.
+- [Product discovery flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.
+- [Meeting insights flow](/marketplace/meeting-loop/)Every meeting turned into filed tasks, decisions and findings.
+- [Product Analytics flow](/marketplace/product-usage/)A weekly read and a daily check of real usage, filing what changes what your team believes.
+- [Competitor watch flow](/marketplace/competitor-watch/)A weekly sourced briefing on what changed in your market.
+- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these flows run in.
