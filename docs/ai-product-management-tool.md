@@ -81,4 +81,4 @@ The two sibling spokes run the closure diagnostic against the other tiers. The t
 Read next
 
 ## Getting started is free
-Self-host Maskin today, or take a hosted trial — and read the [bet-based product planning guide](/docs/bet-based-product-planning/) or the [agentic-workspace walkthrough](/docs/what-is-an-agentic-workspace/) while you decide. The loop is the product, and you can run it on your own infrastructure in minutes.
+Self-host Maskin today, or start on a hosted plan — and read the [bet-based product planning guide](/docs/bet-based-product-planning/) or the [agentic-workspace walkthrough](/docs/what-is-an-agentic-workspace/) while you decide. The loop is the product, and you can run it on your own infrastructure in minutes.

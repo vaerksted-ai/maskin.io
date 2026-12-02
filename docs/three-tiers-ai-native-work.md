@@ -62,4 +62,4 @@ No, and it usually shouldn’t. Maskin is a fourth tier: an agentic workspace wh
 Read next
 
 ## Getting started is free
-Self-host Maskin today, or take a hosted trial. The three tier-comparison spokes — [tier 1](/docs/ai-product-workspace-vs-coding-agent/), [tier 2](/docs/ai-product-management-tool/), [tier 3](/docs/agentic-workspace-vs-knowledge-space/) — run the diagnostic in detail against each incumbent stack. The [agentic-workspace cornerstone](/docs/what-is-an-agentic-workspace/) and the [bet-based product planning](/docs/bet-based-product-planning/) guide walk the positive shape end to end.
+Self-host Maskin today, or start on a hosted plan. The three tier-comparison spokes — [tier 1](/docs/ai-product-workspace-vs-coding-agent/), [tier 2](/docs/ai-product-management-tool/), [tier 3](/docs/agentic-workspace-vs-knowledge-space/) — run the diagnostic in detail against each incumbent stack. The [agentic-workspace cornerstone](/docs/what-is-an-agentic-workspace/) and the [bet-based product planning](/docs/bet-based-product-planning/) guide walk the positive shape end to end.

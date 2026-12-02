@@ -121,4 +121,4 @@ Same primitive, different angle. The cornerstone describes the shared typed-obje
 Read next
 
 ## Self-host the substrate, bring your own model
-Maskin is the typed-object graph shape of the substrate — Apache 2.0, MCP-native, bring-your-own-model. Run it yourself, or take a hosted trial.
+Maskin is the typed-object graph shape of the substrate — Apache 2.0, MCP-native, bring-your-own-model. Run it yourself, or start on a hosted plan.
