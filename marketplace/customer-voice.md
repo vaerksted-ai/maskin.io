@@ -37,7 +37,7 @@ The blue step is the close condition.
 - After a sweep, you will see the written findings. The Results tab refreshes each Monday.
 
 ## Trust surface
-- **Human gates:** Your team decides what to do, fixes bugs, and replies to customers. A person approves access to a chat channel Maskin is not in.
+- **Human gates:** Your team decides what to do, fixes bugs, and replies to customers.
 - **Your data stays yours:** Maskin reads only connected sources. Email is read only and limited to customer threads.
 - **Fails safely:** With no sources connected, Maskin says so once and stops. It checks for duplicates, skips noise, and never replies or sends anything.
 
