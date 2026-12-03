@@ -5,11 +5,11 @@
 Maskin’s own MCP server is a worked example. It has dozens of tools, three resource templates used as a picker for deep links, and no prompts at all. The reasons are below, along with a decision rule you can apply to your own server.
 > ✓
 > **Key takeaways**
-> **The difference is who decides.** Tools: the model. Resources: the application or the user. Prompts: the user. Everything else follows from that.
-> **Start with tools.** Most servers need them first. Claude Code, VS Code and Cursor all document support for tools, resources and prompts, but through different interfaces, so resources and prompts only pay off where your target client has a picker or a slash menu.
-> **A resource is not a cheaper tool.** It is a URI the host can list, attach and cache. If the model has to be the one to fetch it, write a tool.
-> **Resource lists can differ per caller.** The spec lets a server vary the list by authorization, and Maskin’s does: what you see depends on workspace and key scope.
-> **Maskin runs tools plus a resource picker, zero prompts.** Resources hold a summary and a link, not the body. The full body always comes from a tool.
+> - **The difference is who decides.** Tools: the model. Resources: the application or the user. Prompts: the user. Everything else follows from that.
+> - **Start with tools.** Most servers need them first. Claude Code, VS Code and Cursor all document support for tools, resources and prompts, but through different interfaces, so resources and prompts only pay off where your target client has a picker or a slash menu.
+> - **A resource is not a cheaper tool.** It is a URI the host can list, attach and cache. If the model has to be the one to fetch it, write a tool.
+> - **Resource lists can differ per caller.** The spec lets a server vary the list by authorization, and Maskin’s does: what you see depends on workspace and key scope.
+> - **Maskin runs tools plus a resource picker, zero prompts.** Resources hold a summary and a link, not the body. The full body always comes from a tool.
 **Want to try this on a server you control?** [Self-host Maskin](/docs/self-hosted-ai-workspace/?utm_source=maskin.io&utm_medium=organic&utm_campaign=mcp-tools-vs-resources&utm_content=early-cta) and connect any MCP client to see all three primitives in practice.
 
 ## The three primitives in one table
@@ -18,7 +18,7 @@ Maskin’s own MCP server is a worked example. It has dozens of tools, three res
 | Who decides to use it | The model (spec: “model-controlled”) | The application or user (spec: “application-driven”) | The user (spec: “user-controlled”) |
 | What it is | A function with an input schema that can have side effects | Data identified by a URI, read-only context | A named message template with arguments |
 | Typical client surface | The model calls it mid-task, ideally with a confirmation | An @ mention, an Add Context menu or a browse panel | A slash command |
-| Discovery calls | tools/list, tools/call | resources/list, resources/templates/list, resources/read | prompts/list, prompts/get |
+| Discovery calls | `tools/list`, `tools/call` | `resources/list`, `resources/templates/list`, `resources/read` | `prompts/list`, `prompts/get` |
 | Can change the world | Yes | No | No |
 | Use it for | Actions and on-demand lookups | Context a person picks or an app attaches | Repeatable workflows a person starts |
 The “who decides” row is the one to memorize. The spec is careful to say this describes who triggers use, not who writes the content: a prompt’s text is still defined by the server.
@@ -82,6 +82,10 @@ Yes. A tool can return a resource link or embed the resource contents in its res
 ### Does Maskin’s MCP server expose resources and prompts?
 Resources, yes: three templates for objects, actors and triggers, plus ten interactive app cards. The template listing only appears when the server has a web app address configured, so a self-hosted setup without one lists none. Prompts, no: the server registers none, so the prompts capability is not offered.
 Where to go next
+- [MCP tools in Maskin](/docs/mcp-tools/): the verbs and object types the tool surface covers.
+- [What is MCP-native?](/docs/what-is-mcp-native/): why Maskin is built on the Model Context Protocol.
+- [MCP vs RAG](/docs/mcp-vs-rag/): where retrieval fits when you already have a tool surface.
+- [Agent skills vs MCP vs Cursor rules vs workflows](/docs/agent-skills-vs-mcp-vs-cursor-rules-vs-workflows/): how the primitives sit next to the rest of the agent toolbox.
 
 ## Want an agent workspace you can connect any MCP client to?
 Self-host Maskin and point your harness at it.

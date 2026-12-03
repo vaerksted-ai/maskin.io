@@ -6,12 +6,12 @@
 The two camps differ in the primitive of AI work: a persona, or a typed object.
 > ✓
 > **Key takeaways**
-> **The market really did split.** Sebastian Krumhausen’s April 2026 LinkedIn post named the two camps — “full company simulation” and “composable infrastructure” — and the frame has since been cited across founder writing, VC memos, and cluster-vocabulary SERPs.[1](#fn1)
-> **The load-bearing cut is protocol vs sandbox** — “what an agent can reach” (protocol / MCP) vs “how much it can touch while working” (sandbox / autonomy dial). Every downstream tradeoff between the camps hangs on this cut.
-> **The composable camp treats three properties as first-class: determinism, safety, scale.** Typed objects + event-driven triggers = reproducible outcomes; bounded human-gated loops = named escalation; small auditable agents = orchestration, not personas.
-> **The simulation camp’s strengths are real** — natural mental model, low ramp, exceptional demo — and its costs are also real: opaque state, entangled autonomy, hard-to-audit outcomes.
-> **Paperclip (roughly 95K GitHub stars) is the current emblem of the simulation camp** — a serious open-source project that made the “AI employees” pattern legible.[2](#fn2) Composable-camp production systems tend to look less like a demo and more like infrastructure.
-> **You are choosing a failure surface, not a philosophy.** Solo builder shipping a demo → simulation is probably right. Team putting agents on real work with an audit obligation → composable is probably right.
+> - **The market really did split.** Sebastian Krumhausen’s April 2026 LinkedIn post named the two camps — “full company simulation” and “composable infrastructure” — and the frame has since been cited across founder writing, VC memos, and cluster-vocabulary SERPs.[1](#fn1)
+> - **The load-bearing cut is protocol vs sandbox** — “what an agent can reach” (protocol / MCP) vs “how much it can touch while working” (sandbox / autonomy dial). Every downstream tradeoff between the camps hangs on this cut.
+> - **The composable camp treats three properties as first-class: determinism, safety, scale.** Typed objects + event-driven triggers = reproducible outcomes; bounded human-gated loops = named escalation; small auditable agents = orchestration, not personas.
+> - **The simulation camp’s strengths are real** — natural mental model, low ramp, exceptional demo — and its costs are also real: opaque state, entangled autonomy, hard-to-audit outcomes.
+> - **Paperclip (roughly 95K GitHub stars) is the current emblem of the simulation camp** — a serious open-source project that made the “AI employees” pattern legible.[2](#fn2) Composable-camp production systems tend to look less like a demo and more like infrastructure.
+> - **You are choosing a failure surface, not a philosophy.** Solo builder shipping a demo → simulation is probably right. Team putting agents on real work with an audit obligation → composable is probably right.
 
 ## What each camp actually ships
 The two camps are easiest to see by asking the same question of both: *what is the unit of work?*
@@ -47,15 +47,15 @@ None of these costs are fatal to the simulation camp. They are the failure modes
 ## Where the two camps diverge, in one table
 | Question | AI-employees / simulation | Composable AI agents |
 | --- | --- | --- |
-| Unit of work | Persona | Typed object |
-| What triggers a run | Chat / assignment | State change in the graph (or a scheduled trigger) |
-| Coordination pattern | Meetings, hand-off messages | Typed relationships, event fan-out |
-| Autonomy control | Persona-level trust | Per-action gates, explicit dial per loop |
-| Audit trail | Chat transcript | Event-sourced object transitions |
-| Failure surface | Opaque state, entangled autonomy | LLM cost/latency at volume, orchestration complexity |
-| Best-in-class demo | Effortless — the metaphor is the demo | Requires the viewer to grok the substrate |
-| Best-in-class production | Harder — persona trust doesn’t compose | The default shape once the loops multiply |
-| Emblem in open source | Paperclip (~95K stars)2 | Maskin, plus the growing set of MCP-native workspaces |
+| **Unit of work** | Persona | Typed object |
+| **What triggers a run** | Chat / assignment | State change in the graph (or a scheduled trigger) |
+| **Coordination pattern** | Meetings, hand-off messages | Typed relationships, event fan-out |
+| **Autonomy control** | Persona-level trust | Per-action gates, explicit dial per loop |
+| **Audit trail** | Chat transcript | Event-sourced object transitions |
+| **Failure surface** | Opaque state, entangled autonomy | LLM cost/latency at volume, orchestration complexity |
+| **Best-in-class demo** | Effortless — the metaphor is the demo | Requires the viewer to grok the substrate |
+| **Best-in-class production** | Harder — persona trust doesn’t compose | The default shape once the loops multiply |
+| **Emblem in open source** | Paperclip (~95K stars)[2](#fn2) | Maskin, plus the growing set of MCP-native workspaces |
 Neither column is “correct.” They are two internally consistent bets on what the primitive of AI work is. The table is a way to see which bet matches the shape of the work you actually do.
 
 ## How to choose (a decision heuristic, not a manifesto)
@@ -100,6 +100,10 @@ If the audit obligation, the multi-team coordination, and the multi-hour loop ar
 4. The protocol/sandbox split as the load-bearing structural cut is drawn from the ratified cluster spine established in [What is MCP-native? Why Maskin is built on the Model Context Protocol](/docs/what-is-mcp-native/) — “the protocol decides what an agent can reach; the sandbox decides how much it can touch while working.” [↩](#fnref4)
 5. Harrison Chase / LangChain, *Introducing Ambient Agents* (Jan 2025). [www.langchain.com/blog/introducing-ambient-agents](https://www.langchain.com/blog/introducing-ambient-agents). Definitional citation for named escalation pathways (`notify` / `question` / `review`) and the human-on-the-loop vs human-in-the-loop shift. [↩](#fnref5)
 Read next
+- [Ambient agent workspace](/docs/ambient-agent-workspace/): The UX side of the same split: chat is the wrong default for background work.
+- [What is MCP-native?](/docs/what-is-mcp-native/): The protocol layer under the object graph, and why bring-your-own-model is real.
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone: the object of work is the workspace, not the chat.
+- [Self-hosted AI workspace](/docs/self-hosted-ai-workspace/): Technical teams can run the composable loop on their own infrastructure.
 
 ## Self-host the composable loop
 Typed objects under the personas, event triggers under the meetings. Apache 2.0, MCP-native.

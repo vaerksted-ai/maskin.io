@@ -80,6 +80,10 @@ No. An automation runs on a schedule and completes; a loop closes on a verdict a
 ### Do you still need a human in the loop?
 Yes, at the outcome. The human approves the result and the verdict, not every step. That gate is what lets you hand over recurring work without handing over judgment. Trust is earned in stages: supervised runs first, more autonomy once the loop's verdicts hold up.
 Read next
+- [What is loop engineering in AI?](/docs/what-is-loop-engineering/)
+- [Agentic workflow vs the closed loop](/docs/learn/agentic-workflow-vs-closed-loop/)
+- [Human in the loop AI: when it's real, when it's theater](/docs/learn/human-in-the-loop-ai/)
+- [Ralph Wiggum loop: when "keep trying" needs a verdict](/docs/learn/ralph-wiggum-loop/)
 
 ## Give your loop a finish line
 Maskin is the open-source, MCP-native workspace where a loop carries a close condition, an owner and a recorded verdict. Apache 2.0. Technical teams can run it on their own infrastructure.

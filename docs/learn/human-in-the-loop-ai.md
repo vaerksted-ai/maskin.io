@@ -5,12 +5,12 @@
 Neither is automatically safer. Which one is real oversight depends on one measurable thing: override rate. If you run agents that act on their own schedule, this page covers the vocabulary, the failure mode of each pattern, what EU AI Act Article 14 actually requires, and how to set the dial per action class. For the developer-side question of how agent SDKs implement the approval gate itself, see the sibling page [Human in the loop, re-defined: the approval gate before side-effecting tool calls](/docs/learn/human-in-the-loop/).
 > ✓
 > **Key takeaways**
-> **Human on the loop** means a human supervises an autonomous agent through review surfaces and escalation gates. **Human in the loop** means a human approves an output before it commits. The preposition is a design decision, not a semantic quibble.
-> **The two patterns fail differently.** HITL fails when the reviewer becomes a rubber stamp. HOTL fails when the escalation policy is under-specified and the agent commits something irreversible because nothing flagged it.
-> **The honest metric is override rate.** Stuck at 0%, the reviewer is rubber-stamping. Stuck above 20%, the model is broken and the human is doing its job. Both bounds apply to any review surface, including HOTL sample audits.
-> **Override latency matters as much.** If the human’s response time is slower than the action’s commit window, the oversight claim is theater by construction.
-> **EU AI Act Article 14 does not mandate human in the loop by name.** It requires effective, commensurate oversight and lists five duties in Article 14(4)(a) to (e). HOTL can satisfy them for many action classes.
-> **The right architecture is a tiered approval policy**: autonomy for low-stakes work, HOTL for bulk reversible work, HITL for irreversible or high-blast-radius actions, enforced at a governance layer and not inside agent code.
+> - **Human on the loop** means a human supervises an autonomous agent through review surfaces and escalation gates. **Human in the loop** means a human approves an output before it commits. The preposition is a design decision, not a semantic quibble.
+> - **The two patterns fail differently.** HITL fails when the reviewer becomes a rubber stamp. HOTL fails when the escalation policy is under-specified and the agent commits something irreversible because nothing flagged it.
+> - **The honest metric is override rate.** Stuck at 0%, the reviewer is rubber-stamping. Stuck above 20%, the model is broken and the human is doing its job. Both bounds apply to any review surface, including HOTL sample audits.
+> - **Override latency matters as much.** If the human’s response time is slower than the action’s commit window, the oversight claim is theater by construction.
+> - **EU AI Act Article 14 does not mandate human in the loop by name.** It requires effective, commensurate oversight and lists five duties in Article 14(4)(a) to (e). HOTL can satisfy them for many action classes.
+> - **The right architecture is a tiered approval policy**: autonomy for low-stakes work, HOTL for bulk reversible work, HITL for irreversible or high-blast-radius actions, enforced at a governance layer and not inside agent code.
 
 ## What is human on the loop?
 Human on the loop describes a system where the agent runs continuously and the person sits above the work: watching dashboards, sampling outputs, and answering when the agent escalates. The human is the auditor, not the trigger.
@@ -98,6 +98,10 @@ When the reviewer lacks context, visibility, or time, any one of the three, the 
 3. **Harrison Chase / LangChain**, *Introducing Ambient Agents* (Jan 2025). [langchain.com/blog/introducing-ambient-agents](https://www.langchain.com/blog/introducing-ambient-agents). Describes three human-in-the-loop patterns for ambient agents: notify, question, and review. [↩](#fnref3)
 4. **Rebecca Crootof, Margot E. Kaminski and W. Nicholson Price II**, *Humans in the Loop*, 76 Vanderbilt Law Review 429 (2023). [scholarship.law.vanderbilt.edu/vlr/vol76/iss2/2](https://scholarship.law.vanderbilt.edu/vlr/vol76/iss2/2). Its typology of human roles includes “warm body” roles. [↩](#fnref4)
 Read next
+- [Ambient agent workspace](/docs/ambient-agent-workspace/): The fifth post-chat pattern — a typed object graph humans review as state, with the human on-the-loop.
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone — the object of work is the workspace, not the chat.
+- [Stateful orchestration substrate](/docs/what-is-a-stateful-orchestration-substrate/): The shared typed store that carries state between stateless agents so a pipeline produces coherent work.
+- [Self-hosted AI workspace](/docs/self-hosted-ai-workspace/): Technical teams can run the full ambient loop on their own infrastructure.
 
 ## Design oversight per action class, not per system
 Maskin is the open-source, MCP-native workspace where oversight lives on the object model — per-loop autonomy, an event-sourced audit trail, and tiered approvals enforced at the governance layer. Apache 2.0, self-hostable.

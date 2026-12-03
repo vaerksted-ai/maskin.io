@@ -6,11 +6,11 @@ AI agent governance is the set of controls that make every agent action attribut
 You are the person who gets the call when an agent sends the wrong thing to a customer. The first question is always the same: who let it do that, and can we prove it? Most pages that rank for this answer a CISO's procurement question: SSO, SCIM, RBAC, SOC 2. This guide answers the engineering leader's version. Can you find the agent, the permission and the change in minutes, and switch the permission off before the next one? It also gives you six questions to put to any platform, ours included. Governance is the third layer of the coordination stack; the other two, the loop and orchestration, are laid out in [how orchestration, loops and control planes fit together](/docs/learn/agent-orchestration/).
 > ✓
 > **Key takeaways**
-> **Governance is not enterprise GRC.** GRC (SSO, SCIM, SOC 2) answers "can we sell to a Fortune 500?" Operator governance answers "can I find who did what, and stop it?" You need the second long before the first.
-> **Every agent is a first-class actor.** Not a service account that belongs to a person. The agent has its own permissions and shows up as the driver on every action it takes, the same way a human user does.
-> **Permissions are named after actions, not features.** "Can send LinkedIn messages", "can promote a lead to a rep", "can validate a knowledge page". Granular, and revocable in one step.
-> **The audit trail is the object graph.** Every status change, metadata write and new relationship is an event with an actor attached. "What did this agent do last week" is a query, not a project.
-> **Gate the material call, not the model call.** Sending a message, promoting a lead, publishing a page: these transitions need a governance answer. The model's reasoning inside a session does not.
+> - **Governance is not enterprise GRC.** GRC (SSO, SCIM, SOC 2) answers "can we sell to a Fortune 500?" Operator governance answers "can I find who did what, and stop it?" You need the second long before the first.
+> - **Every agent is a first-class actor.** Not a service account that belongs to a person. The agent has its own permissions and shows up as the driver on every action it takes, the same way a human user does.
+> - **Permissions are named after actions, not features.** "Can send LinkedIn messages", "can promote a lead to a rep", "can validate a knowledge page". Granular, and revocable in one step.
+> - **The audit trail is the object graph.** Every status change, metadata write and new relationship is an event with an actor attached. "What did this agent do last week" is a query, not a project.
+> - **Gate the material call, not the model call.** Sending a message, promoting a lead, publishing a page: these transitions need a governance answer. The model's reasoning inside a session does not.
 
 ## What are AI agent guardrails?
 AI agent guardrails are limits on what an agent may do. They give each agent its own identity, grant permissions for individual actions, and record every change with the acting agent attached to the work. Agents can be paused or revoked.
@@ -119,6 +119,7 @@ Treating agents and other automated actors as first-class identities with their 
 ### What is a good AI agent audit trail?
 Every action has an actor id (not 'the system'), every state change is an event (not a log line), events live on the object they changed, and permission changes are events too. If any of those is missing, you will hit the wall when someone asks who did that.
 Read next
+- [Human in the loop](https://maskin.io/docs/learn/human-in-the-loop-ai/): The human-gate discipline governance depends on.
 
 ## See it on your own agents
 Book a meeting and bring one agent you run today. We will walk through who it acts as, what it may do, and how you would trace and revoke one of its actions in Maskin.

@@ -4,12 +4,12 @@
 **An ambient agent workspace is a shared, persistent surface where AI agents run in the background on events — not on prompts — and the human reviews the resulting state through a typed object graph rather than a chat window.** The 2026 SERP consensus is that chat is the wrong default for any AI feature that takes more than a spinner’s worth of time or fires on a signal instead of a keystroke; the honest question isn’t *whether* to replace chat, it’s *what shape* the replacement takes. This page names the shape most 2026 taxonomies still leave unnamed: **workspace-graph-as-inbox** — the fifth pattern alongside the four Nilesh Barla identifies at Adaline and the Agent Inbox Harrison Chase defines at LangChain.
 > ✓
 > **Key takeaways**
-> **Chat breaks around 30 seconds** and the UX arc inverts past two minutes — streaming detail extracts attention while making users less productive, so background/ambient work needs push, not pull.[1](#fn1)
-> **Four post-chat patterns are now the working taxonomy** (Barla, Adaline Labs): verb surface, generative canvas, delegated agent, ambient capture.[2](#fn2)
-> **LangChain’s Agent Inbox** names three interrupt types an ambient agent can raise to a person — notify, question, review.[3](#fn3)
-> **The fifth pattern is workspace-graph-as-inbox:** a typed object graph (insights, bets, tasks, loops) the human reviews as state, not as a queue of discrete approvals. It is what carries state across many parallel loops.
-> **Ambient agents fail four ways** — polling-loop hell, ghost interface, invisible failures, undefined autonomy — and the remedies are an explicit autonomy dial, audit logs as the primary UI, and named escalation pathways.[1](#fn1)
-> **The sync-vs-background decision is dependency, not duration.** Build background first: it is a superset of synchronous.[4](#fn4)
+> - **Chat breaks around 30 seconds** and the UX arc inverts past two minutes — streaming detail extracts attention while making users less productive, so background/ambient work needs push, not pull.[1](#fn1)
+> - **Four post-chat patterns are now the working taxonomy** (Barla, Adaline Labs): verb surface, generative canvas, delegated agent, ambient capture.[2](#fn2)
+> - **LangChain’s Agent Inbox** names three interrupt types an ambient agent can raise to a person — notify, question, review.[3](#fn3)
+> - **The fifth pattern is workspace-graph-as-inbox:** a typed object graph (insights, bets, tasks, loops) the human reviews as state, not as a queue of discrete approvals. It is what carries state across many parallel loops.
+> - **Ambient agents fail four ways** — polling-loop hell, ghost interface, invisible failures, undefined autonomy — and the remedies are an explicit autonomy dial, audit logs as the primary UI, and named escalation pathways.[1](#fn1)
+> - **The sync-vs-background decision is dependency, not duration.** Build background first: it is a superset of synchronous.[4](#fn4)
 
 ## What “ambient agent” actually means
 Harrison Chase gave the ambient agent its working definition in early 2025: an agent that runs continuously against a stream of events, decides on its own when a human is needed, and reports back through an inbox instead of a chat prompt.[3](#fn3) The category is now cited in every 2026 piece on the topic — Chase’s LangChain post plus his Sequoia podcast appearance are the definitional citations.
@@ -92,6 +92,11 @@ If chat is the wrong default and your team’s work spans more than one hand-off
 3. **Harrison Chase / LangChain**, *Introducing Ambient Agents* (Jan 2025). [langchain.com/blog/introducing-ambient-agents](https://www.langchain.com/blog/introducing-ambient-agents). Plus the Sequoia podcast appearance on *Ambient Agents and the Agent Inbox*, [sequoiacap.com/podcast/training-data-harrison-chase-2](https://sequoiacap.com/podcast/training-data-harrison-chase-2). Definitional citations for ambient agent, Agent Inbox and the three interrupt types (notify, question, review). Reference implementation at [github.com/langchain-ai/agent-inbox](https://github.com/langchain-ai/agent-inbox). [↩](#fnref3)
 4. **DreamingPress**, *Background vs Synchronous Agents* (2026-07-12). [dreaming.press/posts/background-vs-synchronous-agents-product-decision.html](https://dreaming.press/posts/background-vs-synchronous-agents-product-decision.html). The dependency-not-duration decision rule and the four pieces of plumbing (durable runtime, persistent state, return address, review surface) a background-agent product has to build. [↩](#fnref4)
 Read next
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone — the object of work is the workspace, not the chat.
+- [What is MCP-native?](/docs/what-is-mcp-native/): The protocol layer under the object graph — and why bring-your-own-model is real.
+- [MCP-native workspace](/docs/mcp-native-workspace/): The category, one level up — four markers that separate it from an app with an MCP integration.
+- [Self-hosted AI workspace](/docs/self-hosted-ai-workspace/): Technical teams can run the full ambient loop on their own infrastructure.
+- [What is a stateful orchestration substrate?](/docs/what-is-a-stateful-orchestration-substrate/): Why stateless agents need a shared store to hand work off.
 
 ## Self-host the ambient loop
 Own the object graph, own the model, own the loop. Apache 2.0, MCP-native.

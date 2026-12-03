@@ -4,12 +4,12 @@
 **An Agent Inbox is the UX pattern Harrison Chase named at LangChain for ambient AI agents: a queue where a background agent posts interrupts to a human — `notify`, `question`, `review` — instead of running a chat conversation.** The pattern replaces the chat window as the primary surface for agents that fire on events rather than prompts and take longer than a spinner’s worth of time to finish.[1](#fn1) This page defines the term the way Chase defined it, walks the three interrupt types with concrete examples, points to the open-source reference implementation on GitHub, and contrasts inbox-as-queue with the **workspace-graph-as-inbox** shape it starts to buckle into once you’re supervising many parallel loops.
 > ✓
 > **Key takeaways**
-> **Definitional citation:** Harrison Chase, LangChain, January 2025 — *Introducing Ambient Agents*. The Agent Inbox is the UX half of the ambient-agent pattern.[1](#fn1)
-> **Three interrupt types:** `notify` (something happened, no response needed), `question` (I need input to continue), `review` (I drafted this, approve or edit).[1](#fn1)
-> **Design shift:** human-**on**-the-loop, not human-**in**-the-loop — the human sets the autonomy dial and answers interrupts on their own schedule instead of sitting in front of a chat.
-> **Reference implementation:** open-source at [github.com/langchain-ai/agent-inbox](https://github.com/langchain-ai/agent-inbox), designed to plug into LangGraph runtimes.
-> **The queue holds up** for one-agent, atomic-decision flows (Superhuman-style email triage is the canonical case[2](#fn2)) and starts to buckle when many parallel loops need to carry state between agents and humans.
-> **The fifth pattern** — workspace-graph-as-inbox — treats the human’s review surface as a typed object graph rather than a flat queue. Same intent, different substrate; see the [ambient agent workspace explainer](/docs/ambient-agent-workspace/) for the full spine.
+> - **Definitional citation:** Harrison Chase, LangChain, January 2025 — *Introducing Ambient Agents*. The Agent Inbox is the UX half of the ambient-agent pattern.[1](#fn1)
+> - **Three interrupt types:** `notify` (something happened, no response needed), `question` (I need input to continue), `review` (I drafted this, approve or edit).[1](#fn1)
+> - **Design shift:** human-**on**-the-loop, not human-**in**-the-loop — the human sets the autonomy dial and answers interrupts on their own schedule instead of sitting in front of a chat.
+> - **Reference implementation:** open-source at [github.com/langchain-ai/agent-inbox](https://github.com/langchain-ai/agent-inbox), designed to plug into LangGraph runtimes.
+> - **The queue holds up** for one-agent, atomic-decision flows (Superhuman-style email triage is the canonical case[2](#fn2)) and starts to buckle when many parallel loops need to carry state between agents and humans.
+> - **The fifth pattern** — workspace-graph-as-inbox — treats the human’s review surface as a typed object graph rather than a flat queue. Same intent, different substrate; see the [ambient agent workspace explainer](/docs/ambient-agent-workspace/) for the full spine.
 
 ## What is an Agent Inbox? (Chase’s definition, plainly)
 Chase gave the Agent Inbox its working definition in his January 2025 LangChain post *Introducing Ambient Agents* and expanded it on the Sequoia *Training Data* podcast that followed.[1](#fn1) The claim is small and precise: if an agent runs continuously against a stream of events, it needs a place to reach the human that is *not* a chat window. That place is an inbox.
@@ -83,6 +83,10 @@ If your agents run on events and your team supervises more than one loop at a ti
 2. **LangChain**, *Superhuman* (Breakout Agents case study). [langchain.com/breakoutagents/superhuman](https://www.langchain.com/breakoutagents/superhuman). Concrete shipped-in-production example of an ambient-agent pattern running against email — the canonical atomic-decision, single-agent case teams point to when defending the flat-queue shape. [↩](#fnref2)
 3. **Tianpan**, *Async Agents Need an Inbox, Not a Chat* (2026-04-23) and *Ambient AI Design: When the Chat Interface Is the Wrong Abstraction* (2026-04-15). [tianpan.co/blog/2026-04-23-async-agents-inbox-not-chat](https://tianpan.co/blog/2026-04-23-async-agents-inbox-not-chat) and [tianpan.co/blog/2026-04-15-ambient-ai-design-chat-interface](https://tianpan.co/blog/2026-04-15-ambient-ai-design-chat-interface). Names the four failure modes of ambient agents, including “invisible failures,” which motivates the `notify` interrupt channel. [↩](#fnref3)
 Read next
+- [Ambient agent workspace](/docs/ambient-agent-workspace/): The fifth pattern in full — where the workspace-graph beats the flat inbox for state that spans many loops.
+- [Human in the loop AI](/docs/learn/human-in-the-loop-ai/): HITL vs HOTL, the override-rate test, and why “in the loop” doesn’t guarantee real oversight.
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone — the object of work is the workspace, not the chat.
+- [MCP-native workspace](/docs/mcp-native-workspace/): The protocol layer under the workspace-graph — and the four markers of the category.
 
 ## Self-host the ambient loop
 Own the object graph, own the model, own the loop. Apache 2.0, MCP-native.

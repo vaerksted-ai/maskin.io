@@ -13,6 +13,8 @@ Because agents read and write the same objects your team does, context compounds
 
 ## Two ways to run it
 Pick the path that fits how you want to operate.
+- [Managed hosting](https://meshfirm.com/bookmagnus): We run Maskin for you on our shared cloud, so there is nothing to install or operate. We're onboarding design-partner teams now.
+- [Self-hosted setup](/docs/get-started/self-hosted/): Run your own Maskin instance and connect Claude to it over MCP. Run your own Maskin instance from the open-source repo.
 > The setup guide covers the **self-hosted** version. For managed hosting, [book a meeting](https://meshfirm.com/bookmagnus) with the founders.
 
 ## Next steps

@@ -5,11 +5,11 @@
 This page covers what agent skills are, where the format came from, what lives inside a skill folder, how skills differ from tools and prompts and MCP servers, how to write your first one, and how skills appear inside a Maskin workspace.
 > ✓
 > **Key takeaways**
-> An **agent skill** is a folder containing a `SKILL.md` file. The file opens with YAML frontmatter carrying a `name` and a `description`; everything else in the folder is optional supporting material.
-> Anthropic introduced the format in **October 2025**, and the specification is published openly at `agentskills.io/specification`.
-> Skills load in **three levels**: name and description first, the body of `SKILL.md` when a task matches, and bundled files only when the agent reaches for them. A one-line description can unlock a long playbook without that playbook sitting in context.
-> A skill is not a tool, a prompt, an MCP server, or a workflow. Each of those is a different layer; the skill is the reusable judgment you author and attach.
-> Inside a Maskin workspace, a skill is a **component of a loop**, never a top-level surface. You attach it to an agent working inside a loop, and it can fire when typed workspace state changes.
+> - An **agent skill** is a folder containing a `SKILL.md` file. The file opens with YAML frontmatter carrying a `name` and a `description`; everything else in the folder is optional supporting material.
+> - Anthropic introduced the format in **October 2025**, and the specification is published openly at `agentskills.io/specification`.
+> - Skills load in **three levels**: name and description first, the body of `SKILL.md` when a task matches, and bundled files only when the agent reaches for them. A one-line description can unlock a long playbook without that playbook sitting in context.
+> - A skill is not a tool, a prompt, an MCP server, or a workflow. Each of those is a different layer; the skill is the reusable judgment you author and attach.
+> - Inside a Maskin workspace, a skill is a **component of a loop**, never a top-level surface. You attach it to an agent working inside a loop, and it can fire when typed workspace state changes.
 
 ## What are agent skills?
 An agent skill is a portable, self-contained instruction folder. Point an agent at the folder and it learns a capability without you changing the model, the tool list, or the surrounding application. The agent decides when to use it by reading one sentence: the `description` in the frontmatter.
@@ -110,6 +110,10 @@ They are different layers, and the two are often confused. MCP is the protocol t
 4. **addyosmani/agent-skills** (GitHub). [github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills). A production-grade reference collection of working skills — the top-ranking page on the “agent skills” SERP. [↩](#fnref4)
 5. **Maskin**, *Agent skills vs MCP vs cursor rules vs workflows*. [maskin.io/docs/agent-skills-vs-mcp-vs-cursor-rules-vs-workflows](/docs/agent-skills-vs-mcp-vs-cursor-rules-vs-workflows/). The sister page that walks the layer comparison in full. [↩](#fnref5)
 Read next
+- [Agent skills vs MCP vs cursor rules vs workflows](/docs/agent-skills-vs-mcp-vs-cursor-rules-vs-workflows/): Four layers, not a two-way fight — protocol, packaged capability, behavioural directives, and orchestration.
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone — the object of work is the workspace, not the chat.
+- [The closed-loop workspace](/docs/closed-loop-workspace/): Where agent work stops being a chat and becomes a loop with a trigger, gates, and a close condition.
+- [Stateful orchestration substrate](/docs/what-is-a-stateful-orchestration-substrate/): The shared typed store that carries state between stateless agents — what a workspace-attached skill fires against.
 
 ## Author the skill once, attach it to a loop
 Maskin is the open-source, MCP-native workspace where skills are components of a loop, not a surface of their own — attached to an agent, firing on typed workspace state, with the output landing back on the object graph. Apache 2.0, self-hostable.

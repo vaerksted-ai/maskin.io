@@ -4,12 +4,12 @@
 Four places agent knowledge can live in 2026: **retrieval-beside** (Mem0-shaped vectors), **stateful-runtime** (Letta-shaped state blocks), **temporal-knowledge-graph** (Zep-shaped nodes and edges), and a **typed workspace graph** (Maskin). None of them is universally best, and the head-of-SERP question — *which framework remembers best?* — is the wrong one to answer. The right one is two questions: **what has to survive between runs, and who has to read it without tooling?** This page turns those into a decision.
 > ✓
 > **Key takeaways**
-> **The choice is architectural, not vendor-tier.** Star counts don’t predict fit; where memory has to live does.
-> **Four architectures cover the honest field.** Retrieval-beside, stateful-runtime, temporal-knowledge-graph, and typed workspace graph — each with a shipping exemplar (Mem0, Letta, Zep, Maskin).
-> **The two decisive questions are structural.** What survives between runs (decisions, corrections, artifacts) — and who reads it without tooling (agents only, or humans too).
-> **Retrieval quality is close to solved on the standard benchmark;** synthesis and provenance are the frontier. Chasing a better vector store is optimising a mostly-solved layer.
-> **None of these formats is human-readable by default** — except the typed workspace graph, whose contents are typed objects a person can open and audit.
-> **Two knowledge layers often compose better than one replaces another.** The decision guide names when to pair and when to pick.
+> - **The choice is architectural, not vendor-tier.** Star counts don’t predict fit; where memory has to live does.
+> - **Four architectures cover the honest field.** Retrieval-beside, stateful-runtime, temporal-knowledge-graph, and typed workspace graph — each with a shipping exemplar (Mem0, Letta, Zep, Maskin).
+> - **The two decisive questions are structural.** What survives between runs (decisions, corrections, artifacts) — and who reads it without tooling (agents only, or humans too).
+> - **Retrieval quality is close to solved on the standard benchmark;** synthesis and provenance are the frontier. Chasing a better vector store is optimising a mostly-solved layer.
+> - **None of these formats is human-readable by default** — except the typed workspace graph, whose contents are typed objects a person can open and audit.
+> - **Two knowledge layers often compose better than one replaces another.** The decision guide names when to pair and when to pick.
 
 ## Why “which framework remembers best” is the wrong frame
 The three top-ranking 2026 comparisons of agent memory frameworks all open with the same reframe. DreamingPress (June 2026) puts it plainly: *the question isn’t which framework remembers best. It’s whether you want a retrieval add-on, a temporal graph, or an agent that runs inside someone else’s server.* PLUR (July 2026): *none is universally best. Choose by use case, not by star count.* AgentsCamp (June 2026) names the same three architectures as competing bets on where memory should live.
@@ -71,10 +71,10 @@ This is not an argument against the other three. It is the thing that makes the 
 Rows are the four architectures; columns are the four questions that decide it.
 | Architecture | What survives between runs | Who reads it without tooling | Where the human gate lives | Where Maskin sits |
 | --- | --- | --- | --- | --- |
-| Retrieval-beside (Mem0) | Extracted text, embedded — content, not structure | Nobody — vectors are not readable | Nowhere by default; edits happen by re-saying | Not this — retrieval-beside is a component you can point at Maskin objects, not a substitute for them |
-| Stateful-runtime (Letta) | Agent state blocks — working memory for one agent | The agent, via API — humans need a viewer | On the block edit, if the runtime exposes one | Not this — Maskin is not an agent runtime; it is the substrate agents (from any runtime) read and write |
-| Temporal-knowledge-graph (Zep) | Typed nodes, typed edges, with temporal windows | The agent, via query — humans need a graph viewer | On graph writes, if you build one | Adjacent — Maskin’s typed graph carries some of the same primitives, but with a workspace UI rather than a query language |
-| Typed workspace graph (Maskin) | Decisions (bets), corrections (comments), artifacts (typed objects) — all three checklist items | Anyone with access — the object is the read surface | Wherever the loop is shaped to gate; corrections are first-class comments | This — the shared substrate itself, human-readable, MCP-native |
+| **Retrieval-beside** (Mem0) | Extracted text, embedded — content, not structure | Nobody — vectors are not readable | Nowhere by default; edits happen by re-saying | Not this — retrieval-beside is a component you can point at Maskin objects, not a substitute for them |
+| **Stateful-runtime** (Letta) | Agent state blocks — working memory for one agent | The agent, via API — humans need a viewer | On the block edit, if the runtime exposes one | Not this — Maskin is not an agent runtime; it is the substrate agents (from any runtime) read and write |
+| **Temporal-knowledge-graph** (Zep) | Typed nodes, typed edges, with temporal windows | The agent, via query — humans need a graph viewer | On graph writes, if you build one | Adjacent — Maskin’s typed graph carries some of the same primitives, but with a workspace UI rather than a query language |
+| **Typed workspace graph** (Maskin) | Decisions (bets), corrections (comments), artifacts (typed objects) — all three checklist items | Anyone with access — the object is the read surface | Wherever the loop is shaped to gate; corrections are first-class comments | This — the shared substrate itself, human-readable, MCP-native |
 The matrix is honest about scope. Maskin is not trying to be a retrieval-beside vector store or an agent runtime. Those are components you can compose against a typed workspace graph — and the composition is often the right answer, not the pick.
 
 ## When two layers compose better than one replaces another
@@ -135,6 +135,11 @@ The wire an agent uses to reach the tools your team already uses — the CRM, th
 ### Skill
 A packaged capability you attach to an agent — *draft a follow-up in our voice*, *summarize a customer call against our discovery template*. Skills are the reusable pieces of judgment your team is already building without realising it.
 Read next
+- [Knowledge wiki vs vector database](/docs/knowledge-wiki-vs-vector-database/): The artifact-versus-storage cut; one composition pattern under this decision.
+- [MCP vs RAG for agent memory](/docs/mcp-vs-rag/): The wire-versus-retrieval cut; neither carries state on its own.
+- [LLM wiki vs RAG](/docs/llm-wiki-vs-rag/): The mechanism-versus-artifact cut; when to keep both.
+- [Agent memory across sessions](/docs/learn/agent-memory-across-sessions/): The persistence checklist — decisions, corrections, artifacts — this decision guide leans on.
+- [LLM wiki — a wiki your agents read before they answer](/marketplace/knowledge-wiki/): The closed-loop up-application of the fourth answer.
 
 ## Pick the substrate, compose the rest
 Maskin is the typed workspace graph — the shared substrate humans and agents both read and write, with decisions, corrections, and artifacts as first-class objects. Open source under Apache 2.0. Technical teams can run it on their own infrastructure.

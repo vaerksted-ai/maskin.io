@@ -4,12 +4,12 @@
 An **agent skills marketplace** is where you find, choose, and get agent skills — the on-demand instruction folders that teach an agent one job well. The phrase covers three different things today, and only one behaves like a marketplace. Before you compare listings, work out which shape you are looking at, and whether the skills will run where your work happens.
 > ✓
 > **Key takeaways**
-> **"Agent skills marketplace" names three different things**: open collections and directories, vendor-hosted libraries, and skills bundled inside a product. Most of them are discovery surfaces, not commercial marketplaces.
-> **The format is open, so nothing locks skills to one store.** An agent skill is a folder with a `SKILL.md` file — a `name`, a `description`, an on-demand body, and optional supporting files — all set out in Anthropic's agent skills specification (2025), an open format, so nothing forces you into a single vendor's catalogue. For the definition itself, start with [what agent skills are](https://maskin.io/docs/learn/agent-skills/).
-> **Evaluate any marketplace on six checks**: provenance, versioning, reach, maintenance, spec conformance, and trigger model.
-> **The trigger model is the check people skip and later regret.** A skill that only loads when someone remembers to invoke it is a snippet with better packaging. A skill that runs when workspace state changes is infrastructure.
-> **You browse skills; you run them inside loops.** The browse surface and the run surface are different products, and a marketplace of skills is not the same thing as a marketplace of loops.
-> **Nothing about the noun requires a store.** Plenty of teams adopt the primitive with a folder in a repository and no marketplace at all. A store is a distribution choice, not a requirement of the format.
+> - **"Agent skills marketplace" names three different things**: open collections and directories, vendor-hosted libraries, and skills bundled inside a product. Most of them are discovery surfaces, not commercial marketplaces.
+> - **The format is open, so nothing locks skills to one store.** An agent skill is a folder with a `SKILL.md` file — a `name`, a `description`, an on-demand body, and optional supporting files — all set out in Anthropic's agent skills specification (2025), an open format, so nothing forces you into a single vendor's catalogue. For the definition itself, start with [what agent skills are](https://maskin.io/docs/learn/agent-skills/).
+> - **Evaluate any marketplace on six checks**: provenance, versioning, reach, maintenance, spec conformance, and trigger model.
+> - **The trigger model is the check people skip and later regret.** A skill that only loads when someone remembers to invoke it is a snippet with better packaging. A skill that runs when workspace state changes is infrastructure.
+> - **You browse skills; you run them inside loops.** The browse surface and the run surface are different products, and a marketplace of skills is not the same thing as a marketplace of loops.
+> - **Nothing about the noun requires a store.** Plenty of teams adopt the primitive with a folder in a repository and no marketplace at all. A store is a distribution choice, not a requirement of the format.
 
 ## The three shapes of an "agent skills marketplace"
 People arrive at the phrase expecting a shop and land on one of three very different things. Being precise about which one you are looking at is the first move, because each shape fails in a different way.
@@ -28,12 +28,12 @@ What the phrase does not yet describe, in most cases, is a live commercial marke
 Once you know the shape, the differences that decide the outcome are the same six, whichever vendor is in front of you. Score each one honestly before you commit a team to the tool.
 | Check | What to ask | Why it matters |
 | --- | --- | --- |
-| Provenance | Who published this skill, and can you verify them? | An unsigned folder from an unknown author runs with whatever reach the agent holding it has. |
-| Versioning | Can you pin a version and see what changed between releases? | Skills are instruction sets. A silent edit changes agent behavior with no diff for you to review. |
-| Reach | What can the skill touch once it loads — files, tools, connected data? | A skill inherits the permissions of the agent that carries it, so a small skill can act with large scope. |
-| Maintenance | Who fixes it when the tool or API underneath it changes? | A skill that wraps a live system decays the moment that system moves. Unmaintained skills fail quietly. |
-| Spec conformance | Does it follow the open SKILL.md format, or a private one? | Conformance is what lets you move a skill between agents instead of being locked to the listing that sold it. |
-| Trigger model | How does the skill decide when to load? | This is what separates a snippet you paste from a capability that fires on its own. |
+| **Provenance** | Who published this skill, and can you verify them? | An unsigned folder from an unknown author runs with whatever reach the agent holding it has. |
+| **Versioning** | Can you pin a version and see what changed between releases? | Skills are instruction sets. A silent edit changes agent behavior with no diff for you to review. |
+| **Reach** | What can the skill touch once it loads — files, tools, connected data? | A skill inherits the permissions of the agent that carries it, so a small skill can act with large scope. |
+| **Maintenance** | Who fixes it when the tool or API underneath it changes? | A skill that wraps a live system decays the moment that system moves. Unmaintained skills fail quietly. |
+| **Spec conformance** | Does it follow the open `SKILL.md` format, or a private one? | Conformance is what lets you move a skill between agents instead of being locked to the listing that sold it. |
+| **Trigger model** | How does the skill decide when to load? | This is what separates a snippet you paste from a capability that fires on its own. |
 Most directory-shaped results do well on the first two checks and badly on the last. The trigger model deserves its own look, because it is the one buyers routinely skip.
 Skills load in three levels: the name and description first, the body of `SKILL.md` when a task matches, and bundled files only when the agent reaches for them. That design lets a skill stay dormant until it is relevant, and it keeps a long playbook out of context until the moment it is needed. But *relevance* has to be signalled by something. If the only signal is a person remembering to mention the skill, then the skill is a snippet of text with a folder around it. If the signal is state — a record changing status, a stage completing, an object arriving — the skill becomes part of how work moves rather than something you have to remember. When you evaluate a marketplace, ask how its skills load, and whether that answer survives a busy week.
 

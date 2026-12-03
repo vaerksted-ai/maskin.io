@@ -93,20 +93,25 @@ class MD(HTMLParser):
         self.href=None; self.row=[]; self.cell=None; self.table=None; self.in_head=False
         self.cur=None  # current block: h1/h2/h3/p/li/blockquote
         self.blockquote=False
+        self.card=None; self.cardfield=None
+    def _buf(self):
+        # inline text goes into the open table cell if there is one, otherwise the current block
+        return self.cell if self.cell is not None else self.inline
     def _flush(self):
         txt="".join(self.inline).strip()
         self.inline=[]
         if not txt and self.cur not in ("li",): 
             self.cur=None; return
+        q="> " if self.blockquote else ""
         if self.cur in ("h1","h2","h3"):
             self.out.append(("#"*int(self.cur[1]))+" "+txt+"\n")
         elif self.cur=="li":
             prefix=("%d. "%self.listidx[-1]) if self.ol else "- "
-            self.out.append(prefix+txt+"\n")
+            self.out.append(q+prefix+txt+"\n")
         elif self.cur=="blockquote":
             if txt: self.out.append("> "+txt+"\n")
         elif self.cur=="p":
-            self.out.append(txt+"\n")
+            self.out.append(q+txt+"\n")
         self.cur=None
     def handle_starttag(self,tag,attrs):
         a=dict(attrs); cls=a.get("class","")
@@ -118,17 +123,19 @@ class MD(HTMLParser):
             self._flush(); self.cur="p"
         elif tag=="span" and "callout__icon" in cls: self.skip+=1; self._brk=True; return
         elif tag=="pre": self._flush(); self.pre=True; self.out.append("```\n")
-        elif tag=="code" and not self.pre: self.inline.append("`")
-        elif tag in ("strong","b"): self.inline.append("**")
-        elif tag in ("em","i"): self.inline.append("*")
-        elif tag=="a": self.href=a.get("href"); self.inline.append("[")
+        elif tag=="code" and not self.pre: self._buf().append("`")
+        elif tag in ("strong","b"): self._buf().append("**")
+        elif tag in ("em","i"): self._buf().append("*")
+        elif tag=="a" and "doc-card" in cls:
+            self._flush(); self.card={"href":a.get("href"),"title":[],"desc":[]}
+        elif tag=="a": self.href=a.get("href"); self._buf().append("[")
         elif tag=="ul": self._flush(); self.ol=False
         elif tag=="ol": self._flush(); self.ol=True; self.listidx.append(0)
         elif tag=="li":
             self._flush()
             if self.ol: self.listidx[-1]+=1
             self.cur="li"
-        elif tag=="br": self.inline.append(" ")
+        elif tag=="br": self._buf().append(" ")
         elif tag=="img":
             src=(a.get("src") or "").strip(); alt=(a.get("alt") or "").strip()
             if src:
@@ -139,6 +146,8 @@ class MD(HTMLParser):
         elif tag=="thead": self.in_head=True
         elif tag=="tr": self.row=[]
         elif tag in ("th","td"): self.cell=[]
+        elif tag=="div" and self.card is not None:
+            self.cardfield="title" if "doc-card__title" in cls else "desc" if "doc-card__desc" in cls else None
         elif tag=="div" and "callout" in cls: self._flush(); self.blockquote=True
     def handle_endtag(self,tag):
         if tag in ("script","style","svg","nav","template") and self.skip: self.skip-=1; return
@@ -150,11 +159,15 @@ class MD(HTMLParser):
             self.pre=False
             if self.out and not self.out[-1].endswith("\n"): self.out.append("\n")
             self.out.append("```\n")
-        elif tag=="code" and not self.pre: self.inline.append("`")
-        elif tag in ("strong","b"): self.inline.append("**")
-        elif tag in ("em","i"): self.inline.append("*")
+        elif tag=="code" and not self.pre: self._buf().append("`")
+        elif tag in ("strong","b"): self._buf().append("**")
+        elif tag in ("em","i"): self._buf().append("*")
+        elif tag=="a" and self.card is not None:
+            c=self.card; self.card=None; self.cardfield=None
+            title="".join(c["title"]).strip(); desc="".join(c["desc"]).strip()
+            if title: self.out.append("- [%s](%s)%s\n"%(title,c["href"],": "+desc if desc else ""))
         elif tag=="a":
-            self.inline.append("](%s)"%self.href if self.href else "]")
+            self._buf().append("](%s)"%self.href if self.href else "]")
             self.href=None
         elif tag=="li": self._flush()
         elif tag=="ol":
@@ -182,8 +195,10 @@ class MD(HTMLParser):
         if self.skip: return
         if self.pre: self.out.append(data); return
         if self.cell is not None: self.cell.append(data); return
-        if self.cur=="blockquote" or self.blockquote:
-            self.cur="blockquote"; self.inline.append(data); return
+        if self.card is not None:
+            if self.cardfield: self.card[self.cardfield].append(data)
+            return
+        if self.blockquote and self.cur is None: self.cur="p"
         self.inline.append(data)
 
 def convert(path):

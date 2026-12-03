@@ -7,11 +7,11 @@ For CTOs and heads of product whose developers already run coding agents, this p
 [Book a meeting](https://meshfirm.com/bookmagnus) Bring one recently shipped change nobody measured and see how its win condition and outcome check would sit next to it.
 > ✓
 > **Key takeaways**
-> **A coding agent’s unit of work is a task; its terminal event is a merged PR.** The object model is a ticket, and “done” is code shipped, whether or not the shipped code moved anything.
-> **An AI product workspace’s unit of work is a shaped bet with a win condition; its terminal event is a validated outcome.** The object model is insight → bet → task → validated outcome, and “done” is a shipped change measured against the outcome it targeted.
-> **The category of coding-agent control planes has already crowded.** Between February and August 2026, at least eleven named open-source or self-hosted coding-agent control planes shipped (amux, Crewship, Preloop, Nora, Musematic, Mission Control, Clawix, Vornik, Zoink, herdctl, danrex/fleet), all converging on identical vocabulary and all built around a kanban of coding tasks.
-> **Self-hosting, MCP support, and approval queues are now table stakes on both tiers**, so those are the wrong things to compare on. The honest differentiator is the object model beneath the dashboard.
-> **Most teams that build software will end up running both.** A coding agent on the code, an AI product workspace on the decisions. The pieces do not fight; they cover different tiers.
+> - **A coding agent’s unit of work is a task; its terminal event is a merged PR.** The object model is a ticket, and “done” is code shipped, whether or not the shipped code moved anything.
+> - **An AI product workspace’s unit of work is a shaped bet with a win condition; its terminal event is a validated outcome.** The object model is insight → bet → task → validated outcome, and “done” is a shipped change measured against the outcome it targeted.
+> - **The category of coding-agent control planes has already crowded.** Between February and August 2026, at least eleven named open-source or self-hosted coding-agent control planes shipped (amux, Crewship, Preloop, Nora, Musematic, Mission Control, Clawix, Vornik, Zoink, herdctl, danrex/fleet), all converging on identical vocabulary and all built around a kanban of coding tasks.
+> - **Self-hosting, MCP support, and approval queues are now table stakes on both tiers**, so those are the wrong things to compare on. The honest differentiator is the object model beneath the dashboard.
+> - **Most teams that build software will end up running both.** A coding agent on the code, an AI product workspace on the decisions. The pieces do not fight; they cover different tiers.
 
 ## What an AI coding agent actually is
 An AI coding agent is a runtime whose object of work is a coding task. Claude Code, Codex, Cursor, [OpenClaw](/alternatives/openclaw/), Hermes, Jules, Devin, and their peers all differ in the surface area they present (terminal, IDE, chat, IDE-plus-chat, autonomous background worker), but they share the same shape. A task comes in as a natural-language description, the agent plans a diff against a codebase, the diff turns into a pull request or a commit, and the terminal event is “the PR merged.” That is the loop, and the loop is what the tool exists to run. If you are choosing between two runtimes inside this tier, [Claude Code vs Cursor](/docs/claude-code-vs-cursor/) walks the terminal-versus-IDE trade-off.
@@ -84,6 +84,9 @@ Not in the head-to-head sense. Cursor and Claude Code are coding-agent runtimes;
 If you are evaluating the tier above the code, the companion wedge pieces are worth reading side by side. The [tracker-tier companion](/docs/ai-product-management-tool/) runs the same diagnostic against Jira, Linear, and Notion. The [cornerstone on agentic workspaces](/docs/what-is-an-agentic-workspace/) walks the full shape end to end.
 Maskin is open source under Apache 2.0, and you can self-host it or use it hosted. The coding agent ships the PR; the workspace is where the shipped change gets its outcome check. A meeting is a useful next step for mapping the two tiers to your team's decisions.
 Read next
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone: the closed loop on shared typed objects.
+- [AI product management tool](/docs/ai-product-management-tool/): The tracker-tier companion: the same diagnostic, one tier over.
+- [Self-hosted AI agents for CTOs](/alternatives/self-hosted-ai-agents/): The coding-agent control planes, mapped and compared.
 
 ## CTOs and heads of product: check outcomes
 Book a meeting and bring one shipped change nobody measured; see where its win condition and outcome check would live. Nothing needs installing for the meeting.

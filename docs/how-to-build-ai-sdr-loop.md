@@ -4,12 +4,12 @@
 **An AI SDR agent is a loop, not a product.** Seven repeatable steps — signal, research, draft, human approval, send, reply routing, close — run on Maskin's typed object graph, with the sender lane called through MCP (Unipile for LinkedIn, a mail provider for email) and a human on every outbound approval until the override rate stabilises. This guide is the concrete build side; the honest map of the OSS AI SDR repos and where each one fits sits in the companion comparison, [Open source AI SDR: the honest map](/alternatives/open-source-ai-sdr/).
 > ✓
 > **Key takeaways**
-> **The unit of work is the loop, not the message.** Every AI SDR failure mode — ghost drafts, silent sends, blacklisted domains — is a broken step in the loop, not a bad model.
-> **Seven typed steps**: signal → research → draft → approval → send → reply routing → close. Each step is a state transition on a typed object, not a chat message.
-> **Human-on-the-loop on outbound is non-negotiable at day one**, and the honest metric is [override rate](/docs/learn/human-in-the-loop-ai/): 0% is rubber-stamping, above 20% is a broken model, real HITL sits in the middle band.
-> **MCP is the sender lane**: Unipile for LinkedIn (and email, WhatsApp, Slack behind one API), Postmark/Resend for a warmed email domain. Swap providers without touching the loop.
-> **Close conditions are load-bearing.** A loop without a written close condition is a cost leak; every send should map to one of meeting-booked (win), explicit-no (drop), or N-touches-without-response (exit).
-> **Companion reading**: the OSS-vs-closed cost split, the six real GitHub repos, and the loop-shape argument live in [Open source AI SDR](/alternatives/open-source-ai-sdr/). The workspace pattern this loop runs on lives in [Ambient agent workspace](/docs/ambient-agent-workspace/).
+> - **The unit of work is the loop, not the message.** Every AI SDR failure mode — ghost drafts, silent sends, blacklisted domains — is a broken step in the loop, not a bad model.
+> - **Seven typed steps**: signal → research → draft → approval → send → reply routing → close. Each step is a state transition on a typed object, not a chat message.
+> - **Human-on-the-loop on outbound is non-negotiable at day one**, and the honest metric is [override rate](/docs/learn/human-in-the-loop-ai/): 0% is rubber-stamping, above 20% is a broken model, real HITL sits in the middle band.
+> - **MCP is the sender lane**: Unipile for LinkedIn (and email, WhatsApp, Slack behind one API), Postmark/Resend for a warmed email domain. Swap providers without touching the loop.
+> - **Close conditions are load-bearing.** A loop without a written close condition is a cost leak; every send should map to one of meeting-booked (win), explicit-no (drop), or N-touches-without-response (exit).
+> - **Companion reading**: the OSS-vs-closed cost split, the six real GitHub repos, and the loop-shape argument live in [Open source AI SDR](/alternatives/open-source-ai-sdr/). The workspace pattern this loop runs on lives in [Ambient agent workspace](/docs/ambient-agent-workspace/).
 
 ## What we’re building
 The output of this guide is a working AI SDR loop — not a chatbot, not a script that sends whatever the model generates — running on your own Maskin instance, sending real messages through a real sender lane (Unipile for LinkedIn, a warmed email domain for email), with a human approving every outbound touch until the override rate has stabilised. Once the loop is up, you can raise the autonomy dial per segment, sample the approval instead of gating every message, and let the loop run continuously on triggers. The load-bearing decision is the loop shape, not the model choice, and the seven steps below are the shape.
@@ -102,6 +102,9 @@ Whichever your team can hold taste on. Draft quality is a prompt-and-voice probl
 ### How does this connect to the open-source AI SDR comparison?
 The companion page, [Open source AI SDR: the honest map](/alternatives/open-source-ai-sdr/), covers the six OSS AI SDR repos on GitHub in 2026 (MatthewDailey/open-sdr, OpenOutreach, ZeroGTM, Signal, personizeai/revenue-os, kandksolvefast/ai-sdr-agent), the $50-200/mo vs $2k-5k/mo cost split against closed SaaS, and the failure modes of running outbound without a real approval gate. This page is the concrete build side: given you have accepted the loop framing and want to run it on your own object graph, this is how the seven steps get wired inside Maskin.
 Read next
+- [Open source AI SDR](/alternatives/open-source-ai-sdr/): The honest map of the six OSS AI SDR repos and the OSS-vs-closed cost split.
+- [Ambient agent workspace](/docs/ambient-agent-workspace/): The workspace-graph pattern the loop runs on — state, not a chat window.
+- [Human in the loop AI](/docs/learn/human-in-the-loop-ai/): Override rate is the honest metric for whether the approval gate is real.
 
 ## Run the loop on your own object graph
 An AI SDR is a loop, not a product. If you want the loop — signal, research, draft, human approval, send, reply, close — on typed objects you can audit end-to-end, running on your own model keys and your own sender lane, that’s what Maskin is aimed at. Open source under Apache 2.0. Technical teams can run it on their own infrastructure, or start on a hosted plan.

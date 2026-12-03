@@ -4,10 +4,10 @@
 Agent memory across sessions is the state your agent has to carry from one run to the next, and only three things are worth carrying: **decisions** (what was chosen, and why), **corrections** (what a human changed after the fact), and **artifacts** (what the run actually produced). If your scheduled agent wakes up Monday with no idea what it did Friday, one of those three fell on the floor.
 > ✓
 > **Key takeaways**
-> Scheduled agents forget for a structural reason, not a storage reason. The state they need is split across three kinds of knowledge, and most setups persist none of them.
-> The persistence checklist is decisions, corrections, artifacts. Each one fails silently, and each fails differently.
-> "Agent memory" as a feature (a vector store you bolt on) and persistence as a constraint (state lives in the substrate the agent runs on) are different designs. Only one survives an unattended run.
-> The pattern that carries all three is a shared workspace graph: typed objects an agent reads from and writes to, with loops that hold state between runs.
+> - Scheduled agents forget for a structural reason, not a storage reason. The state they need is split across three kinds of knowledge, and most setups persist none of them.
+> - The persistence checklist is decisions, corrections, artifacts. Each one fails silently, and each fails differently.
+> - "Agent memory" as a feature (a vector store you bolt on) and persistence as a constraint (state lives in the substrate the agent runs on) are different designs. Only one survives an unattended run.
+> - The pattern that carries all three is a shared workspace graph: typed objects an agent reads from and writes to, with loops that hold state between runs.
 
 ## Why your scheduled agent forgets by Monday
 When an agent that runs on a schedule starts from scratch every morning, three separate things are broken. They usually get diagnosed as one problem, which is why the fix never sticks.
