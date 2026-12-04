@@ -139,7 +139,7 @@
         <tr><td>Deciding what the numbers mean for a feature or goal</td><td>Includes the count behind every number, a recommended action, and a link to the feature or goal</td></tr>
         <tr><td>Deciding what counts as critical and who is told</td><td>Mentions the person you name when a finding is critical, and nobody else</td></tr>
         <tr><td>Choosing what to investigate when tracking is missing</td><td>Files a finding tagged gap when missing tracking blocks a question</td></tr>
-        <tr><td>Deciding whether a finding merits action</td><td>Shows only briefs that would change a decision</td></tr>
+        <tr><td>Deciding whether a finding merits action</td><td>Gives each feature a verdict (keep, fix first, improve discovery, question it) and reads each new outside workspace as a case</td></tr>
         <tr><td>Deciding whether to change events or dashboards</td><td>Leaves events and dashboards unchanged</td></tr>
       </tbody>
     </table></div>
@@ -153,8 +153,8 @@
       <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body">It checks activation as you define it in Setup, repeat use, drop-off by product area, and mobile events if you track them.</div></li>
       <li class="mp-step mp-step--close"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body">Maskin files one finding for each result that changed or contradicts what your team believes, with the count behind every number, a recommended action and a link to the relevant feature or goal. A critical finding mentions the person named in Setup. If missing tracking blocks a question, it files one finding tagged gap.</div></li>
       <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body">Every day at 06:30 UTC, Maskin compares yesterday with the same weekday over the last four weeks and files an anomaly once, only when a count of 10 or more stands behind it.</div></li>
-      <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body">After each Monday read, Maskin refreshes the Results tab with up to three short briefs that deserve a person&rsquo;s decision, or a quiet state, and the Lifecycle tab with a stage-by-stage snapshot.</div></li>
-      <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body">Tuesday to Friday at 07:56 UTC, an owner check checks the feed, updates the Flow&rsquo;s target for weekly reads, keeps both tabs fresh, and runs the Monday read if it did not run. A read with nothing new stays silent.</div></li>
+      <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body">After each Monday read, Maskin refreshes two tabs: Dashboard, with a row for each outside workspace and a verdict for each feature, and Health, with where people get stuck and which areas of the tracking plan it can read. It also writes a weekly briefing and asks the deck builder you name in Setup to turn it into a short deck.</div></li>
+      <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body">Tuesday to Friday at 07:56 UTC, an owner check checks the feed, updates the Flow&rsquo;s three targets with real counts, keeps both tabs fresh, and runs the Monday read if it did not run. A read with nothing new stays silent.</div></li>
       </ol>
       <figure class="mp-flow"><img src="/marketplace/product-usage/flow.png" width="1600" height="1000" alt="Product Analytics flow in eight steps: Monday check that the feed is healthy, say so and stop if it is not, read 7 days of real usage, check activation and drop-off, file findings with a recommended action, a daily 06:30 UTC anomaly check, up to three briefs to decide on, then a Tuesday to Friday owner check before it runs again." loading="lazy"></figure>
   </section>
@@ -163,9 +163,10 @@
     <ul>
       <li>Install the Flow.</li>
       <li>Connect a product analytics tool, such as PostHog, Mixpanel or Amplitude.</li>
-      <li>Fill in the Setup section in the Flow description: your product and platforms, the analytics tool and project, the tracking plan, how to leave out internal users, what counts as critical, who to notify and who owns tracking fixes. Empty lines are guessed from the analytics tool and marked as guesses.</li>
+      <li>Fill in the Setup section in the Flow description: your product and platforms, the analytics tool and project, the tracking plan, how to leave out internal users, what counts as critical, who to notify, who owns tracking fixes, the design counterpart, the deck builder and who sets the targets. Empty lines are guessed from the analytics tool and marked as guesses.</li>
       <li>If no analytics tool is connected, the Monday read says so once and stops. If access is refused, Maskin names who can grant it.</li>
-      <li>You will first see the Results and Lifecycle tabs, both quiet until the first read.</li>
+      <li>You will first see the Dashboard and Health tabs, both blank until the first read, and an eight-item install checklist the Product Analyst works through with you.</li>
+      <li>Three targets ship without numbers: activation rate, insight follow-through and areas readable. The person you name in Setup sets the numbers and owners, starting from the baseline of the first read.</li>
       <li>Product discovery is optional. The Flow works without it.</li>
     </ul>
   </section>
@@ -183,7 +184,7 @@
     <p>Monday: The analytics feed is healthy. Maskin reads the last 7 days, excluding Brightlane&rsquo;s own team.</p>
     <p>Monday: The team&rsquo;s meeting note says, &ldquo;Mobile is where people abandon setup.&rdquo;</p>
     <p>Monday: No mobile events are tracked, so Maskin files one finding tagged gap instead of claiming where people drop off.</p>
-    <p>Tuesday: The Results tab shows the finding and what the team could investigate next.</p>
+    <p>Tuesday: The Health tab shows the finding and what the team could investigate next.</p>
     <p>Wednesday: The owner check runs and finds nothing new.</p>
     <p>Thursday: The read stays silent.</p>
     <p>Friday: Brightlane&rsquo;s team decides whether to add mobile tracking.</p>
