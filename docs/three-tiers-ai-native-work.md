@@ -5,11 +5,11 @@ The **three tiers of AI-native work** are coding agents, task trackers with AI s
 That cut sorts the noise. Every one of these tiers has real buyers, real installs, and a legitimate reason to exist inside a product team’s stack. The question is not which tier is best; it is which tier answers the diagnostic you actually need answered. This piece runs the closure diagnostic across all three tiers, links out to the wedge piece for each, and hands you the frame you need to pick correctly.
 > ✓
 > **Key takeaways**
-> **AI-native work sorts into three tiers by object of work**: coding tasks (tier 1), tracker tickets (tier 2), and notes (tier 3). Each has an incumbent playbook and its own market.
-> **The closure diagnostic**: can the tool tell you whether the work succeeded? A tier that closes on a merge, a status change, or a page view cannot; a tier that closes on a validated outcome can.
-> **Every tier has closed useful ground in 2026** — coding agents ship PRs, trackers narrate history with AI, knowledge spaces do capture-and-retrieve well. What none of them closes is the gap between insight and validated outcome.
-> **A closed loop is a fourth tier**, not a rebrand of any of the first three. The object of work is a shaped bet with a win condition; the terminal event is an outcome measured against it.
-> **Most teams will run more than one tier at once.** A coding agent on the code, a workspace on the decisions the code is meant to serve is a real stack, not a conflict.
+> - **AI-native work sorts into three tiers by object of work**: coding tasks (tier 1), tracker tickets (tier 2), and notes (tier 3). Each has an incumbent playbook and its own market.
+> - **The closure diagnostic**: can the tool tell you whether the work succeeded? A tier that closes on a merge, a status change, or a page view cannot; a tier that closes on a validated outcome can.
+> - **Every tier has closed useful ground in 2026** — coding agents ship PRs, trackers narrate history with AI, knowledge spaces do capture-and-retrieve well. What none of them closes is the gap between insight and validated outcome.
+> - **A closed loop is a fourth tier**, not a rebrand of any of the first three. The object of work is a shaped bet with a win condition; the terminal event is an outcome measured against it.
+> - **Most teams will run more than one tier at once.** A coding agent on the code, a workspace on the decisions the code is meant to serve is a real stack, not a conflict.
 
 ## Tier 1 — AI coding agents (close on a merged PR)
 The coding-agent tier is the busiest tier in the category right now. Claude Code, Codex, Cursor, [OpenClaw](/alternatives/openclaw/), Hermes, Jules, Devin and the eleven-plus open-source control planes that shipped between February and August 2026 — amux, Crewship, Preloop, Nora, Musematic, Mission Control, Clawix, Vornik, Zoink, herdctl, danrex/fleet — all inhabit the same tier. The object of work is a coding task. The terminal event is a merged pull request. Search demand tells you the shape: “AI coding agent” runs 12,100 monthly searches globally at KD 17, “open source AI coding agent” 2,900/mo, “cursor AI coding agent” 1,600/mo. This is a mainstream buyer conversation.
@@ -60,6 +60,10 @@ Often. A coding agent on the code, a tracker for the queue of coding tasks, a kn
 No, and it usually shouldn’t. Maskin is a fourth tier: an agentic workspace where the object of work is a shaped bet with a win condition. It sits above the coding-agent tier, alongside the tracker tier for the queue of tasks under a bet, and downstream of the knowledge space where prior context lives. The common stack is one of each, wired together, with the decision loop running in the workspace that models a decision.
 *Maskin is open source under Apache 2.0. Self-hosting is free; hosted pricing is per user, with a free plan for up to 3 users, Starter at 349 kr and Pro at 995 kr per user a month, excluding VAT.*
 Read next
+- [AI product workspace vs AI coding agent](/docs/ai-product-workspace-vs-coding-agent/): Tier 1 companion — the coding-agent tier, from Claude Code and Codex to the eleven open-source control planes.
+- [AI product management tool](/docs/ai-product-management-tool/): Tier 2 companion — the tracker tier, from Jira and Linear to Notion with AI bolted on.
+- [Agentic workspace vs knowledge space](/docs/agentic-workspace-vs-knowledge-space/): Tier 3 companion — the knowledge-space tier, from Obsidian and Mem to Confluence.
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone: the closed loop on shared typed objects.
 
 ## Getting started is free
 Self-host Maskin today, or start on a hosted plan. The three tier-comparison spokes — [tier 1](/docs/ai-product-workspace-vs-coding-agent/), [tier 2](/docs/ai-product-management-tool/), [tier 3](/docs/agentic-workspace-vs-knowledge-space/) — run the diagnostic in detail against each incumbent stack. The [agentic-workspace cornerstone](/docs/what-is-an-agentic-workspace/) and the [bet-based product planning](/docs/bet-based-product-planning/) guide walk the positive shape end to end.

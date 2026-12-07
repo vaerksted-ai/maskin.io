@@ -6,11 +6,11 @@ Claude Code is Anthropic’s coding agent, and it starts in the terminal. Cursor
 Weighing Anthropic’s terminal agent against OpenAI’s instead? That pairing is covered in [Claude Code vs Codex: pick by job, keep one record](/docs/claude-code-vs-codex/), with the same five checks and a bake-off you can run on your own pull requests. For Anthropic’s other product, aimed at documents and spreadsheets rather than a codebase, see [Claude Cowork vs Claude Code](/docs/claude-cowork-vs-claude-code/).
 > ✓
 > **Key takeaways**
-> **The split is where you work, not what the agent can do.** Claude Code starts in a terminal and also runs in VS Code, JetBrains, a desktop app and the web. Cursor starts in the editor and also has a command line tool and cloud agents.
-> **Both read project instructions, connect to tools over MCP and run unattended.** The overlap is bigger than most comparison pages show.
-> **Accounts and models differ.** Claude Code signs in with a Claude subscription or an Anthropic Console account, and runs Claude models. Cursor’s model list spans several providers, including Anthropic, OpenAI and Google.
-> **You can use both without switching.** Anthropic publishes a Claude Code extension with an install link for Cursor.
-> **Neither tool is your team’s record.** What was decided, who owned it and whether it worked has to live outside both.
+> - **The split is where you work, not what the agent can do.** Claude Code starts in a terminal and also runs in VS Code, JetBrains, a desktop app and the web. Cursor starts in the editor and also has a command line tool and cloud agents.
+> - **Both read project instructions, connect to tools over MCP and run unattended.** The overlap is bigger than most comparison pages show.
+> - **Accounts and models differ.** Claude Code signs in with a Claude subscription or an Anthropic Console account, and runs Claude models. Cursor’s model list spans several providers, including Anthropic, OpenAI and Google.
+> - **You can use both without switching.** Anthropic publishes a Claude Code extension with an install link for Cursor.
+> - **Neither tool is your team’s record.** What was decided, who owned it and whether it worked has to live outside both.
 ![Two boxes, Claude Code (terminal first, CLAUDE.md) and Cursor (editor first, rules or AGENTS.md), both feeding one shared record that holds an owner, a decision with its reason, and an outcome condition.](/og-image-claude-code-vs-cursor.png)
 A terminal agent and an editor agent can still write to one record.
 
@@ -19,12 +19,12 @@ This table sticks to what each vendor’s own pages state.
 |  | Claude Code | Cursor |
 | --- | --- | --- |
 | Starting point | Terminal | Editor (desktop app) |
-| Other places it runs | VS Code, JetBrains, desktop app, web and mobile | Command line tool (agent), cloud agents, web and iOS app, Slack, GitHub and Linear triggers |
+| Other places it runs | VS Code, JetBrains, desktop app, web and mobile | Command line tool (`agent`), cloud agents, web and iOS app, Slack, GitHub and Linear triggers |
 | Sign in | Claude subscription or Anthropic Console account; the terminal CLI, VS Code and JetBrains also support cloud providers such as Amazon Bedrock, Google Cloud and Microsoft Foundry | Cursor account |
 | Models | Claude models, from Anthropic or through a supported cloud provider | Models from several providers, listed in Cursor’s docs |
-| Project instructions | CLAUDE.md; reads AGENTS.md when no CLAUDE.md is present | Rules in .cursor/rules, or AGENTS.md |
-| Modes | Plan mode in the terminal (Shift+Tab or --permission-mode plan), plan review in the VS Code extension | Agent, Plan and Ask modes |
-| Non-interactive mode | claude -p | agent -p |
+| Project instructions | CLAUDE.md; reads AGENTS.md when no CLAUDE.md is present | Rules in `.cursor/rules`, or AGENTS.md |
+| Modes | Plan mode in the terminal (Shift+Tab or `--permission-mode plan`), plan review in the VS Code extension | Agent, Plan and Ask modes |
+| Non-interactive mode | `claude -p` | `agent -p` |
 | Cloud and unattended runs | Claude Code on the web; routines that run in the cloud | Cloud agents in isolated VMs |
 | Extending it | Skills, hooks, MCP, subagents | Plugins, skills, MCP and rules; hooks in the editor agent, CLI and cloud agents |
 The Claude Code column comes from Anthropic’s [overview](https://code.claude.com/docs/en/overview), [memory](https://code.claude.com/docs/en/memory), [permission modes](https://code.claude.com/docs/en/permission-modes) and [deployment options](https://code.claude.com/docs/en/third-party-integrations) pages. The Cursor column comes from Cursor’s documentation home, [rules](https://cursor.com/docs/rules), [CLI](https://cursor.com/docs/cli/overview), [cloud agents](https://cursor.com/docs/cloud-agent) and [hooks](https://cursor.com/docs/hooks) pages.
@@ -101,6 +101,9 @@ Anthropic’s pricing page lists Team and Enterprise plans that include Claude C
 ### Does Maskin run Cursor?
 No. Maskin runs its agent sessions on the Claude Code CLI or the Codex CLI. This page compares Cursor because many teams use it next to Claude Code, and the record argument applies whichever agent does the work.
 Read next
+- [Claude Code vs Codex](/docs/claude-code-vs-codex/): The same choose-by-job checks for the two terminal-first agents, and why a team ends up on both.
+- [AI product workspace vs AI coding agent](/docs/ai-product-workspace-vs-coding-agent/): Where a workspace sits next to your coding agent, and why most teams run both.
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone: the closed loop on shared typed objects.
 
 ## Getting started is free
 Self-host Maskin today, or start on a hosted plan. Run Claude Code, Codex or both on the work, and keep one record of what was decided. The [agentic-workspace cornerstone](/docs/what-is-an-agentic-workspace/) and the [self-hosted AI workspace](/docs/self-hosted-ai-workspace/) guide are the two best next reads.

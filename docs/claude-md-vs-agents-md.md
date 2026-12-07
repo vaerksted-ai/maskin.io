@@ -5,11 +5,11 @@
 Tool behavior below was checked against each vendor’s own documentation on 8 October 2026. This area changes fast, so re-check the table before you rely on it.
 > ✓
 > **Key takeaways**
-> **One source of rules, two filenames.** `AGENTS.md` is the open format, stewarded by the Agentic AI Foundation under the Linux Foundation. `CLAUDE.md` is Claude Code’s own file. Keep the rules in the first and let the second import it.
-> **Claude Code prefers `CLAUDE.md`.** It reads `AGENTS.md` by default only when no `CLAUDE.md` or `CLAUDE.local.md` exists in the working directory or above it. A stray `CLAUDE.local.md` turns your `AGENTS.md` off.
-> **Nesting does not behave the same everywhere.** Claude Code concatenates every file it finds. Codex adds one file per directory and stops at a size cap. The `AGENTS.md` spec says the closest file wins.
-> **Files are per repo and per tool.** The moment a team has several repos and several agents, the same rule gets copied, and the copies drift.
-> **An instruction file is a request, not a lock.** Anthropic’s docs say Claude treats these files as context, not enforced configuration. Use a hook to block an action.
+> - **One source of rules, two filenames.** `AGENTS.md` is the open format, stewarded by the Agentic AI Foundation under the Linux Foundation. `CLAUDE.md` is Claude Code’s own file. Keep the rules in the first and let the second import it.
+> - **Claude Code prefers `CLAUDE.md`.** It reads `AGENTS.md` by default only when no `CLAUDE.md` or `CLAUDE.local.md` exists in the working directory or above it. A stray `CLAUDE.local.md` turns your `AGENTS.md` off.
+> - **Nesting does not behave the same everywhere.** Claude Code concatenates every file it finds. Codex adds one file per directory and stops at a size cap. The `AGENTS.md` spec says the closest file wins.
+> - **Files are per repo and per tool.** The moment a team has several repos and several agents, the same rule gets copied, and the copies drift.
+> - **An instruction file is a request, not a lock.** Anthropic’s docs say Claude treats these files as context, not enforced configuration. Use a hook to block an action.
 
 ## Which tools read which file?
 The table shows what each tool reads from a repository, taken from each vendor’s docs:
@@ -113,6 +113,10 @@ Not by default. Gemini CLI reads `GEMINI.md`. You can change that in `settings.j
 ### What about `skills.md`?
 There is no `skills.md`. Skills use a `SKILL.md` file inside a skill folder. The difference is loading: an instruction file is read at the start of every session, while a skill is loaded when its description matches the task. Put always-on rules in `AGENTS.md` and task-specific procedures in skills.
 Read next
+- [Agent skills vs MCP vs cursor rules vs workflows](/docs/agent-skills-vs-mcp-vs-cursor-rules-vs-workflows/): Where rule files sit among the four layers, and why you stack them instead of choosing.
+- [What are agent skills?](/docs/learn/agent-skills/): The SKILL.md format, and how a skill loads on demand instead of every session.
+- [Agents & sessions](/docs/agents/): How a Maskin agent gets its system prompt, tools and skills in every session.
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone: one typed workspace humans and agents share, instead of rules scattered across repos.
 
 ## Write the role rules once
 In Maskin, an agent’s system prompt and skills apply in every session it runs, with no repo involved. Open source, MCP-native. Technical teams can run it on their own infrastructure.

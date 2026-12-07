@@ -3,12 +3,12 @@
 # Agent observability: when the workspace is the trace
 **Agent observability is the discipline of tracing, evaluating, and monitoring what an AI agent does across a multi-step task — a tier above LLM observability, where the trace unit is a task with tool calls, decisions, and state, not a single model call.** LLM observability is call-level, agent observability is task-level, and the workspace is the trace layer both need. On most stacks, agent observability requires a new trace pipeline. On a workspace of typed objects — insights, tasks, comments, state transitions — the trace is already the substrate.
 > **Key takeaways**
-> **LLM observability is call-level. Agent observability is task-level.** Same three primitives — traces, evals, monitoring — but the unit of interest moves from a single completion to a task that spans multiple calls, tool invocations, and decisions.
-> **The trace unit for an agent is a decision path across steps, not a prompt.** A single LLM span tells you what the model said; an agent trace has to tell you what the agent did, why, and what state it changed on the way.
-> **Every SERP-facing vendor names the primitives; nobody names the substrate.** Datadog, Monte Carlo, Arize, Braintrust, and Confident-AI all frame agent observability as “traces + evals + monitoring.” What the framing hides is where the trace lives — a separate pipeline you have to build, or the object model the agent already writes to.
-> **A typed workspace graph *is* the trace.** When every insight, task, comment, and status transition is a durable, addressable object, the audit trail is a side effect of the work, not a second telemetry system to keep in sync.
-> **Continuous evaluation — eval-as-a-loop — is the tier the definitional SERP does not cover.** Anthropic’s canonical framing stops at pre-deploy evals; production judgment as an always-on loop lives one layer up.
-> **Open source is available at every tier.** Langfuse, Arize Phoenix, LangChain’s ecosystem, Braintrust’s OSS pieces, and OpenTelemetry’s GenAI conventions all ship free options; the question is which layer of the stack you’re instrumenting, not whether an OSS option exists.
+> - **LLM observability is call-level. Agent observability is task-level.** Same three primitives — traces, evals, monitoring — but the unit of interest moves from a single completion to a task that spans multiple calls, tool invocations, and decisions.
+> - **The trace unit for an agent is a decision path across steps, not a prompt.** A single LLM span tells you what the model said; an agent trace has to tell you what the agent did, why, and what state it changed on the way.
+> - **Every SERP-facing vendor names the primitives; nobody names the substrate.** Datadog, Monte Carlo, Arize, Braintrust, and Confident-AI all frame agent observability as “traces + evals + monitoring.” What the framing hides is where the trace lives — a separate pipeline you have to build, or the object model the agent already writes to.
+> - **A typed workspace graph *is* the trace.** When every insight, task, comment, and status transition is a durable, addressable object, the audit trail is a side effect of the work, not a second telemetry system to keep in sync.
+> - **Continuous evaluation — eval-as-a-loop — is the tier the definitional SERP does not cover.** Anthropic’s canonical framing stops at pre-deploy evals; production judgment as an always-on loop lives one layer up.
+> - **Open source is available at every tier.** Langfuse, Arize Phoenix, LangChain’s ecosystem, Braintrust’s OSS pieces, and OpenTelemetry’s GenAI conventions all ship free options; the question is which layer of the stack you’re instrumenting, not whether an OSS option exists.
 
 ## What agent observability actually is
 Agent observability is the practice of making an AI agent’s behavior legible — traceable, evaluable, and monitorable — across the multi-step work the agent performs. The definition tracks the shape of the thing you’re watching. When the unit of work was a single LLM call, LLM observability was enough: log the prompt, the response, the tokens, the latency, the cost, add a judge for quality, and you had a working picture. When the unit of work became a task an agent runs to completion — reading files, calling tools, deciding what to do next, mutating state — that picture ran out of resolution. Agent observability is the vocabulary the market has settled on for the higher-resolution one.
@@ -19,12 +19,12 @@ What changes when you move from LLM obs to agent obs is not the vocabulary. It i
 `llm observability vs agent observability` is now an actual Google autocomplete suggestion, which is the market’s own signal that the vocab has bifurcated and buyers are trying to reconcile it. The reconciliation is easier once you notice the two terms describe different layers of the same stack rather than competing categories.
 |  | LLM observability | Agent observability |
 | --- | --- | --- |
-| Unit of interest | A single model call | A task that spans many steps |
-| Trace primitive | Prompt → response span with tokens and cost | Multi-span decision path with tool calls and state |
-| Eval frame | Score the response against a rubric | Score the outcome against a task-level definition of done |
-| Monitoring dimensions | Latency, tokens, cost, hallucination rate | Task success rate, tool-use accuracy, loop cost, drift |
-| What “fixed” looks like | Prompt/model swap, retry logic, cache | Re-shape the tools, gates, or state model the agent runs on |
-| Canonical vendors | Langfuse, Arize Phoenix, Helicone, WhyLabs | Datadog Agent Obs, Braintrust, Monte Carlo, Arize agent handbook |
+| **Unit of interest** | A single model call | A task that spans many steps |
+| **Trace primitive** | Prompt → response span with tokens and cost | Multi-span decision path with tool calls and state |
+| **Eval frame** | Score the response against a rubric | Score the outcome against a task-level definition of done |
+| **Monitoring dimensions** | Latency, tokens, cost, hallucination rate | Task success rate, tool-use accuracy, loop cost, drift |
+| **What “fixed” looks like** | Prompt/model swap, retry logic, cache | Re-shape the tools, gates, or state model the agent runs on |
+| **Canonical vendors** | Langfuse, Arize Phoenix, Helicone, WhyLabs | Datadog Agent Obs, Braintrust, Monte Carlo, Arize agent handbook |
 Both layers matter, and neither replaces the other. LLM obs stays useful even when you have agent obs — the call-level view is still where you see a model regression, a token-cost spike, a specific prompt failure. Agent obs is what tells you that a specific decision path started failing after Tuesday’s tool change, or that the loop is entering a state a human should have gated. The stack is layered, and any team running a real production agent will end up instrumenting both.
 
 ## Why the workspace *is* the trace
@@ -91,6 +91,10 @@ The cornerstone [What is an agentic workspace](/docs/what-is-an-agentic-workspac
 Agent observability is not going to resolve into one vendor over the next cycle. The purpose-built platforms will keep sharpening their traces and evals; the APM incumbents will keep extending their agent-span coverage; OpenTelemetry conventions will keep hardening. Any of those choices is compatible with a workspace-graph substrate. What the substrate gives you is the one thing none of the vendor tiers can: an audit trail that is not a separate system to keep in sync with the work, because it *is* the work. That audit-trail-as-substrate property is also what the [governance framework for AI agents](/docs/learn/ai-agent-governance/) hinges on — approvals live on the same graph the work runs on.
 Maskin is the open-source, MCP-native, Apache-2.0 version of that substrate. Self-host free forever, or start on a hosted plan. The workspace is the trace layer.
 Read next
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone — how humans and agents share one closed loop on the same typed objects.
+- [Stateful orchestration substrate](/docs/what-is-a-stateful-orchestration-substrate/): The shared, typed store that carries state between stateless agents — the same primitive from the pipeline angle.
+- [What is MCP-native?](/docs/what-is-mcp-native/): Why the protocol layer under the workspace matters — the wire the observed agents share.
+- [Agentic workspace vs knowledge space](/docs/agentic-workspace-vs-knowledge-space/): The closure argument at the notes tier — why a page view is not a validated outcome.
 
 ## Own the substrate, not the telemetry
 Maskin is the open-source, MCP-native, Apache-2.0 version of the workspace-graph substrate. Self-host free forever, or start on a hosted plan.

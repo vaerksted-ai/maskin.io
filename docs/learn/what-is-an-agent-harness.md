@@ -5,11 +5,11 @@
 The shorthand “Agent = Model + Harness” comes from LangChain, and Martin Fowler’s site quotes it: “The term harness has emerged as a shorthand to mean everything in an AI agent except the model itself.” The Claude Agent SDK, OpenAI’s Codex CLI and LangChain’s Deep Agents are harnesses too. What a harness doesn’t keep is the team’s record of the work: who asked for it, who owns it, and whether it worked.
 > ✓
 > **Key takeaways**
-> **Agent = model + harness.** LangChain’s shorthand: if it isn’t the model weights, it’s harness: prompts, tools, context handling, permissions, the loop.
-> **The harness decides most of what you experience.** The same model behaves very differently in two harnesses, because the harness controls what it sees and what it can do.
-> **A harness is more opinionated than a framework.** Frameworks give you building blocks. Runtimes give you durable execution. Harnesses come with defaults already wired in.
-> **Good harnesses have guides and sensors.** Guides steer the agent before it acts. Sensors such as tests and linters catch mistakes after.
-> **Harnesses are swappable.** Teams change harnesses as models and tools move. That’s a reason to keep the record of the work somewhere that outlasts any one of them.
+> - **Agent = model + harness.** LangChain’s shorthand: if it isn’t the model weights, it’s harness: prompts, tools, context handling, permissions, the loop.
+> - **The harness decides most of what you experience.** The same model behaves very differently in two harnesses, because the harness controls what it sees and what it can do.
+> - **A harness is more opinionated than a framework.** Frameworks give you building blocks. Runtimes give you durable execution. Harnesses come with defaults already wired in.
+> - **Good harnesses have guides and sensors.** Guides steer the agent before it acts. Sensors such as tests and linters catch mistakes after.
+> - **Harnesses are swappable.** Teams change harnesses as models and tools move. That’s a reason to keep the record of the work somewhere that outlasts any one of them.
 
 ## Where the word “harness” comes from
 In agent work the word took hold in 2025 and 2026. A few definitions that have stuck:

@@ -4,11 +4,11 @@
 A vector database stores embeddings and returns nearest-neighbour matches; a knowledge wiki is a set of compiled, human-auditable pages. They are not competitors. A vector database is one component inside a retrieval pipeline — a storage engine — while the wiki is the artifact you might store. You can put wiki pages **into** a vector database and retrieve from them; you cannot retire one with the other.
 > ✓
 > **Key takeaways**
-> **A vector database is storage for embeddings** — vectors plus metadata, chunked and indexed for similarity search. It is a component, not an architecture.
-> **A knowledge wiki is a compiled artifact** — interlinked pages a human can read and audit, each citing the object its claim came from.
-> **They compose rather than compete.** The wiki is a clean source; the vector database is one way to index it. The direction runs one way: pages go into the database, not the reverse.
-> **Most "vs" questions here are really asking which layer is missing** from your stack — a place to store vectors, or a stable artifact worth retrieving from.
-> **On the standard agent-memory benchmarks, retrieval is close to solved** (~97% recall@5 on LongMemEval); the unsolved part is synthesis over what was retrieved.
+> - **A vector database is storage for embeddings** — vectors plus metadata, chunked and indexed for similarity search. It is a component, not an architecture.
+> - **A knowledge wiki is a compiled artifact** — interlinked pages a human can read and audit, each citing the object its claim came from.
+> - **They compose rather than compete.** The wiki is a clean source; the vector database is one way to index it. The direction runs one way: pages go into the database, not the reverse.
+> - **Most "vs" questions here are really asking which layer is missing** from your stack — a place to store vectors, or a stable artifact worth retrieving from.
+> - **On the standard agent-memory benchmarks, retrieval is close to solved** (~97% recall@5 on LongMemEval); the unsolved part is synthesis over what was retrieved.
 
 ## The short answer: an artifact and a component are different kinds of thing
 A vector database and a knowledge wiki sit at different layers, which is why a head-to-head "which wins" framing produces heat rather than an answer. The cleanest cut is **storage engine versus compiled artifact**. A vector database is infrastructure: it holds embeddings and answers a similarity query. A knowledge wiki is content: a set of pages written once, linked, and read many times by humans and agents. Infrastructure holds content. It does not replace it.
@@ -89,6 +89,10 @@ A vector database answers "find content like this" using similarity over embeddi
 ### Why do you need a vector database at all?
 For semantic search over a corpus too large or too varied to pre-write answers for. When your team asks the same settled questions, a compiled wiki answers them more stably and more cheaply to audit. When the corpus is large and moving, a similarity index is what lets an agent find the relevant fragment without a human having filed it first. Most teams end up with both.
 Read next
+- [LLM wiki vs RAG](/docs/llm-wiki-vs-rag/): the retrieval-architecture comparison this page deliberately does not repeat.
+- [LLM wiki — a wiki your agents read before they answer](/marketplace/knowledge-wiki/): the loop this comparison belongs to.
+- [Agent memory across sessions](/docs/learn/agent-memory-across-sessions/): why a vector store is not the same as agent memory.
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): how the loops fit together.
 
 ## Compile the artifact, then index it
 Maskin compiles closed bets into typed pages agents read before they answer — an artifact you can point any retrieval pipeline at. Open source under Apache 2.0. Technical teams can run it on their own infrastructure.

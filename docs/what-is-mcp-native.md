@@ -7,11 +7,11 @@ MCP-native means a product is built around the Model Context Protocol from the s
 **An MCP-native workspace is one built around the Model Context Protocol (MCP) from the first line of code** — the protocol is the substrate on which agents connect to models, tools, and memory, not an integration bolted on afterward.
 For Maskin, that means the MCP server is the connective tissue of the whole product: it is how agents reach the tools your team already uses, how the workspace stays model-agnostic, and how bring-your-own-model becomes a real feature instead of a marketing line. This page explains what MCP is, what “MCP-native” means architecturally for Maskin, and why that design matters for determinism, safety, and scale.
 > **Key takeaways**
-> **MCP is the open wire protocol for AI tool calling** — the standard way a model learns what tools and data it can use, instead of a bespoke pipe per integration.
-> **MCP-native means the protocol is the foundation of the stack**, not an add-on: Maskin’s MCP server connects agents to models and tools at the base layer.
-> **It keeps the model swappable** — Claude Code or Codex, on your own Anthropic or OpenAI access, all on the same objects.
-> **The architecture is composable infrastructure** — typed objects, event-driven triggers, bounded human-gated loops — not a full-company simulation.
-> **It’s the anti-lock-in move** — an open protocol stays independent of any single vendor’s API or model.
+> - **MCP is the open wire protocol for AI tool calling** — the standard way a model learns what tools and data it can use, instead of a bespoke pipe per integration.
+> - **MCP-native means the protocol is the foundation of the stack**, not an add-on: Maskin’s MCP server connects agents to models and tools at the base layer.
+> - **It keeps the model swappable** — Claude Code or Codex, on your own Anthropic or OpenAI access, all on the same objects.
+> - **The architecture is composable infrastructure** — typed objects, event-driven triggers, bounded human-gated loops — not a full-company simulation.
+> - **It’s the anti-lock-in move** — an open protocol stays independent of any single vendor’s API or model.
 
 ## What is MCP (the Model Context Protocol)?
 MCP is an open protocol that standardizes how an AI model discovers and calls tools, and how tools feed context back. Before MCP, every AI integration was a bespoke pipe: a custom connector per tool, per vendor, per model. With MCP, an agent can be handed a list of typed tools and data sources and reason over them on a single contract. The model asks “what can I use?” and the protocol answers with a machine-readable description of the available tools — then the agent calls them the same way, regardless of which model or which tool is on the other end. Tools are one of three things a server can expose; the other two are [resources and prompts](/docs/mcp-tools-vs-resources/), which a person or the application triggers instead of the model.
@@ -71,6 +71,11 @@ MCP-native means the product is built around the protocol from the start, while 
 ### Is the composable-infrastructure approach safe to run in production?
 More so, by design, than a full-company simulation. Composability maps directly to inspectability: every action is a typed object transition in an event-sourced audit trail, agents run in isolated microVM sessions, and human promote gates bound the loop. That does not mean there is no risk — LLM cost and latency at volume, and the operational complexity of microVM session orchestration, are real open concerns named in the architecture notes. But the failure surface is small, narrow, and auditable, which is the property teams need before putting agents on real work.
 Read next
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone — how humans and agents share one closed loop.
+- [Self-hosted AI workspace](/docs/self-hosted-ai-workspace/): Run the full loop on your own infrastructure with bring-your-own-model.
+- [AI product management tool](/docs/ai-product-management-tool/): Why the primary unit of work is a bet, not a ticket.
+- [MCP-native workspace](/docs/mcp-native-workspace/): The category, one level up — the four markers that separate it from an app with an MCP integration.
+- [What is a stateful orchestration substrate?](/docs/what-is-a-stateful-orchestration-substrate/): Why stateless agents need a shared store to hand work off.
 
 ## Self-host, bring your own model
 The workspace is model-agnostic at the protocol layer. Self-host free, or start on a hosted plan and pick the model that fits your team.

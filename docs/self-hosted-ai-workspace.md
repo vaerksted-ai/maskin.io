@@ -7,18 +7,18 @@ Self-hosted AI means the AI runs on infrastructure you control, not a vendor’s
 > Yes, with one outbound connection. The workspace and its data run on your own servers, and agents run in sandboxed sessions on an agent host you control. Agent sessions use your own Anthropic or OpenAI access, so that host needs outbound access to the provider you pick. Local models are not validated, so we do not claim a fully air-gapped setup. [Book a call](https://meshfirm.com/bookmagnus) and we will walk through your network.
 > ✓
 > **Key takeaways**
-> Self-hosting answers three buyer needs: data sovereignty, control over your model access, and auditability.
-> Maskin is licensed Apache 2.0 — inspect every line, fork it, run it commercially.
-> Bring your own Anthropic or OpenAI access: agents run the Claude Code CLI by default, or the Codex CLI. The MCP protocol layer is model-agnostic; the agent runtime is not.
-> Agents run in sandboxed sessions, each in an ephemeral microVM (microsandbox and libkrun).
-> Self-host is always free. Moving data between self-hosted and managed is a manual copy that has not been tested.
+> - Self-hosting answers three buyer needs: data sovereignty, control over your model access, and auditability.
+> - Maskin is licensed Apache 2.0 — inspect every line, fork it, run it commercially.
+> - Bring your own Anthropic or OpenAI access: agents run the Claude Code CLI by default, or the Codex CLI. The MCP protocol layer is model-agnostic; the agent runtime is not.
+> - Agents run in sandboxed sessions, each in an ephemeral microVM (microsandbox and libkrun).
+> - Self-host is always free. Moving data between self-hosted and managed is a manual copy that has not been tested.
 
 ## Why self-host an AI workspace at all
 Three buyers reach for self-hosting, and they want different things:
 - **Data sovereignty.** The workspace, its database and its records — customer feedback, churn signals, roadmap material — run on infrastructure you control, so no hosted vendor’s retention policy applies to them. Agent work still goes to the model provider you choose, using your own key, so check that provider’s terms and regions. Self-hosting does not remove that transfer.
 - **Control over model access.** Hosted workspaces tend to bundle the vendor’s model. Self-hosting decouples the workspace from that bundle: you run the Claude Code or Codex CLI with your own Anthropic or OpenAI access, on your terms.
 - **Auditability.** The code is open and inspectable. For an AI tool that decides which agents see what and how loops are bounded, read-the-code becomes a governance feature, not a nicety.
-Hosted vendor workspaces can’t fully answer any of these — your data and your model access are the product. Self-host is the control-plane answer, and open source is what makes each of the three claims verifiable rather than a promise. If you are still choosing between kinds of self-hosted agent tooling, the [2026 landscape of self-hosted AI agents](/alternatives/self-hosted-ai-agents/) sorts the open-source field into four categories and shows where a workspace like Maskin fits.
+Hosted vendor workspaces can’t fully answer any of these — your data and your model access are the product. Self-host is the control-plane answer, and open source is what makes each of the three claims verifiable rather than a promise. If you are still choosing between kinds of self-hosted agent tooling, the [2026 landscape of self-hosted AI agents](/alternatives/self-hosted-ai-agents/) sorts the open-source field into four categories and shows where a workspace like Maskin fits. For a one-page summary of what Maskin is, who it is for and what it costs, see [what is Maskin](/docs/what-is-maskin/).
 
 ## Open source is also a governance stance
 Open-core self-hosting isn’t only about cost. Running the tool you plan to hand your roadmap to, under a permissive license, means the loop’s boundaries are a property you can verify rather than a promise from a vendor. The vision driving Maskin is explicit about where governance lives: a small team keeps the judgment, and a fleet of agents does the closing — so the human stops being the bottleneck on the work and becomes the judge of the outcome (Maskin vision, ratified 2026-08-21). Judgment and oversight are the moat; self-hosting is how a team makes that oversight inspectable.
@@ -86,6 +86,9 @@ Yes — the software is open source under Apache 2.0, so it costs nothing to run
 ### Is a self-hosted workspace the same as running a desktop coding agent myself?
 Not the same layer. Desktop coding agents automate a coding session in your editor; a self-hosted workspace runs the product-management loop — signal in, bet shaped, tasks executed, outcome validated — with agents as the hands and a human judging the outcome. If your job is shipping code interactively, the coding tools are the right tool; if your job is running a governed product loop your team owns, that’s the workspace layer.
 Read next
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The category — how humans and agents share one closed loop.
+- [What is MCP-native?](/docs/what-is-mcp-native/): The open protocol behind one object model for humans and agents.
+- [AI product management tool](/docs/ai-product-management-tool/): Why the object of work is a bet, not a ticket.
 
 ## Run the closed loop on servers you control
 Self-host free and keep your data on your own infrastructure, with your own Claude or Codex access.

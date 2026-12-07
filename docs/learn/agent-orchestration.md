@@ -5,12 +5,12 @@ Agent orchestration is the coordination layer between multiple AI agents — the
 ![Agent orchestration, the agentic loop and the control plane as a three-layer stack: loop first, orchestration when work branches, control plane when a second person cares.](/og-image-agent-orchestration.png)
 > ✓
 > **Key takeaways**
-> The market uses three overlapping terms — **agent orchestration**, **agentic loop**, and **agent control plane** — for what is actually one coordination layer with three concerns.
-> **Orchestration is a framework problem**: how you wire multiple agents together (LangGraph, CrewAI, AutoGen, the OpenAI Agents SDK, and their peers).
-> **The agentic loop is a work-shape problem**: how a single job runs to completion instead of stopping at a single prompt.
-> **The control plane is a governance problem**: who let this agent do that, and can we prove it.
-> Sequence the layers: model the loop first, adopt an orchestration framework only when work genuinely branches across agents, add a control plane the moment a second person needs to know what the agents did.
-> Today's ranking answers are almost all vendor listicles (for orchestration) or enterprise-GRC pitches (for governance). The definitional slot — how the three relate — is unclaimed.
+> - The market uses three overlapping terms — **agent orchestration**, **agentic loop**, and **agent control plane** — for what is actually one coordination layer with three concerns.
+> - **Orchestration is a framework problem**: how you wire multiple agents together (LangGraph, CrewAI, AutoGen, the OpenAI Agents SDK, and their peers).
+> - **The agentic loop is a work-shape problem**: how a single job runs to completion instead of stopping at a single prompt.
+> - **The control plane is a governance problem**: who let this agent do that, and can we prove it.
+> - Sequence the layers: model the loop first, adopt an orchestration framework only when work genuinely branches across agents, add a control plane the moment a second person needs to know what the agents did.
+> - Today's ranking answers are almost all vendor listicles (for orchestration) or enterprise-GRC pitches (for governance). The definitional slot — how the three relate — is unclaimed.
 
 ## The three frames, defined
 The vocabulary is used interchangeably in the wild, but the concepts are distinct. The shortest useful cut is three items:
@@ -22,12 +22,12 @@ Read that as a stack, not a menu. A loop is what runs. Orchestration is how many
 ## Orchestration vs loop vs control plane, at a glance
 |  | Agent orchestration | Agentic loop | Agent control plane |
 | --- | --- | --- | --- |
-| Problem it solves | How do multiple agents work together | How does one job run to completion | Who is allowed to run what, and can we prove it |
-| Primary buyer | Developer picking a framework | Builder shaping the work | Team operating agents in production |
-| Primitive | Graph, DAG, handoff, router | Cycle: perceive → decide → act → check → close | Policy, permission, audit event |
-| Typical vendor / project | LangGraph, CrewAI, AutoGen, OpenAI Agents SDK | Anthropic's harness pattern, Claude Code, home-rolled | agentcontrol.dev, IBM watsonx orchestrate, sim.ai, Maskin |
-| Failure mode when missing | One agent dead-ends when work needs to branch | Prompt returns a paragraph, not a result | Nobody can answer "who let this agent do that" |
-| When it starts to matter | The moment work branches across roles | Always — from agent #1 | The moment a second person cares |
+| **Problem it solves** | How do multiple agents work together | How does one job run to completion | Who is allowed to run what, and can we prove it |
+| **Primary buyer** | Developer picking a framework | Builder shaping the work | Team operating agents in production |
+| **Primitive** | Graph, DAG, handoff, router | Cycle: perceive → decide → act → check → close | Policy, permission, audit event |
+| **Typical vendor / project** | LangGraph, CrewAI, AutoGen, OpenAI Agents SDK | Anthropic's harness pattern, Claude Code, home-rolled | agentcontrol.dev, IBM watsonx orchestrate, sim.ai, Maskin |
+| **Failure mode when missing** | One agent dead-ends when work needs to branch | Prompt returns a paragraph, not a result | Nobody can answer "who let this agent do that" |
+| **When it starts to matter** | The moment work branches across roles | Always — from agent #1 | The moment a second person cares |
 The rest of this piece takes each row in turn, then answers which one a small team needs first.
 
 ## Agent orchestration: the framework problem
@@ -101,6 +101,9 @@ If this piece is the map, the deeper pieces on each frame are the terrain:
 - **Packaged capability.** [What are agent skills?](/docs/learn/agent-skills/) covers the SKILL.md primitive an agent invokes inside a loop, and how it differs from tools, prompts and workflows.
 The frame we start from at Maskin: **a prompt is not a job — work is a loop.** Orchestration is a pattern you compose over loops when work branches. A control plane is the governance surface once a second person cares. Model the loop first; the rest of the coordination layer earns its keep from there.
 Read next
+- [Agentic workflow vs the closed loop](/docs/learn/agentic-workflow-vs-closed-loop/): — the workflow, agent and closed-loop split behind the orchestration debate.
+- [AI agent governance for small teams](/docs/learn/ai-agent-governance/): — permissions, attribution and audit, the control-plane layer in depth.
+- [What are agent skills?](/docs/learn/agent-skills/): — the packaged capability an agent invokes inside a loop.
 
 ## Model the loop first
 Maskin is loop-first by design: every unit of work is a typed object, agents run bounded loops against it, humans gate the calls that need taste, and the workspace is the audit trail. Open source under Apache 2.0. Technical teams can run it on their own infrastructure.

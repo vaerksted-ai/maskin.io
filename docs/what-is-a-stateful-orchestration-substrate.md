@@ -4,11 +4,11 @@
 **A stateful orchestration substrate is a shared, typed store that carries state *between* stateless agents, so a pipeline of agents stays coherent across handoffs.** Each agent starts fresh, reads what earlier agents wrote, does its job, and writes the result back. Red Hat’s phrase for it: *stateless agents, stateful orchestration*.
 The substrate is where the state lives; the agents are where the reasoning happens. Maskin’s typed-object graph — insights, bets, tasks, comments, and typed relationships with statuses — is one shape of it.
 > **Key takeaways**
-> **Handoff amnesia is a named failure mode.** Each subagent runs in its own context window by design, so state that isn’t written down is lost the moment the session ends.
-> **The community named the fix in 72 hours (Aug 25–27, 2026).** Stateless agents, stateful orchestration substrate — RedHat’s phrasing. Five independent sources converged on the same shape in three days. Where the substrate sits next to orchestration frameworks, loops and control planes is mapped in [the coordination-layer comparison](/docs/learn/agent-orchestration/).
-> **The measurement is brutal.** On LongRCA Bench (1,140 real failed trajectories, five domains, median 145 steps), top diagnostic tools score **13.2%** exact root-step accuracy on long-horizon runs.
-> **The shape holds across implementations.** RedHat uses a Kanban board’s zone position; Recuris splits Working + Experiential Memory + Meta-Agent (**+32.2pt** on long-horizon tasks); Empirical, Tencent, ByteDance, and akitaonrails each ship a memory hub in a different geometry. Same primitive: isolation into the agent, state out.
-> **Maskin’s typed-object graph is one shape.** Typed and human-readable by default, no distillation layer, statuses ARE the control plane, every write is auditable.
+> - **Handoff amnesia is a named failure mode.** Each subagent runs in its own context window by design, so state that isn’t written down is lost the moment the session ends.
+> - **The community named the fix in 72 hours (Aug 25–27, 2026).** Stateless agents, stateful orchestration substrate — RedHat’s phrasing. Five independent sources converged on the same shape in three days. Where the substrate sits next to orchestration frameworks, loops and control planes is mapped in [the coordination-layer comparison](/docs/learn/agent-orchestration/).
+> - **The measurement is brutal.** On LongRCA Bench (1,140 real failed trajectories, five domains, median 145 steps), top diagnostic tools score **13.2%** exact root-step accuracy on long-horizon runs.
+> - **The shape holds across implementations.** RedHat uses a Kanban board’s zone position; Recuris splits Working + Experiential Memory + Meta-Agent (**+32.2pt** on long-horizon tasks); Empirical, Tencent, ByteDance, and akitaonrails each ship a memory hub in a different geometry. Same primitive: isolation into the agent, state out.
+> - **Maskin’s typed-object graph is one shape.** Typed and human-readable by default, no distillation layer, statuses ARE the control plane, every write is auditable.
 
 ## The problem: handoff amnesia
 Multi-agent pipelines lose everything on handoff. Not sometimes — by design. Anthropic’s own subagent documentation is explicit that each subagent runs in “its own context window separate from the main conversation,” so the isolation that makes parallelism safe is the same thing that makes every handoff a lossy compression step.
@@ -119,6 +119,10 @@ That is the anti-pattern Empirical named on Aug 25. Return values are a compress
 ### How does this relate to Maskin’s [agentic workspace](/docs/what-is-an-agentic-workspace/) positioning?
 Same primitive, different angle. The cornerstone describes the shared typed-object graph as a workspace where humans and agents co-operate on the same objects. This page describes the same graph as the substrate a pipeline of stateless agents reads and writes. See also [MCP-native](/docs/what-is-mcp-native/), [MCP-native workspace](/docs/mcp-native-workspace/), and [ambient agent workspace](/docs/ambient-agent-workspace/) for adjacent shapes.
 Read next
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone — how humans and agents share one closed loop on the same typed objects.
+- [What is MCP-native?](/docs/what-is-mcp-native/): Why the Model Context Protocol is the foundation, not a bolt-on — the wire the agents share.
+- [MCP-native workspace](/docs/mcp-native-workspace/): The category one level up — the four markers that separate it from an app with an MCP integration.
+- [Ambient agent workspace](/docs/ambient-agent-workspace/): The UX-camp cousin — workspace-graph-as-inbox as the fifth post-chat pattern.
 
 ## Self-host the substrate, bring your own model
 Maskin is the typed-object graph shape of the substrate — Apache 2.0, MCP-native, bring-your-own-model. Run it yourself, or start on a hosted plan.

@@ -5,12 +5,12 @@ An AI-native product operating model is a way to organize product work so empowe
 [Book a meeting](https://meshfirm.com/bookmagnus) Bring one current product bet and we will trace where its signal, evidence and continuity hold up and where they do not.
 > ✓
 > **Key takeaways**
-> Keep the empowered trio as the default, and bring in specialists when the problem requires them.
-> Treat curation of signals and evidence as core product work.
-> Agree decision ownership before a decision is needed to avoid committee drift.
-> Preserve the customer reason from discovery through delivery in linked records.
-> Give recurring agent work a stopping condition and a named owner.
-> Let the problem set the team shape.
+> - Keep the empowered trio as the default, and bring in specialists when the problem requires them.
+> - Treat curation of signals and evidence as core product work.
+> - Agree decision ownership before a decision is needed to avoid committee drift.
+> - Preserve the customer reason from discovery through delivery in linked records.
+> - Give recurring agent work a stopping condition and a named owner.
+> - Let the problem set the team shape.
 
 ## The Cagan model in one paragraph
 Marty Cagan’s product operating model is the base this page builds on. In [SVPG's introduction](https://www.svpg.com/the-product-operating-model-an-introduction/), empowered cross-functional teams, usually a product manager, designer and tech lead, are given problems to solve and are held to outcomes. AI does not make those responsibilities disappear. It changes the flow of information and work around them, while the team continues to own its outcomes.
@@ -92,6 +92,9 @@ The AI-native product operating model extends Marty Cagan’s model and keeps it
 
 ### Product operating model vs agile: what is the difference?
 Agile, including Scrum and similar approaches, is a way to run delivery work in short cycles. A product operating model is broader: it defines who owns outcomes, how teams choose problems, how discovery connects to delivery, and how leaders fund and steer teams. Teams can use agile ways of working within a product operating model. Agile alone does not determine who decides what to build.
+- [Bet-based product planning](/docs/bet-based-product-planning/): Plan around bets with a close condition instead of a backlog of tickets.
+- [AI agent governance](/docs/learn/ai-agent-governance/): Permissions, attribution and an audit trail for the agents your team runs.
+- [Loops that graduate](/loops/loops-that-graduate/): When a recurring agent may stop being checked, and how it is pulled back.
 
 ## Trace one of your bets end to end
 Book a meeting and bring one product bet you are running now. We will follow it from the customer evidence to the decision to the outcome, and tell you plainly where the reason gets lost.

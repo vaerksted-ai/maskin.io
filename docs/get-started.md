@@ -9,10 +9,12 @@ Everything in Maskin flows through one pipeline that the whole team — human or
 - **Insights** — what you're learning: signals, research, customer notes.
 - **Bets** — what you've decided to pursue, and why.
 - **Tasks** — the work that delivers a bet, executed by people and agents.
-Because agents read and write the same objects your team does, context compounds instead of getting lost in scattered chat histories. New to the model? See [Core concepts](/docs/concepts/). Everything is open source under the Apache 2.0 license.
+Because agents read and write the same objects your team does, context compounds instead of getting lost in scattered chat histories. New to the model? See [Core concepts](/docs/concepts/), or [what is Maskin](/docs/what-is-maskin/) for the short version with prices and limits. Everything is open source under the Apache 2.0 license.
 
 ## Two ways to run it
 Pick the path that fits how you want to operate.
+- [Managed hosting](https://meshfirm.com/bookmagnus): We run Maskin for you on our shared cloud, so there is nothing to install or operate. We're onboarding design-partner teams now.
+- [Self-hosted setup](/docs/get-started/self-hosted/): Run your own Maskin instance and connect Claude to it over MCP. Run your own Maskin instance from the open-source repo.
 > The setup guide covers the **self-hosted** version. For managed hosting, [book a meeting](https://meshfirm.com/bookmagnus) with the founders.
 
 ## Next steps

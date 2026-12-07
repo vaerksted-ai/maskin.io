@@ -4,10 +4,10 @@
 An **agentic workspace** is a shared, persistent environment where humans and AI agents work together on the same typed objects — insights, bets, tasks — instead of each person running their own private AI chat. It is the category Maskin is built around (see [MCP-native workspace](/docs/what-is-mcp-native/) and [the AI product-management angle](/docs/ai-product-management-tool/) for the adjacent views).
 > ✓
 > **Key takeaways**
-> An agentic workspace is a shared surface where people and agents co-operate on persistent, typed objects — not chatbots bolted onto a document.
-> Maskin runs a closed loop — insight → bet → task → shipped → repeat — on one shared object model.
-> Agents act autonomously and are pulled in only when a decision needs human taste.
-> Open source (Apache 2.0), MCP-native, self-host or managed.
+> - An agentic workspace is a shared surface where people and agents co-operate on persistent, typed objects — not chatbots bolted onto a document.
+> - Maskin runs a closed loop — insight → bet → task → shipped → repeat — on one shared object model.
+> - Agents act autonomously and are pulled in only when a decision needs human taste.
+> - Open source (Apache 2.0), MCP-native, self-host or managed.
 
 ## The problem it solves
 Ten people, ten AI chats, none of them visible to the rest of the team. Decisions are made in DMs, context is trapped in chat history, and every session starts from zero. That is the default AI workflow for many product teams in 2026 — and it is why teams adopt agentic workspaces.
@@ -23,7 +23,7 @@ Maskin’s core loop has four moves:
 2. **Bet** — the signal is shaped into a testable bet with a clear win condition.
 3. **Task** — the bet breaks into work the team and agents execute.
 4. **Shipped + validated** — when it goes live the loop closes: outcomes are measured and the customer or requester who prompted it is notified.
-The loop repeats. Nothing is a one-shot session. Teams that want to stand this loop up on their own work start with [a free 60 minute onboarding](/onboarding/) — we set up your first self-learning loop with you, live, on your own stack.
+The loop repeats. Nothing is a one-shot session. Teams that want to stand this loop up on their own work start with [a free 60 minute onboarding](/onboarding/) — we set up your first self-learning loop with you, live, on your own stack. For the short buyer version of this page, with prices and when Maskin is the wrong pick, read [what is Maskin](/docs/what-is-maskin/).
 
 ## The object model: humans and agents share the same objects
 Insights, bets, and tasks are first-class typed objects owned jointly by humans and agents — not chat history. Memory persists across sessions, threads attach to the work (not to a Slack channel), and an agent’s blocker sits next to the approval needed on the same object.
@@ -60,6 +60,11 @@ It replaces the parts where progress evaporates — the ad-hoc AI chats and disc
 ### Do I need to run agents myself?
 No — hosted plans run them for you; self-host keeps everything on your infrastructure.
 Read next
+- [What is MCP-native?](/docs/what-is-mcp-native/): The protocol layer behind bring-your-own-model.
+- [AI product management tool](/docs/ai-product-management-tool/): The loop, not a tracker — raw insight becomes a testable bet.
+- [Bet-based product planning](/docs/bet-based-product-planning/): The anti-backlog doctrine, on the same closed loop.
+- [Self-hosted AI workspace](/docs/self-hosted-ai-workspace/): Technical teams can run the closed loop on their own infrastructure.
+- [What is a stateful orchestration substrate?](/docs/what-is-a-stateful-orchestration-substrate/): Why stateless agents need a shared store to hand work off.
 
 ## Getting started is free
 Self-host today, or start on a hosted plan and read the [MCP-native guide](/docs/what-is-mcp-native/) while you decide.

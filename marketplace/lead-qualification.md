@@ -34,11 +34,11 @@ Run this flow
 See the flow running on the Maskin Team’s own inbound, then decide whether to run it on yours.
 > ✓
 > **Key takeaways**
-> Lead qualification closes on a typed transition (`qualified` or `rejected` with a reason on the object), not on a numeric score in a CRM field.
-> The SDR hour is the operational constraint. The flow’s job is to pre-clear the queue so the rep only works leads a human has confirmed.
-> Every rejection updates the ICP hypothesis the next lead is read against — the reject side is what makes it a flow, not a filter.
-> BANT, MEDDIC, and any other framework fit inside the flow as typed fields. The flow is framework-agnostic and survives framework changes.
-> The qualifier agent is inspectable end to end — not a black-box score returned from a vendor’s API.
+> - Lead qualification closes on a typed transition (`qualified` or `rejected` with a reason on the object), not on a numeric score in a CRM field.
+> - The SDR hour is the operational constraint. The flow’s job is to pre-clear the queue so the rep only works leads a human has confirmed.
+> - Every rejection updates the ICP hypothesis the next lead is read against — the reject side is what makes it a flow, not a filter.
+> - BANT, MEDDIC, and any other framework fit inside the flow as typed fields. The flow is framework-agnostic and survives framework changes.
+> - The qualifier agent is inspectable end to end — not a black-box score returned from a vendor’s API.
 
 ## What lead qualification actually is (and where teams get burned)
 Lead qualification is the process of evaluating whether an inbound or outbound prospect fits your ideal customer profile (ICP) and has the budget, authority, need, and timeline to buy — before a sales rep spends time on outreach. It is the gate between the traffic your marketing spend produces and the hours your sales team can actually work.

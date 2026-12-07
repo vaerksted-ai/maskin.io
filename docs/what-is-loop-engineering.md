@@ -4,13 +4,13 @@
 **Loop engineering is the practice of designing the system that prompts an AI agent — the triggers, tools, stopping conditions, gates, and verification steps that run around the model call — instead of writing the prompt itself.** It is what Marily Nika named as "your new job" in mid-2026 and what Addy Osmani, LangChain, and Prefect have since converged on: the human's role in the age of capable agents is not to talk to the model, it is to build the harness that talks to the model on a schedule, checks the output, and knows when to stop. This page defines the term, walks the stack it sits inside, separates it from the two neighbours it is most often confused with — graph engineering and harness engineering — and names where the frame is oversold.
 > ✓
 > **Key takeaways**
-> **Loop engineering designs what happens *around* the model call**, not the model call itself: trigger, tools, memory, checker, stopping condition, human gate.
-> **Marily Nika coined the working definition** in June–July 2026 ("Prompt Engineering Is Dead" → "Loop engineering is your new job"), and Addy Osmani, Boris Cherny, and Peter Steinberger echoed it inside the same quarter.
-> **A loop is the simplest directed cyclic graph.** "Loop" and "graph" are terminology choices at the same layer of the stack, not an architecture gap — production agent graphs are not DAGs because agents need cycles (retry, ask, revise, pause).
-> **The design frontier is silence and stopping conditions.** A loop with no ceiling is a cost leak (the [Ralph Wiggum loop](/docs/learn/ralph-wiggum-loop/) is the plain version: one prompt, rerun until a stop phrase or an iteration cap); a loop that runs long enough starts optimising for its checker instead of the outcome ("proxy collapse").
-> **The horizontal primitives are universal**: scheduled triggers, atomic tools, sub-agents, MCP connectors, durable memory outside the model's context, and a human gate at the taste decisions. Vertical wrapper products sit downstream of these primitives.
-> **You probably don't need a full graph yet.** The engineering-honest investment order is harness first, loop second, graph last — and "last" often means "never."
-> **The frame is oversold in specific ways.** It's a coding-agent-first idea, the diagnostic is cleaner in essay than in production, and a well-designed loop can still fail on a bad harness or a lazy human gate.
+> - **Loop engineering designs what happens *around* the model call**, not the model call itself: trigger, tools, memory, checker, stopping condition, human gate.
+> - **Marily Nika coined the working definition** in June–July 2026 ("Prompt Engineering Is Dead" → "Loop engineering is your new job"), and Addy Osmani, Boris Cherny, and Peter Steinberger echoed it inside the same quarter.
+> - **A loop is the simplest directed cyclic graph.** "Loop" and "graph" are terminology choices at the same layer of the stack, not an architecture gap — production agent graphs are not DAGs because agents need cycles (retry, ask, revise, pause).
+> - **The design frontier is silence and stopping conditions.** A loop with no ceiling is a cost leak (the [Ralph Wiggum loop](/docs/learn/ralph-wiggum-loop/) is the plain version: one prompt, rerun until a stop phrase or an iteration cap); a loop that runs long enough starts optimising for its checker instead of the outcome ("proxy collapse").
+> - **The horizontal primitives are universal**: scheduled triggers, atomic tools, sub-agents, MCP connectors, durable memory outside the model's context, and a human gate at the taste decisions. Vertical wrapper products sit downstream of these primitives.
+> - **You probably don't need a full graph yet.** The engineering-honest investment order is harness first, loop second, graph last — and "last" often means "never."
+> - **The frame is oversold in specific ways.** It's a coding-agent-first idea, the diagnostic is cleaner in essay than in production, and a well-designed loop can still fail on a bad harness or a lazy human gate.
 ![Loop engineering diagram: a trigger starts an agent call, a check against evidence decides whether to iterate, stop within a budget, or hand off to a human gate](/og-image-what-is-loop-engineering.png)
 The shape of a loop-engineered system: trigger, agent call, evidence check, then iterate, stop within a budget, or hand off to a human gate.
 
@@ -128,6 +128,11 @@ If the frame lands — the human's job is the system that prompts the agent, not
 10. Kipp Bodnar and Kieran Flanagan (HubSpot), *[We built inbound marketing. Now we're burying it](https://fortune.com/2026/09/22/hubspot-ai-impact-marketing-blog-posts-traffic/)*, Fortune (2026-09-22). Source for the HubSpot figures (blog down 5 million visits in a thirty-day period; AI search usage up 37%, traditional search down 11%) and the introduction of Loop Marketing.
 11. Simon Willison, *[2026 in LLMs (so far)](https://simonwillison.net/2026/sep/27/2026-in-llms-so-far/)* (2026-09-27), notes from his WeAreDevelopers World Congress North America closing keynote.
 Read next
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone: the object of work is the workspace, not the chat.
+- [Ambient agent workspace](/docs/ambient-agent-workspace/): Where loops run on events, not prompts, and the human reviews state.
+- [Stateful orchestration substrate](/docs/what-is-a-stateful-orchestration-substrate/): The runtime layer that carries state between loop steps.
+- [Agentic workflow vs the closed loop](/docs/learn/agentic-workflow-vs-closed-loop/): Why a loop is a structured container, not a looser workflow.
+- [Human in the loop AI](/docs/learn/human-in-the-loop-ai/): When the human gate is real oversight, and when it is theater.
 
 ## Self-host the loop
 Loops, tools, memory and human gates as typed objects you can inspect and swap. Apache 2.0, MCP-native.

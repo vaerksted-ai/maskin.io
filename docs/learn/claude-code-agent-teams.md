@@ -5,12 +5,12 @@ Claude Code agent teams are an experimental feature: one session acts as team le
 *Read against [Anthropic’s agent teams docs](https://code.claude.com/docs/en/agent-teams) and [costs page](https://code.claude.com/docs/en/costs#agent-team-token-costs) on 2026-10-04. The feature is experimental and the docs change often, so check them before you rely on any detail below.*
 > ✓
 > **Key takeaways**
-> **Agent teams are a coordination feature inside one session.** The lead, the teammates, the task list and the mailbox all belong to that session on that machine.
-> **They are enough for bounded, parallel, one-person work:** parallel code review, competing-hypothesis debugging, research, and new modules where each teammate owns different files.
-> **They cost more.** Anthropic says to start with 3 to 5 teammates, and its costs page puts teams at approximately 7x the tokens of a standard session when teammates run in plan mode.
-> **Lighter rungs come first:** a single session, subagents, git worktrees or cross-session messaging. Anthropic’s own page says to check whether one of them does the job before you set up a team.
-> **They stop being enough at four boundaries:** the session ends, a second person needs to see the work, a decision needs a reason attached, or an outcome needs checking weeks later. The docs state the first two and part of the third. The rest is what the docs do not describe.
-> **A shared record is a layer above any tool.** It needs an owner per piece of work, a decision with its reason, and an outcome checked against a stated condition. A tracker you already use can do this. Maskin is one way to do it with typed objects.
+> - **Agent teams are a coordination feature inside one session.** The lead, the teammates, the task list and the mailbox all belong to that session on that machine.
+> - **They are enough for bounded, parallel, one-person work:** parallel code review, competing-hypothesis debugging, research, and new modules where each teammate owns different files.
+> - **They cost more.** Anthropic says to start with 3 to 5 teammates, and its costs page puts teams at approximately 7x the tokens of a standard session when teammates run in plan mode.
+> - **Lighter rungs come first:** a single session, subagents, git worktrees or cross-session messaging. Anthropic’s own page says to check whether one of them does the job before you set up a team.
+> - **They stop being enough at four boundaries:** the session ends, a second person needs to see the work, a decision needs a reason attached, or an outcome needs checking weeks later. The docs state the first two and part of the third. The rest is what the docs do not describe.
+> - **A shared record is a layer above any tool.** It needs an owner per piece of work, a decision with its reason, and an outcome checked against a stated condition. A tracker you already use can do this. Maskin is one way to do it with typed objects.
 ![Two boxes. On the left, one session on one machine holding a team lead, teammates with a task list, and a mailbox. An arrow leads to a box on the right, the record, holding an owner, a decision with its reason, and an outcome condition.](/og-image-claude-code-agent-teams.png)
 Agent teams coordinate work inside one session. The record is the part that outlasts it.
 
@@ -123,6 +123,9 @@ No. A session has exactly one team, scoped to that session, and you cannot share
 ### Do Claude Code agent teams work in VS Code or on Windows?
 The default in-process mode works in any terminal. Split-pane mode needs tmux or iTerm2, and the docs say it is not supported in VS Code’s integrated terminal, Windows Terminal or Ghostty. The docs also note tmux has known limitations on some operating systems and works best on macOS.
 Read next
+- [Agent memory across sessions](/docs/learn/agent-memory-across-sessions/): What an agent can and cannot carry from one run to the next, and what a team record adds.
+- [Claude Code vs Cursor](/docs/claude-code-vs-cursor/): Pick by job, test both on your own repo, and keep one record when a team uses both.
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone: the closed loop on shared typed objects.
 
 ## Getting started is free
 Self-host Maskin today, or start on a hosted plan. Run Claude Code, Codex or both on the work, and keep one record of what was decided. The [agentic-workspace cornerstone](/docs/what-is-an-agentic-workspace/) and the [self-hosted AI workspace](/docs/self-hosted-ai-workspace/) guide are the two best next reads.

@@ -4,11 +4,11 @@
 **A backlog is a queue of tickets that decays into aspiration — it grows faster than it is worked and stops representing real intent. A bet is the opposite: a time-bounded, falsifiable unit of work with a win condition, run on a fixed cycle and validated before the next one is picked. The practical difference is which one you can actually close the loop on.**
 > ✓
 > **Key takeaways**
-> A **backlog is a queue** that accumulates; a **bet is a time-bounded, falsifiable commitment** with a win condition.
-> Backlogs decay because tickets are cheap to add and expensive to delete, so the list slowly stops meaning anything.
-> A bet **defines success up front** and measures it after shipping; a ticket defines success as “completed”.
-> Where a backlog is a queue you grind through, a bet is an opportunity to **close the loop**: shape, ship, validate, repeat.
-> The bet lives as a **first-class, machine-readable object** in Maskin’s unified object model, so an agent can run and validate it — a free-text ticket cannot be.
+> - A **backlog is a queue** that accumulates; a **bet is a time-bounded, falsifiable commitment** with a win condition.
+> - Backlogs decay because tickets are cheap to add and expensive to delete, so the list slowly stops meaning anything.
+> - A bet **defines success up front** and measures it after shipping; a ticket defines success as “completed”.
+> - Where a backlog is a queue you grind through, a bet is an opportunity to **close the loop**: shape, ship, validate, repeat.
+> - The bet lives as a **first-class, machine-readable object** in Maskin’s unified object model, so an agent can run and validate it — a free-text ticket cannot be.
 
 ## The core difference in one table
 | Dimension | Backlog | Bet |
@@ -70,6 +70,9 @@ Here is the decision in one question: do you want a system that holds everything
 - **Linear** — agent grounded in roadmap, code, and issues, callable from Slack (2026). See the [open source Linear alternative](/alternatives/open-source-linear-alternative/).
 - **Maskin** — product model and architecture: bets, tasks, insights as typed objects in a unified graph, Apache 2.0 ([maskin.io](/)).
 Read next
+- [Bet-based product planning](/docs/bet-based-product-planning/): The anti-backlog doctrine in full — where the bet vs backlog comparison lives.
+- [How to run bet-based planning](/docs/bet-based-product-planning/#how-to-run): The four repeatable steps for actually running the loop.
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The category — the closed loop on shared typed objects.
 
 ## Getting started is free
 Self-host today, or start on a hosted plan and read the [bet-based planning guide](/docs/bet-based-product-planning/) while you decide.
