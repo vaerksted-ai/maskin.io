@@ -43,7 +43,7 @@ Forløbet er lavet til hele økonomiopgaven for enhver ejer og ethvert bogførin
 **Hold øje med frister.** Hver mandag tjekker forløbet de næste frister for moms, A-skat og AM-bidrag, selskabsskat og årets afsluttende dokumenter på Skats og Erhvervsstyrelsens sider med kilde for hver dato. Det siger til, når en frist er inden for 30 dage. *Bygget*
 **Tjek af acontoskat.** I de måneder, hvor acontoskat for selskaber skal betales, sammenligner forløbet beløbet med året indtil nu og laver et udkast til en anbefaling i kroner. *Bygget*
 **Årets afslutning.** Forløbet laver en pakke med udkast til årets afslutning: lukning af året, et udkast til de dokumenter, der skal indberettes for året, og en beregning af selskabsskat. *Bygget*
-**Ugentlig pengeoversigt.** Hver mandag laver forløbet én kort side med kontanter og hvor længe de rækker, avance sammenlignet med sidste uge, status på bogføringen, frister inden for 30 dage og spørgsmål, som kun du kan svare på. *Under bygning*
+**Ugentlig pengeoversigt.** Hver mandag laver forløbet én kort side med kontanter og hvor længe de rækker, avance sammenlignet med sidste uge, status på bogføringen, frister inden for 30 dage og spørgsmål, som kun du kan svare på. *Bygget*
 **Én oversigtsskærm.** Én skærm viser alt, hvad forløbet har gjort, og hvad det har markeret. *Tilgængelig*
 Du underskriver, indberetter og betaler selv moms, årets afsluttende dokumenter og selskabsskat til myndighederne. Forløbet forbereder kun udkast.
 
