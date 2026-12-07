@@ -5972,12 +5972,12 @@ Sign in or sign up, then confirm the flow in the Maskin app.
 > Source: https://maskin.io/marketplace/content-marketing/
 
 # Social media content automation for LinkedIn, Instagram, Facebook and YouTube
-Run weekly posts for LinkedIn, Instagram, Facebook and YouTube in one Flow: find ideas, plan the best, publish, and learn from the numbers.
+Social media automation for LinkedIn, Instagram, Facebook and YouTube in one Flow: find ideas, plan the week, publish, and learn from the numbers.
 
 ## The job
 Every account you run has a post on every day it is meant to post. Each post is written in that account’s own voice, goes out on its day, and is read again two days and seven days later. What the numbers show decides what the next week does more and less of. It is the weekly work behind AI LinkedIn content, extended to Instagram, Facebook and YouTube.
 **Replaces:** A content calendar kept in a spreadsheet, a posting queue you fill by hand, and the weekly scramble over what to post.
-**Stays with your team:** Which accounts post, the voice each one has, what is in and out of bounds, and the right to hold any post before it goes out.
+**Stays with your team:** Which accounts post, the voice each one has, and what is in and out of bounds.
 
 ## What your team keeps, what Maskin runs
 | Your team keeps | Maskin runs |
@@ -5985,17 +5985,16 @@ Every account you run has a post on every day it is meant to post. Each post is 
 | Naming the accounts, their owners and how often each posts | Plans a post for every account on every day it is meant to post |
 | Giving three real posts per account and a few lines on how it sounds | Writes each post, and simple images, in that account’s voice |
 | Setting what is in and out of bounds for each account | Finds ideas from what customers said, your own work and what others post |
-| Holding a post before it goes out, by the person named for each account | Checks every task and every finished post before its date |
 | Connecting the channels, and posting by hand where one is not connected | Publishes what is due and records the link |
-| Deciding what to do with the weekly numbers | Reads every live post after two days and after seven, and files what to do more and less of |
+| Reading the weekly numbers and setting what each account should do more of | Reads every live post after two days and after seven, and files what to do more and less of |
 
-## How the Flow runs
+## How the Flow runs your social media automation
 1. Every Sunday at 08:00 UTC, the researcher reads what customers and prospects said, your own work and what others post. It files a signals brief, a short retro on what worked and what did not, and post angles, at least one for every account on every day it posts.
 2. On Monday morning (UTC), the lead posts a weekly briefing and turns the angles into complete post ideas, each with its source.
 3. At 08:30 UTC on Monday, the lead picks the best idea for every account and every day of the coming week, gives each a date, and ranks the ideas left over.
 4. Each picked post is broken into tasks, with what done looks like written on the post and on every task.
 5. The creator writes the post and a simple image in the account’s voice. The editor checks each finished task, then the assembled post, against its definition of done, the voice and the facts. Weak work goes back with numbered fixes.
-6. Every day, weekends included, the creator publishes what is due at 07:05, 09:05, 10:05 and 11:05 UTC, at each post’s own time, and records the link. A post goes out on its date unless the person named for that account has held it. Where a channel is not connected, the creator hands that person a task with the final text and the time.
+6. Every day, weekends included, the creator publishes what is due at 07:05, 09:05, 10:05 and 11:05 UTC, at each post’s own time, and records the link. Where a channel is not connected, the creator hands that person a task with the final text and the time.
 7. On weekdays at 09:00 UTC, Maskin reads each live post two days and seven days after it went live. It writes the numbers on the post with a line on what to do more or less of, and keeps the count of posts live in the last seven days current. Next Sunday’s retro starts from those lines.
 The blue step is the close condition. A post archived before it goes out leaves the Flow too.
 The Flow page has three tabs: Calendar, Ideas and Results. Calendar and Ideas read your live posts and ideas, so they show an empty list until something is planned. Results is refreshed each Monday with what went out, what it earned and what is planned.
