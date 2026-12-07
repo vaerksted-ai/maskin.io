@@ -43,7 +43,7 @@ The flow is built to handle the full finance job for any owner and bookkeeping s
 **Deadline watch.** Every Monday, the flow checks the next VAT, payroll tax, corporate tax and annual report dates on the pages of Skat and the Danish Business Authority, with the source for each date. It tells you when a date is within 30 days. *Built*
 **Tax instalment check.** In the months when corporate tax on account is due, the flow compares it with the year so far and drafts a recommendation in kroner. *Built*
 **Year-end.** The flow prepares a year-end draft pack: closing the year, a draft annual report, and a corporate tax calculation. *Built*
-**Weekly money briefing.** Every Monday, the flow makes one short page with cash and runway, margin against last week, books status, deadlines in 30 days, and questions only you can answer. *In build*
+**Weekly money briefing.** Every Monday, the flow makes one short page with cash and runway, margin against last week, books status, deadlines in 30 days, and questions only you can answer. *Built*
 **One review screen.** One screen shows everything the flow did and what it flagged. *Available*
 You sign, file and pay VAT, the annual report and corporate tax yourself with the authorities. The flow only prepares drafts.
 
