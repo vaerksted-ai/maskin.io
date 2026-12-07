@@ -5,11 +5,11 @@ Claude Code is Anthropic’s coding agent and Codex is OpenAI’s. Both run in a
 *Read against Anthropic’s [Claude Code docs](https://code.claude.com/docs/en/overview), OpenAI’s [Codex docs](https://learn.chatgpt.com/docs/codex/cli) and the [Codex CLI repository](https://github.com/openai/codex) on 2026-10-08. Both tools change often, so check the vendor pages before you rely on a detail. This page does not rank the two on output quality. Neither the vendors’ docs nor we can give you that number for your code, and a method for getting it is below.*
 > ✓
 > **Key takeaways**
-> **The feature lists overlap more than the results page suggests.** Terminal agent, instructions file, MCP, skills, subagents, non-interactive mode and a cloud option all appear in both vendors’ own docs.
-> **The real differences are accounts and files.** Claude Code signs in with a Claude subscription or an Anthropic Console account. Codex signs in with a ChatGPT plan or an API key. The instructions file is CLAUDE.md for one and AGENTS.md for the other.
-> **Choose by job, then verify on your repo.** A three-task bake-off using your own merged pull requests beats any head-to-head test written on someone else’s codebase.
-> **Using both is normal, and it has a cost.** Two instruction files, two permission setups, two session histories and two bills. Only the first is easy to fix.
-> **Neither tool is a team’s record.** What was decided, who owned it and whether it worked has to live somewhere both tools can reach. A tracker you already use can hold it. Maskin is one way to do it with typed objects.
+> - **The feature lists overlap more than the results page suggests.** Terminal agent, instructions file, MCP, skills, subagents, non-interactive mode and a cloud option all appear in both vendors’ own docs.
+> - **The real differences are accounts and files.** Claude Code signs in with a Claude subscription or an Anthropic Console account. Codex signs in with a ChatGPT plan or an API key. The instructions file is CLAUDE.md for one and AGENTS.md for the other.
+> - **Choose by job, then verify on your repo.** A three-task bake-off using your own merged pull requests beats any head-to-head test written on someone else’s codebase.
+> - **Using both is normal, and it has a cost.** Two instruction files, two permission setups, two session histories and two bills. Only the first is easy to fix.
+> - **Neither tool is a team’s record.** What was decided, who owned it and whether it worked has to live somewhere both tools can reach. A tracker you already use can hold it. Maskin is one way to do it with typed objects.
 ![Two boxes, Claude Code reading CLAUDE.md and Codex reading AGENTS.md, both feeding one shared record that holds an owner, a decision with its reason, an outcome condition and links.](/og-image-claude-code-vs-codex.svg)
 Two agents with two instruction files can still write to one record.
 
@@ -21,8 +21,8 @@ This table sticks to what each vendor’s own pages state. “Not stated” mean
 | Where it runs | Terminal, VS Code, JetBrains, desktop app, web and mobile | Terminal CLI, IDE extension, cloud environments via codex cloud |
 | Sign in | Claude subscription or Anthropic Console account; the terminal CLI, VS Code and JetBrains also support third-party providers | ChatGPT Plus, Pro, Business, Edu or Enterprise plan, or an API key with extra setup |
 | Project instructions | CLAUDE.md; reads AGENTS.md when no CLAUDE.md is present | AGENTS.md, with AGENTS.override.md for overrides |
-| Instruction limits | CLAUDE.md imports nest up to four hops | 32 KiB combined by default (project_doc_max_bytes) |
-| Non-interactive mode | claude -p | codex exec |
+| Instruction limits | CLAUDE.md imports nest up to four hops | 32 KiB combined by default (`project_doc_max_bytes`) |
+| Non-interactive mode | `claude -p` | `codex exec` |
 | Extending it | Skills, hooks, MCP, subagents, Agent SDK | Skills and plugins, MCP, subagents |
 | Cloud and scheduled runs | Claude Code on the web; routines that run in the cloud | codex cloud |
 | License | Not stated on the overview page | Apache-2.0 (the CLI repository) |
@@ -98,6 +98,9 @@ It depends on your plan and how much you use it, and both vendors change plans a
 ### Do Claude Code and Codex have usage limits?
 Both are gated by the plan or API account you sign in with. We found no fixed numbers on the pages we read, and limits change often, so we print none. If a limit blocks a long-running job, that is one reason teams end up on both tools, and a reason to track which job ran on which account.
 Read next
+- [AI product workspace vs AI coding agent](/docs/ai-product-workspace-vs-coding-agent/): Where a workspace sits next to your coding agent, and why most teams run both.
+- [Agent memory across sessions](/docs/learn/agent-memory-across-sessions/): The three things worth carrying from one run to the next.
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone: the closed loop on shared typed objects.
 
 ## Getting started is free
 Self-host Maskin today, or start on a hosted plan. Run Claude Code, Codex or both on the work, and keep one record of what was decided. The [agentic-workspace cornerstone](/docs/what-is-an-agentic-workspace/) and the [self-hosted AI workspace](/docs/self-hosted-ai-workspace/) guide are the two best next reads.

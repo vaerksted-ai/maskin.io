@@ -120,6 +120,10 @@ Skip it when success is a judgment rather than a check, when you're working in a
 - [Human in the loop AI](/docs/learn/human-in-the-loop-ai/): where a person's judgment belongs in agent work.
 **Want your agents' work to end in a verdict, not just a stop?** [See how loops close in Maskin](/docs/learn/agentic-workflow-vs-closed-loop/), or [self-host it](/docs/self-hosted-ai-workspace/) and run your first loop.
 Read next
+- [What is loop engineering in AI?](/docs/what-is-loop-engineering/)
+- [Agentic workflow vs the closed loop](/docs/learn/agentic-workflow-vs-closed-loop/)
+- [Human in the loop AI: when it's real, when it's theater](/docs/learn/human-in-the-loop-ai/)
+- [Agent orchestration, agentic loops and control planes](/docs/learn/agent-orchestration/)
 
 ## End agent work in a verdict, not just a stop
 Maskin is the open-source, MCP-native workspace where a loop carries a close condition, an owner and a recorded verdict. Apache 2.0. Technical teams can run it on their own infrastructure.

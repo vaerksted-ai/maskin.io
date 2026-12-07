@@ -4,21 +4,21 @@
 **Agent skills, MCP, Cursor rules, and workflows are not four names for the same thing.** They sit at four different layers — protocol, packaged capability, behavioral directives, and orchestration. The `agent skills vs MCP` SERP debate is a category mistake; most real capabilities ship all four.
 > ✓
 > **Key takeaways**
-> **MCP** is a protocol: what an agent can *reach* — typed tool contracts to external systems.
-> **Agent skills** are packaged capability: what an agent *invokes* when a use case matches — a `SKILL.md` folder, optional scripts, an optional `plugin.json` bundle.
-> **Cursor rules / AGENTS.md** are behavioral directives: how an agent *acts* in a repo — guardrails, style, path allowlists.
-> **Workflows** are orchestration: who runs, in what order, on which trigger.
-> The `agent skills vs MCP` debate is a category mistake. They sit at different layers. Most real capabilities ship both.
-> The unclaimed slot beneath the whole conversation: skills that fire against typed workspace state, not against a git repo.
+> - **MCP** is a protocol: what an agent can *reach* — typed tool contracts to external systems.
+> - **Agent skills** are packaged capability: what an agent *invokes* when a use case matches — a `SKILL.md` folder, optional scripts, an optional `plugin.json` bundle.
+> - **Cursor rules / AGENTS.md** are behavioral directives: how an agent *acts* in a repo — guardrails, style, path allowlists.
+> - **Workflows** are orchestration: who runs, in what order, on which trigger.
+> - The `agent skills vs MCP` debate is a category mistake. They sit at different layers. Most real capabilities ship both.
+> - The unclaimed slot beneath the whole conversation: skills that fire against typed workspace state, not against a git repo.
 
 ## The four-layer picture
 Every agent that does real work touches four different concerns, and most of the confusion online comes from collapsing them into a two-way fight. Here is the layering the rest of this piece unpacks:
 | Layer | Answers | Concrete example |
 | --- | --- | --- |
-| MCP (protocol) | What can I reach? | An MCP server exposing stripe.subscription.cancel(...) |
-| Agent skills (packaged capability) | What do I invoke when a use case shows up? | A SKILL.md for refund a subscription that composes Stripe + audit-log tools |
-| Cursor rules / AGENTS.md (behavioral directives) | How should I act in this context? | Never touch files under /vendor/; prefer pnpm over npm |
-| Workflows (orchestration) | Who runs, in what order, on which trigger? | On refund_request.status = approved, run RefundAgent then NotifyAgent |
+| **MCP (protocol)** | What can I reach? | An MCP server exposing `stripe.subscription.cancel(...)` |
+| **Agent skills (packaged capability)** | What do I invoke when a use case shows up? | A `SKILL.md` for *refund a subscription* that composes Stripe + audit-log tools |
+| **Cursor rules / AGENTS.md (behavioral directives)** | How should I act in this context? | *Never touch files under `/vendor/`; prefer `pnpm` over `npm`* |
+| **Workflows (orchestration)** | Who runs, in what order, on which trigger? | On `refund_request.status = approved`, run RefundAgent then NotifyAgent |
 These layers do not compete; they stack. A working knowledge-work agent almost always uses all four.
 
 ## Definitions, one paragraph each
@@ -109,6 +109,10 @@ Close but not identical. Anthropic’s `plugin.json` bundles one or more skills 
 ### Where do skills fit relative to workspace state?
 The canonical framing assumes a developer-typed-prompt trigger. The extension the current writeups don’t cover: skills that fire on typed workspace state — an object entering a status, a field changing, an event on a graph. Same skill format, different invocation surface. Useful when the agent work is knowledge-work rather than code, and no human sits in the [loop](/#faq) for every trigger.
 Read next
+- [What is MCP-native?](/docs/what-is-mcp-native/): The protocol layer — how Maskin treats MCP as the substrate, not a bolt-on.
+- [What is a stateful orchestration substrate?](/docs/what-is-a-stateful-orchestration-substrate/): The workflow layer, one level up — typed state that carries hand-offs between agents.
+- [AI product workspace vs AI coding agent](/docs/ai-product-workspace-vs-coding-agent/): Skills that fire on typed workspace state vs skills that fire in a repo — the two tiers, side by side.
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone — the closed loop humans and agents share on one typed object graph.
 
 ## Build skills against typed state, not just repos
 Maskin runs the same `SKILL.md` format Anthropic ships — against a typed workspace graph instead of a filesystem. Open source under Apache 2.0. Technical teams can run it on their own infrastructure.

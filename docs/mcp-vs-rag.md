@@ -4,12 +4,12 @@
 MCP and RAG are not competitors. **MCP is the wire** — a protocol an agent uses to reach tools, data, and other systems. **RAG is a retrieval mechanism** — a way of finding relevant fragments at query time. One is how an agent *calls* something; the other is how it *finds* something. For agent memory the question that actually decides your architecture is neither: it is what carries state across runs.
 > ✓
 > **Key takeaways**
-> **MCP is a wire, RAG is a mechanism; they sit at different layers.** A head-to-head comparison produces more heat than light, which is why the top of this SERP is an architecture-choice question, not a horse race.
-> **Neither one carries state across runs.** MCP transports a call; RAG assembles an answer fresh each time. Both are stateless by design, so neither is "agent memory" on its own.
-> **Retrieval is close to solved; synthesis is the frontier.** Retrieval hits ~97% recall@5 on LongMemEval, yet 54 of 65 wrong answers already had the right evidence in the top five.
-> **They compose three ways** — RAG behind MCP, MCP on top of RAG, and both under a state layer. The demand data asks "how do MCP and RAG work together" far more than "which wins."
-> **What persists is the substrate, not the protocol.** A typed workspace graph is a fourth place agent memory can live, alongside the context window, the vector store, and the model weights.
-> **A warning on vocabulary:** when teams say "agent memory" they usually mean a vector database. A typed workspace graph is a control plane agents read and write — not a retrieval index.
+> - **MCP is a wire, RAG is a mechanism; they sit at different layers.** A head-to-head comparison produces more heat than light, which is why the top of this SERP is an architecture-choice question, not a horse race.
+> - **Neither one carries state across runs.** MCP transports a call; RAG assembles an answer fresh each time. Both are stateless by design, so neither is "agent memory" on its own.
+> - **Retrieval is close to solved; synthesis is the frontier.** Retrieval hits ~97% recall@5 on LongMemEval, yet 54 of 65 wrong answers already had the right evidence in the top five.
+> - **They compose three ways** — RAG behind MCP, MCP on top of RAG, and both under a state layer. The demand data asks "how do MCP and RAG work together" far more than "which wins."
+> - **What persists is the substrate, not the protocol.** A typed workspace graph is a fourth place agent memory can live, alongside the context window, the vector store, and the model weights.
+> - **A warning on vocabulary:** when teams say "agent memory" they usually mean a vector database. A typed workspace graph is a control plane agents read and write — not a retrieval index.
 
 ## The short answer: "versus" is the wrong frame
 The head of this SERP is genuinely a two-way question. A thread on r/AI_Agents frames it as *what's the right fit for my use case* — not which is better. Google's autocomplete makes the same move: this query space carries `how do mcp and rag work together`, `rag through mcp`, `mcp on top of rag`, `is mcp just rag`, and `what is the relationship between mcp and rag`.
@@ -115,6 +115,11 @@ The wire an agent uses to reach the tools your team already uses — the CRM, th
 ### Skill
 A packaged capability you attach to an agent — *draft a follow-up in our voice*, *summarize a customer call against our discovery template*. Skills are the reusable pieces of judgment your team is already building without realising it.
 Read next
+- [LLM wiki vs RAG — which one your team actually needs](/docs/llm-wiki-vs-rag/): the sibling comparison: mechanism vs artifact.
+- [MCP-native workspace: a category, not a checkbox](/docs/mcp-native-workspace/): what it means for a workspace to expose its whole object model over the wire.
+- [Knowledge wiki — a wiki your agents read before they answer](/marketplace/knowledge-wiki/): the up-application: the compiled artifact an agent reads at answer time.
+- [Agent skills vs MCP vs cursor rules vs workflows](/docs/agent-skills-vs-mcp-vs-cursor-rules-vs-workflows/): where the wire sits among the other layers.
+- [MCP tools in Maskin](/docs/mcp-tools/): the tools Maskin exposes over the wire, grouped by object type.
 
 ## The wire, the mechanism, and the substrate
 Maskin is the MCP-native workspace where a typed object graph — not a protocol or a retrieval index — carries decisions, corrections, and artifacts across runs. Open source under Apache 2.0. Technical teams can run it on their own infrastructure.

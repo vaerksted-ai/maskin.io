@@ -7,24 +7,24 @@ This guide is for heads of product whose PMs each use Claude Code on their own l
 *Read against [Anthropic's Claude Code docs](https://code.claude.com/docs/en/overview), the [product-management plugin README](https://github.com/anthropics/knowledge-work-plugins/blob/main/product-management/README.md) and Anthropic's post on [how its own teams use Claude Code](https://claude.com/blog/how-anthropic-teams-use-claude-code) on 8 October 2026. Anthropic ships changes weekly, so check the docs for the version you run.*
 > ✓
 > **Key takeaways**
-> **Claude Code is a general agent that works on files, not a PM tool.** Anthropic's own write-up lists legal, growth marketing and product design teams using it without being engineers.
-> **A PM's setup is three things:** a folder of your work, a CLAUDE.md file that tells Claude who you build for, and a few repeatable skills. Anthropic's product-management plugin ships seven.
-> **Instructions are context, not rules.** Anthropic says Claude treats CLAUDE.md as context, not enforced configuration. Anything that must never happen needs a hook or a permission rule.
-> **What survives between sessions is thin.** Each session starts with a fresh context window. CLAUDE.md is shared only if you share the folder. Auto memory is machine-local.
-> **Claude Code alone is enough for solo work.** One PM, one product, one laptop: you do not need anything else.
-> **A team record takes over at four points:** a second person needs the work, a decision needs its reason, a bet needs an outcome check, and a signal needs to link to the decision it moved.
+> - **Claude Code is a general agent that works on files, not a PM tool.** Anthropic's own write-up lists legal, growth marketing and product design teams using it without being engineers.
+> - **A PM's setup is three things:** a folder of your work, a CLAUDE.md file that tells Claude who you build for, and a few repeatable skills. Anthropic's product-management plugin ships seven.
+> - **Instructions are context, not rules.** Anthropic says Claude treats CLAUDE.md as context, not enforced configuration. Anything that must never happen needs a hook or a permission rule.
+> - **What survives between sessions is thin.** Each session starts with a fresh context window. CLAUDE.md is shared only if you share the folder. Auto memory is machine-local.
+> - **Claude Code alone is enough for solo work.** One PM, one product, one laptop: you do not need anything else.
+> - **A team record takes over at four points:** a second person needs the work, a decision needs its reason, a bet needs an outcome check, and a signal needs to link to the decision it moved.
 
 ## What can a product manager do with Claude Code?
 The jobs below come from Anthropic's product-management plugin, which its README describes as built primarily for Cowork, Anthropic's desktop agent, and also working in Claude Code. The table maps each PM job to what the plugin does and what you set up first.
 | PM job | What Claude Code does | Set up first |
 | --- | --- | --- |
-| Write a spec or PRD | Asks about users, constraints and success metrics, then drafts problem statement, user stories, requirements and open questions | Your PRD template in a skill, or the plugin's /write-spec |
-| Synthesize research | Turns interview notes, survey data and support tickets into themes, personas and opportunity areas | Transcripts in one folder, or /synthesize-research |
-| Update the roadmap | Creates or reprioritizes it in Now/Next/Later, quarterly or OKR formats, with dependencies | Your current roadmap as a file, or /roadmap-update |
-| Write stakeholder updates | Tailors weekly, monthly or launch updates to executives, engineering or customers | Chat and tracker connectors, or /stakeholder-update |
-| Brief on competitors | Compares features and positioning, with strategic implications | /competitive-brief |
-| Review metrics | Spots trends and compares against targets | An analytics connector, or /metrics-review |
-| Stress-test an idea | Pushes on assumptions and proposes the cheapest experiment for the riskiest one | /brainstorm |
+| Write a spec or PRD | Asks about users, constraints and success metrics, then drafts problem statement, user stories, requirements and open questions | Your PRD template in a skill, or the plugin's `/write-spec` |
+| Synthesize research | Turns interview notes, survey data and support tickets into themes, personas and opportunity areas | Transcripts in one folder, or `/synthesize-research` |
+| Update the roadmap | Creates or reprioritizes it in Now/Next/Later, quarterly or OKR formats, with dependencies | Your current roadmap as a file, or `/roadmap-update` |
+| Write stakeholder updates | Tailors weekly, monthly or launch updates to executives, engineering or customers | Chat and tracker connectors, or `/stakeholder-update` |
+| Brief on competitors | Compares features and positioning, with strategic implications | `/competitive-brief` |
+| Review metrics | Spots trends and compares against targets | An analytics connector, or `/metrics-review` |
+| Stress-test an idea | Pushes on assumptions and proposes the cheapest experiment for the riskiest one | `/brainstorm` |
 Two details from the README worth knowing before you install. The plugin's included connections cover Slack, Linear, Asana, monday.com, ClickUp, Atlassian, Notion, Figma, Amplitude, Pendo, Intercom and Fireflies, so most PM stacks have a path in. And the install is two commands in a terminal: `claude plugin marketplace add anthropics/knowledge-work-plugins`, then `claude plugin install product-management@knowledge-work-plugins`.
 The honest limit is that a command is a starting template. The README's own brainstorm example shows the better use: Claude asks "what problem are your users hitting with search today?" before it generates anything. You still bring the problem, the customers and the judgment.
 

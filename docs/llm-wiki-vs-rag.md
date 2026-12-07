@@ -6,12 +6,12 @@ This page is for a CTO or head of engineering choosing how agents should read te
 [Book a meeting](https://meshfirm.com/bookmagnus) Bring your ten questions. We’ll score them together and read what the results point to.
 > ✓
 > **Key takeaways**
-> **RAG is a retrieval mechanism; an LLM wiki is a compiled artifact.** They sit at different layers, which is why comparing them head-to-head produces more heat than light.
-> **They compose.** The wiki is a clean source a retrieval pipeline can read; RAG serves the volatile material a wiki deliberately leaves out.
-> **A preregistered 2026 study found no architecture won on all three axes** — evidence organization, citation support, and cost. RAG held the cost line, the wiki connected findings better, and the judge was the tie-breaker.
-> **The deciding factor for a team is upkeep, not build.** Whoever owns the wiki after its first author changes roles decides whether it survives.
-> **Test it on your own corpus.** Ten real questions, scored for source citation and tokens per query, show whether the study’s result holds on your documents.
-> **One wiki advantage survived the study:** every page cites the object its claim came from, so a reader walks back to the source instead of trusting a summary.
+> - **RAG is a retrieval mechanism; an LLM wiki is a compiled artifact.** They sit at different layers, which is why comparing them head-to-head produces more heat than light.
+> - **They compose.** The wiki is a clean source a retrieval pipeline can read; RAG serves the volatile material a wiki deliberately leaves out.
+> - **A preregistered 2026 study found no architecture won on all three axes** — evidence organization, citation support, and cost. RAG held the cost line, the wiki connected findings better, and the judge was the tie-breaker.
+> - **The deciding factor for a team is upkeep, not build.** Whoever owns the wiki after its first author changes roles decides whether it survives.
+> - **Test it on your own corpus.** Ten real questions, scored for source citation and tokens per query, show whether the study’s result holds on your documents.
+> - **One wiki advantage survived the study:** every page cites the object its claim came from, so a reader walks back to the source instead of trusting a summary.
 
 ## The short answer: “versus” is the wrong frame
 The top of this SERP is a genuine two-way question, not a settled one. A thread on r/ObsidianMD asks the anxiety out loud — *why is the LLM wiki framed as the opposite of RAG?* — and a widely-read LinkedIn essay from Kefu Zhang lands the more useful claim: an LLM wiki isn’t a better RAG, it’s **a different kind of object entirely**.
@@ -115,6 +115,10 @@ Choose ten real questions your agents get asked, then split them into single-fac
 ### Who should own an LLM wiki on an engineering team?
 Name one person who is responsible for the wiki after its first author changes roles. Before building, also decide what material feeds it, who reviews compiled pages before agents read them, and how stale pages are retired. If nobody can own those tasks, the wiki is likely to rot. Use RAG for now rather than create an artifact the team will not maintain.
 Read next
+- [The LLM knowledge wiki loop](/marketplace/knowledge-wiki/): The loop this comparison belongs to — a wiki your agents read before they answer.
+- [Agentic workspace vs knowledge space](/docs/agentic-workspace-vs-knowledge-space/): The tier above the wiki — why knowledge spaces stop before the bet, and what closes a loop.
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone — one typed object graph humans and agents read and write together.
+- [The product discovery loop](/marketplace/product-discovery/): The sibling loop that feeds a wiki its verdicts — customer signal to shipped bet.
 
 ## CTOs: test your agent knowledge setup
 Book a meeting and bring ten real questions your agents get asked. We’ll score them together and read the result.

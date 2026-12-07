@@ -22,9 +22,9 @@ Docker is for local development only. There is no fallback that runs agents with
 Inbound webhooks are signature-verified per provider before processing:
 | Provider | Verification |
 | --- | --- |
-| Slack | HMAC-SHA256 over the raw body + timestamp (x-slack-signature). |
-| GitHub | x-hub-signature-256 HMAC. |
-| Linear | linear-signature HMAC. |
+| Slack | HMAC-SHA256 over the raw body + timestamp (`x-slack-signature`). |
+| GitHub | `x-hub-signature-256` HMAC. |
+| Linear | `linear-signature` HMAC. |
 | Gmail | Pub/Sub push with OIDC JWT verification. |
 
 ## Audit log

@@ -7,11 +7,11 @@ This page is for heads of product whose team keeps its notes and decisions in a 
 [Book a meeting](https://meshfirm.com/bookmagnus) Bring one decision your team made last quarter and see where its owner, win condition and outcome check would live.
 > ✓
 > **Key takeaways**
-> **Knowledge spaces own capture.** The object of work is a note, a page, or a linked graph of them.
-> **The failure mode is not retrieval.** AI-native search across knowledge is now table stakes. The failure mode is closure — a captured insight never becomes a shaped bet with a win condition, and no loop terminates on an outcome.
-> **Agentic workspaces sit downstream.** The object of work is insight → bet → task → validated outcome, on typed objects agents can operate.
-> **They store what you know; Maskin keeps the decision, its win condition and its outcome check on one record.**
-> **Many teams will run both, and that is fine.** Obsidian for personal knowledge plus Maskin for team decisions is a legitimate stack.
+> - **Knowledge spaces own capture.** The object of work is a note, a page, or a linked graph of them.
+> - **The failure mode is not retrieval.** AI-native search across knowledge is now table stakes. The failure mode is closure — a captured insight never becomes a shaped bet with a win condition, and no loop terminates on an outcome.
+> - **Agentic workspaces sit downstream.** The object of work is insight → bet → task → validated outcome, on typed objects agents can operate.
+> - **They store what you know; Maskin keeps the decision, its win condition and its outcome check on one record.**
+> - **Many teams will run both, and that is fine.** Obsidian for personal knowledge plus Maskin for team decisions is a legitimate stack.
 
 ## What a knowledge space actually is
 A knowledge space is a tool whose object of work is a note. Obsidian is a personal knowledge graph in Markdown; Mem is a note tool built around AI-native search and retrieval; Confluence is Atlassian’s enterprise wiki; Raft is the newer AI-native knowledge base for teams. All four differ in their aesthetics and their audience, but they share the same shape: capture something worth remembering, structure it with links or tags, and make it retrievable later. What they store is knowledge, and what they optimise is capture-and-recall.
@@ -78,6 +78,9 @@ If you’re evaluating the tier past capture, the two companion pieces are worth
 If you’re deciding which knowledge-layer architecture your agents should read from, [how to choose a knowledge layer for your agents](/docs/learn/choose-a-knowledge-layer/) walks the four options (retrieval-beside, stateful-runtime, temporal-knowledge-graph, typed workspace graph) and the two questions that decide.
 Maskin is open source under Apache 2.0. The knowledge space keeps what you know; the agentic workspace turns what you know into decisions that ship.
 Read next
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone: the closed loop on shared typed objects.
+- [AI product management tool](/docs/ai-product-management-tool/): The tier-2 companion — same diagnostic, one tier over.
+- [AI product workspace vs AI coding agent](/docs/ai-product-workspace-vs-coding-agent/): Third leg of the tier map — the coding-agent runtime.
 
 ## Heads of product, keep decisions in view
 Book a meeting and bring one decision your team made last quarter. We'll show where its owner, win condition and outcome check would live; nothing needs installing for the meeting. The [agentic-workspace cornerstone](/docs/what-is-an-agentic-workspace/) and the [bet-based product planning](/docs/bet-based-product-planning/) guide are the two best next reads.

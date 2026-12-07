@@ -8,11 +8,11 @@ This guide covers how people and Claude Code work together. It does not cover pl
 *Read against [Anthropic’s Claude Code docs](https://code.claude.com/docs/en/settings) on 2026-10-15. The product changes often, so check the docs for the version you run before relying on any detail below.*
 > ✓
 > **Key takeaways**
-> **Most of the setup already travels through git.** Commit the shared settings file and project skills, and every teammate who clones gets them.
-> **Claude’s own notes do not travel.** Anthropic’s docs say auto memory is machine-local and not shared across machines. Something one person taught Claude stays on that person’s laptop until someone writes it into a shared file.
-> **/team-onboarding spreads a setup, not a decision.** It builds a guide from one person’s last 30 days of usage. It does not keep owners or decisions current.
-> **A rule file is a request, not a lock.** Anthropic’s docs say Claude treats CLAUDE.md as context, not enforced configuration. Use a hook when something must never happen.
-> **The gap is the record.** Who owns what, what was chosen, what was rejected, and whether it worked. Nothing in Claude Code’s team features is described as keeping that, so pick a home for it.
+> - **Most of the setup already travels through git.** Commit the shared settings file and project skills, and every teammate who clones gets them.
+> - **Claude’s own notes do not travel.** Anthropic’s docs say auto memory is machine-local and not shared across machines. Something one person taught Claude stays on that person’s laptop until someone writes it into a shared file.
+> - **/team-onboarding spreads a setup, not a decision.** It builds a guide from one person’s last 30 days of usage. It does not keep owners or decisions current.
+> - **A rule file is a request, not a lock.** Anthropic’s docs say Claude treats CLAUDE.md as context, not enforced configuration. Use a hook when something must never happen.
+> - **The gap is the record.** Who owns what, what was chosen, what was rejected, and whether it worked. Nothing in Claude Code’s team features is described as keeping that, so pick a home for it.
 ![Three columns. In git: settings.json, CLAUDE.md and project skills, which reach every teammate who clones. On a laptop: auto memory and settings.local.json, which stay with one person. Needs a record: an owner, a decision with its reason, and an outcome check, which have no home by default.](/og-image-claude-code-team.svg)
 Git carries the setup. Laptops hold private notes. The record is the part a team has to place on purpose.
 
@@ -20,11 +20,11 @@ Git carries the setup. Laptops hold private notes. The record is the part a team
 Here is what reaches a teammate who clones your repository, based on Anthropic’s settings, memory and skills docs:
 | What you want to share | Where it lives | Reaches teammates? |
 | --- | --- | --- |
-| Permissions, hooks, plugins | .claude/settings.json in the repo | Yes, once committed |
-| Your personal overrides | .claude/settings.local.json | No, kept out of commits |
-| Project rules and conventions | CLAUDE.md in the repo | Yes, once committed |
-| Reusable procedures | .claude/skills/ in the repo | Yes, once committed |
-| What Claude learned from your corrections | Auto memory under ~/.claude/projects/ | No, machine-local |
+| Permissions, hooks, plugins | `.claude/settings.json` in the repo | Yes, once committed |
+| Your personal overrides | `.claude/settings.local.json` | No, kept out of commits |
+| Project rules and conventions | `CLAUDE.md` in the repo | Yes, once committed |
+| Reusable procedures | `.claude/skills/` in the repo | Yes, once committed |
+| What Claude learned from your corrections | Auto memory under `~/.claude/projects/` | No, machine-local |
 | Who owns what, and why a call was made | Nowhere by default | No |
 The last two rows are the whole problem. The first four are configuration, and git handles configuration well. The last two are knowledge about the work, and nobody has decided where it goes.
 
@@ -108,6 +108,9 @@ Not with a rule file alone. Anthropic's docs say Claude treats CLAUDE.md as cont
 ### How is this different from Claude Code agent teams?
 Agent teams put several Claude sessions to work on one task, coordinated by a lead. This page is about several people and their agents sharing context and decisions over weeks. They solve different problems. The agent teams feature is covered in [Claude Code agent teams](/docs/learn/claude-code-agent-teams/).
 Read next
+- [CLAUDE.md vs AGENTS.md](/docs/claude-md-vs-agents-md/): Which instruction file to keep, how nested files combine, and what changes at team scale.
+- [Claude Code for product managers](/docs/learn/claude-code-for-product-managers/): What it covers for PM work, and the four points where a shared team record takes over.
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone: the closed loop on shared typed objects.
 
 ## Put the decision somewhere shared
 CTOs and heads of engineering: book a meeting and bring your current Claude Code setup and one recent decision that got lost. See where an owner, a reason, and a check date would live. Nothing needs installing for the meeting.

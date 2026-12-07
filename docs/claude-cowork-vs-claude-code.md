@@ -5,12 +5,12 @@ Anthropic’s own pages say Claude Cowork is no longer a separate product: it me
 *Read against Anthropic’s own pages on 2026-10-04 (sources linked inline); pricing re-checked on 2026-10-25. The rollout is staged, so what your account shows may differ from what is described here.*
 > ✓
 > **Key takeaways**
-> **Cowork merged into chat; Claude Code did not.** Anthropic’s help center says what Cowork did is now available from any Claude conversation, and that “the Code tab” stays where it was.
-> **Choose by what the work touches.** Reports, spreadsheets, decks and folders of documents suit the Cowork-style task. Repositories, tests, commits and pull requests suit Claude Code.
-> **Same engine, different hands.** Anthropic says Cowork uses the same agentic architecture as Claude Code, with no terminal required.
-> **Setups do not carry over by default.** Cowork loads the connectors, skills and plugins enabled on your claude.ai account and does not read the **~/.claude** directory that Claude Code uses.
-> **Both come with paid plans.** On Anthropic’s pricing page, Claude Code is included from Pro ($17 a month billed annually, $20 monthly) upward and is not on Free.
-> **Neither is a shared record for a team.** Each keeps work inside Anthropic’s product. What a team still needs is one place that says who owns a piece of work, what was decided and whether it worked.
+> - **Cowork merged into chat; Claude Code did not.** Anthropic’s help center says what Cowork did is now available from any Claude conversation, and that “the Code tab” stays where it was.
+> - **Choose by what the work touches.** Reports, spreadsheets, decks and folders of documents suit the Cowork-style task. Repositories, tests, commits and pull requests suit Claude Code.
+> - **Same engine, different hands.** Anthropic says Cowork uses the same agentic architecture as Claude Code, with no terminal required.
+> - **Setups do not carry over by default.** Cowork loads the connectors, skills and plugins enabled on your claude.ai account and does not read the **~/.claude** directory that Claude Code uses.
+> - **Both come with paid plans.** On Anthropic’s pricing page, Claude Code is included from Pro ($17 a month billed annually, $20 monthly) upward and is not on Free.
+> - **Neither is a shared record for a team.** Each keeps work inside Anthropic’s product. What a team still needs is one place that says who owns a piece of work, what was decided and whether it worked.
 ![Two boxes, Claude (Cowork-style tasks on documents, sheets and decks) and Claude Code (repository, tests and pull requests), both feeding one team record that holds an owner, a decision with its reason and an outcome condition.](/og-image-claude-cowork-vs-claude-code.png)
 Two Claude products, two kinds of work, and one record a team still has to keep somewhere else.
 
@@ -104,6 +104,9 @@ Yes, to a degree. Anthropic’s Claude Code Projects docs list non-code work as 
 ### Can a team share Claude Cowork sessions?
 Not sessions. Anthropic’s help article lists “no session sharing” as a limitation, though on Team and Enterprise plans live artifacts can be shared inside your organization. If a team needs one view of who owns what and what was decided across Claude, Claude Code and other tools, that record has to live outside any single account, in a tracker or a workspace.
 Read next
+- [AI product workspace vs AI coding agent](/docs/ai-product-workspace-vs-coding-agent/): Where a workspace sits next to your coding agent, and why most teams run both.
+- [Claude Code vs Codex](/docs/claude-code-vs-codex/): Choose by job, run a three-PR bake-off, and keep one record when a team uses both.
+- [Open source alternative to Claude Cowork](/alternatives/claude-cowork/): Three honest open-source answers to Cowork, and where each one stops.
 
 ## Getting started is free
 Self-host Maskin today, or start on a hosted plan. Run Claude Code or Codex on the work, and keep one record of what was decided. The [agentic-workspace cornerstone](/docs/what-is-an-agentic-workspace/) and the [self-hosted AI workspace](/docs/self-hosted-ai-workspace/) guide are the two best next reads.

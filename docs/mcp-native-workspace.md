@@ -4,12 +4,12 @@
 **An MCP-native workspace is a shared, typed object graph where the entire product surface — every object, every operation, every event — is exposed to agents through the Model Context Protocol, not a chat app or a productivity tool with an MCP integration bolted on the side.** The distinction matters because “supports MCP” is now a checkbox almost every vendor can tick, while “the workspace *is* the MCP surface” is an architectural commitment far fewer products actually make. This page defines the category vendor-neutrally, names the four architectural markers that separate it from an app-with-an-MCP-integration, and clears up two common confusions: MCP-native workspaces are not marketplaces of MCP servers, and they are not the “workspace-as-sandbox” pattern AI21 and the agent-sh project use the same word for.
 > ✓
 > **Key takeaways**
-> An MCP-native workspace exposes its **entire object model** as MCP tools, not a wrapper around a subset.
-> The **workspace-graph** — typed objects plus relationships — is the surface humans and agents both operate on.
-> **Event-driven triggers** and **sandboxed agent sessions** are load-bearing, not optional.
-> The **judgment loop** — the human’s read-approve-reshape cycle on the workspace-graph — is what separates a workspace from an autonomous fleet.
-> The category sits **one level above** individual MCP servers listed in marketplaces; a workspace is not a directory.
-> “MCP-native workspace” is a **different meaning of “workspace”** than AI21’s isolated-sandbox usage; both are valid.
+> - An MCP-native workspace exposes its **entire object model** as MCP tools, not a wrapper around a subset.
+> - The **workspace-graph** — typed objects plus relationships — is the surface humans and agents both operate on.
+> - **Event-driven triggers** and **sandboxed agent sessions** are load-bearing, not optional.
+> - The **judgment loop** — the human’s read-approve-reshape cycle on the workspace-graph — is what separates a workspace from an autonomous fleet.
+> - The category sits **one level above** individual MCP servers listed in marketplaces; a workspace is not a directory.
+> - “MCP-native workspace” is a **different meaning of “workspace”** than AI21’s isolated-sandbox usage; both are valid.
 
 ## What is an MCP-native workspace?
 An MCP-native workspace is one where the product’s whole state — every object type, every relationship, every operation that mutates the graph, every event that flows across it — is callable and readable by agents through the Model Context Protocol from the first line of code. The same contract a human uses through the UI, an agent uses through the protocol.
@@ -81,6 +81,11 @@ An MCP client (Claude Desktop, Cursor, Windsurf) *consumes* MCP — it connects 
 4. **Eran Gat / AI21**, *Scaling State-Modifying AI Agents with MCP Workspaces* (2026-01-07). [ai21.com/blog/stateful-agent-workspaces-mcp](https://www.ai21.com/blog/stateful-agent-workspaces-mcp/). AI21’s “workspace = isolated execution context” meaning and the five proposed MCP workspace primitives. [↩](#fnref4)
 5. **agent-sh**, `agent-workspace-linux` GitHub repo. [github.com/agent-sh/agent-workspace-linux](https://github.com/agent-sh/agent-workspace-linux). Community-side use of “workspace” as an isolated X11 sandbox for agents. [↩](#fnref5)
 Read next
+- [What is MCP-native?](/docs/what-is-mcp-native/): The cornerstone — MCP as substrate, not integration, and why bring-your-own-model is real.
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The category the object graph belongs to — humans and agents on the same typed surface.
+- [Ambient agent workspace](/docs/ambient-agent-workspace/): Why the workspace-graph is the fifth post-chat pattern for ambient agents.
+- [Self-hosted AI workspace](/docs/self-hosted-ai-workspace/): Run the full MCP-native workspace on your own infrastructure, bring your own model.
+- [What is a stateful orchestration substrate?](/docs/what-is-a-stateful-orchestration-substrate/): Why stateless agents need a shared store to hand work off.
 
 ## Self-host the MCP-native workspace
 The full object graph, the whole MCP surface, in your own boundary. Apache 2.0, MCP-native.
