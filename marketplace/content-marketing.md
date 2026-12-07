@@ -39,8 +39,8 @@ The Flow page has three tabs: Calendar, Ideas and Results. Calendar and Ideas re
 
 ## Trust surface
 - **Voice comes from real posts:** Samples are never invented. An account with none gets no written posts.
-- **Every post is checked:** The editor checks each task and each finished post against its definition of done, the voice and the facts, and sends weak work back with numbered fixes.
-- **A named person can hold any post:** For each account, one person can write hold before it goes out, and the post waits.
+- **Posts that match the account’s voice:** The editor checks each task and each finished post against its definition of done, the voice and the facts, and sends weak work back with numbered fixes.
+- **Accountable for the week:** Every account has a post planned for every day it posts, and the Flow reports what each one earned.
 - **Your accounts stay yours:** You connect your own channels after install. Nothing ships connected.
 - **Fails safely:** A post is never posted twice, and its text is posted exactly as it stands. Where a number cannot be read, the post says unmeasured instead of guessing.
 
@@ -58,7 +58,7 @@ Tool connections are not part of the bundle. You connect your own channels and a
 ## FAQ
 
 ### Can I use AI to run content for LinkedIn, Instagram, Facebook and YouTube?
-Yes. This Flow does the weekly work: a researcher finds ideas, a lead plans a post for every account and day, a creator writes in each account’s own voice and publishes, and an editor checks every post before its date. You name the accounts, give real voice samples for each, and a named person for each account can hold any post before it goes out.
+Yes. This Flow does the weekly work: a researcher finds ideas, a lead plans a post for every account and day, a creator writes in each account’s own voice and publishes, and an editor checks every post before its date. You name the accounts and give real voice samples for each.
 
 ### Is this an AI LinkedIn content tool?
 LinkedIn is one of four platforms it runs. If you only want AI LinkedIn content, name one account and the Flow plans, writes, publishes and measures posts for that account alone.
