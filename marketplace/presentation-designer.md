@@ -49,7 +49,6 @@ Sign in or sign up, then confirm the agent in the Maskin app. Or [start your wor
 [Install this agent](/install/presentation-designer) [Book a walkthrough](https://meshfirm.com/bookmagnus)
 
 ## Read next
-- [Content calendar flow](/marketplace/content-calendar/)Plan a month of posts in one calendar and read what each one did.
-- [LinkedIn content flow](/marketplace/linkedin-content/)Founder-voice LinkedIn posts, planned two weeks ahead.
+- [Content marketing flow](/marketplace/content-marketing/)Weekly posts for LinkedIn, Instagram, Facebook and YouTube, from idea to measured result.
 - [The Maskin deck](/deck/)The intro deck, web-native, as an example of a finished deck.
 - [How agent skills work in Maskin](/docs/agent-skills-marketplace/)The packaged judgment an agent like this one carries.
