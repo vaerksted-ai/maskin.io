@@ -73,7 +73,7 @@ Maskin's registry holds twelve first-party integrations. Tools for four of them 
 - **Auth:** `oauth2_custom`.
 - **MCP:** added per agent. Load the LinkedIn MCP for identity and messaging.
 - **What agents can do:** read profiles, read messages, send DMs, follow connection activity.
-- **Common use:** AI-SDR loops where an agent shapes an outbound draft on a signal and a human approves before the send. Content loops are a second use: [a LinkedIn content loop that plans and drafts a fortnight of posts](/marketplace/linkedin-content/) for the account owner to approve. On some accounts the loop posts for you; on others the owner pastes the approved text into LinkedIn.
+- **Common use:** AI-SDR loops where an agent shapes an outbound draft on a signal and a human approves before the send. Content flows are a second use: [a content marketing flow that plans, writes and publishes a week of posts](/marketplace/content-marketing/) for LinkedIn, Instagram, Facebook and YouTube. LinkedIn and YouTube post through their connections, Instagram and Facebook through a saved login, and a channel you have not connected is handed to the account owner to post by hand.
 
 ### Google Search Console
 - **Auth:** `oauth2` (Google sign-in), read-only Search Console scope.
