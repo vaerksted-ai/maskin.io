@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "nav.tag": "Marketplace",
+    "nav.home": "Home",
+    "nav.docs": "Docs",
+    "nav.github": "GitHub",
+    "nav.book": "Book a meeting",
+    "nav.menu": "Menu",
+    "nav.theme": "Toggle dark mode",
+    "nav.noscript_home": "Maskin home",
+    "footer.changelog": "Changelog",
+    "footer.privacy": "Privacy",
+    "footer.contact": "Contact",
+    "ld.crumb_home": "Home",
+    "ld.crumb_marketplace": "Marketplace"
+  }
+}

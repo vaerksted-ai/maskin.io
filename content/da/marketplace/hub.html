@@ -1,0 +1,76 @@
+    <p class="doc-breadcrumb"><a href="/da/">Hjem</a> / Marketplace</p>
+    <div class="hub-head">
+      <h1>Ansæt en digital medarbejder til det job, der bliver ved med at glide</h1>
+      <p class="hub-sub">Hvert flow dækker ét job med ét resultat og én ansvarlig. Vælg opgaven, installér flowet eller agenten, og lad det køre, indtil resultatet er på plads.</p>
+    </div>
+
+    <div class="hub-jobs" id="hub-jobs" role="group" aria-label="Start med din opgave" hidden>
+      <span class="hub-lbl" aria-hidden="true">Start med din opgave</span>
+      <button class="hub-job" type="button" data-job="know" aria-pressed="false"><span class="hub-ico"><svg class="hub-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span>Kend dine konkurrenter</button>
+      <button class="hub-job" type="button" data-job="hear" aria-pressed="false"><span class="hub-ico"><svg class="hub-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>Hør fra dine kunder</button>
+      <button class="hub-job" type="button" data-job="ship" aria-pressed="false"><span class="hub-ico"><svg class="hub-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17V4"/><path d="M6 10l6-6 6 6"/><path d="M5 21h14"/></svg></span>Udgiv produktændringer</button>
+      <button class="hub-job" type="button" data-job="meet" aria-pressed="false"><span class="hub-ico"><svg class="hub-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-6 7-6s7 2.5 7 6"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5c2.5.7 4 2.5 4 5.5"/></svg></span>Afhold dine møder</button>
+    </div>
+
+    <div class="hub-kinds" id="hub-kinds" role="group" aria-label="Filtrér efter type" hidden>
+      <span class="hub-lbl">Vis</span>
+      <span class="hub-teams__p">
+        <button class="hub-pill" type="button" data-kind-filter="" aria-pressed="true">Alle</button>
+        <button class="hub-pill" type="button" data-kind-filter="flow" aria-pressed="false">Flows</button>
+        <button class="hub-pill" type="button" data-kind-filter="agent" aria-pressed="false">Agenter</button>
+      </span>
+    </div>
+
+    <div class="hub-teams" id="hub-teams" role="group" aria-label="Filtrér efter team" hidden>
+      <span class="hub-lbl">Vis flows for</span>
+      <span class="hub-teams__p">
+        <button class="hub-pill" type="button" data-team="All" aria-pressed="true">Alle</button>
+        <button class="hub-pill" type="button" data-team="Product" aria-pressed="false">Produkt</button>
+        <button class="hub-pill" type="button" data-team="Marketing" aria-pressed="false">Marketing</button>
+        <button class="hub-pill" type="button" data-team="Sales" aria-pressed="false">Salg</button>
+        <button class="hub-pill" type="button" data-team="Founder" aria-pressed="false">Stifter</button>
+        <button class="hub-pill" type="button" data-team="Operations" aria-pressed="false">Drift</button>
+        <button class="hub-pill" type="button" data-team="Finance" aria-pressed="false">Økonomi</button>
+      </span>
+      <span class="hub-count" id="hub-count" role="status" aria-live="polite"></span>
+    </div>
+
+    <section id="all" aria-label="Alle flows">
+      <div class="hub-grid" id="hub-grid">
+<!-- hub:grid:start --><!-- hub:grid:end -->
+        <div class="hub-empty" id="hub-empty" hidden></div>
+      </div>
+    </section>
+
+    <section class="hub-sec" aria-labelledby="hub-grp-h">
+      <h2 id="hub-grp-h">Se efter kategori</h2>
+      <div class="hub-cats">
+<!-- hub:groups:start --><!-- hub:groups:end -->
+      </div>
+    </section>
+
+    <section class="hub-sec" aria-labelledby="hub-pair-h">
+      <h2 id="hub-pair-h">Flows, der fungerer godt sammen</h2>
+      <div class="hub-pairs">
+        <a class="hub-pair" href="/marketplace/customer-voice/"><b>Customer Voice og Product Discovery</b><span>Hør, hvad kunderne siger, og omsæt det til arbejde, der bliver leveret.</span></a>
+        <a class="hub-pair" href="/marketplace/competitor-watch/"><b>Competitor Watch og Product Analytics</b><span>Se, hvad der har ændret sig uden for dit produkt, og hvad der har ændret sig i det.</span></a>
+        <a class="hub-pair" href="/marketplace/meeting-loop/"><b>Meeting Insights og Knowledge Wiki</b><span>Omsæt møder til opgaver, og saml det, du lærer, i én wiki.</span></a>
+      </div>
+    </section>
+
+    <section class="hub-sec">
+      <div class="hub-band">
+        <div><h2>Er du i tvivl om, hvilket flow der passer?</h2><p>Book en gennemgang, så tilpasser vi et flow til dit team. Maskin er open source og kan hostes af dig selv under Apache 2.0.</p></div>
+        <div class="hub-band__a"><a class="hub-btn hub-btn--lg" href="https://meshfirm.com/bookmagnus" target="_blank" rel="noopener">Book en gennemgang</a><a class="hub-btn hub-btn--ghost hub-btn--lg" href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener">Host selv på GitHub</a></div>
+      </div>
+    </section>
+
+    <div class="doc-content mkt-prose">
+    <div class="doc-content hub-prose">
+    <h2>Hvad et flow er på Maskin</h2>
+    <p>Et flow er et <em>resultat</em>, ikke en funktion. Hver af siderne ovenfor gennemgår et reelt, afsluttet forløb, der skaber et konkret resultat: en SEO-side, der er live, et booket møde, et <a href="/marketplace/lead-qualification/">kvalificeret lead med afslagsgrunden registreret</a>, et wiki-svar med kilder, <a href="/da/bogforing/">en måneds kvitteringer samlet i én gennemgået udkast</a>, et lanceret bet, der er knyttet tilbage til det signal, som satte det i gang, på Maskins typede objektgraf. Flowet er det, der bliver afsluttet. Agenterne, MCPs og skills bag det er tydeligt beskrevet på hver flow-side, så du kan kopiere opsætningen. Se <a href="/docs/agent-skills-marketplace/">hvordan agent skills fungerer i Maskin</a> for laget med indbygget faglig vurdering, som disse flows kobler til deres agenter.</p>
+    <p>Det <a href="/docs/ambient-agent-workspace/">ambient agent-workspace</a> er fundamentet, som alle disse flows kører på. Hvis du vil forstå objektmodellen bag, før du vælger et flow, kan du begynde der.</p>
+    <p>Hvis du vil følge udgivelsesrytmen for disse flows, herunder hvert nyt flow, hver integration og hver MCP-flade, kan du <a href="/changelog/">se, hvad vi har udgivet</a>.</p>
+
+    </div>
+  

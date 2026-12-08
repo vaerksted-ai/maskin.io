@@ -3,8 +3,9 @@
     "out": "marketplace/supplier-watch/index.html",
     "lang": "en",
     "og_locale": "en_US",
-    "slug": "supplier-watch",
-    "home_href": "/"
+    "canonical_path": "marketplace/supplier-watch/",
+    "home_href": "/",
+    "hub_href": "/marketplace/"
   },
   "strings": {
     "title_tag": "Keep supplier product information current",

@@ -5,7 +5,8 @@
     "og_locale": "en_US",
     "canonical_path": "marketplace/",
     "home_href": "/",
-    "template": "templates/marketplace-hub/index.html"
+    "template": "templates/marketplace-hub/index.html",
+    "hub_href": "/marketplace/"
   },
   "strings": {
     "title_tag": "Maskin Marketplace: Flows for your team",

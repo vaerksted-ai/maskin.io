@@ -13,6 +13,42 @@
   var dividerN = document.getElementById("hub-div-n");
   if (!grid || !jobsBox || !teamsBox || !kindsBox || !countEl || !empty || !divider) return;
 
+  // Words the script writes into the page. The page language picks the set; English is the default.
+  var STR = {
+    en: {
+      "whoJobTeam": "{job} for {team}",
+      "kindAgents": "agents",
+      "kindFlows": "flows",
+      "thisGroup": "this group",
+      "noMatch": "<b>No flows match.</b> Try another job, team or type.",
+      "nothingFor": "<b>Nothing to install for {who} yet.</b>",
+      "soonOne": "{n} flow is",
+      "soonMany": "{n} flows are",
+      "soonTail": "coming soon below. Book a walkthrough and we will show you how it would run.",
+      "readyCount": "{n} ready to install, best fit first",
+      "nothingReady": "Nothing ready to install",
+      "groupSuffix": ", {group} group",
+      "clear": "Clear filters"
+    },
+    da: {
+      "whoJobTeam": "{job} for {team}",
+      "kindAgents": "agenter",
+      "kindFlows": "flows",
+      "thisGroup": "denne gruppe",
+      "noMatch": "<b>Ingen flows passer.</b> Prøv en anden opgave, et andet team eller en anden type.",
+      "nothingFor": "<b>Intet at installere for {who} endnu.</b>",
+      "soonOne": "{n} flow kommer snart",
+      "soonMany": "{n} flows kommer snart",
+      "soonTail": "og står nedenfor. Book en gennemgang, så viser vi, hvordan det kan køre.",
+      "readyCount": "{n} klar til installation, bedste match først",
+      "nothingReady": "Intet er klar til installation",
+      "groupSuffix": ", {group}-gruppe",
+      "clear": "Ryd filtre"
+    }
+  };
+  var T = STR[document.documentElement.lang] || STR.en;
+  function fill(t, v) { return t.replace(/\{(\w+)\}/g, function (_, k) { return v[k]; }); }
+
   var cards = [].slice.call(grid.querySelectorAll(".hub-card"));
   var jobTiles = [].slice.call(jobsBox.querySelectorAll("[data-job]"));
   var teamPills = [].slice.call(teamsBox.querySelectorAll("[data-team]"));
@@ -22,6 +58,10 @@
   jobTiles.forEach(function (b) { JOB_NAMES[b.getAttribute("data-job")] = b.textContent.trim(); });
   var TEAMS = teamPills.map(function (b) { return b.getAttribute("data-team"); });
   var GROUPS = groupLinks.map(function (a) { return a.getAttribute("data-group-link"); });
+  // Visible names, so another language shows its own words while the address keeps the English keys.
+  var TEAM_NAMES = {}, GROUP_NAMES = {};
+  teamPills.forEach(function (b) { TEAM_NAMES[b.getAttribute("data-team")] = b.textContent.trim(); });
+  groupLinks.forEach(function (a) { GROUP_NAMES[a.getAttribute("data-group-link")] = a.firstChild.textContent.trim(); });
 
   var state = { job: "", team: "All", kind: "", group: "" };
   var q = new URLSearchParams(location.search);
@@ -42,14 +82,12 @@
     return true;
   }
 
-  function plural(n, one, many) { return n + " " + (n === 1 ? one : many); }
-
   function who() {
-    if (state.job && state.team !== "All") return JOB_NAMES[state.job] + " for " + state.team;
+    if (state.job && state.team !== "All") return fill(T.whoJobTeam, { job: JOB_NAMES[state.job], team: TEAM_NAMES[state.team] });
     if (state.job) return JOB_NAMES[state.job];
-    if (state.team !== "All") return state.team;
-    if (state.kind) return state.kind === "agent" ? "agents" : "flows";
-    return state.group || "this group";
+    if (state.team !== "All") return TEAM_NAMES[state.team];
+    if (state.kind) return state.kind === "agent" ? T.kindAgents : T.kindFlows;
+    return GROUP_NAMES[state.group] || T.thisGroup;
   }
 
   function syncAddress(filtered) {
@@ -87,11 +125,10 @@
     if (soon > 0) grid.insertBefore(empty, divider); else grid.appendChild(empty);
     if (ready + soon === 0) {
       empty.hidden = false;
-      empty.innerHTML = "<b>No flows match.</b> Try another job, team or type.";
+      empty.innerHTML = T.noMatch;
     } else if (ready === 0) {
       empty.hidden = false;
-      empty.innerHTML = "<b>Nothing to install for " + who() + " yet.</b> " + plural(soon, "flow is", "flows are") +
-        " coming soon below. Book a walkthrough and we will show you how it would run.";
+      empty.innerHTML = fill(T.nothingFor, { who: who() }) + " " + fill(soon === 1 ? T.soonOne : T.soonMany, { n: soon }) + " " + T.soonTail;
     } else {
       empty.hidden = true;
       empty.textContent = "";
@@ -99,14 +136,14 @@
 
     countEl.textContent = "";
     countEl.appendChild(document.createTextNode(
-      (ready ? ready + " ready to install, best fit first" : "Nothing ready to install") +
-      (state.group ? ", " + state.group + " group" : "")));
+      (ready ? fill(T.readyCount, { n: ready }) : T.nothingReady) +
+      (state.group ? fill(T.groupSuffix, { group: GROUP_NAMES[state.group] }) : "")));
     if (filtered) {
       var clear = document.createElement("button");
       clear.type = "button";
       clear.className = "hub-linkbtn";
       clear.setAttribute("data-clear", "");
-      clear.textContent = "Clear filters";
+      clear.textContent = T.clear;
       countEl.appendChild(document.createTextNode(" "));
       countEl.appendChild(clear);
     }

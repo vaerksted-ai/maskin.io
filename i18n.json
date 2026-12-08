@@ -5,7 +5,9 @@
   },
   "groups": {
     "home": { "en": "/", "da": "/da/", "sv": "/sv/" },
-    "accounting": { "en": "/marketplace/accounting/", "da": "/da/bogforing/" }
+    "accounting": { "en": "/marketplace/accounting/", "da": "/da/bogforing/" },
+    "marketplace": { "en": "/marketplace/", "da": "/da/marketplace/" },
+    "supplier-watch": { "en": "/marketplace/supplier-watch/", "da": "/da/leverandoerovervaagning/" }
   },
   "pages": [
     {
@@ -53,6 +55,24 @@
       "lang": "da",
       "kind": "native",
       "keyword": "ai agenter"
+    },
+    {
+      "path": "/da/marketplace/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "digitale medarbejdere marketplace",
+      "lang_group": "marketplace",
+      "follows": "/marketplace/",
+      "checked_on": "2026-12-08"
+    },
+    {
+      "path": "/da/leverandoerovervaagning/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "leverandørovervågning",
+      "lang_group": "supplier-watch",
+      "follows": "/marketplace/supplier-watch/",
+      "checked_on": "2026-12-08"
     },
     {
       "path": "/da/taerskelvaerdier-udbud/",
@@ -115,6 +135,18 @@
     "/bookseb",
     "/login",
     "/signup",
-    "/install/accounting-loop"
+    "/install/accounting-loop",
+    "/install/content-marketing-loop",
+    "/install/customer-voice-loop",
+    "/install/knowledge-wiki-loop",
+    "/install/market-competitor-watch-loop",
+    "/install/meeting-loop",
+    "/install/presentation-designer",
+    "/install/product-delivery-loop",
+    "/install/product-discovery-loop",
+    "/install/product-release-loop",
+    "/install/product-usage-loop",
+    "/install/signal-intake-flow",
+    "/install/supplier-watch-loop"
   ]
 }
