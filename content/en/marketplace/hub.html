@@ -1,0 +1,76 @@
+    <p class="doc-breadcrumb"><a href="/">Home</a> / Marketplace</p>
+    <div class="hub-head">
+      <h1>Hire a digital employee for the job that keeps slipping</h1>
+      <p class="hub-sub">Each listing is one job with one outcome and one owner. Pick the job, install the flow or the agent, and it runs until the result is in.</p>
+    </div>
+
+    <div class="hub-jobs" id="hub-jobs" role="group" aria-label="Start with your job" hidden>
+      <span class="hub-lbl" aria-hidden="true">Start with your job</span>
+      <button class="hub-job" type="button" data-job="know" aria-pressed="false"><span class="hub-ico"><svg class="hub-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span>Know your competitors</button>
+      <button class="hub-job" type="button" data-job="hear" aria-pressed="false"><span class="hub-ico"><svg class="hub-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>Hear your customers</button>
+      <button class="hub-job" type="button" data-job="ship" aria-pressed="false"><span class="hub-ico"><svg class="hub-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17V4"/><path d="M6 10l6-6 6 6"/><path d="M5 21h14"/></svg></span>Ship releases</button>
+      <button class="hub-job" type="button" data-job="meet" aria-pressed="false"><span class="hub-ico"><svg class="hub-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-6 7-6s7 2.5 7 6"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5c2.5.7 4 2.5 4 5.5"/></svg></span>Run your meetings</button>
+    </div>
+
+    <div class="hub-kinds" id="hub-kinds" role="group" aria-label="Filter by type" hidden>
+      <span class="hub-lbl">Show</span>
+      <span class="hub-teams__p">
+        <button class="hub-pill" type="button" data-kind-filter="" aria-pressed="true">All</button>
+        <button class="hub-pill" type="button" data-kind-filter="flow" aria-pressed="false">Flows</button>
+        <button class="hub-pill" type="button" data-kind-filter="agent" aria-pressed="false">Agents</button>
+      </span>
+    </div>
+
+    <div class="hub-teams" id="hub-teams" role="group" aria-label="Filter by team" hidden>
+      <span class="hub-lbl">Show flows for</span>
+      <span class="hub-teams__p">
+        <button class="hub-pill" type="button" data-team="All" aria-pressed="true">All</button>
+        <button class="hub-pill" type="button" data-team="Product" aria-pressed="false">Product</button>
+        <button class="hub-pill" type="button" data-team="Marketing" aria-pressed="false">Marketing</button>
+        <button class="hub-pill" type="button" data-team="Sales" aria-pressed="false">Sales</button>
+        <button class="hub-pill" type="button" data-team="Founder" aria-pressed="false">Founder</button>
+        <button class="hub-pill" type="button" data-team="Operations" aria-pressed="false">Operations</button>
+        <button class="hub-pill" type="button" data-team="Finance" aria-pressed="false">Finance</button>
+      </span>
+      <span class="hub-count" id="hub-count" role="status" aria-live="polite"></span>
+    </div>
+
+    <section id="all" aria-label="All flows">
+      <div class="hub-grid" id="hub-grid">
+<!-- hub:grid:start --><!-- hub:grid:end -->
+        <div class="hub-empty" id="hub-empty" hidden></div>
+      </div>
+    </section>
+
+    <section class="hub-sec" aria-labelledby="hub-grp-h">
+      <h2 id="hub-grp-h">Browse by group</h2>
+      <div class="hub-cats">
+<!-- hub:groups:start --><!-- hub:groups:end -->
+      </div>
+    </section>
+
+    <section class="hub-sec" aria-labelledby="hub-pair-h">
+      <h2 id="hub-pair-h">Flows that work well together</h2>
+      <div class="hub-pairs">
+        <a class="hub-pair" href="/marketplace/customer-voice/"><b>Customer Voice and Product Discovery</b><span>Hear what customers say, then turn it into work that ships.</span></a>
+        <a class="hub-pair" href="/marketplace/competitor-watch/"><b>Competitor Watch and Product Analytics</b><span>See what changed outside your product and what changed in it.</span></a>
+        <a class="hub-pair" href="/marketplace/meeting-loop/"><b>Meeting Insights and Knowledge Wiki</b><span>Turn meetings into tasks, and keep what you learn in one wiki.</span></a>
+      </div>
+    </section>
+
+    <section class="hub-sec">
+      <div class="hub-band">
+        <div><h2>Not sure which flow fits?</h2><p>Book a walkthrough and we will shape a flow around your team. Maskin is open source and self-hostable under Apache 2.0.</p></div>
+        <div class="hub-band__a"><a class="hub-btn hub-btn--lg" href="https://meshfirm.com/bookmagnus" target="_blank" rel="noopener">Book a walkthrough</a><a class="hub-btn hub-btn--ghost hub-btn--lg" href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener">Self-host on GitHub</a></div>
+      </div>
+    </section>
+
+    <div class="doc-content mkt-prose">
+    <div class="doc-content hub-prose">
+    <h2>What a flow is on Maskin</h2>
+    <p>A flow is an <em>outcome</em>, not a feature. Each of the pages above walks through a real closed cycle that produces a real result: a live SEO page, a booked meeting, a <a href="/marketplace/lead-qualification/">qualified lead with the rejection reason on record</a>, a cited wiki answer, <a href="/marketplace/accounting/">a month of receipts gathered into one reviewed draft</a> (page in Danish), a shipped bet mapped back to the signal that motivated it, on Maskin&rsquo;s typed object graph. The flow is what closes; the agents, MCPs, and skills behind it are named honestly on each flow page so you can copy the shape. See <a href="/docs/agent-skills-marketplace/">how agent skills work in Maskin</a> for the packaged-judgment layer these flows attach to their agents.</p>
+    <p>The <a href="/docs/ambient-agent-workspace/">ambient agent workspace</a> is the substrate all of these flows run on. If you want to understand the object model beneath before picking a flow, start there.</p>
+    <p>To follow the shipping cadence behind these flows (every new flow, integration and MCP surface), <a href="/changelog/">see what we&rsquo;ve shipped</a>.</p>
+
+    </div>
+  

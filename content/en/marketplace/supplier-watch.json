@@ -1,0 +1,23 @@
+{
+  "fields": {
+    "out": "marketplace/supplier-watch/index.html",
+    "lang": "en",
+    "og_locale": "en_US",
+    "slug": "supplier-watch",
+    "home_href": "/"
+  },
+  "strings": {
+    "title_tag": "Keep supplier product information current",
+    "description": "The Supplier Manager tracks supplier changes against product records and flags differences with your product pages.",
+    "og_title": "Keep supplier product information current",
+    "tw_title": "Keep supplier product information current",
+    "og_image": "og-image-supplier-watch.png",
+    "og_image_alt": "Supplier Watch, a flow in the Maskin Marketplace",
+    "date_published": "2026-12-02T00:00:00Z",
+    "date_modified": "2026-12-02T00:00:00Z",
+    "ld.headline": "Keep supplier product information current",
+    "ld.name": "Keep supplier product information current",
+    "ld.crumb_flow": "Supplier Watch",
+    "ld.description": "The Supplier Manager tracks supplier changes against product records and flags differences with your product pages."
+  }
+}
