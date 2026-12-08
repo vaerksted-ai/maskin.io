@@ -1,0 +1,93 @@
+{
+  "ui": {
+    "install": "Installér",
+    "installAria": "Installér {title}",
+    "available": "Tilgængelig",
+    "soon": "Kommer snart",
+    "book": "Book en gennemgang",
+    "dividerSoon": "Kommer snart",
+    "dividerText": "Kan ikke installeres endnu. Book en gennemgang, og se, hvordan hvert flow kan køre for dit team.",
+    "lang": "da",
+    "homeHref": "/da/",
+    "hubHref": "/da/marketplace/",
+    "ldName": "Maskin Marketplace",
+    "crumbHome": "Hjem",
+    "crumbMarketplace": "Marketplace"
+  },
+  "groups": {
+    "Marketing": "Marketing",
+    "Sales": "Salg",
+    "Product": "Produkt",
+    "Knowledge": "Viden",
+    "Finance": "Økonomi",
+    "Operations": "Drift"
+  },
+  "flows": {
+    "competitor-watch": {
+      "title": "Competitor Watch",
+      "desc": "Få hver uge en kildebelagt oversigt over, hvad dine konkurrenter har gjort."
+    },
+    "customer-voice": {
+      "title": "Customer Voice",
+      "desc": "Kundernes ønsker, klager og ros samles med kildeangivelse."
+    },
+    "product-release": {
+      "title": "Product Release",
+      "desc": "Få arbejdet ud til kunderne, med udgivelsesnoter bekræftet som live."
+    },
+    "product-analytics": {
+      "title": "Product Analytics",
+      "desc": "Få hver uge indblik i brugen af dit produkt med tal bag."
+    },
+    "product-discovery": {
+      "title": "Product Discovery",
+      "desc": "Omsæt interviews, supportsager og anmeldelser til arbejde, der bliver leveret."
+    },
+    "meeting-insights": {
+      "title": "Meeting Insights",
+      "desc": "Omsæt møder til opgaver og beslutninger, og følg op, til de er løst."
+    },
+    "knowledge-wiki": {
+      "title": "Knowledge Wiki",
+      "desc": "Hold teamets sider opdaterede, og flet gamle udkast sammen eller læg dem væk."
+    },
+    "accounting": {
+      "title": "Få kvitteringer ind som udkast",
+      "desc": "Upload kvitteringer, og få kladder i dit eget bogføringssystem med usikre posteringer markeret.",
+      "url": "/da/bogforing/"
+    },
+    "seo-publishing": {
+      "title": "SEO Publishing",
+      "desc": "Gå fra søgeord til indekseret side uden at skrive HTML i hånden."
+    },
+    "content-marketing": {
+      "title": "Content Marketing",
+      "desc": "Få ugentlige opslag til LinkedIn, Instagram, Facebook og YouTube."
+    },
+    "outbound": {
+      "title": "Outbound",
+      "desc": "Saml signaler, research, udkast, afsendelse og fordeling af svar i ét flow."
+    },
+    "lead-qualification": {
+      "title": "Lead Qualification",
+      "desc": "Læs hvert indgående lead, når det kommer, og notér, hvorfor det blev afvist."
+    },
+    "product-delivery": {
+      "title": "Product Delivery",
+      "desc": "Gå fra plan til kode, der er bygget, gennemgået og testet."
+    },
+    "signal-intake": {
+      "title": "Signal Intake",
+      "desc": "Saml offentlige diskussioner og opslag som korte noter med kilder."
+    },
+    "presentation-designer": {
+      "title": "Presentation Designer",
+      "desc": "Få færdige præsentationer som én HTML-fil, der passer til laptop, tablet og mobil."
+    },
+    "supplier-watch": {
+      "title": "Supplier Watch",
+      "desc": "Følg ændringer hos leverandører op mod dine produktoplysninger.",
+      "url": "/da/leverandoerovervaagning/"
+    }
+  }
+}

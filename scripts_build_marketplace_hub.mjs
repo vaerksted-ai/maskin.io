@@ -36,7 +36,17 @@ const icon = (name) => {
   if (!ICONS[name]) throw new Error(`unknown icon ${name}`);
   return `<svg class="hub-ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS[name]}</svg>`;
 };
-export const groupHref = (g) => `/marketplace/?group=${encodeURIComponent(g)}`;
+// Words and addresses the hub shows. English is the default; another language passes its own (content/<lang>/hub-data.json).
+export const EN_UI = {
+  lang: 'en', homeHref: '/', hubHref: '/marketplace/', install: 'Install', installAria: 'Install {title}',
+  available: 'Available', soon: 'Coming soon', book: 'Book a walkthrough',
+  dividerSoon: 'Coming soon',
+  dividerText: 'Not installable yet. Book a walkthrough to see how each one would run for your team.',
+  ldName: 'Maskin Marketplace', crumbHome: 'Home', crumbMarketplace: 'Marketplace',
+};
+export const groupHref = (g, hubHref = EN_UI.hubHref) => `${hubHref}?group=${encodeURIComponent(g)}`;
+// loc = { ui, groups: {id: label}, flows: {id: {title, desc, url}} }; without it the hub is the English one.
+const L = (loc) => ({ ui: { ...EN_UI, ...(loc?.ui || {}) }, groups: loc?.groups || {}, flows: loc?.flows || {} });
 
 export function loadData() {
   const d = JSON.parse(fs.readFileSync(DATA, 'utf8'));
@@ -64,13 +74,15 @@ export function sorted(d) {
   return [...d.flows.filter((f) => f.status === 'ready').sort(by), ...d.flows.filter((f) => f.status === 'soon').sort(by)];
 }
 
-function card(f) {
+function card(f0, loc) {
+  const { ui, groups, flows } = L(loc);
+  const f = { ...f0, ...(flows[f0.id] || {}) };
   const ready = f.status === 'ready';
   const attrs = `data-flow="${esc(f.id)}" data-status="${f.status}" data-group="${esc(f.group)}" data-jobs="${f.jobs.join(' ')}" data-teams="${esc(f.teams.join('|'))}" data-kind="${f.kind ? 'agent' : 'flow'}" data-rank="${f.rank}"`;
   const action = ready
-    ? `<div class="loop-install" data-loop-install="${esc(f.install.slug)}" data-install-position="index"><a class="hub-btn" href="${esc(f.install.href)}" data-install-link data-install-slug="${esc(f.install.slug)}" aria-label="Install ${esc(f.title)}">Install</a></div>`
-    : `<a class="hub-btn hub-btn--ghost" href="https://meshfirm.com/bookmagnus" target="_blank" rel="noopener">Book a walkthrough</a>`;
-  const status = `<span class="hub-label ${ready ? 'hub-label--on' : 'hub-label--soon'}">${ready ? 'Available' : 'Coming soon'}</span>`;
+    ? `<div class="loop-install" data-loop-install="${esc(f.install.slug)}" data-install-position="index"><a class="hub-btn" href="${esc(f.install.href)}" data-install-link data-install-slug="${esc(f.install.slug)}" aria-label="${esc(ui.installAria.replace('{title}', f.title))}">${esc(ui.install)}</a></div>`
+    : `<a class="hub-btn hub-btn--ghost" href="https://meshfirm.com/bookmagnus" target="_blank" rel="noopener">${esc(ui.book)}</a>`;
+  const status = `<span class="hub-label ${ready ? 'hub-label--on' : 'hub-label--soon'}">${esc(ready ? ui.available : ui.soon)}</span>`;
   const labels = f.kind
     ? `<span class="hub-card__labels"><span class="hub-label hub-label--agent">${esc(f.kind)}</span>${status}</span>`
     : status;
@@ -78,29 +90,32 @@ function card(f) {
         <div class="hub-card__top"><span class="hub-ico">${icon(f.icon)}</span>${labels}</div>
         <h3 class="hub-card__title"><a class="hub-card__link" href="${esc(f.url)}">${esc(f.title)}</a></h3>
         <p class="hub-card__desc">${esc(f.desc)}</p>
-        <div class="hub-card__foot"><a class="hub-card__group" href="${groupHref(f.group)}">${esc(f.group)}</a>${action}</div>
+        <div class="hub-card__foot"><a class="hub-card__group" href="${groupHref(f.group, ui.hubHref)}">${esc(groups[f.group] || f.group)}</a>${action}</div>
       </article>`;
 }
 
-export function renderGrid(d) {
+export function renderGrid(d, loc) {
+  const { ui } = L(loc);
   const list = sorted(d);
   const ready = list.filter((f) => f.status === 'ready');
   const soon = list.filter((f) => f.status === 'soon');
   return [
-    ...ready.map(card),
-    `      <div class="hub-div" id="hub-div"><h2>Coming soon <span id="hub-div-n">${soon.length}</span></h2><p>Not installable yet. Book a walkthrough to see how each one would run for your team.</p></div>`,
-    ...soon.map(card),
+    ...ready.map((f) => card(f, loc)),
+    `      <div class="hub-div" id="hub-div"><h2>${esc(ui.dividerSoon)} <span id="hub-div-n">${soon.length}</span></h2><p>${esc(ui.dividerText)}</p></div>`,
+    ...soon.map((f) => card(f, loc)),
   ].join('\n');
 }
 
-export function renderGroups(d) {
+export function renderGroups(d, loc) {
+  const { ui, groups } = L(loc);
   return d.groups
-    .map((g) => `<a class="hub-pill" href="${groupHref(g)}" data-group-link="${esc(g)}">${esc(g)} <span class="hub-pill__n">${d.flows.filter((f) => f.group === g).length}</span></a>`)
+    .map((g) => `<a class="hub-pill" href="${groupHref(g, ui.hubHref)}" data-group-link="${esc(g)}">${esc(groups[g] || g)} <span class="hub-pill__n">${d.flows.filter((f) => f.group === g).length}</span></a>`)
     .join('\n      ');
 }
 
-export function renderLd(d) {
-  const items = sorted(d).map((f, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}${f.url}`, name: f.title }));
+export function renderLd(d, loc) {
+  const { ui, flows } = L(loc);
+  const items = sorted(d).map((f, i) => { const g = { ...f, ...(flows[f.id] || {}) }; return { '@type': 'ListItem', position: i + 1, url: `${SITE}${g.url}`, name: g.title }; });
   return `<script type="application/ld+json" id="hub-ld">
 ${JSON.stringify(
     {
@@ -108,11 +123,11 @@ ${JSON.stringify(
       '@graph': [
         {
           '@type': 'CollectionPage',
-          name: 'Maskin Marketplace',
+          name: ui.ldName,
           headline: '__HEADLINE__',
           description: '__DESCRIPTION__',
-          url: `${SITE}/marketplace/`,
-          inLanguage: 'en',
+          url: `${SITE}${ui.hubHref}`,
+          inLanguage: ui.lang,
           isPartOf: { '@type': 'WebSite', name: 'Maskin', url: `${SITE}/` },
           publisher: { '@type': 'Organization', name: 'Maskin', url: `${SITE}/` },
           mainEntity: { '@type': 'ItemList', itemListElement: items },
@@ -120,8 +135,8 @@ ${JSON.stringify(
         {
           '@type': 'BreadcrumbList',
           itemListElement: [
-            { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
-            { '@type': 'ListItem', position: 2, name: 'Marketplace', item: `${SITE}/marketplace/` },
+            { '@type': 'ListItem', position: 1, name: ui.crumbHome, item: `${SITE}${ui.homeHref}` },
+            { '@type': 'ListItem', position: 2, name: ui.crumbMarketplace, item: `${SITE}${ui.hubHref}` },
           ],
         },
       ],
@@ -134,7 +149,7 @@ ${JSON.stringify(
 
 const region = (name) => new RegExp(`(<!-- hub:${name}:start -->)[\\s\\S]*?(<!-- hub:${name}:end -->)`);
 
-export function render(html, d) {
+export function render(html, d, loc) {
   const swap = (h, name, body) => {
     if (!region(name).test(h)) throw new Error(`marketplace/index.html has no hub:${name} region`);
     return h.replace(region(name), (_, a, b) => `${a}\n${body}\n${b}`);
@@ -144,9 +159,9 @@ export function render(html, d) {
   const desc = (html.match(/<meta name="description" content="([^"]*)"/) || [])[1];
   if (!title || !desc) throw new Error('page has no title or meta description');
   const unesc = (s) => s.replace(/&quot;/g, '"').replace(/&amp;/g, '&');
-  const ld = renderLd(d).replace('__HEADLINE__', unesc(title)).replace('__DESCRIPTION__', unesc(desc));
-  let out = swap(html, 'grid', renderGrid(d));
-  out = swap(out, 'groups', '      ' + renderGroups(d));
+  const ld = renderLd(d, loc).replace('__HEADLINE__', unesc(title)).replace('__DESCRIPTION__', unesc(desc));
+  let out = swap(html, 'grid', renderGrid(d, loc));
+  out = swap(out, 'groups', '      ' + renderGroups(d, loc));
   out = swap(out, 'ld', ld);
   return out;
 }

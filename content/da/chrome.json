@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "nav.tag": "Marketplace",
+    "nav.home": "Hjem",
+    "nav.docs": "Dokumentation",
+    "nav.github": "GitHub",
+    "nav.book": "Book et møde",
+    "nav.menu": "Menu",
+    "nav.theme": "Skift mørk tilstand",
+    "nav.noscript_home": "Maskin forside",
+    "footer.changelog": "Ændringslog",
+    "footer.privacy": "Privatlivspolitik",
+    "footer.contact": "Kontakt",
+    "ld.crumb_home": "Hjem",
+    "ld.crumb_marketplace": "Marketplace"
+  }
+}
