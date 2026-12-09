@@ -1,0 +1,24 @@
+{
+  "fields": {
+    "out": "marketplace/meeting-loop/index.html",
+    "lang": "en",
+    "og_locale": "en_US",
+    "canonical_path": "marketplace/meeting-loop/",
+    "home_href": "/",
+    "hub_href": "/marketplace/"
+  },
+  "strings": {
+    "title_tag": "Meeting insights: turn meetings into action &mdash; Maskin",
+    "description": "Run Meeting insights in Maskin so your team gets meeting promises done while Maskin tracks commitments and checks follow-through.",
+    "og_title": "Turn every meeting into work that gets done.",
+    "tw_title": "Turn every meeting into work that gets done.",
+    "og_image": "og-image.png",
+    "og_image_alt": "Maskin",
+    "date_published": "2026-11-18T00:00:00Z",
+    "date_modified": "2026-11-18T00:00:00Z",
+    "ld.headline": "Turn every meeting into work that gets done.",
+    "ld.name": "Turn every meeting into work that gets done.",
+    "ld.crumb_flow": "The meeting insights flow",
+    "ld.description": "Run Meeting insights in Maskin so your team gets meeting promises done while Maskin tracks commitments and checks follow-through."
+  }
+}

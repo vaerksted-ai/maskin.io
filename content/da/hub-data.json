@@ -29,11 +29,13 @@
     },
     "customer-voice": {
       "title": "Customer Voice",
-      "desc": "Kundernes ønsker, klager og ros samles med kildeangivelse."
+      "desc": "Kundernes ønsker, klager og ros samles med kildeangivelse.",
+      "url": "/da/kundernes-stemme/"
     },
     "product-release": {
       "title": "Product Release",
-      "desc": "Få arbejdet ud til kunderne, med udgivelsesnoter bekræftet som live."
+      "desc": "Få arbejdet ud til kunderne, med udgivelsesnoter bekræftet som live.",
+      "url": "/da/produktudgivelse/"
     },
     "product-analytics": {
       "title": "Product Analytics",
@@ -45,7 +47,8 @@
     },
     "meeting-insights": {
       "title": "Meeting Insights",
-      "desc": "Omsæt møder til opgaver og beslutninger, og følg op, til de er løst."
+      "desc": "Omsæt møder til opgaver og beslutninger, og følg op, til de er løst.",
+      "url": "/da/moedeindsigt/"
     },
     "knowledge-wiki": {
       "title": "Knowledge Wiki",

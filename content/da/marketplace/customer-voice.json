@@ -1,0 +1,24 @@
+{
+  "fields": {
+    "out": "da/kundernes-stemme/index.html",
+    "lang": "da",
+    "og_locale": "da_DK",
+    "canonical_path": "da/kundernes-stemme/",
+    "home_href": "/da/",
+    "hub_href": "/da/marketplace/"
+  },
+  "strings": {
+    "title_tag": "Customer Voice: forstå kunderne uden at læse alle indbakker | Maskin",
+    "description": "Kør Customer Voice i Maskin, så teamet kan træffe produktbeslutninger ud fra kundernes feedback, mens Maskin læser og registrerer beskeder uden at svare.",
+    "og_title": "Forstå kunderne uden at læse alle indbakker.",
+    "tw_title": "Forstå kunderne uden at læse alle indbakker.",
+    "og_image": "og-image-customer-voice.png",
+    "og_image_alt": "Forstå kunderne uden at læse alle indbakker. Customer Voice-flowet.",
+    "date_published": "2026-12-09T00:00:00Z",
+    "date_modified": "2026-12-09T00:00:00Z",
+    "ld.headline": "Forstå kunderne uden at læse alle indbakker.",
+    "ld.name": "Forstå kunderne uden at læse alle indbakker.",
+    "ld.crumb_flow": "Customer Voice-flowet",
+    "ld.description": "Kør Customer Voice i Maskin, så teamet kan træffe produktbeslutninger ud fra kundernes feedback, mens Maskin læser og registrerer beskeder uden at svare."
+  }
+}

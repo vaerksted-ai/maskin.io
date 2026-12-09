@@ -1,0 +1,24 @@
+{
+  "fields": {
+    "out": "da/produktudgivelse/index.html",
+    "lang": "da",
+    "og_locale": "da_DK",
+    "canonical_path": "da/produktudgivelse/",
+    "home_href": "/da/",
+    "hub_href": "/da/marketplace/"
+  },
+  "strings": {
+    "title_tag": "Product Release: få ændringer ud med opdaterede noter | Maskin",
+    "description": "Kør Product Release i Maskin, så teamet får flettede ændringer ud til kunderne med opdaterede noter. Maskin samler ændringerne og tjekker udgivelsens status...",
+    "og_title": "Få flettede ændringer ud til kunderne med opdaterede noter.",
+    "tw_title": "Få flettede ændringer ud til kunderne med opdaterede noter.",
+    "og_image": "og-image-product-release.png",
+    "og_image_alt": "Få flettede ændringer ud til kunderne med opdaterede noter. Flowet Product Release.",
+    "date_published": "2026-12-09T00:00:00Z",
+    "date_modified": "2026-12-09T00:00:00Z",
+    "ld.headline": "Få flettede ændringer ud til kunderne med opdaterede noter.",
+    "ld.name": "Få flettede ændringer ud til kunderne med opdaterede noter.",
+    "ld.crumb_flow": "Flowet Product Release",
+    "ld.description": "Kør Product Release i Maskin, så teamet får flettede ændringer ud til kunderne med opdaterede noter. Maskin samler ændringerne og tjekker udgivelsens status..."
+  }
+}
