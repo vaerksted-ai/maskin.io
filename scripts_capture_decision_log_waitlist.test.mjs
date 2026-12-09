@@ -50,7 +50,7 @@ test("stores a contact with properties and lowercased email", async () => {
   const { res, json, calls } = await post(valid({ source: "linkedin-1" }));
   assert.equal(res.status, 200);
   assert.deepEqual(json, { ok: true });
-  assert.equal(res.headers.get("access-control-allow-origin"), "https://decisions.vaerksted.ai");
+  assert.equal(res.headers.get("access-control-allow-origin"), "https://protokol.vaerksted.ai");
   const sent = JSON.parse(calls.find((c) => c.url === "https://api.resend.com/contacts").init.body);
   assert.equal(sent.email, "a@example.com");
   assert.equal(sent.unsubscribed, false);
@@ -147,7 +147,7 @@ test("duplicate address (409) counts as success; other Resend errors are 502", a
   assert.equal(bad.json.error, "delivery_failed");
 });
 
-test("OPTIONS answers with CORS for decisions.vaerksted.ai only", async () => {
+test("OPTIONS answers with CORS for protokol.vaerksted.ai only", async () => {
   const res = await onRequestOptions({
     request: new Request("https://maskin.io/capture/decision-log-waitlist", {
       method: "OPTIONS",
@@ -156,7 +156,7 @@ test("OPTIONS answers with CORS for decisions.vaerksted.ai only", async () => {
     waitUntil() {},
   });
   assert.equal(res.status, 204);
-  assert.equal(res.headers.get("access-control-allow-origin"), "https://decisions.vaerksted.ai");
+  assert.equal(res.headers.get("access-control-allow-origin"), "https://protokol.vaerksted.ai");
   assert.match(res.headers.get("access-control-allow-methods"), /POST/);
 });
 
@@ -181,7 +181,7 @@ test("accepts the urlencoded form the page posts, with the Cloudflare widget fie
       waitUntil() {},
     });
     assert.equal(res.status, 200);
-    assert.equal(res.headers.get("access-control-allow-origin"), "https://decisions.vaerksted.ai");
+    assert.equal(res.headers.get("access-control-allow-origin"), "https://protokol.vaerksted.ai");
     const sent = JSON.parse(stub.calls.find((c) => c.url.includes("resend")).init.body);
     assert.equal(sent.email, "b@example.com");
     assert.equal(sent.properties.signup_source, "li-sebastian");
