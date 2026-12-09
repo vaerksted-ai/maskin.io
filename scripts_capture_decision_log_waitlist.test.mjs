@@ -63,6 +63,14 @@ test("stores a contact with properties and lowercased email", async () => {
   assert.ok(!Number.isNaN(Date.parse(sent.properties.consent_time)));
 });
 
+test("accepts the second wording version and stores it as posted", async () => {
+  const { res, json, calls } = await post(valid({ consent_version: "decision-log-v2" }));
+  assert.equal(res.status, 200);
+  assert.deepEqual(json, { ok: true });
+  const sent = JSON.parse(calls.find((c) => c.url === "https://api.resend.com/contacts").init.body);
+  assert.equal(sent.properties.consent_wording_version, "decision-log-v2");
+});
+
 test("source defaults to direct and unused fields are ignored", async () => {
   const { json, calls } = await post(valid({ price_view: "about_right", tool: "claude" }));
   assert.equal(json.ok, true);
