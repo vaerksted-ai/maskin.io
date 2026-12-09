@@ -75,7 +75,7 @@ Start at **[github.com/sindre-ai/maskin](https://github.com/sindre-ai/maskin)** 
 Clone the repository and follow the onboarding guide, then connect your Anthropic or OpenAI access; agents run in sandboxed microVM sessions. The one dependency to plan for is the agent-server host: it has to run the microsandbox and libkrun runtime, and agents won’t start without it. Docker is for local development only.
 
 ### Can I switch between managed and self-hosted later?
-You can run your own instance from the open-source repo at any time. Moving data between managed and self-hosted is a manual copy that has not been tested, and there is no workspace export in the API or tools today. Decide where the workspace should live before you fill it.
+Your workspace’s objects, relationships, and files can be read through the API. Maskin is open source under Apache 2.0, so you can run your own instance from the repo; there is no one-click export yet. Moving data between managed and self-hosted is a manual copy that has not been tested. Decide where the workspace should live before you fill it.
 
 ### Can I bring my own model?
 Within what Maskin runs today. Agent sessions use the Claude Code CLI by default, with the Codex CLI as an alternative, so you bring your own Anthropic or OpenAI access rather than an arbitrary model. The MCP protocol layer is model-agnostic; the agent runtime is not. Local models and fine-tunes are not a path we have validated.

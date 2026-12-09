@@ -28,7 +28,7 @@ shell.tail: t1
       "mainEntityOfPage": "https://maskin.io/docs/self-hosted-ai-workspace/",
       "image": "https://maskin.io/og-image.png",
       "datePublished": "2026-08-21T00:00:00Z",
-      "dateModified": "2026-11-27T00:00:00Z",
+      "dateModified": "2026-12-09T00:00:00Z",
       "author": {
         "@type": "Organization",
         "name": "Maskin",
@@ -90,7 +90,7 @@ shell.tail: t1
           "name": "Can I switch between managed and self-hosted later?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can run your own instance from the open-source repo at any time. Moving data between managed and self-hosted is a manual copy that has not been tested, and there is no workspace export in the API or tools today."
+            "text": "Your workspace’s objects, relationships, and files can be read through the API. Maskin is open source under Apache 2.0, so you can run your own instance from the repo; there is no one-click export yet. Moving data between managed and self-hosted is a manual copy that has not been tested. Decide where the workspace should live before you fill it."
           }
         },
         {
@@ -218,7 +218,7 @@ shell.tail: t1
   <h3>How hard is self-hosting?</h3>
   <p>Clone the repository and follow the onboarding guide, then connect your Anthropic or OpenAI access; agents run in sandboxed microVM sessions. The one dependency to plan for is the agent-server host: it has to run the microsandbox and libkrun runtime, and agents won&rsquo;t start without it. Docker is for local development only.</p>
   <h3>Can I switch between managed and self-hosted later?</h3>
-  <p>You can run your own instance from the open-source repo at any time. Moving data between managed and self-hosted is a manual copy that has not been tested, and there is no workspace export in the API or tools today. Decide where the workspace should live before you fill it.</p>
+  <p>Your workspace&rsquo;s objects, relationships, and files can be read through the API. Maskin is open source under Apache 2.0, so you can run your own instance from the repo; there is no one-click export yet. Moving data between managed and self-hosted is a manual copy that has not been tested. Decide where the workspace should live before you fill it.</p>
   <h3>Can I bring my own model?</h3>
   <p>Within what Maskin runs today. Agent sessions use the Claude Code CLI by default, with the Codex CLI as an alternative, so you bring your own Anthropic or OpenAI access rather than an arbitrary model. The MCP protocol layer is model-agnostic; the agent runtime is not. Local models and fine-tunes are not a path we have validated.</p>
   <h3>Is self-host truly free?</h3>
