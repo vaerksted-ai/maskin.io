@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { onRequestOptions, onRequestPost } from "./functions/capture/decision-log-waitlist.ts";
 
-const VERSION = "consent-decision-log-v1-2026-12-09";
+const VERSION = "decision-log-v1";
 const ENV = { RESEND_API_KEY: "re_test", TURNSTILE_SECRET: "ts_test" };
 
 const req = (body, raw) =>
@@ -87,7 +87,7 @@ test("source of exactly 40 characters is accepted", async () => {
 });
 
 test("nothing is stored without ticked consent or a known wording version", async () => {
-  for (const extra of [{ consent: false }, { consent: "true" }, { consent: undefined }, { consent_version: "other" }]) {
+  for (const extra of [{ consent: false }, { consent: "yes" }, { consent: undefined }, { consent_version: "other" }]) {
     const { res, json, calls } = await post(valid(extra));
     assert.equal(res.status, 400);
     assert.equal(json.error, "consent_required");
@@ -158,4 +158,37 @@ test("OPTIONS answers with CORS for vaerksted.ai only", async () => {
   assert.equal(res.status, 204);
   assert.equal(res.headers.get("access-control-allow-origin"), "https://vaerksted.ai");
   assert.match(res.headers.get("access-control-allow-methods"), /POST/);
+});
+
+test("accepts the urlencoded form the page posts, with the Cloudflare widget field name", async () => {
+  const stub = stubFetch();
+  try {
+    const body = new URLSearchParams({
+      email: "B@Example.com",
+      consent: "true",
+      consent_version: VERSION,
+      "cf-turnstile-response": "tok",
+      price_view: "too_low",
+      tool: "cursor",
+      source: "li-sebastian",
+      company: "",
+    });
+    const res = await onRequestPost({
+      request: new Request("https://maskin.io/capture/decision-log-waitlist", {
+        method: "POST",
+        headers: { "content-type": "application/x-www-form-urlencoded" },
+        body,
+      }),
+      env: ENV,
+      waitUntil() {},
+    });
+    assert.equal(res.status, 200);
+    assert.equal(res.headers.get("access-control-allow-origin"), "https://vaerksted.ai");
+    const sent = JSON.parse(stub.calls.find((c) => c.url.includes("resend")).init.body);
+    assert.equal(sent.email, "b@example.com");
+    assert.equal(sent.properties.ai_tool, "cursor");
+    assert.equal(sent.properties.signup_source, "li-sebastian");
+  } finally {
+    stub.restore();
+  }
 });

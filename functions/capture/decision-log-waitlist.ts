@@ -8,8 +8,8 @@
 // The Resend contact properties price_view, ai_tool and signup_source must exist before this is used.
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-// ASSUMED wording version: PMM owns the consent text and must set the page to send exactly this value (or change it here).
-const CONSENT_VERSIONS = new Set(["consent-decision-log-v1-2026-12-09"]);
+// Wording version set by PMM on the page form (hidden field consent_version).
+const CONSENT_VERSIONS = new Set(["decision-log-v1"]);
 const CONSENT_SOURCE = "decision-log-waitlist";
 const ALLOWED_ORIGIN = "https://vaerksted.ai";
 const PRICE_VIEWS = new Set(["too_high", "about_right", "too_low"]);
@@ -34,21 +34,29 @@ export const onRequestOptions: PagesFunction<Env> = async () =>
   });
 
 export const onRequestPost: PagesFunction<Env> = async (context) => {
+  // The page posts a urlencoded form (the Cloudflare widget adds cf-turnstile-response); JSON is accepted too.
   let body: Record<string, unknown>;
   try {
-    const parsed = await context.request.json();
-    if (parsed === null || typeof parsed !== "object" || Array.isArray(parsed)) return json({ ok: false, error: "bad_request" }, 400);
-    body = parsed as Record<string, unknown>;
+    const contentType = context.request.headers.get("content-type") ?? "";
+    if (contentType.includes("application/x-www-form-urlencoded") || contentType.includes("multipart/form-data")) {
+      body = Object.fromEntries([...(await context.request.formData()).entries()].filter(([, v]) => typeof v === "string"));
+    } else {
+      const parsed = await context.request.json();
+      if (parsed === null || typeof parsed !== "object" || Array.isArray(parsed)) return json({ ok: false, error: "bad_request" }, 400);
+      body = parsed as Record<string, unknown>;
+    }
   } catch {
     return json({ ok: false, error: "bad_request" }, 400);
   }
 
   const email = typeof body.email === "string" ? body.email.trim().toLowerCase() : "";
   const consentVersion = typeof body.consent_version === "string" ? body.consent_version : "";
-  const token = typeof body.turnstile_token === "string" ? body.turnstile_token : "";
+  const rawToken = body.turnstile_token ?? body["cf-turnstile-response"];
+  const token = typeof rawToken === "string" ? rawToken : "";
 
   if (!EMAIL_RE.test(email) || email.length > 254) return json({ ok: false, error: "invalid_email" }, 400);
-  if (body.consent !== true || !CONSENT_VERSIONS.has(consentVersion)) return json({ ok: false, error: "consent_required" }, 400);
+  if (!(body.consent === true || body.consent === "true") || !CONSENT_VERSIONS.has(consentVersion))
+    return json({ ok: false, error: "consent_required" }, 400);
 
   const priceView = optionalChoice(body.price_view, PRICE_VIEWS);
   const tool = optionalChoice(body.tool, TOOLS);
