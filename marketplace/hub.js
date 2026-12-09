@@ -40,8 +40,8 @@
       "soonOne": "{n} flow kommer snart",
       "soonMany": "{n} flows kommer snart",
       "soonTail": "og står nedenfor. Book en gennemgang, så viser vi, hvordan det kan køre.",
-      "readyCount": "{n} klar til installation, bedste match først",
-      "nothingReady": "Intet er klar til installation",
+      "readyCount": "Klar til installation: {n}, bedste match først",
+      "nothingReady": "Intet er klart til installation",
       "groupSuffix": ", {group}-gruppe",
       "clear": "Ryd filtre"
     }
