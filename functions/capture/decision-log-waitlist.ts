@@ -1,19 +1,17 @@
 // Cloudflare Pages Function: /capture/decision-log-waitlist
-// Sign-up endpoint for the Decision log demand test page on https://vaerksted.ai (a static page that cannot hold a key).
+// Sign-up endpoint for the Decision log demand test page on https://decisions.vaerksted.ai (a static page that cannot hold a key).
 // Flow: validate -> consent check -> Turnstile verify -> Resend contact (no segment).
 // Fails closed: with no RESEND_API_KEY or TURNSTILE_SECRET it returns 503 and stores nothing,
 // and without consent=true nothing is stored. The wording version, source and consent time are stored on the contact.
 // The contact is not added to a segment: the Resend plan has 3 segments, all in use.
 // Count sign-ups by filtering on consent_source and signup_source.
-// The Resend contact properties price_view, ai_tool and signup_source must exist before this is used.
+// The Resend contact property signup_source must exist before this is used.
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 // Wording version set by PMM on the page form (hidden field consent_version).
 const CONSENT_VERSIONS = new Set(["decision-log-v1"]);
 const CONSENT_SOURCE = "decision-log-waitlist";
-const ALLOWED_ORIGIN = "https://vaerksted.ai";
-const PRICE_VIEWS = new Set(["too_high", "about_right", "too_low"]);
-const TOOLS = new Set(["claude", "chatgpt", "cursor", "other"]);
+const ALLOWED_ORIGIN = "https://decisions.vaerksted.ai";
 const SOURCE_RE = /^[A-Za-z0-9_-]{1,40}$/;
 
 interface Env {
@@ -58,10 +56,8 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
   if (!(body.consent === true || body.consent === "true") || !CONSENT_VERSIONS.has(consentVersion))
     return json({ ok: false, error: "consent_required" }, 400);
 
-  const priceView = optionalChoice(body.price_view, PRICE_VIEWS);
-  const tool = optionalChoice(body.tool, TOOLS);
   const source = optionalSource(body.source);
-  if (priceView === null || tool === null || source === null) return json({ ok: false, error: "invalid_field" }, 400);
+  if (source === null) return json({ ok: false, error: "invalid_field" }, 400);
 
   const { RESEND_API_KEY, TURNSTILE_SECRET } = context.env;
   if (!RESEND_API_KEY || !TURNSTILE_SECRET) return json({ ok: false, error: "not_configured" }, 503);
@@ -85,8 +81,6 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
     consent_wording_version: consentVersion,
     signup_source: source,
   };
-  if (priceView) properties.price_view = priceView;
-  if (tool) properties.ai_tool = tool;
 
   const res = await fetch("https://api.resend.com/contacts", {
     method: "POST",
@@ -100,12 +94,6 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
   if (!res.ok && res.status !== 409) return json({ ok: false, error: "delivery_failed" }, 502);
   return json({ ok: true });
 };
-
-// Returns the value if allowed, "" if absent or empty, null if present but outside the list.
-function optionalChoice(value: unknown, allowed: Set<string>): string | null {
-  if (value === undefined || value === null || value === "") return "";
-  return typeof value === "string" && allowed.has(value) ? value : null;
-}
 
 // Returns the source, "direct" if absent or empty, null if present but malformed.
 function optionalSource(value: unknown): string | null {
