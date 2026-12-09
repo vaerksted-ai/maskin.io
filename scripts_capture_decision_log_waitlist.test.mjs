@@ -47,24 +47,24 @@ async function post(body, env = ENV, opts) {
 }
 
 test("stores a contact with properties and lowercased email", async () => {
-  const { res, json, calls } = await post(valid({ price_view: "about_right", tool: "claude", source: "linkedin-1" }));
+  const { res, json, calls } = await post(valid({ source: "linkedin-1" }));
   assert.equal(res.status, 200);
   assert.deepEqual(json, { ok: true });
-  assert.equal(res.headers.get("access-control-allow-origin"), "https://vaerksted.ai");
+  assert.equal(res.headers.get("access-control-allow-origin"), "https://decisions.vaerksted.ai");
   const sent = JSON.parse(calls.find((c) => c.url === "https://api.resend.com/contacts").init.body);
   assert.equal(sent.email, "a@example.com");
   assert.equal(sent.unsubscribed, false);
   assert.equal(sent.segments, undefined);
   assert.equal(sent.properties.consent_source, "decision-log-waitlist");
   assert.equal(sent.properties.consent_wording_version, VERSION);
-  assert.equal(sent.properties.price_view, "about_right");
-  assert.equal(sent.properties.ai_tool, "claude");
+  assert.equal("price_view" in sent.properties, false);
+  assert.equal("ai_tool" in sent.properties, false);
   assert.equal(sent.properties.signup_source, "linkedin-1");
   assert.ok(!Number.isNaN(Date.parse(sent.properties.consent_time)));
 });
 
-test("optional fields may be empty; source defaults to direct", async () => {
-  const { json, calls } = await post(valid({ price_view: "", tool: null }));
+test("source defaults to direct and unused fields are ignored", async () => {
+  const { json, calls } = await post(valid({ price_view: "about_right", tool: "claude" }));
   assert.equal(json.ok, true);
   const sent = JSON.parse(calls.find((c) => c.url.includes("resend")).init.body);
   assert.equal(sent.properties.signup_source, "direct");
@@ -72,8 +72,8 @@ test("optional fields may be empty; source defaults to direct", async () => {
   assert.equal("ai_tool" in sent.properties, false);
 });
 
-test("rejects values outside the lists and stores nothing", async () => {
-  for (const extra of [{ price_view: "cheap" }, { tool: "gemini" }, { source: "a b" }, { source: "x".repeat(41) }, { source: 5 }]) {
+test("rejects a malformed source and stores nothing", async () => {
+  for (const extra of [{ source: "a b" }, { source: "x".repeat(41) }, { source: 5 }]) {
     const { res, json, calls } = await post(valid(extra));
     assert.equal(res.status, 400, JSON.stringify(extra));
     assert.equal(json.error, "invalid_field");
@@ -147,7 +147,7 @@ test("duplicate address (409) counts as success; other Resend errors are 502", a
   assert.equal(bad.json.error, "delivery_failed");
 });
 
-test("OPTIONS answers with CORS for vaerksted.ai only", async () => {
+test("OPTIONS answers with CORS for decisions.vaerksted.ai only", async () => {
   const res = await onRequestOptions({
     request: new Request("https://maskin.io/capture/decision-log-waitlist", {
       method: "OPTIONS",
@@ -156,7 +156,7 @@ test("OPTIONS answers with CORS for vaerksted.ai only", async () => {
     waitUntil() {},
   });
   assert.equal(res.status, 204);
-  assert.equal(res.headers.get("access-control-allow-origin"), "https://vaerksted.ai");
+  assert.equal(res.headers.get("access-control-allow-origin"), "https://decisions.vaerksted.ai");
   assert.match(res.headers.get("access-control-allow-methods"), /POST/);
 });
 
@@ -168,8 +168,6 @@ test("accepts the urlencoded form the page posts, with the Cloudflare widget fie
       consent: "true",
       consent_version: VERSION,
       "cf-turnstile-response": "tok",
-      price_view: "too_low",
-      tool: "cursor",
       source: "li-sebastian",
       company: "",
     });
@@ -183,10 +181,9 @@ test("accepts the urlencoded form the page posts, with the Cloudflare widget fie
       waitUntil() {},
     });
     assert.equal(res.status, 200);
-    assert.equal(res.headers.get("access-control-allow-origin"), "https://vaerksted.ai");
+    assert.equal(res.headers.get("access-control-allow-origin"), "https://decisions.vaerksted.ai");
     const sent = JSON.parse(stub.calls.find((c) => c.url.includes("resend")).init.body);
     assert.equal(sent.email, "b@example.com");
-    assert.equal(sent.properties.ai_tool, "cursor");
     assert.equal(sent.properties.signup_source, "li-sebastian");
   } finally {
     stub.restore();
