@@ -9,7 +9,9 @@
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 // Wording version set by PMM on the page form (hidden field consent_version).
-const CONSENT_VERSIONS = new Set(["decision-log-v1"]);
+// v1 is the wording up to 9 Dec 2026; v2 is the present-tense wording. Both stay accepted so the endpoint
+// works before and after the page deploys. The wording stored with each sign-up is the version that was posted.
+const CONSENT_VERSIONS = new Set(["decision-log-v1", "decision-log-v2"]);
 const CONSENT_SOURCE = "decision-log-waitlist";
 const ALLOWED_ORIGIN = "https://protokol.vaerksted.ai";
 const SOURCE_RE = /^[A-Za-z0-9_-]{1,40}$/;
