@@ -1,5 +1,5 @@
 // Cloudflare Pages Function: /capture/decision-log-waitlist
-// Sign-up endpoint for the Decision log demand test page on https://decisions.vaerksted.ai (a static page that cannot hold a key).
+// Sign-up endpoint for the Decision log demand test page on https://protokol.vaerksted.ai (a static page that cannot hold a key).
 // Flow: validate -> consent check -> Turnstile verify -> Resend contact (no segment).
 // Fails closed: with no RESEND_API_KEY or TURNSTILE_SECRET it returns 503 and stores nothing,
 // and without consent=true nothing is stored. The wording version, source and consent time are stored on the contact.
@@ -11,7 +11,7 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 // Wording version set by PMM on the page form (hidden field consent_version).
 const CONSENT_VERSIONS = new Set(["decision-log-v1"]);
 const CONSENT_SOURCE = "decision-log-waitlist";
-const ALLOWED_ORIGIN = "https://decisions.vaerksted.ai";
+const ALLOWED_ORIGIN = "https://protokol.vaerksted.ai";
 const SOURCE_RE = /^[A-Za-z0-9_-]{1,40}$/;
 
 interface Env {
