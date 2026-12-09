@@ -7,7 +7,10 @@
     "home": { "en": "/", "da": "/da/", "sv": "/sv/" },
     "accounting": { "en": "/marketplace/accounting/", "da": "/da/bogforing/" },
     "marketplace": { "en": "/marketplace/", "da": "/da/marketplace/" },
-    "supplier-watch": { "en": "/marketplace/supplier-watch/", "da": "/da/leverandoerovervaagning/" }
+    "supplier-watch": { "en": "/marketplace/supplier-watch/", "da": "/da/leverandoerovervaagning/" },
+    "customer-voice": { "en": "/marketplace/customer-voice/", "da": "/da/kundernes-stemme/" },
+    "meeting-loop": { "en": "/marketplace/meeting-loop/", "da": "/da/moedeindsigt/" },
+    "product-release": { "en": "/marketplace/product-release/", "da": "/da/produktudgivelse/" }
   },
   "pages": [
     {
@@ -73,6 +76,33 @@
       "lang_group": "supplier-watch",
       "follows": "/marketplace/supplier-watch/",
       "checked_on": "2026-12-08"
+    },
+    {
+      "path": "/da/kundernes-stemme/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "kundernes stemme",
+      "lang_group": "customer-voice",
+      "follows": "/marketplace/customer-voice/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "path": "/da/moedeindsigt/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "mødeindsigt",
+      "lang_group": "meeting-loop",
+      "follows": "/marketplace/meeting-loop/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "path": "/da/produktudgivelse/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "produktudgivelse",
+      "lang_group": "product-release",
+      "follows": "/marketplace/product-release/",
+      "checked_on": "2026-12-09"
     },
     {
       "path": "/da/taerskelvaerdier-udbud/",

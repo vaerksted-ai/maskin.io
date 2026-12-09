@@ -1,0 +1,24 @@
+{
+  "fields": {
+    "out": "marketplace/product-release/index.html",
+    "lang": "en",
+    "og_locale": "en_US",
+    "canonical_path": "marketplace/product-release/",
+    "home_href": "/",
+    "hub_href": "/marketplace/"
+  },
+  "strings": {
+    "title_tag": "Product Release: ship notes that are really live &mdash; Maskin",
+    "description": "Run Product release in Maskin so your team gets merged work out to customers with notes that are really live while Maskin bundles changes and checks release...",
+    "og_title": "Get merged work to customers with notes that are really live.",
+    "tw_title": "Get merged work to customers with notes that are really live.",
+    "og_image": "og-image-product-release.png",
+    "og_image_alt": "Get merged work to customers with notes that are really live. The product release flow.",
+    "date_published": "2026-11-18T00:00:00Z",
+    "date_modified": "2026-11-18T00:00:00Z",
+    "ld.headline": "Get merged work to customers with notes that are really live.",
+    "ld.name": "Get merged work to customers with notes that are really live.",
+    "ld.crumb_flow": "The product release flow",
+    "ld.description": "Run Product release in Maskin so your team gets merged work out to customers with notes that are really live while Maskin bundles changes and checks release..."
+  }
+}
