@@ -9,16 +9,16 @@
   },
   "strings": {
     "title_tag": "Product Release: få ændringer ud med opdaterede noter | Maskin",
-    "description": "Kør Product Release i Maskin, så teamet får flettede ændringer ud til kunderne med opdaterede noter. Maskin samler ændringerne og tjekker udgivelsens status...",
-    "og_title": "Få flettede ændringer ud til kunderne med opdaterede noter.",
-    "tw_title": "Få flettede ændringer ud til kunderne med opdaterede noter.",
+    "description": "Kør Product Release i Maskin, så teamet får mergede ændringer ud til kunderne med udgivelsesnoter. Maskin samler ændringerne og tjekker udgivelsens status.",
+    "og_title": "Få mergede ændringer ud til kunderne med udgivelsesnoter.",
+    "tw_title": "Få mergede ændringer ud til kunderne med udgivelsesnoter.",
     "og_image": "og-image-product-release.png",
-    "og_image_alt": "Få flettede ændringer ud til kunderne med opdaterede noter. Flowet Product Release.",
+    "og_image_alt": "Få mergede ændringer ud til kunderne med udgivelsesnoter. Product Release-flowet.",
     "date_published": "2026-12-09T00:00:00Z",
     "date_modified": "2026-12-09T00:00:00Z",
-    "ld.headline": "Få flettede ændringer ud til kunderne med opdaterede noter.",
-    "ld.name": "Få flettede ændringer ud til kunderne med opdaterede noter.",
-    "ld.crumb_flow": "Flowet Product Release",
-    "ld.description": "Kør Product Release i Maskin, så teamet får flettede ændringer ud til kunderne med opdaterede noter. Maskin samler ændringerne og tjekker udgivelsens status..."
+    "ld.headline": "Få mergede ændringer ud til kunderne med udgivelsesnoter.",
+    "ld.name": "Få mergede ændringer ud til kunderne med udgivelsesnoter.",
+    "ld.crumb_flow": "Product Release-flowet",
+    "ld.description": "Kør Product Release i Maskin, så teamet får mergede ændringer ud til kunderne med udgivelsesnoter. Maskin samler ændringerne og tjekker udgivelsens status."
   }
 }
