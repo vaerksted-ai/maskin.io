@@ -29,7 +29,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@1,400&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"Article","headline":"Den konkurrencedygtige produktionsvirksomhed","description":"Hvordan bygger du en produktionsvirksomhed, der er mere intelligent, produktiv og uafhængig, ikke bare mere digital?","datePublished":"2026-12-09","dateModified":"2026-12-09","inLanguage":"da","mainEntityOfPage":"https://maskin.io/rapport/produktionsvirksomhed/","author":{"@type":"Organization","name":"Maskin","url":"https://maskin.io/"},"publisher":{"@type":"Organization","name":"Maskin","url":"https://maskin.io/"},"image":"https://maskin.io/og-image-rapport-produktionsvirksomhed.png"},
+{"@type":"Article","headline":"Den konkurrencedygtige produktionsvirksomhed","description":"Hvordan bygger du en produktionsvirksomhed, der er mere intelligent, produktiv og uafhængig, ikke bare mere digital?","datePublished":"2026-12-09","dateModified":"2026-12-11","inLanguage":"da","mainEntityOfPage":"https://maskin.io/rapport/produktionsvirksomhed/","author":{"@type":"Organization","name":"Maskin","url":"https://maskin.io/"},"publisher":{"@type":"Organization","name":"Maskin","url":"https://maskin.io/"},"image":"https://maskin.io/og-image-rapport-produktionsvirksomhed.png"},
 {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Maskin","item":"https://maskin.io/"},{"@type":"ListItem","position":2,"name":"Den konkurrencedygtige produktionsvirksomhed","item":"https://maskin.io/rapport/produktionsvirksomhed/"}]}
 ]}
 </script>
@@ -130,15 +130,14 @@ b{font-weight:700}
 .cc .tags{margin-bottom:8px}
 .cc p{margin:0 0 10px;font-size:17px;line-height:1.5}
 
-/* figures (HTML, same words as figures 1 to 3 in the PDF) */
+/* figures (HTML, same words as figures 1 and 2 in the PDF) */
 .fig{background:var(--linen);border-radius:14px;padding:16px 16px 14px;margin:20px 0 22px}
 .fh{font-size:16px;font-weight:600;line-height:1.3;margin-bottom:14px}
 .fn{color:var(--ac);font-weight:700;margin-right:6px}
 .fig ol{list-style:none;margin:0;padding:0}
 .fig li{margin:0;padding:0}
 .fig li i{flex:none;width:28px;height:28px;border-radius:50%;background:var(--ac);color:#fff;font-style:normal;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
-.f1c{background:var(--ink);color:#fff;border-radius:12px;padding:14px 16px;text-align:center;font-size:19px;margin-bottom:10px}
-.f1l li,.f2l li{display:flex;align-items:center;gap:12px;background:#fff;border:1.5px solid var(--ac);border-radius:12px;padding:10px 14px;margin-bottom:8px;font-size:17px;font-weight:600;line-height:1.3}
+.f2l li{display:flex;align-items:center;gap:12px;background:#fff;border:1.5px solid var(--ac);border-radius:12px;padding:10px 14px;margin-bottom:8px;font-size:17px;font-weight:600;line-height:1.3}
 .f2t{font-size:16px;font-weight:600;margin:14px 0 8px!important}
 .f2w{display:flex;gap:4px}
 .f2w li{flex:1;border-radius:6px;padding:10px 4px;text-align:center;font-size:15px;font-weight:600;color:var(--ink)}
@@ -151,14 +150,6 @@ b{font-weight:700}
 .f3l li.on{background:var(--ac);color:#fff}
 .f3l li.on i{background:#fff;color:var(--ac)}
 
-/* kilder toggle */
-.kilder{margin:4px 0 0}
-.kilder summary{list-style:none;display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 16px 0 14px;border:1.5px solid currentColor;border-radius:10px;font-size:16px;font-weight:600;cursor:pointer;color:var(--ink)}
-.kilder summary::-webkit-details-marker{display:none}
-.kilder summary::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
-.kilder[open] summary::after{transform:rotate(225deg) translate(-2px,0)}
-.kilder .sp{margin:12px 0 4px}
-
 /* bands */
 .band{padding:56px 0 52px;color:#fff}
 .band.blue{background:var(--ac)}
@@ -170,7 +161,6 @@ b{font-weight:700}
 .band a{color:#fff}
 .band .sp{color:rgba(255,255,255,.88)}
 .band .sp a{color:#fff;text-decoration-color:rgba(255,255,255,.6)}
-.band .kilder summary{color:#fff}
 .bn{font-weight:700;margin:0 0 16px;line-height:1}
 .bn .num{display:block;font-size:clamp(96px,32vw,190px);line-height:.88;letter-spacing:-.055em}
 .bn .lab,.bn .post,.bn .pre{font-size:clamp(24px,6.6vw,34px);font-weight:600;letter-spacing:-.02em}
@@ -199,11 +189,18 @@ b{font-weight:700}
 /* self-check */
 .check{background:#fff;border:1.5px solid var(--ac);border-radius:16px;padding:18px 16px 16px;margin:8px 0 28px}
 .ch{font-size:22px;line-height:1.2;letter-spacing:-.02em;margin:0 0 14px}
-.qs{list-style:none;margin:0!important;padding:0;counter-reset:q}
-.qs li{counter-increment:q;margin:0 0 16px;padding:0}
-.qs fieldset{border:0;min-width:0}
-.qs legend{font-size:18px;line-height:1.4;font-weight:600;margin-bottom:10px;padding:0 0 0 0;float:left;width:100%}
-.qs .yn{clear:both;display:flex;gap:10px}
+.scp{font-size:15px;line-height:1.3;font-weight:700;color:var(--ac);letter-spacing:0;margin:0 0 10px}
+.scq{margin-bottom:18px!important}
+.scg{margin:0 0 18px}
+.scf{border:0;min-width:0;margin:0 0 18px}
+.scf legend{font-size:18px;line-height:1.4;font-weight:600;margin-bottom:10px;padding:0;float:left;width:100%}
+.lv{clear:both;display:flex;flex-direction:column;gap:8px}
+.lv button{display:flex;align-items:center;gap:12px;width:100%;min-height:48px;text-align:left;padding:10px 12px;border-radius:12px;border:2px solid var(--edge);background:#fff;color:var(--ink);font:600 16px/1.3 var(--ff);cursor:pointer}
+.lv button i{flex:none;width:24px;height:24px;border-radius:50%;background:var(--acd);color:var(--aci);font:700 13px/1 var(--ff);font-style:normal;display:flex;align-items:center;justify-content:center}
+.lv button:hover{border-color:var(--ac)}
+.lv button[aria-pressed="true"]{background:var(--ac);border-color:var(--ac);color:#fff}
+.lv button[aria-pressed="true"] i{background:#fff;color:var(--ac)}
+.yn{display:flex;gap:10px}
 .yn button{flex:1;min-height:48px;border-radius:12px;border:2px solid var(--edge);background:#fff;color:var(--ink);font:600 16px/1.1 var(--ff);cursor:pointer;padding:0 10px}
 .yn button:hover{border-color:var(--ac)}
 .yn button[aria-pressed="true"]{background:var(--ac);border-color:var(--ac);color:#fff}
@@ -211,6 +208,18 @@ b{font-weight:700}
 .result .rh{font-size:21px;line-height:1.25;font-weight:700;letter-spacing:-.015em;margin:0 0 8px}
 .result p{margin:0 0 10px;font-size:17px}
 .result .ract{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+.result .bars{display:grid;gap:14px;margin:0 0 12px}
+.b3 .bl{display:flex;justify-content:space-between;gap:12px;font-size:16px;font-weight:600;margin-bottom:6px}
+.s4{display:flex;gap:4px}
+.s4 i{flex:1;height:10px;border-radius:5px;background:#fff;border:1px solid var(--edge);position:relative}
+.s4 i.on{background:var(--ac);border-color:var(--ac)}
+.s4 i.mk::after{content:"";position:absolute;left:50%;top:-10px;margin-left:-5px;border:5px solid transparent;border-top-color:var(--ink);border-bottom:0}
+.result .b3 .sl{font-size:16px;line-height:1.4;margin:8px 0 0}
+.result .yard{font-size:14px;line-height:1.45;color:var(--ink2)}
+.result .nl{font-weight:700;margin-bottom:4px}
+.result .fb{border-top:1px solid var(--edge);margin-top:14px;padding-top:12px}
+.result .fb .fq{font-weight:600;margin:0 0 8px}
+.result .fb .thx{font-size:16px;margin:10px 0 0}
 .result .again{background:none;border:0;color:var(--aci);font:600 16px var(--ff);text-decoration:underline;min-height:44px;cursor:pointer;padding:0 6px}
 .close{padding-bottom:56px}
 .close h3.bk{font-size:clamp(22px,5.6vw,28px);line-height:1.2;letter-spacing:-.02em;margin:26px 0 12px;text-wrap:balance}
@@ -256,7 +265,6 @@ b{font-weight:700}
   <div class="hero-stat">
    <p class="num" aria-label="1 procent om året">1&nbsp;%<span class="per">om året</span></p>
    <p class="hl">Dansk industri uden for medicinalindustrien har øget produktiviteten med cirka 1 procent om året siden 2019.</p>
-   <p class="flag"><span class="tg">Danmark, industri uden for medicinal</span></p>
    <p class="srcline"><a href="https://www.danskindustri.dk/arkiv/analyser/2025/9/dansk-erhvervsliv-har-en-produktivitetsudfordring/">Dansk Industri</a> (DI, en brancheorganisation), september 2025, Danmark.</p>
   </div>
   <div class="hero-act"><a class="btn" href="https://maskin.io/bookseb" target="_blank" rel="noopener" data-book="hero">Book 30 min</a><p class="rt">Læsetid: 7 min</p></div>
@@ -267,12 +275,10 @@ b{font-weight:700}
  <div class="wrap">
   <h2 id="resume-h">Hvis du kun læser dette</h2>
   <ol class="sum">
-   <li>Fordelen går til dem, der forkorter vejen fra signal til beslutning.</li>
-   <li>Dansk industri uden for medicinalindustrien har øget produktiviteten med cirka 1 procent om året siden 2019 (Dansk Industri, september 2025).</li>
    <li>Vælg én afgrænset, informationskrævende opgave til en digital medarbejder, og kør den i 4 uger.</li>
-   <li>Kan jobbet køre på en anden model inden for én dag, mens procesviden bliver i jeres flow?</li>
+   <li>Behold arbejdsgang og procesviden i jeres eget flow, så I ejer jobbet.</li>
    <li>Vælg ét signal og lad en digital medarbejder følge kæden til beslutningen.</li>
-  </ol>
+</ol>
   <div class="sum-act">
    <a class="btn btn-ghost" href="mailto:?subject=Den%20konkurrencedygtige%20produktionsvirksomhed&amp;body=https%3A%2F%2Fmaskin.io%2Frapport%2Fproduktionsvirksomhed%2F" data-act="forward">Send til en kollega</a>
    <a class="btn btn-ghost" href="/rapport/produktionsvirksomhed/den-konkurrencedygtige-produktionsvirksomhed.pdf" download data-act="pdf">Download PDF</a>
@@ -285,10 +291,7 @@ b{font-weight:700}
   <p class="kick">Synspunktet</p>
   <h2>Fra signal til <i class="it">beslutning</i></h2>
   <p>Mange virksomheder ved, hvad der er på vej, men kan ikke handle på det. Fordelen går til dem, der forkorter vejen fra signal til beslutning.</p><p>Tre ting afgør det: hvordan arbejdet bliver udført, hvor uafhængig virksomheden er, og hvor hurtigt et signal bliver til en beslutning. AI er ét greb blandt flere, ikke selve emnet.</p><p>Når AI udfører et job, mener vi en digital medarbejder. Det er ikke endnu en chatbot. Den har et klart job, er koblet til en forretningsproces, arbejder inden for fastlagte rammer og måles på et resultat.</p>
-  <figure class="fig" id="fig1"><div class="fh"><span class="fn">Figur 1</span> En digital medarbejder har fire dele</div>
-<div class="f1"><div class="f1c"><b>Digital medarbejder</b></div>
-<ol class="f1l"><li><i>1</i><span>Et klart job</span></li><li><i>2</i><span>Koblet til en forretningsproces</span></li><li><i>3</i><span>Arbejder inden for fastlagte rammer</span></li><li><i>4</i><span>Måles på et resultat</span></li></ol></div></figure>
-  <p class="sp"><i>Kilder og forbehold:</i> Vores vurdering, baseret på de data og kilder, der følger.</p>
+  <p class="srcline">Vores vurdering, baseret på de data og kilder, der følger.</p>
  </div>
 </section>
 </div>
@@ -298,10 +301,8 @@ b{font-weight:700}
  <div class="wrap">
   <p class="kick">Del 1, Produktivitet og arbejde</p>
   <h2 class="bn"><span class="num">1&nbsp;%</span></h2>
-  <p class="flag"><span class="tg">Danmark, industri uden for medicinal</span></p>
-  <p class="srcline"><a href="https://www.danskindustri.dk/arkiv/analyser/2025/9/dansk-erhvervsliv-har-en-produktivitetsudfordring/">Dansk Industri</a> (DI, en brancheorganisation), september 2025, Danmark.</p>
-  <p>Dansk industri uden for medicinalindustrien har øget produktiviteten med cirka 1 procent om året siden 2019. Til sammenligning er tallet 2,3 procent om året for dansk erhvervsliv samlet. Tallet på 2,3 procent er ifølge Dansk Industri drevet af medicinalindustrien og af international handel og forarbejdning.</p><p class="flag"><span class="tg">Stor international undersøgelse, ikke dansk</span></p><p class="srcline">84 procent og cirka 1 ud af 5: <a href="https://www.deloitte.com/ch/en/Industries/industrial-construction/perspectives/ai-in-manufacturing.html">Deloitte</a>, AI in Manufacturing 2026 survey, 30. juni 2026, stor international undersøgelse, ikke dansk.</p><p>84 procent af producenterne rapporterer målbar værdi fra AI. Kun cirka 1 ud af 5 anvendelser er udbredt på tværs af produktionssteder.</p>
-  <details class="kilder" data-sec="1pct"><summary>Kilder</summary><p class="sp"><i>Kilder og forbehold:</i> 1 procent og 2,3 procent: <a href="https://www.danskindustri.dk/arkiv/analyser/2025/9/dansk-erhvervsliv-har-en-produktivitetsudfordring/">Dansk Industri</a> (DI, en brancheorganisation), september 2025, Danmark. DI siger, at medicinalindustrien og international handel og forarbejdning driver væksten på 2,3 procent. Det vil sige køb og videresalg af varer i udlandet eller forarbejdning dér. 84 procent og cirka 1 ud af 5: <a href="https://www.deloitte.com/ch/en/Industries/industrial-construction/perspectives/ai-in-manufacturing.html">Deloitte</a>, AI in Manufacturing 2026 survey, 30. juni 2026, stor international undersøgelse, ikke dansk.</p></details>
+  <p class="srcline"><a href="https://www.danskindustri.dk/arkiv/analyser/2025/9/dansk-erhvervsliv-har-en-produktivitetsudfordring/">Dansk Industri</a> (DI, en brancheorganisation), september 2025, Danmark, industri uden for medicinal.</p>
+  <p>Til sammenligning er tallet 2,3 procent om året for dansk erhvervsliv samlet. Tallet på 2,3 procent er ifølge Dansk Industri drevet af medicinalindustrien og af international handel og forarbejdning. Det vil sige køb og videresalg af varer i udlandet eller forarbejdning dér.</p><p class="srcline">84 procent og cirka 1 ud af 5: <a href="https://www.deloitte.com/ch/en/Industries/industrial-construction/perspectives/ai-in-manufacturing.html">Deloitte</a>, AI in Manufacturing 2026 survey, 30. juni 2026, stor international undersøgelse, ikke dansk.</p><p>84 procent af producenterne rapporterer målbar værdi fra AI. Kun cirka 1 ud af 5 anvendelser er udbredt på tværs af produktionssteder.</p>
  </div>
 </section>
 
@@ -309,10 +310,9 @@ b{font-weight:700}
  <div class="wrap">
   <p class="kick">Del 1, Produktivitet og arbejde</p>
   <h2>Klar opgave. Klar <i class="it">test.</i></h2>
-  <div class="cards"><div class="cc"><div class="tags"><span class="tg">rapporteret af virksomheden</span></div><p><b>Bosch.</b> Hjælper operatører med at finde og udbedre fejl på produktionsmaskiner ved hjælp af manualer og maskinhistorik. Bosch rapporterer, at fejl blev løst op til ti gange hurtigere i et pilotprojekt, og at resultaterne på dag to var på niveau med erfarne eksperters.</p></div><div class="cc"><div class="tags"><span class="tg">rapporteret af virksomheden</span><span class="tg">grossist, ikke producent</span></div><p><b>Lemvigh-Müller</b>, en dansk grossist, ikke en producent. Tre agenter læser leverandørmails og PDF-filer, matcher ordrebekræftelser med ordrer i SAP og markerer afvigelser. Artiklen fra SAP Denmark siger, at det er for tidligt at måle de fulde effekter på kundeoplevelser, fejl og klager.</p></div></div>
-  <p>Begge eksempler handler om afgrænsede, informationskrævende opgaver med et klart rigtigt eller forkert svar. I det ene eksempel, der rapporterer en effekt på medarbejdere, nåede operatørerne i Boschs pilotprojekt hos Sick resultater på niveau med erfarne eksperter på dag to. Ingen af de cases, vi har læst, viser, at en stilling blev nedlagt.</p>
-  <p class="srcline">Alle tal er rapporteret af virksomheden eller dens leverandør, og ingen er målt uafhængigt.</p>
-  <details class="kilder" data-sec="cases"><summary>Kilder</summary><p class="sp"><i>Kilder og forbehold:</i> <a href="https://www.bosch.com/stories/agentic-ai-manufacturing-production/">Bosch</a>, 2025, pilotprojekt på Sicks fabrik i Waldkirch. <a href="https://news.sap.com/denmark/?p=6440">SAP Denmark news</a>, 22. juni 2026, resultatet er planlagt, ikke målt. Alle tal er rapporteret af virksomheden eller dens leverandør, og ingen er målt uafhængigt.</p></details>
+  <div class="cards"><div class="cc"><p><b>Bosch.</b> Hjælper operatører med at finde og udbedre fejl på produktionsmaskiner ved hjælp af manualer og maskinhistorik. Bosch rapporterer, at fejl blev løst op til ti gange hurtigere i et pilotprojekt, og at resultaterne på dag to var på niveau med erfarne eksperters.</p></div><div class="cc"><div class="tags"><span class="tg">grossist, ikke producent</span></div><p><b>Lemvigh-Müller</b>, en dansk grossist, ikke en producent. Tre agenter læser leverandørmails og PDF-filer, matcher ordrebekræftelser med ordrer i SAP og markerer afvigelser. Artiklen fra SAP Denmark siger, at det er for tidligt at måle de fulde effekter på kundeoplevelser, fejl og klager.</p></div></div>
+  <p>Begge eksempler handler om afgrænsede, informationskrævende opgaver med et klart rigtigt eller forkert svar. Ingen af de cases, vi har læst, viser, at en stilling blev nedlagt.</p>
+  <p class="srcline"><a href="https://www.bosch.com/stories/agentic-ai-manufacturing-production/">Bosch</a>, 2025, pilotprojekt på Sicks fabrik i Waldkirch. <a href="https://news.sap.com/denmark/?p=6440">SAP Denmark news</a>, 22. juni 2026, resultatet er planlagt, ikke målt. Alle tal er rapporteret af virksomheden eller dens leverandør, og ingen er målt uafhængigt.</p>
  </div>
 </section>
 
@@ -321,16 +321,13 @@ b{font-weight:700}
   <p class="kick">Del 1, Gør det næste</p>
   <h2>Ét job. Fire <i class="it">uger.</i></h2>
   <p>Vælg én afgrænset, informationskrævende opgave til en digital medarbejder, for eksempel fejldiagnose eller ordrematch. Skriv følgende ned:</p>
-  <ul><li>Ejeren af opgaven, én navngiven person.</li><li>Resultattallet, for eksempel timer til at løse en fejl.</li><li>Testen, der viser, om svaret er rigtigt eller forkert.</li><li>Hvor undtagelser sendes hen, så et menneske kan håndtere dem.</li></ul>
-  <p>Kør opgaven i 4 uger. Sammenlign derefter resultattallet med udgangspunktet.</p>
-  <figure class="fig" id="fig2"><div class="fh"><span class="fn">Figur 2</span> Ét job: fire ting at skrive ned, derefter fire uger</div>
-<ol class="f2l"><li><i>1</i><span>Ejeren af opgaven, én navngiven person</span></li><li><i>2</i><span>Resultattallet</span></li><li><i>3</i><span>Testen for rigtigt eller forkert</span></li><li><i>4</i><span>Hvor undtagelser sendes hen</span></li></ol>
+  <figure class="fig" id="fig1"><div class="fh"><span class="fn">Figur 1</span> Ét job: fire ting at skrive ned, derefter fire uger</div>
+<ol class="f2l"><li><i>1</i><span>Ejeren af opgaven, én navngiven person</span></li><li><i>2</i><span>Resultattallet, for eksempel timer til at løse en fejl</span></li><li><i>3</i><span>Testen, der viser, om svaret er rigtigt eller forkert</span></li><li><i>4</i><span>Hvor undtagelser sendes hen, så et menneske kan håndtere dem</span></li></ol>
 <p class="f2t">Kør opgaven i 4 uger</p>
 <ol class="f2w"><li class="w1">Uge 1</li><li class="w2">Uge 2</li><li class="w3">Uge 3</li><li class="w4">Uge 4</li></ol>
 <p class="f2c">Sammenlign derefter resultattallet med udgangspunktet</p></figure>
   <p>Regn på den samlede omkostning, ikke kun modellen. I én illustrativ model udgør modelgebyrer kun 9,4 procent af en AI-agents månedlige driftsomkostning. Resten går til data, styring, overvågning og tilsyn. Del arbejdet opgave for opgave. Danske regler forventer, at medarbejderrepræsentanter inddrages. Når rutineopgaver fjernes, forsvinder også en måde, medarbejdere opbygger dømmekraft på. Planlæg derfor, hvordan den læring skal erstattes.</p>
-  <p class="srcline">De fire trin er vores vurdering, ikke et fund. 9,4 procent, opdelingen opgave for opgave og advarslen om dømmekraft: <a href="https://www.conference-board.org/press/unlock-value-ofAI-agents">The Conference Board</a>, 24. september 2026, illustrativ model fra USA, ikke et målt gennemsnit.</p>
-  <details class="kilder" data-sec="next1"><summary>Kilder</summary><p class="sp"><i>Kilder og forbehold:</i> De fire trin er vores vurdering, ikke et fund. 9,4 procent, opdelingen opgave for opgave og advarslen om dømmekraft: <a href="https://www.conference-board.org/press/unlock-value-ofAI-agents">The Conference Board</a>, 24. september 2026, illustrativ model fra USA, ikke et målt gennemsnit. Danske regler: <a href="https://www.danskindustri.dk/vi-radgiver-dig/personale/medarbejderreprasentanter-og-samarbejde/samarbejdsaftalen">DI-vejledning</a>, opdateret 1. februar 2026, ikke lovteksterne. Ikke juridisk rådgivning.</p></details>
+  <p class="srcline">De fire trin er vores vurdering, ikke et fund. 9,4 procent, opdelingen opgave for opgave og advarslen om dømmekraft: <a href="https://www.conference-board.org/press/unlock-value-ofAI-agents">The Conference Board</a>, 24. september 2026, illustrativ model fra USA, ikke et målt gennemsnit. Danske regler: <a href="https://www.danskindustri.dk/vi-radgiver-dig/personale/medarbejderreprasentanter-og-samarbejde/samarbejdsaftalen">DI-vejledning</a>, opdateret 1. februar 2026, ikke lovteksterne. Ikke juridisk rådgivning.</p>
   <div class="cta"><a class="btn" href="https://maskin.io/bookseb" target="_blank" rel="noopener" data-book="after-del1">Book 30 min</a></div>
  </div>
 </section>
@@ -345,10 +342,8 @@ b{font-weight:700}
    <span class="pair"><span class="num">71&nbsp;%</span> <span class="lab">køber derfra.</span></span>
   </h2>
   <div class="meters" aria-hidden="true"><div class="meter" style="--v:85%"><b></b></div><div class="meter" style="--v:71%"><b></b></div></div>
-  <p class="flag"><span class="tg">Alle brancher, ikke tal for producenter</span></p>
-  <p class="srcline"><a href="https://www.bitkom.org/Presse/Presseinformation/Deutsche-Cloud-4-von-10-Unternehmen-wuerden-Abstriche-in-Kauf-nehmen">Bitkom</a>, 17. juni 2026, 603 tyske virksomheder med 20 eller flere ansatte, alle brancher.</p>
-  <p>85 procent af tyske virksomheder på tværs af brancher siger, at Tyskland er for afhængig af amerikanske cloududbydere. 71 procent køber cloud fra USA. Det er ikke tal for producenter.</p><p class="flag"><span class="tg">Store danske virksomheder, alle brancher</span></p><p class="srcline">1 ud af 10: <a href="https://www.ramboll.com/da-dk/nyheder/danske-virksomheder-ser-risikoen-men-fa-handler-pa-digital-suveraenitet">Rambøll</a>, 24. november 2026, 130 CEOs og CIOs i store danske virksomheder, alle brancher.</p><p>I Danmark har kun 1 ud af 10 store virksomheder på tværs af brancher en klar strategi for at mindske afhængigheden af udenlandske teknologileverandører.</p>
-  <details class="kilder" data-sec="85-71"><summary>Kilder</summary><p class="sp"><i>Kilder og forbehold:</i> 85 procent og 71 procent: <a href="https://www.bitkom.org/Presse/Presseinformation/Deutsche-Cloud-4-von-10-Unternehmen-wuerden-Abstriche-in-Kauf-nehmen">Bitkom</a>, 17. juni 2026, 603 tyske virksomheder med 20 eller flere ansatte, alle brancher. 1 ud af 10: <a href="https://www.ramboll.com/da-dk/nyheder/danske-virksomheder-ser-risikoen-men-fa-handler-pa-digital-suveraenitet">Rambøll</a>, 24. november 2026, 130 CEOs og CIOs i store danske virksomheder, alle brancher.</p></details>
+  <p class="srcline"><a href="https://www.bitkom.org/Presse/Presseinformation/Deutsche-Cloud-4-von-10-Unternehmen-wuerden-Abstriche-in-Kauf-nehmen">Bitkom</a>, 17. juni 2026, 603 tyske virksomheder med 20 eller flere ansatte, alle brancher, ikke tal for producenter.</p>
+  <p>85 procent af tyske virksomheder på tværs af brancher siger, at Tyskland er for afhængig af amerikanske cloududbydere. 71 procent køber cloud fra USA.</p><p class="srcline">1 ud af 10: <a href="https://www.ramboll.com/da-dk/nyheder/danske-virksomheder-ser-risikoen-men-fa-handler-pa-digital-suveraenitet">Rambøll</a>, 24. november 2026, 130 CEOs og CIOs i store danske virksomheder, alle brancher.</p><p>I Danmark har kun 1 ud af 10 store virksomheder på tværs af brancher en klar strategi for at mindske afhængigheden af udenlandske teknologileverandører.</p>
  </div>
 </section>
 
@@ -356,10 +351,8 @@ b{font-weight:700}
  <div class="wrap">
   <p class="kick">Del 2, Uafhængighed</p>
   <h2 class="bn" aria-label="Næsten 6 uger"><span class="pre">Næsten</span> <span class="num">6</span> <span class="post">uger</span></h2>
-  <p class="flag"><span class="tg">Én tysk virksomhed</span></p>
-  <p class="srcline">ZEGO: <a href="https://www.theregister.com/cyber-crime/2026/07/13/german-firm-files-for-insolvency-blames-cybercrims-who-shut-down-production-for-6-weeks/5270524">The Register</a>, 13. juli 2026.</p>
-  <p>Den tyske producent ZEGO mistede næsten 6 ugers produktion efter et cyberangreb den 29. marts 2026 og ansøgte om insolvensbehandling. Jaguar Land Rover fik en lånegaranti fra den britiske regering på op til 1,5 mia. GBP for at støtte sin forsyningskæde efter et angreb på virksomhedens egne systemer. Det gælder Storbritannien, ikke EU.</p><p>Robusthed handler om, hvor mange dage du kan drive virksomheden uden et kritisk system, uanset hvor softwaren ligger.</p><p class="flag"><span class="tg">EU Data Act</span></p><p class="srcline">Gebyrer ved skift: <a href="https://www.dlapiper.com/en-at/insights/publications/2025/07/understanding-switching-termination-rights-under-the-data-act">DLA Piper</a> (advokatfirma), 31. juli 2025, EU Data Act.</p><p>12. januar 2027: Cloududbydere må ikke længere opkræve gebyrer for skift. At gebyret fjernes, fjerner ikke det tekniske og driftsmæssige arbejde med at skifte.</p>
-  <details class="kilder" data-sec="6uger"><summary>Kilder</summary><p class="sp"><i>Kilder og forbehold:</i> ZEGO: <a href="https://www.theregister.com/cyber-crime/2026/07/13/german-firm-files-for-insolvency-blames-cybercrims-who-shut-down-production-for-6-weeks/5270524">The Register</a>, 13. juli 2026. Jaguar Land Rover: <a href="https://www.gov.uk/government/news/government-backs-jaguar-land-rover-with-15-billion-loan-guarantee">GOV.UK</a>, 28. september 2025, Storbritannien, ikke EU. Gebyrer ved skift: <a href="https://www.dlapiper.com/en-at/insights/publications/2025/07/understanding-switching-termination-rights-under-the-data-act">DLA Piper</a> (advokatfirma), 31. juli 2025, EU Data Act.</p></details>
+  <p class="srcline">ZEGO: <a href="https://www.theregister.com/cyber-crime/2026/07/13/german-firm-files-for-insolvency-blames-cybercrims-who-shut-down-production-for-6-weeks/5270524">The Register</a>, 13. juli 2026, én tysk virksomhed.</p>
+  <p>Den tyske producent ZEGO mistede næsten 6 ugers produktion efter et cyberangreb den 29. marts 2026 og ansøgte om insolvensbehandling.</p><p>Robusthed handler om, hvor mange dage du kan drive virksomheden uden et kritisk system, uanset hvor softwaren ligger.</p><p class="srcline">Gebyrer ved skift: <a href="https://www.dlapiper.com/en-at/insights/publications/2025/07/understanding-switching-termination-rights-under-the-data-act">DLA Piper</a> (advokatfirma), 31. juli 2025, EU Data Act.</p><p>12. januar 2027: Cloududbydere må ikke længere opkræve gebyrer for skift. At gebyret fjernes, fjerner ikke det tekniske og driftsmæssige arbejde med at skifte.</p>
  </div>
 </section>
 
@@ -370,7 +363,7 @@ b{font-weight:700}
   <p>Hvis vores AI-leverandør ændrede sine vilkår, hævede priserne eller ikke længere var tilgængelig, ville vi så stadig eje arbejdsgangen, forretningslogikken, dataene og evnen til at holde driften i gang?</p><p>For hvert AI-job skal den digitale medarbejders arbejde være koblet til et flow, I forstår.</p>
   <ul><li>Notér de data og den procesviden, den bruger.</li><li>Skriv ned, hvem der ejer jobbet og den tilhørende viden.</li><li>Beskriv, hvad I gør, hvis modelleverandøren ændrer pris eller vilkår eller går ned.</li></ul>
   <p>En praktisk test: Kan jobbet køre på en anden model inden for én dag, mens procesviden bliver i jeres flow og ikke i én leverandørs værktøj? At skifte model er kun en del af uafhængigheden.</p>
-  <p class="sp"><i>Kilder og forbehold:</i> Vores vurdering, ikke et fund. Testen af skift er denne rapports rammesætning.</p>
+  <p class="srcline">Vores vurdering, ikke et fund. Testen af skift er denne rapports rammesætning.</p>
   <div class="cta"><a class="btn" href="https://maskin.io/bookseb" target="_blank" rel="noopener" data-book="after-del2">Book 30 min</a></div>
  </div>
 </section>
@@ -382,10 +375,8 @@ b{font-weight:700}
   <p class="kick">Del 3, Fra signal til beslutning</p>
   <h2 class="bn" aria-label="2 ud af 10"><span class="num">2</span> <span class="post">ud af 10</span></h2>
   <div class="dots" aria-hidden="true"><i class="d on"></i><i class="d on"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i></div>
-  <p class="flag"><span class="tg">Store internationale virksomheder</span></p>
   <p class="srcline">2 ud af 10: <a href="https://kpmg.com/us/en/articles/2026/supply-chain-scenario-planning.html">KPMG</a>, 2026, store internationale virksomheder, ledere med ansvar for forsyningskæden.</p>
-  <p>Kun 2 ud af 10 organisationer integrerer scenarieplanlægning fuldt ud.</p><p class="flag"><span class="tg">Undersøgelse fra en dataudbyder, ikke dansk</span></p><p class="srcline">18 procent og 65 procent: <a href="https://www.dnb.co.uk/blog/supplier-risk/multi-tier-supply-chain-visibility-gap.html">Dun &amp; Bradstreet</a>, 2025, undersøgelse fra en dataudbyder, ikke dansk.</p><p>Kun 18 procent af producenterne overvåger leverandørers efterlevelse fire eller flere led tilbage i forsyningskæden, mens 65 procent har tre eller flere led.</p><p>Vi har endnu ikke fundet en dokumenteret case, der måler en AI-agent, som arbejder med eksterne signaler som leverandører, markeder eller konkurrenter. Kæden fra signal til beslutning, der følger, er vores argument, ikke et fund.</p>
-  <details class="kilder" data-sec="2af10"><summary>Kilder</summary><p class="sp"><i>Kilder og forbehold:</i> 2 ud af 10: <a href="https://kpmg.com/us/en/articles/2026/supply-chain-scenario-planning.html">KPMG</a>, 2026, store internationale virksomheder, ledere med ansvar for forsyningskæden. 18 procent og 65 procent: <a href="https://www.dnb.co.uk/blog/supplier-risk/multi-tier-supply-chain-visibility-gap.html">Dun &amp; Bradstreet</a>, 2025, undersøgelse fra en dataudbyder, ikke dansk. Bemærkningen om eksterne signaler: vores gennemgang af dokumenterede cases fra producenter, december 2026.</p></details>
+  <p>Kun 2 ud af 10 organisationer integrerer scenarieplanlægning fuldt ud.</p><p class="srcline">18 procent og 65 procent: <a href="https://www.dnb.co.uk/blog/supplier-risk/multi-tier-supply-chain-visibility-gap.html">Dun &amp; Bradstreet</a>, 2025, undersøgelse fra en dataudbyder, ikke dansk.</p><p>Kun 18 procent af producenterne overvåger leverandørers efterlevelse fire eller flere led tilbage i forsyningskæden, mens 65 procent har tre eller flere led.</p><p>Vi har endnu ikke fundet en dokumenteret case, der måler en AI-agent, som arbejder med eksterne signaler som leverandører, markeder eller konkurrenter. Kæden fra signal til beslutning, der følger, er vores argument, ikke et fund.</p><p class="srcline">Bemærkningen om eksterne signaler: vores gennemgang af dokumenterede cases fra producenter, december 2026.</p>
  </div>
 </section>
 
@@ -394,11 +385,10 @@ b{font-weight:700}
   <p class="kick">Del 3, Gør det næste</p>
   <h2>Ét signal. Én <i class="it">kæde.</i></h2>
   <p>Vælg ét signal, for eksempel en vigtig leverandør eller en prisændring. Lad en digital medarbejder følge kæden:</p>
-  <ul><li>Signalet.</li><li>De dele og leverandører, det berører.</li><li>Personen, der ejer beslutningen.</li><li>Datoen, hvor beslutningen skal være truffet.</li></ul>
-  <figure class="fig" id="fig3"><div class="fh"><span class="fn">Figur 3</span> Kæden fra signal til beslutning</div>
+  <figure class="fig" id="fig2"><div class="fh"><span class="fn">Figur 2</span> Kæden fra signal til beslutning</div>
 <ol class="f3l"><li class="on"><i>1</i><span>Signalet</span></li><li><i>2</i><span>De dele og leverandører, det berører</span></li><li><i>3</i><span>Personen, der ejer beslutningen</span></li><li><i>4</i><span>Datoen, hvor beslutningen skal være truffet</span></li></ol></figure>
   <p>Eksempel, en illustration, ikke et dokumenteret tilfælde. En vigtig leverandør hæver prisen på en komponent. Den digitale medarbejder ville koble ændringen til de produkter, der bruger komponenten, vise den ekstra omkostning pr. produkt og vise, hvad konkurrenterne har gjort, hvor det er kendt. Den ville lægge beslutningen hos produktdirektøren: ændre prisen, redesigne produktet eller skifte leverandør, inden en fastsat dato.</p>
-  <p class="sp"><i>Kilder og forbehold:</i> Vores vurdering, ikke et fund.</p>
+  <p class="srcline">Vores vurdering, ikke et fund.</p>
   <div class="cta"><a class="btn" href="https://maskin.io/bookseb" target="_blank" rel="noopener" data-book="after-del3">Book 30 min</a></div>
  </div>
 </section>
@@ -408,18 +398,70 @@ b{font-weight:700}
 <section class="sec paper close" id="s-afslutning" data-sec="afslutning">
  <div class="wrap">
   <p class="kick">Afslutning</p>
-  <h2>Tre <i class="it">spørgsmål</i></h2>
-  <p>Til jeres næste ledelsesmøde:</p>
-  <ol class="plain"><li>Hvilke tre beslutninger træffer vi på baggrund af forældede oplysninger?</li><li>Hvilke opgaver i en vigtig rolle består af informationsarbejde?</li><li>Hvilke af vores AI-job kunne ikke køre på en anden model inden for én dag?</li></ol>
+  <h2>Hvor langt er <i class="it">I?</i></h2>
+  <p>Seks spørgsmål om, hvad I gør i dag. Det tager cirka et minut. Ingen e-mail og ingen tilmelding.</p>
+  <div id="scplain" class="scplain">
+<h3 class="scp">Job</h3>
+<ol class="plain scq" start="1">
+<li>Hvor langt er I med at give en digital medarbejder ét afgrænset job?<ul><li>Ikke startet</li><li>Kun drøftet</li><li>Ét afgrænset job kører</li><li>Flere afgrænsede jobs kører</li></ul></li>
+<li>Har jobbet en navngiven person som ejer, et resultattal og en test af, om resultatet er rigtigt eller forkert?<ul><li>Ingen af delene er på plads</li><li>En eller to dele er på plads</li><li>Ét job har navngiven ejer, resultattal og test</li><li>Flere jobs har navngiven ejer, resultattal og test</li></ul></li>
+</ol>
+<h3 class="scp">Uafhængighed</h3>
+<ol class="plain scq" start="3">
+<li>Har I skrevet ned, hvilke data og hvilken procesviden jobbet bruger, og hvem der ejer dem?<ul><li>Ingen oplysninger er skrevet ned</li><li>Enkelte oplysninger er skrevet ned</li><li>Data, procesviden og ejere noteret for ét job</li><li>Data, procesviden og ejere noteret for flere jobs</li></ul></li>
+<li>Har I en plan for, hvad I gør, hvis modelleverandøren ændrer pris eller vilkår eller går ned?<ul><li>Ingen plan</li><li>Mulige tiltag er drøftet</li><li>En plan dækker ét job</li><li>Planer dækker flere jobs</li></ul></li>
+</ol>
+<h3 class="scp">Signal til beslutning</h3>
+<ol class="plain scq" start="5">
+<li>Hvordan følger I et vigtigt signal, for eksempel fra en leverandør eller en prisændring?<ul><li>Ingen fast opfølgning</li><li>Opfølgning er drøftet</li><li>Ét signal følges i et fast flow</li><li>Flere signaler følges i faste flows</li></ul></li>
+<li>Har et signal en navngiven ejer af beslutningen og en dato for beslutningen?<ul><li>Ingen ejer eller dato</li><li>Ejer eller dato er noteret</li><li>Ét signal har beslutningsejer og dato</li><li>Flere signaler har beslutningsejer og dato</li></ul></li>
+</ol>
+</div>
   <div class="check" id="vaelg" hidden>
-   <h3 class="ch">Vælg dit job</h3>
-   <ol class="qs">
-    <li><fieldset><legend>Hvilke tre beslutninger træffer vi på baggrund af forældede oplysninger?</legend><div class="yn"><button type="button" data-q="1" data-a="ja" aria-pressed="false">Ja, nogle</button><button type="button" data-q="1" data-a="nej" aria-pressed="false">Nej, ingen</button></div></fieldset></li>
-    <li><fieldset><legend>Hvilke opgaver i en vigtig rolle består af informationsarbejde?</legend><div class="yn"><button type="button" data-q="2" data-a="ja" aria-pressed="false">Ja, nogle</button><button type="button" data-q="2" data-a="nej" aria-pressed="false">Nej, ingen</button></div></fieldset></li>
-    <li><fieldset><legend>Hvilke af vores AI-job kunne ikke køre på en anden model inden for én dag?</legend><div class="yn"><button type="button" data-q="3" data-a="ja" aria-pressed="false">Ja, nogle</button><button type="button" data-q="3" data-a="nej" aria-pressed="false">Nej, ingen</button></div></fieldset></li>
-   </ol>
-   <div class="result" id="result" role="status" aria-live="polite" hidden></div>
-  </div>
+<div class="scg" data-part="job"><h3 class="scp">Job</h3>
+<fieldset class="scf"><legend>Hvor langt er I med at give en digital medarbejder ét afgrænset job?</legend><div class="lv">
+<button type="button" data-q="1" data-l="1" aria-pressed="false"><i>1</i><span>Ikke startet</span></button>
+<button type="button" data-q="1" data-l="2" aria-pressed="false"><i>2</i><span>Kun drøftet</span></button>
+<button type="button" data-q="1" data-l="3" aria-pressed="false"><i>3</i><span>Ét afgrænset job kører</span></button>
+<button type="button" data-q="1" data-l="4" aria-pressed="false"><i>4</i><span>Flere afgrænsede jobs kører</span></button>
+</div></fieldset>
+<fieldset class="scf"><legend>Har jobbet en navngiven person som ejer, et resultattal og en test af, om resultatet er rigtigt eller forkert?</legend><div class="lv">
+<button type="button" data-q="2" data-l="1" aria-pressed="false"><i>1</i><span>Ingen af delene er på plads</span></button>
+<button type="button" data-q="2" data-l="2" aria-pressed="false"><i>2</i><span>En eller to dele er på plads</span></button>
+<button type="button" data-q="2" data-l="3" aria-pressed="false"><i>3</i><span>Ét job har navngiven ejer, resultattal og test</span></button>
+<button type="button" data-q="2" data-l="4" aria-pressed="false"><i>4</i><span>Flere jobs har navngiven ejer, resultattal og test</span></button>
+</div></fieldset>
+</div>
+<div class="scg" data-part="uafhaengighed"><h3 class="scp">Uafhængighed</h3>
+<fieldset class="scf"><legend>Har I skrevet ned, hvilke data og hvilken procesviden jobbet bruger, og hvem der ejer dem?</legend><div class="lv">
+<button type="button" data-q="3" data-l="1" aria-pressed="false"><i>1</i><span>Ingen oplysninger er skrevet ned</span></button>
+<button type="button" data-q="3" data-l="2" aria-pressed="false"><i>2</i><span>Enkelte oplysninger er skrevet ned</span></button>
+<button type="button" data-q="3" data-l="3" aria-pressed="false"><i>3</i><span>Data, procesviden og ejere noteret for ét job</span></button>
+<button type="button" data-q="3" data-l="4" aria-pressed="false"><i>4</i><span>Data, procesviden og ejere noteret for flere jobs</span></button>
+</div></fieldset>
+<fieldset class="scf"><legend>Har I en plan for, hvad I gør, hvis modelleverandøren ændrer pris eller vilkår eller går ned?</legend><div class="lv">
+<button type="button" data-q="4" data-l="1" aria-pressed="false"><i>1</i><span>Ingen plan</span></button>
+<button type="button" data-q="4" data-l="2" aria-pressed="false"><i>2</i><span>Mulige tiltag er drøftet</span></button>
+<button type="button" data-q="4" data-l="3" aria-pressed="false"><i>3</i><span>En plan dækker ét job</span></button>
+<button type="button" data-q="4" data-l="4" aria-pressed="false"><i>4</i><span>Planer dækker flere jobs</span></button>
+</div></fieldset>
+</div>
+<div class="scg" data-part="signal"><h3 class="scp">Signal til beslutning</h3>
+<fieldset class="scf"><legend>Hvordan følger I et vigtigt signal, for eksempel fra en leverandør eller en prisændring?</legend><div class="lv">
+<button type="button" data-q="5" data-l="1" aria-pressed="false"><i>1</i><span>Ingen fast opfølgning</span></button>
+<button type="button" data-q="5" data-l="2" aria-pressed="false"><i>2</i><span>Opfølgning er drøftet</span></button>
+<button type="button" data-q="5" data-l="3" aria-pressed="false"><i>3</i><span>Ét signal følges i et fast flow</span></button>
+<button type="button" data-q="5" data-l="4" aria-pressed="false"><i>4</i><span>Flere signaler følges i faste flows</span></button>
+</div></fieldset>
+<fieldset class="scf"><legend>Har et signal en navngiven ejer af beslutningen og en dato for beslutningen?</legend><div class="lv">
+<button type="button" data-q="6" data-l="1" aria-pressed="false"><i>1</i><span>Ingen ejer eller dato</span></button>
+<button type="button" data-q="6" data-l="2" aria-pressed="false"><i>2</i><span>Ejer eller dato er noteret</span></button>
+<button type="button" data-q="6" data-l="3" aria-pressed="false"><i>3</i><span>Ét signal har beslutningsejer og dato</span></button>
+<button type="button" data-q="6" data-l="4" aria-pressed="false"><i>4</i><span>Flere signaler har beslutningsejer og dato</span></button>
+</div></fieldset>
+</div>
+<div class="result" id="result" role="status" aria-live="polite" hidden></div>
+</div>
   <h3 class="bk">Book en gratis <span class="nw">AI-mulighedssession</span> på 30 minutter.</h3>
   <p>Find én værdifuld opgave til en digital medarbejder. Gå derfra med en plan på én side, der beskriver opgaven, den forretningsansvarlige, det forventede resultat, målingen og tilgangen til implementering.</p><p>Maskin hjælper producenter med at tage digitale medarbejdere i brug til konkrete forretningsopgaver. De kobles til virksomhedens arbejdsgange og måles på resultater. Opgaverne på de foregående sider, fejldiagnose, ordrematch og leverandørsignaler, er den type arbejde, vi kan sætte op. Maskins kode er open source under Apache-2.0-licensen.</p>
   <div class="book"><p>Book på <a href="https://maskin.io/bookseb" target="_blank" rel="noopener" data-book="closing-link">maskin.io/bookseb</a> eller skriv til <a href="mailto:sebastian@meshfirm.com">sebastian@meshfirm.com</a>.</p><a class="btn btn-lg" href="https://maskin.io/bookseb" target="_blank" rel="noopener" data-book="closing">Book 30 min</a></div>
@@ -445,18 +487,13 @@ b{font-weight:700}
     else if (a.getAttribute('data-act') === 'forward') track('summary_forward_click');
     else if (a.getAttribute('data-act') === 'pdf') track('pdf_download');
   });
-  // ---- Kilder opened
-  [].forEach.call(d.querySelectorAll('details.kilder'), function (el) {
-    el.addEventListener('toggle', function () { if (el.open) track('kilder_open', { section: el.getAttribute('data-sec') }); });
-  });
-
   // ---- reveal bands, section reached
   var seen = {};
   function reached(el) {
     var s = el.getAttribute('data-sec'); if (!s || seen[s]) return; seen[s] = 1;
     var part = el.closest('.part'); track('section_reached', { section: s, part: part ? part.getAttribute('data-label') : '' });
   }
-  var secs = [].slice.call(d.querySelectorAll('[data-sec]')).filter(function (e) { return e.tagName !== 'DETAILS'; });
+  var secs = [].slice.call(d.querySelectorAll('[data-sec]'));
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (en) {
@@ -498,36 +535,102 @@ b{font-weight:700}
   addEventListener('resize', onScroll);
   upd();
 
-  // ---- Vælg dit job: three yes/no taps, nothing stored
-  var R = {"signal":{"x":"ét signal og én kæde","t":"Vælg ét signal, for eksempel en vigtig leverandør eller en prisændring.","l":"Ét signal. Én kæde.","to":"#s-next3"},"job":{"x":"én afgrænset opgave, kørt i fire uger","t":"Vælg én afgrænset, informationskrævende opgave til en digital medarbejder, for eksempel fejldiagnose eller ordrematch.","l":"Ét job. Fire uger.","to":"#s-next1"},"control":{"x":"at kunne køre på en anden model inden for én dag","t":"Kan jobbet køre på en anden model inden for én dag, mens procesviden bliver i jeres flow og ikke i én leverandørs værktøj?","l":"Ville I stadig have kontrollen?","to":"#s-next2"},"none":{"x":"at finde én værdifuld opgave til en digital medarbejder","t":"Gå derfra med en plan på én side, der beskriver opgaven, den forretningsansvarlige, det forventede resultat, målingen og tilgangen til implementering.","l":"","to":""}};
+  // ---- Hvor langt er I?: six questions, four levels each. Nothing is stored. No typed text is collected.
+  var PT = ['job', 'uafhaengighed', 'signal'];
+  var LAB = { job: 'Job', uafhaengighed: 'Uafhængighed', signal: 'Signal til beslutning' };
+  var LOW = { job: 'job', uafhaengighed: 'uafhængighed', signal: 'signal til beslutning' };
+  var STG = {
+    job: ['I har ikke sat en digital medarbejder på et afgrænset job.', 'I har drøftet et afgrænset job til en digital medarbejder.', 'Ét job kører med en digital medarbejder.', 'Flere digitale medarbejdere har afgrænsede jobs i drift.'],
+    uafhaengighed: ['I har ikke skrevet ned, hvilke data og hvilken procesviden jobbet bruger.', 'I har drøftet data, procesviden og ejerskab, men ikke samlet det for et job.', 'Ét job er dækket: data, procesviden og ejere er skrevet ned.', 'Flere jobs er dækket med data, procesviden og ejere på skrift.'],
+    signal: ['I har ikke fast opfølgning på vigtige signaler.', 'I har drøftet, hvordan vigtige signaler følges.', 'Ét signal følges gennem et fast flow.', 'Flere signaler følges gennem faste flows.']
+  };
+  var NXT = {
+    job: { t: 'Vælg én afgrænset, informationskrævende opgave til en digital medarbejder, for eksempel fejldiagnose eller ordrematch. Kør opgaven i 4 uger.', l: 'Ét job. Fire uger.', to: '#s-next1' },
+    uafhaengighed: { t: 'Skriv ned, hvem der ejer jobbet og den tilhørende viden. Beskriv, hvad I gør, hvis modelleverandøren ændrer pris eller vilkår eller går ned.', l: 'Ville I stadig have kontrollen?', to: '#s-next2' },
+    signal: { t: 'Vælg ét signal, for eksempel en vigtig leverandør eller en prisændring. Lad en digital medarbejder følge kæden til beslutningen.', l: 'Ét signal. Én kæde.', to: '#s-next3' }
+  };
   var chk = d.getElementById('vaelg');
   if (chk) {
-    chk.hidden = false;
-    var plain = d.querySelector('ol.plain'); if (plain) plain.hidden = true;
-    var ans = {}, out = d.getElementById('result');
-    var btns = [].slice.call(chk.querySelectorAll('.yn button'));
-    var order = ['signal', 'job', 'control'];
-    function render() {
-      var n = Object.keys(ans).length; if (n < 3) { out.hidden = true; out.innerHTML = ''; return; }
-      var key = 'none';
-      for (var i = 1; i <= 3; i++) if (ans[i] === 'ja') { key = order[i - 1]; break; }
-      var r = R[key];
-      var h = '<p class="rh">Dit første job er ' + r.x + '.</p><p>' + r.t + '</p>';
-      if (r.to) h += '<p><a href="' + r.to + '">' + r.l + '</a></p>';
+    var plain = d.getElementById('scplain');
+    chk.hidden = false; if (plain) plain.hidden = true;
+    var ans = {}, out = d.getElementById('result'), attempt = 1, started = false, done = false, fit = '', peer = null;
+    var btns = [].slice.call(chk.querySelectorAll('.lv button'));
+    function stages() {
+      var st = {};
+      PT.forEach(function (p, i) { st[p] = Math.floor((ans[i * 2 + 1] + ans[i * 2 + 2]) / 2); });
+      return st;
+    }
+    function weakest(st) {
+      var w = 'none', m = 5;
+      PT.forEach(function (p) { if (st[p] < m) { m = st[p]; w = p; } });
+      return m === 4 ? 'none' : w;
+    }
+    function render(first) {
+      if (Object.keys(ans).length < 6) { out.hidden = true; out.innerHTML = ''; return; }
+      var st = stages(), wk = weakest(st);
+      var h = '<p class="rh">De tre områder</p><div class="bars">';
+      PT.forEach(function (p) {
+        var n = st[p], segs = '';
+        for (var i = 1; i <= 4; i++) segs += '<i class="' + (i <= n ? 'on' : '') + (peer && peer.m[p] === i ? ' mk' : '') + '"></i>';
+        h += '<div class="b3"><div class="bl"><span>' + LAB[p] + '</span><span>Trin ' + n + ' af 4</span></div><div class="s4" aria-hidden="true">' + segs + '</div><p class="sl">' + STG[p][n - 1] + '</p></div>';
+      });
+      h += '</div><p class="yard">De fire trin er vores egen model og vores vurdering, ikke et fund eller en sammenligning med andre læsere.</p>';
+      if (peer) h += '<p class="yard">Sammenligning med ' + peer.n + ' andre besvarelser.</p>';
+      if (wk === 'none') {
+        h += '<p>Det betyder, at alle tre dele er vurderet til trin 4 i selvtesten. En samtale kan teste, om vurderingen holder.</p>';
+      } else {
+        var nx = NXT[wk];
+        h += '<p class="wk"><b>Jeres svageste del er ' + LOW[wk] + ', på trin ' + st[wk] + ' af 4.</b></p>';
+        h += '<p class="nl">Næste skridt i jeres svageste del</p><p>' + nx.t + ' <a href="' + nx.to + '">' + nx.l + '</a></p>';
+      }
+      h += '<p>Book en samtale, hvis I vil teste vurderingen og næste skridt.</p>';
       h += '<div class="ract"><a class="btn" href="https://maskin.io/bookseb" target="_blank" rel="noopener" data-book="selfcheck">Book 30 min</a><button type="button" class="again">Start forfra</button></div>';
+      h += '<div class="fb"><p class="fq">Passer det billede?</p><div class="yn">';
+      [['ja', 'Ja'], ['delvis', 'Delvis'], ['nej', 'Nej']].forEach(function (f) {
+        h += '<button type="button" data-fit="' + f[0] + '" aria-pressed="' + (fit === f[0] ? 'true' : 'false') + '">' + f[1] + '</button>';
+      });
+      h += '</div><p class="thx"' + (fit ? '' : ' hidden') + '>Tak for jeres svar.</p></div>';
       out.innerHTML = h; out.hidden = false;
       out.querySelector('.again').addEventListener('click', function () {
-        ans = {}; btns.forEach(function (b) { b.setAttribute('aria-pressed', 'false'); }); render();
-        chk.scrollIntoView({ block: 'center' });
+        ans = {}; attempt += 1; done = false; fit = '';
+        btns.forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+        render();
+        chk.scrollIntoView({ block: 'start' });
       });
-      track('selfcheck_completed', { result: key, answers: [ans[1], ans[2], ans[3]].join(',') });
+      [].forEach.call(out.querySelectorAll('.yn button'), function (b) {
+        b.addEventListener('click', function () {
+          fit = b.getAttribute('data-fit');
+          [].forEach.call(out.querySelectorAll('.yn button'), function (o) { o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); });
+          out.querySelector('.thx').hidden = false;
+          track('selfcheck_feedback', { fit: fit, weakest: weakest(stages()), attempt: attempt });
+        });
+      });
+      if (first) {
+        track('selfcheck_completed', { job: st.job, uafhaengighed: st.uafhaengighed, signal: st.signal, weakest: wk, answers: [1, 2, 3, 4, 5, 6].map(function (q) { return ans[q]; }).join(','), attempt: attempt });
+        loadPeer();
+        if (out.getBoundingClientRect().bottom > innerHeight) out.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      }
+    }
+    // Peer view: stays hidden unless a small file on this site exists and holds at least 30 answers.
+    function loadPeer() {
+      try {
+        fetch('/rapport/produktionsvirksomhed/selvtest-aggregat.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+          if (!j || typeof j.n !== 'number' || j.n < 30 || !j.median_stage) return;
+          peer = { n: j.n, m: j.median_stage };
+          if (!out.hidden) render();
+        }).catch(function () {});
+      } catch (e) {}
     }
     btns.forEach(function (b) {
       b.addEventListener('click', function () {
-        var q = b.getAttribute('data-q'); ans[q] = b.getAttribute('data-a');
-        btns.forEach(function (o) { if (o.getAttribute('data-q') === q) o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); });
-        render();
-        if (Object.keys(ans).length === 3) { var r = d.getElementById('result'); if (r.getBoundingClientRect().bottom > innerHeight) r.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
+        var q = +b.getAttribute('data-q'), l = +b.getAttribute('data-l');
+        if (!started) { started = true; track('selfcheck_started'); }
+        track('selfcheck_answer', { question: q, part: PT[(q - 1) >> 1], level: l, changed: ans[q] !== undefined });
+        ans[q] = l;
+        btns.forEach(function (o) { if (+o.getAttribute('data-q') === q) o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); });
+        var first = !done && Object.keys(ans).length === 6;
+        if (first) done = true;
+        render(first);
       });
     });
   }
