@@ -115,6 +115,7 @@
       { label: "Paperclip alternative", href: "/alternatives/paperclip/" },
       { label: "OpenClaw alternative", href: "/alternatives/openclaw/" },
       { label: "Productboard alternative", href: "/alternatives/productboard/" },
+      { label: "Dovetail alternative", href: "/alternatives/dovetail/" },
       { label: "Open source AI agents", href: "/alternatives/open-source-ai-agents/" }
     ]},
     { title: "Dansk", items: [

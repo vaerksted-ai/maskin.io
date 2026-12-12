@@ -433,6 +433,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://maskin.io/alternatives/dovetail/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://maskin.io/docs/at-risk-account-alerts/</loc>
     <lastmod>2026-10-01</lastmod>
     <changefreq>monthly</changefreq>
