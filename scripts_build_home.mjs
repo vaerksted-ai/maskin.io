@@ -32,7 +32,7 @@ export function renderHome(doc, template = fs.readFileSync(TEMPLATE, 'utf8')) {
   });
   const unused = Object.keys(values).filter((k) => !used.has(k) && k !== 'out');
   if (unused.length) throw new Error(`strings not used by the template: ${unused.join(', ')}`);
-  return html;
+  return html.replace(/^[ \t]*<li><\/li>\n/gm, '');
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
