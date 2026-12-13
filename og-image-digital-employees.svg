@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#FFFFFF" stroke-width="0.4" opacity="0.05"/>
+    </pattern>
+    <linearGradient id="topFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d0f13" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#0d0f13" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#0d0f13"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="120" fill="url(#topFade)"/>
+  <text x="80" y="98" font-family="Schibsted Grotesk, Liberation Sans, Inter, system-ui, sans-serif" font-size="22" fill="#8a93a0" letter-spacing="4">DIGITAL EMPLOYEES · CASE STUDY</text>
+  <text x="80" y="170" font-family="Schibsted Grotesk, Liberation Sans, Inter, system-ui, sans-serif" font-size="52" font-weight="700" fill="#e8eaee">How Maskin runs on its own</text>
+  <text x="80" y="232" font-family="Schibsted Grotesk, Liberation Sans, Inter, system-ui, sans-serif" font-size="52" font-weight="700" fill="#e8eaee">digital employees</text>
+  <text x="80" y="282" font-family="Newsreader, Liberation Serif, Georgia, serif" font-size="24" font-style="italic" fill="#8a93a0">A job, an outcome it answers for, and a flow where the work happens</text>
+  <g font-family="Schibsted Grotesk, Liberation Sans, Inter, system-ui, sans-serif">
+    <rect x="80" y="350" width="300" height="130" rx="14" fill="none" stroke="#6a8cff" stroke-width="1.5" opacity="0.7"/>
+    <text x="110" y="400" font-size="20" fill="#8a93a0" letter-spacing="3">1  JOB</text>
+    <text x="110" y="446" font-size="25" font-weight="600" fill="#e8eaee">One role per agent</text>
+    <rect x="450" y="350" width="300" height="130" rx="14" fill="none" stroke="#6a8cff" stroke-width="1.5" opacity="0.7"/>
+    <text x="480" y="400" font-size="20" fill="#8a93a0" letter-spacing="3">2  OUTCOME</text>
+    <text x="480" y="446" font-size="25" font-weight="600" fill="#e8eaee">One owner per target</text>
+    <rect x="820" y="350" width="300" height="130" rx="14" fill="none" stroke="#6a8cff" stroke-width="1.5" opacity="0.7"/>
+    <text x="850" y="400" font-size="20" fill="#8a93a0" letter-spacing="3">3  FLOW</text>
+    <text x="850" y="446" font-size="25" font-weight="600" fill="#e8eaee">Business workflow</text>
+    <path d="M388 415 H442 M432 405 L442 415 L432 425" fill="none" stroke="#6a8cff" stroke-width="2" opacity="0.8"/>
+    <path d="M758 415 H812 M802 405 L812 415 L802 425" fill="none" stroke="#6a8cff" stroke-width="2" opacity="0.8"/>
+    <text x="80" y="566" font-size="22" fill="#8a93a0">42 agents, 38 flows, counted 10 December 2026</text>
+    <text x="1120" y="566" font-size="22" fill="#e8eaee" text-anchor="end" font-weight="600">maskin.io</text>
+  </g>
+</svg>
