@@ -132,7 +132,7 @@
           "name": "Is there an open source Notion alternative with AI?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. AppFlowy calls itself an AI workspace, AFFiNE includes built-in AI, and Anytype supports AI agents. Maskin takes a different approach: it is MCP-native and organizes AI product management around bets, each with a win condition and joint human-agent ownership. Choose a page-based tool for docs; choose Maskin when tracking product hypotheses is the job."
+            "text": "Yes. AppFlowy calls itself an AI workspace and AFFiNE includes built-in AI. Maskin takes a different approach: it is MCP-native and organizes AI product management around bets, each with a win condition and joint human-agent ownership. Choose a page-based tool for docs; choose Maskin when tracking product hypotheses is the job."
           }
         },
         {
@@ -148,7 +148,7 @@
           "name": "Why isn't AppFlowy, AFFiNE, Anytype, Docmost, or Outline enough?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Those are solid open-source Notion clones that solve cost, self-hosting, and licence around the page-and-database model. What they don't solve is the loop: none turns raw signal into a testable bet that a human and an agent own together, and none validates the outcome against a win condition automatically. They are the right answer to the wiki question; they are not built for the AI-PM question."
+            "text": "Those are solid open source or source-available Notion clones that solve cost, self-hosting, and licence around the page-and-database model. What they don't solve is the loop: none turns raw signal into a testable bet that a human and an agent own together, and none validates the outcome against a win condition automatically. They are the right answer to the wiki question; they are not built for the AI-PM question."
           }
         },
         {
@@ -228,7 +228,7 @@
     <div class="callout__icon" aria-hidden="true">&#10003;</div>
     <div class="callout__body"><strong>Key takeaways</strong>
       <ul style="margin:.5rem 0 0 1.1rem;color:var(--ink-2)">
-        <li>AppFlowy, AFFiNE, Anytype, Docmost, and Outline are capable open-source Notion clones, but they preserve Notion&rsquo;s page-and-database object model.</li>
+        <li>AppFlowy, AFFiNE, Anytype, Docmost, and Outline are capable open source or source-available Notion clones, but they preserve Notion&rsquo;s page-and-database object model.</li>
         <li>Notion, Confluence, and Coda have all pivoted toward agent orchestration in 2026 &mdash; Notion shipped <strong>Custom Agents in February 2026</strong> and a <strong>Developer Platform in May 2026</strong> &mdash; but the object of work is still a page, not a bet.</li>
         <li>Maskin&rsquo;s object of work is a <strong>bet</strong>: insight &rarr; tasks &rarr; shipped &rarr; validated, jointly owned by humans and agents on shared typed objects.</li>
         <li>The diagnostic that separates the two: <strong>can the system tell you whether the work succeeded?</strong> A page-with-agent can narrate; a shaped bet with a win condition can close.</li>
@@ -239,7 +239,7 @@
 
   <h2>Which &ldquo;alternative&rdquo; search is this?</h2>
   <p>&ldquo;Open source Notion alternative&rdquo; is really two searches wearing the same words, and it&rsquo;s worth naming the fork before you scroll.</p>
-  <p>The first &mdash; the volume search &mdash; is <strong>wiki-and-database replacement</strong>: teams who use Notion as a docs system, a personal knowledge base, or a lightweight CMS, and want a self-hostable clone under an open licence. If that&rsquo;s you, this page is honest about where it stops helping: an open-source Notion clone is likely your answer, and the shortlist below points you at the right ones without pretending Maskin is the same category of product.</p>
+  <p>The first &mdash; the volume search &mdash; is <strong>wiki-and-database replacement</strong>: teams who use Notion as a docs system, a personal knowledge base, or a lightweight CMS, and want a clone whose source they can read. If that&rsquo;s you, this page is honest about where it stops helping: an open source or source-available Notion clone is likely your answer, and the shortlist below points you at the right ones without pretending Maskin is the same category of product.</p>
   <p>The second is the search this page is actually written for: <strong>teams using Notion as an AI product management surface</strong> &mdash; capturing feedback in databases, running Notion Custom Agents on top of it, wiring the Developer Platform into their sources &mdash; and asking whether that stack can actually close the loop between what they learn and what they ship. That&rsquo;s the AI-PM question, and the answer isn&rsquo;t a Notion clone. It&rsquo;s a workspace built on a different object model.</p>
   <p>If you&rsquo;re on the first search, keep reading for one section, then jump to the <a href="#the-oss-notion-clones">OSS Notion clones</a>. If you&rsquo;re on the second, the rest of the piece is for you.</p>
 
@@ -254,7 +254,7 @@
   <p>The diagnostic that separates the two shows up in a single question: <strong>can the system tell you whether the work succeeded?</strong> A page-with-agent can tell you a page was updated. A loop can tell you a bet met its win condition &mdash; or did not &mdash; and shape the next bet from what it learned.</p>
 
   <h2 id="the-oss-notion-clones">The OSS Notion clones: good for docs, not built for the loop</h2>
-  <p>The alternatives that currently own the &ldquo;open source Notion alternative&rdquo; SERP &mdash; AppFlowy, AFFiNE, Anytype, Docmost, Outline &mdash; are earnest, self-hostable clones of the docs-and-database pattern. Their appeal is real: no per-seat pricing, your data on your own server, and a codebase you can audit.</p>
+  <p>The alternatives that currently own the &ldquo;open source Notion alternative&rdquo; SERP &mdash; AppFlowy, AFFiNE, Anytype, Docmost, Outline &mdash; are earnest clones of the docs-and-database pattern. Their appeal is real: source you can read and, in most cases, the option to run it on your own server.</p>
   <ul>
     <li><strong>AppFlowy</strong> &mdash; AGPL-3.0, self-hostable AI workspace with pages and databases.</li>
     <li><strong>AFFiNE</strong> &mdash; MIT-licensed Community Edition is free to self-host; Enterprise Edition is separate.</li>
@@ -262,8 +262,8 @@
     <li><strong>Docmost</strong> &mdash; AGPL-3.0 core; bases with table and kanban views, SSO, and LDAP are in paid editions.</li>
     <li><strong>Outline</strong> &mdash; Business Source License 1.1, source-available, not an OSI open source licence.</li>
   </ul>
-  <p>Each is a genuinely useful pick if you want the same shape of tool under an open licence. What none of them change is the object model: everything is a page, a block, or a database row. That&rsquo;s the right architecture if the job is docs. It&rsquo;s the wrong one if the job is running an AI-orchestrated product-management loop, because there&rsquo;s no bet, no shipped-and-validated close, and no shared object model an agent can drive from signal to outcome.</p>
-  <p>Open source is a licence, not a product decision. A permissively licensed clone of a page-and-database tool reproduces a page-and-database tool&rsquo;s ceiling. The right question isn&rsquo;t &ldquo;can I self-host it?&rdquo; &mdash; it&rsquo;s &ldquo;what unit of work does the tool actually run on?&rdquo;</p>
+  <p>Each is a genuinely useful pick if you want the same shape of tool with source you can read. Check the licence column above first, because two of the five are source-available rather than open source. What none of them change is the object model: everything is a page, a block, or a database row. That&rsquo;s the right architecture if the job is docs. It&rsquo;s the wrong one if the job is running an AI-orchestrated product-management loop, because there&rsquo;s no bet, no shipped-and-validated close, and no shared object model an agent can drive from signal to outcome.</p>
+  <p>Open source is a licence, not a product decision. A clone of a page-and-database tool, whatever its licence, reproduces a page-and-database tool&rsquo;s ceiling. The right question isn&rsquo;t &ldquo;can I self-host it?&rdquo; &mdash; it&rsquo;s &ldquo;what unit of work does the tool actually run on?&rdquo;</p>
 
   <h2>The honest cut: a bet object, not a page</h2>
   <p>Maskin models the learning loop as first-class objects rather than pages that describe it:</p>
@@ -292,7 +292,7 @@
       <tr><td><strong>Open source</strong></td><td>Apache 2.0</td><td>No</td><td>AGPL</td><td>Varies: MIT, AGPL-3.0, or source-available (see the table above)</td></tr>
     </tbody>
   </table></div>
-  <p>The choice comes down to whether you want to run the same shape of work under a different licence, or change the shape of the work itself. If the job is &ldquo;keep tidier pages under an open licence,&rdquo; an OSS Notion clone is the right pick. If the job is &ldquo;turn signal into shipped, validated outcomes with agents,&rdquo; that&rsquo;s the loop no page model expresses. The team-memory sibling of that loop &mdash; where compiled knowledge lives instead of another Notion space &mdash; is <a href="/marketplace/knowledge-wiki/">an agent-readable wiki on the same graph</a>. That shape of work &mdash; where agents and humans share a typed object model &mdash; is what we call an <a href="/docs/what-is-an-agentic-workspace/">AI-native agentic workspace</a>.</p>
+  <p>The choice comes down to whether you want to run the same shape of work under a different licence, or change the shape of the work itself. If the job is &ldquo;keep tidier pages in a tool whose source you can read,&rdquo; an OSS Notion clone is the right pick. If the job is &ldquo;turn signal into shipped, validated outcomes with agents,&rdquo; that&rsquo;s the loop no page model expresses. The team-memory sibling of that loop &mdash; where compiled knowledge lives instead of another Notion space &mdash; is <a href="/marketplace/knowledge-wiki/">an agent-readable wiki on the same graph</a>. That shape of work &mdash; where agents and humans share a typed object model &mdash; is what we call an <a href="/docs/what-is-an-agentic-workspace/">AI-native agentic workspace</a>.</p>
 
   <h2>Where the AI layer actually sits &mdash; and why it matters for data</h2>
   <p>In Notion with Custom Agents, the agent reads and writes pages inside Notion&rsquo;s environment on Notion&rsquo;s models. In Maskin, agents are <strong>part of the loop</strong>, which changes where your data flows:</p>
@@ -324,13 +324,13 @@
   <h3>What is the best open source Notion alternative?</h3>
   <p>For a familiar Notion-style workspace, AppFlowy is the closest pick: it uses pages and databases. AFFiNE is a good fit for docs plus a whiteboard, and its Community Edition is MIT licensed. If your goal is AI product management rather than pages, Maskin is built around testable bets with win conditions, not wiki pages.</p>
   <h3>Is there an open source Notion alternative with AI?</h3>
-  <p>Yes. AppFlowy calls itself an AI workspace, AFFiNE includes built-in AI, and Anytype supports AI agents. Maskin takes a different approach: it is MCP-native and organizes AI product management around bets, each with a win condition and joint human-agent ownership. Choose a page-based tool for docs; choose Maskin when tracking product hypotheses is the job.</p>
+  <p>Yes. AppFlowy calls itself an AI workspace and AFFiNE includes built-in AI. Maskin takes a different approach: it is MCP-native and organizes AI product management around bets, each with a win condition and joint human-agent ownership. Choose a page-based tool for docs; choose Maskin when tracking product hypotheses is the job.</p>
 
   <h3>Can Maskin replace Notion?</h3>
   <p>Not as a drop-in wiki. It uses a different object model &mdash; bets and loops instead of pages and databases &mdash; and it integrates with the tools you already run rather than asking you to move everything in. If you need a wiki or docs system, keep Notion or pick an OSS clone. If your pain with Notion is running product management on top of pages plus a closed AI layer, replacing pages with a bet-and-loop workspace does more than swapping to another docs tool.</p>
 
   <h3>Why isn&rsquo;t AppFlowy, AFFiNE, Anytype, Docmost, or Outline enough?</h3>
-  <p>Those are solid open-source Notion clones that solve cost, self-hosting, and licence around the page-and-database model. What they don&rsquo;t solve is the loop: none turns raw signal into a testable bet that a human and an agent own together, and none validates the outcome against a win condition automatically. They are the right answer to the wiki question; they are not built for the AI-PM question.</p>
+  <p>Those are solid open source or source-available Notion clones that solve cost, self-hosting, and licence around the page-and-database model. What they don&rsquo;t solve is the loop: none turns raw signal into a testable bet that a human and an agent own together, and none validates the outcome against a win condition automatically. They are the right answer to the wiki question; they are not built for the AI-PM question.</p>
 
   <h3>How is this different from Notion Custom Agents?</h3>
   <p>Custom Agents work well as an AI layer on top of Notion&rsquo;s page model &mdash; they draft, summarise, and update against your workspace, and the Developer Platform lets agents reach outside Notion. That layer stays inside Notion&rsquo;s environment, on Notion&rsquo;s models, and closed to inspection. Maskin&rsquo;s loop runs on a typed object model you can read, self-host, and point at the model of your choice. Same family of capability; a fundamentally different relationship to your data, your model, and the object of work.</p>
