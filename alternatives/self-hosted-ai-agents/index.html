@@ -53,7 +53,7 @@
       "url": "https://maskin.io/alternatives/self-hosted-ai-agents/",
       "inLanguage": "en",
       "datePublished": "2026-09-12T00:00:00Z",
-      "dateModified": "2026-11-09T00:00:00Z",
+      "dateModified": "2026-12-13T00:00:00Z",
       "image": ["https://maskin.io/og-image.png"],
       "author": { "@type": "Organization", "name": "Maskin", "url": "https://maskin.io/" },
       "publisher": { "@type": "Organization", "name": "Maskin", "url": "https://maskin.io/" },
@@ -81,7 +81,9 @@
         { "@type": "Question", "name": "Is n8n a self-hosted AI agent?", "acceptedAnswer": { "@type": "Answer", "text": "n8n is a self-hosted workflow-node builder that has added AI-agent nodes over 2025-2026. If your work is a wired workflow with an LLM step, n8n fits. If your work is an agent that needs to hold state and reason across turns, n8n's workflow model is a poor fit — you want a stateful-agent framework instead." } },
         { "@type": "Question", "name": "What about self-hosted AI voice agents?", "acceptedAnswer": { "@type": "Answer", "text": "Voice agents are a specialisation: they wire a self-hosted speech-to-text stack (Whisper, faster-whisper) and a text-to-speech stack (Piper, XTTS) around one of the agent frameworks on this page. Most stateful-agent and workflow-node entrants can be extended with voice pipelines; check the project's community modules before betting on it as a first-class feature." } },
         { "@type": "Question", "name": "Where do I find self-hosted AI agents on GitHub?", "acceptedAnswer": { "@type": "Answer", "text": "Every entrant listed here has a public GitHub repo. The github.com/topics/self-hosted-ai topic tag surfaces the wider category. For peer signal before committing, the Reddit r/opensource thread 'self-hosted AI agents that run 100% locally' is the highest-signal community discussion currently indexed." } },
-        { "@type": "Question", "name": "Self-hosted vs hosted — how do I decide?", "acceptedAnswer": { "@type": "Answer", "text": "Hosted is faster to start, slower to control. Self-hosted is slower to start, and gives you full control over data residency, model routing, cost profile, and integration surface. If the workload touches regulated data (health, finance, legal) or the vendor's pricing scales badly with your usage, self-hosting usually wins. If the workload is exploratory and cost sensitivity is low, hosted usually wins." } }
+        { "@type": "Question", "name": "Self-hosted vs hosted — how do I decide?", "acceptedAnswer": { "@type": "Answer", "text": "Hosted is faster to start, slower to control. Self-hosted is slower to start, and gives you full control over data residency, model routing, cost profile, and integration surface. If the workload touches regulated data (health, finance, legal) or the vendor's pricing scales badly with your usage, self-hosting usually wins. If the workload is exploratory and cost sensitivity is low, hosted usually wins." } },
+        {"@type": "Question", "name": "How do I self-host an AI agent?", "acceptedAnswer": {"@type": "Answer", "text": "Choose the category that fits the job: stateful-agent framework, workflow-node builder, RAG chat frontend or coding-agent control plane. Filter candidates by license, then run the Docker Compose install. Deliberately point model calls to a local endpoint to keep prompts in your network, or to a hosted API knowing prompts go to that provider. Then check model calls, embeddings, telemetry, tool connectors, hosted stores, and logs or traces. See the self-hosted AI workspace guide."}},
+        {"@type": "Question", "name": "Why self-host an AI agent instead of using a hosted one?", "acceptedAnswer": {"@type": "Answer", "text": "Self-host when code, state and tool integrations need to run on hardware you own, or when steady usage makes it the better fit. It does not automatically keep prompts in your network: local model endpoints do, while hosted APIs send prompts to that provider. You also take on patching, backups, scaling and uptime. Hosted tends to win for exploratory workloads when cost sensitivity is low."}}
       ]
     }
   ]
@@ -99,9 +101,10 @@
     <p class="doc-breadcrumb"><a href="/">Home</a> / Self-hosted AI agents</p>
     <p class="eyebrow">Comparison</p>
     <h1>Self-hosted AI agents for CTOs &mdash; the 2026 OSS landscape, honestly categorised</h1>
-    <p class="lead"><strong>A self-hosted AI agent is an OSS agent framework you install on infrastructure you control &mdash; Docker, bare metal, or Kubernetes &mdash; so the model calls, the state, and the tool integrations all run on hardware you own. The OSS space is not flat. In 2026 it splits into four real categories: stateful-agent frameworks (Maskin, Letta, Cheshire Cat, Agent Zero, Paperclip), workflow-node builders (n8n, Flowise, Dify, EpicStaff), RAG chat frontends (Open WebUI, LibreChat, AnythingLLM, Bionic GPT), and coding-agent control planes (amux, Crewship, Preloop, Vornik and eight others). Which one you want depends entirely on the object of work &mdash; this page tells you which category your work sits in, and points you at the shortlist for that category.</strong></p>
+    <p class="lead"><strong>A self-hosted AI agent is an open-source framework installed on infrastructure you control, where its code, state and tool integrations run on hardware you own; prompts stay inside only when you use a local model endpoint. Choose by job: stateful-agent frameworks, workflow-node builders, RAG chat frontends or coding-agent control planes.</strong></p>
 
   <p><a class="btn-primary" href="https://calendar.app.google/r4v9xQp9S2p3TVFq5" data-track="docs_book_meeting_click" data-position="top">Book a meeting</a> <span style="color:var(--ink-3);margin-left:.5rem">Bring the agent you want to keep on your own infrastructure and we will show how Maskin runs there.</span></p>
+  <p>The OSS space is not flat. In 2026 it splits into four real categories: stateful-agent frameworks (Maskin, Letta, Cheshire Cat, Agent Zero, Paperclip), workflow-node builders (n8n, Flowise, Dify, EpicStaff), RAG chat frontends (Open WebUI, LibreChat, AnythingLLM, Bionic GPT), and coding-agent control planes (amux, Crewship, Preloop, Vornik and eight others). Which one you want depends entirely on the object of work &mdash; this page tells you which category your work sits in, and points you at the shortlist for that category.</p>
   <p>You are the person who has to tell legal or a customer where agent data lives. &ldquo;Self-hosted&rdquo; sounds like a clear answer and often is not: a project can run in your Docker host and still send prompts, embeddings and telemetry to someone else&rsquo;s servers. This page helps an engineering leader do three things: pick the right category of project before comparing features, filter by license before you invest, and check for the places data can leave a self-hosted install.</p>
 
   <p>Every canonical 2026 listicle answering this query &mdash; Kiebot&rsquo;s <em>Self-Hosted AI Agent Landscape: 16 Products</em> (June 2026), Digest.Pro&rsquo;s <em>Top Platforms</em> (August 2026), Lushbinary&rsquo;s <em>Best Self-Hosted AI Agents 2026</em> (April 2026) &mdash; mixes all four categories into a single flat list. Buyers typing &ldquo;self-hosted AI agents&rdquo; want the framework that fits <em>their</em> work. Mixing a Docker-node workflow builder with a stateful agent framework and a RAG chat UI does not answer that question. This page runs the split.</p>
@@ -114,11 +117,61 @@
         <li><strong>The category is four categories.</strong> Stateful-agent frameworks, workflow-node builders, RAG chat frontends, and coding-agent control planes ship as separate shapes with separate object models. Any listicle that mixes them costs you an evaluation cycle.</li>
         <li><strong>License is a load-bearing filter.</strong> Apache 2.0 (permissive), AGPL-3 (network-copyleft), MIT (permissive), and source-available (commercial restrictions) each carry different obligations. Filter by license shape <em>before</em> you filter by features.</li>
         <li><strong>Docker is table-stakes.</strong> Every entrant on this page ships a Docker install. If a self-hosted-AI-agent project doesn&rsquo;t, it isn&rsquo;t ready for production self-hosting in 2026.</li>
-        <li><strong>The stateful-agent category is where Maskin sits.</strong> Alongside Letta, Cheshire Cat AI, Agent Zero, and Paperclip &mdash; the frame is &ldquo;persistent typed state + human approvals,&rdquo; not &ldquo;chat&rdquo; and not &ldquo;coding tasks.&rdquo;</li>
+        <li><strong>The stateful-agent category is where Maskin sits.</strong> Alongside Letta, Cheshire Cat AI, Agent Zero, and Paperclip &mdash; the frame is &ldquo;persistent typed state,&rdquo; not &ldquo;chat&rdquo; and not &ldquo;coding tasks.&rdquo;</li>
         <li><strong>Reddit r/opensource owns the SERP head.</strong> For peer signal before installing anything, <a href="http://www.reddit.com/r/opensource/comments/1jk37vi/selfhosted_ai_agents_that_run_100_locally/" target="_blank" rel="noopener">r/opensource&rsquo;s self-hosted AI agents thread</a> is the highest-signal community discussion currently on this query.</li>
       </ul>
     </div>
   </div>
+
+  <h2 id="who-should-self-host">Who should self-host AI agents, and who should not</h2>
+<p>Use this table to weigh data location, workload and the operational work self-hosting puts on your team.</p>
+  <div class="doc-table-wrap"><table class="doc-table">
+    <thead>
+      <tr>
+        <th>Your situation</th>
+        <th>Self-host?</th>
+        <th>Why</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>You need code, state and tool integrations to run on hardware you own.</td>
+        <td>Yes</td>
+        <td>Self-hosting puts code, state and integrations on infrastructure you control.</td>
+      </tr>
+      <tr>
+        <td>You have steady agent usage and can run the infrastructure.</td>
+        <td>Yes</td>
+        <td>Self-hosting tends to win for steady usage.</td>
+      </tr>
+      <tr>
+        <td>You need prompts to stay in your network and can use a local model endpoint.</td>
+        <td>Yes</td>
+        <td>A local model server keeps prompts in your network.</td>
+      </tr>
+      <tr>
+        <td>You need to give legal or a customer a precise account of where agent data goes.</td>
+        <td>Only if you check all six data paths</td>
+        <td>Model calls, embeddings, telemetry, tool connectors, hosted stores, and logs or traces can still leave.</td>
+      </tr>
+      <tr>
+        <td>No one is available to handle patching and backups.</td>
+        <td>No</td>
+        <td>Self-hosting means you own patching, backups, scaling and uptime.</td>
+      </tr>
+      <tr>
+        <td>Your workload is exploratory, cost-insensitive and has no data-location rule.</td>
+        <td>No</td>
+        <td>Hosted tends to win for exploratory workloads when cost sensitivity is low.</td>
+      </tr>
+      <tr>
+        <td>You only need a chat UI for a few people, and a hosted product already satisfies your data rules.</td>
+        <td>No</td>
+        <td>A hosted product already meets your data rules; self-hosting adds operational work.</td>
+      </tr>
+    </tbody>
+  </table></div>
+  <p><a class="btn-primary" href="https://calendar.app.google/r4v9xQp9S2p3TVFq5" data-track="docs_book_meeting_click" data-position="decision-table">Book a meeting</a> <span style="color:var(--ink-3);margin-left:.5rem">Book a meeting and bring one agent; we&rsquo;ll walk through its model calls, embeddings, telemetry, tool connectors, hosted stores, and logs or traces.</span></p>
 
   <h2>What &ldquo;self-hosted AI agent&rdquo; actually names in 2026</h2>
   <p>The phrase covers any OSS project where three things are true: the software is open source under a license that permits self-hosting, the code runs entirely on infrastructure you control (Docker host, Kubernetes cluster, laptop, on-prem server), and the model calls can be routed to a self-hosted LLM (Ollama, vLLM, TGI, LocalAI) if you want zero data egress. The privacy-conscious operator&rsquo;s default read is that model calls should be routable to a local endpoint, even if in practice most self-hosted deployments still call a hosted API for the frontier models.</p>
@@ -132,7 +185,7 @@
       <tr><th>Product</th><th>License shape</th><th>Install shape</th><th>One-line differentiator</th><th>Primary source</th></tr>
     </thead>
     <tbody>
-      <tr><td><strong><a href="https://maskin.io">Maskin</a></strong></td><td>Apache 2.0 (permissive)</td><td>Docker Compose / K8s</td><td>Typed object graph (<code>insight &rarr; bet &rarr; task &rarr; loop</code>), MCP-native, approval-first</td><td>maskin.io</td></tr>
+      <tr><td><strong><a href="https://maskin.io">Maskin</a></strong></td><td>Apache 2.0 (permissive)</td><td>Docker Compose / K8s</td><td>Typed object graph (<code>insight &rarr; bet &rarr; task &rarr; loop</code>), MCP-native</td><td>maskin.io</td></tr>
       <tr><td><strong>Letta</strong></td><td>Apache 2.0 (permissive)</td><td>Docker / pip</td><td>MemGPT lineage &mdash; persistent memory as a first-class primitive</td><td>letta.com</td></tr>
       <tr><td><strong>Cheshire Cat AI</strong></td><td>GPL-3 (copyleft)</td><td>Docker</td><td>Plugin-based agent framework with long-term memory</td><td>cheshirecat.ai</td></tr>
       <tr><td><strong>Agent Zero</strong></td><td>MIT (permissive)</td><td>Docker</td><td>General-purpose personal assistant, fully-agentic, dynamic tool use</td><td>github.com/frdel/agent-zero</td></tr>
@@ -219,8 +272,8 @@
   <p>If the answers point you at a stateful-agent framework, the sub-decision is what shape the persistent state takes, and that is where Maskin&rsquo;s typed object graph vs Letta&rsquo;s memory buffer vs Cheshire Cat&rsquo;s plugin store vs Agent Zero&rsquo;s tree becomes the real cut. That persistent state is your knowledge layer, and <a href="/marketplace/knowledge-wiki/">a self-hosted team wiki your agents read</a> is one shape of it you run yourself.</p>
 
   <h2>Where Maskin sits, honestly</h2>
-  <p><a href="https://maskin.io">Maskin</a> is one of five entrants in the stateful-agent framework category. The differentiator is the object model: a typed graph (<code>insight &rarr; bet &rarr; task &rarr; loop</code>) with typed relationships (<code>informs</code>, <code>breaks_into</code>, <code>blocks</code>) that agents mutate and humans reshape, with MCP as the tool interop layer and approval-first as the default human split. Apache 2.0 licensed, self-hostable free forever, installable via Docker Compose in under ten minutes. Browse the <a href="/docs/">full docs</a> for the typed object graph and MCP interop spec.</p>
-  <p>Every one of the other four stateful-agent entrants (Letta, Cheshire Cat, Agent Zero, Paperclip) is a legitimate answer for a differently-shaped job (the <a href="/alternatives/paperclip/">Paperclip alternative</a> page covers when to stay on Paperclip and what else fits). If your work is a persistent conversational assistant, Letta or Cheshire Cat probably fit better. If your work is coordinating multiple agents on a decision loop with humans keeping taste at approval gates, Maskin is what the object model was built for &mdash; the control-plane section above walks the crowding at the tier above. If your real question is a self-hosted alternative to a vendor agent product, the <a href="/alternatives/claude-cowork/">open-source alternative to Claude Cowork</a> page is the pointer.</p>
+  <p><a href="https://maskin.io">Maskin</a> is one of five entrants in the stateful-agent framework category. The differentiator is the object model: a typed graph (<code>insight &rarr; bet &rarr; task &rarr; loop</code>) with typed relationships (<code>informs</code>, <code>breaks_into</code>, <code>blocks</code>) that agents mutate and humans reshape, with MCP as the tool interop layer. Apache 2.0 licensed, self-hostable free forever, installable via Docker Compose in under ten minutes. Browse the <a href="/docs/">full docs</a> for the typed object graph and MCP interop spec.</p>
+  <p>Every one of the other four stateful-agent entrants (Letta, Cheshire Cat, Agent Zero, Paperclip) is a legitimate answer for a differently-shaped job (the <a href="/alternatives/paperclip/">Paperclip alternative</a> page covers when to stay on Paperclip and what else fits). If your work is a persistent conversational assistant, Letta or Cheshire Cat probably fit better. If your work is coordinating multiple agents on a decision loop, Maskin is what the object model was built for &mdash; the control-plane section above walks the crowding at the tier above. If your real question is a self-hosted alternative to a vendor agent product, the <a href="/alternatives/claude-cowork/">open-source alternative to Claude Cowork</a> page is the pointer.</p>
 
   <h2>FAQ</h2>
 
@@ -254,10 +307,16 @@
   <h3>Self-hosted vs hosted &mdash; how do I decide?</h3>
   <p>Hosted is faster to start, slower to control. Self-hosted is slower to start, and gives you full control over data residency, model routing, cost profile, and integration surface. If the workload touches regulated data (health, finance, legal) or the vendor&rsquo;s pricing scales badly with your usage, self-hosting usually wins. If the workload is exploratory and cost sensitivity is low, hosted usually wins.</p>
 
+  <h3>How do I self-host an AI agent?</h3>
+  <p>Choose the category that fits the job: stateful-agent framework, workflow-node builder, RAG chat frontend or coding-agent control plane. Filter candidates by license, then run the Docker Compose install. Deliberately point model calls to a local endpoint to keep prompts in your network, or to a hosted API knowing prompts go to that provider. Then check model calls, embeddings, telemetry, tool connectors, hosted stores, and logs or traces. See the <a href="/docs/self-hosted-ai-workspace/">self-hosted AI workspace guide</a>.</p>
+
+  <h3>Why self-host an AI agent instead of using a hosted one?</h3>
+  <p>Self-host when code, state and tool integrations need to run on hardware you own, or when steady usage makes it the better fit. It does not automatically keep prompts in your network: local model endpoints do, while hosted APIs send prompts to that provider. You also take on patching, backups, scaling and uptime. Hosted tends to win for exploratory workloads when cost sensitivity is low.</p>
+
   <h2>Start with the category, not the shortlist</h2>
   <p>The single most common failure mode when picking a self-hosted AI agent in 2026 is skipping the category question and jumping straight into a shortlist that mixes all four categories. That path leads to comparing a chatbot UI to an agent framework on features that only make sense within one category, and re-doing the evaluation once you realise the tool doesn&rsquo;t fit the shape of your work.</p>
   <p>Start with the object of work. That names the category. Then filter by license shape and install shape. Then pick from the two or three entrants that survive. Every category has three-to-five OSS entrants worth shortlisting; every shortlist is faster to evaluate than the twenty-vendor flat listicle the SERP will hand you.</p>
-  <p>Maskin sits in the stateful-agent category alongside Letta, Cheshire Cat, Agent Zero, and Paperclip. If that is the shape of your work &mdash; a decision loop with persistent typed state, MCP tool interop, and human approvals at judgment gates &mdash; Maskin is what the object model was built for. If you want the setup rather than the landscape, the <a href="/docs/self-hosted-ai-workspace/">self-hosted AI workspace</a> guide covers licence, model access and the agent host. For the wider category context, see all <a href="/alternatives/">open-source alternatives to closed AI-workspace incumbents</a>. For the data questions to ask before an agent touches customer data, there is a Swedish-language checklist in <a href="/sv/ai-agenter/" hreflang="sv" lang="sv">AI-agenter: guide för svenska företag</a> (in Swedish).</p>
+  <p>Maskin sits in the stateful-agent category alongside Letta, Cheshire Cat, Agent Zero, and Paperclip. If that is the shape of your work &mdash; a decision loop with persistent typed state, and MCP tool interop &mdash; Maskin is what the object model was built for. If you want the setup rather than the landscape, the <a href="/docs/self-hosted-ai-workspace/">self-hosted AI workspace</a> guide covers licence, model access and the agent host. For the wider category context, see all <a href="/alternatives/">open-source alternatives to closed AI-workspace incumbents</a>. For the data questions to ask before an agent touches customer data, there is a Swedish-language checklist in <a href="/sv/ai-agenter/" hreflang="sv" lang="sv">AI-agenter: guide för svenska företag</a> (in Swedish).</p>
 
     <div class="related">
       <p class="related__title">Read next</p>
