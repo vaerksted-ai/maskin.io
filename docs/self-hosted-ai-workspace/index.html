@@ -107,13 +107,13 @@
         },
         {"@type": "Question", "name": "What is a private AI workspace?", "acceptedAnswer": {"@type": "Answer", "text": "A private AI workspace is an AI environment a company runs on infrastructure it controls, rather than relying on a hosted workspace vendor for its records. With Maskin, the workspace, database, and records run on your infrastructure. Agent sessions use your chosen Anthropic or OpenAI access, so agent work still goes to that provider."}},
         {"@type": "Question", "name": "Is self-hosted AI right for a company?", "acceptedAnswer": {"@type": "Answer", "text": "Self-hosted AI can suit a company that needs custody of workspace data, control of model access, and auditability through open code. With Maskin, the workspace and records run on infrastructure you control, but agent work still goes to your chosen model provider. Check that provider's terms and regions. It is not a fit if you require a fully air-gapped setup or local models."}},
-        {"@type": "Question", "name": "How long does it take to set up a self-hosted AI workspace?", "acceptedAnswer": {"@type": "Answer", "text": "Maskin has not published an install time. Setup involves cloning the repository, following the onboarding guide, connecting Anthropic or OpenAI access, and providing an agent-server host that runs microsandbox and libkrun. The quickstart tutorial takes about ten minutes after an instance exists, but that is not the install time. Agents also need outbound access to your chosen provider."}},
+        {"@type": "Question", "name": "How long does it take to set up a self-hosted AI workspace?", "acceptedAnswer": {"@type": "Answer", "text": "Maskin has not published an install time. Setup involves cloning the repository, following the onboarding guide, connecting Anthropic or OpenAI access, and providing an agent-server host that runs the agent sandboxes. The quickstart tutorial takes about ten minutes after an instance exists, but that is not the install time. Agents also need outbound access to your chosen provider."}},
         {
           "@type": "Question",
           "name": "How hard is self-hosting?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Clone the repository and follow the onboarding guide, then connect your Anthropic or OpenAI access; agents run in sandboxed microVM sessions. The one dependency to plan for is the agent-server host: it has to run the microsandbox and libkrun runtime, and agents won’t start without it. Docker is for local development only."
+            "text": "Clone the repository and follow the onboarding guide, then connect your Anthropic or OpenAI access; agents run in isolated sandbox sessions. The one dependency to plan for is the agent-server host that runs those sandboxes."
           }
         },
         {
@@ -183,7 +183,7 @@
         <li>Self-hosting answers three buyer needs: data sovereignty, control over your model access, and auditability.</li>
         <li>Maskin is licensed Apache 2.0 &mdash; inspect every line, fork it, run it commercially.</li>
         <li>Bring your own Anthropic or OpenAI access: agents run the Claude Code CLI by default, or the Codex CLI. The MCP protocol layer is model-agnostic; the agent runtime is not.</li>
-        <li>Agents run in sandboxed sessions, each in an ephemeral microVM (microsandbox and libkrun).</li>
+        <li>Agents run in isolated sandbox sessions.</li>
         <li>Self-host is always free. Moving data between self-hosted and managed is a manual copy that has not been tested.</li>
       </ul>
     </div>
@@ -222,8 +222,8 @@
   <p>The same principle runs through the whole surface: everything in Maskin is an object, and every object is reachable over one API &mdash; the UI and the agents serve the identical object model through the same routes. Authentication is built the same way for humans and agents: API-key auth with no browser sessions, so an agent can act as a first-class citizen of the workspace rather than a scripted imitation of a logged-in user (architecture decision record ADR-002, summarised in the <a href="/docs/architecture/">architecture overview</a>). For a self-hosted deployment, that means the workspace behaves the same whether an operator, a CI pipeline, or an autonomous loop agent is driving it.</p>
 
   <h2>Sandboxed agents: the safety argument for going autonomous</h2>
-  <p>An autonomous AI workspace is only safe if execution is contained. Maskin runs agents in <strong>sandboxed sessions</strong> &mdash; each in an ephemeral microVM built on microsandbox and libkrun, with the coding CLI installed, an isolated workspace, and a browser sidecar for web tasks. That is the difference between an agent that &ldquo;has access to everything&rdquo; and an agent that executes inside a bounded environment with a close condition and human promote gates. See the <a href="/docs/security/">security model</a> for auth, data isolation, and key handling.</p>
-  <p>It&rsquo;s also the pragmatic reason automation is tractable. Because sessions are ephemeral and bounded, the blast radius of any single failure is contained, and every step is inspectable on the way back out. The one real constraint: self-hosting means running the microsandbox and libkrun runtime on the agent-server host. Docker is used only for local development, and there is no fallback that runs agents without a microVM runtime. When you evaluate self-host, plan that infrastructure dependency up front.</p>
+  <p>An autonomous AI workspace is only safe if execution is contained. Maskin runs agents in <strong>sandboxed sessions</strong> &mdash; each in an isolated sandbox, with the coding CLI installed, an isolated workspace, and a browser sidecar for web tasks. That is the difference between an agent that &ldquo;has access to everything&rdquo; and an agent that executes inside a bounded environment with a close condition and human promote gates. See the <a href="/docs/security/">security model</a> for auth, data isolation, and key handling.</p>
+  <p>It&rsquo;s also the pragmatic reason automation is tractable. Because sessions are ephemeral and bounded, the blast radius of any single failure is contained, and every step is inspectable on the way back out. The one real constraint: when you run Maskin yourself, you operate the agent-server host that runs those sandboxes. Plan that infrastructure dependency up front.</p>
 
   <h2>Managed vs self-hosted</h2>
   <p>The engineering is the same either way &mdash; the same unified object model, the same loops, the same sandboxed agent sessions. The choice is who runs the infrastructure and where the data lives.</p>
@@ -233,7 +233,7 @@
       <tr><td>License</td><td>Apache 2.0 (yours)</td><td>Apache 2.0 + hosted service</td></tr>
       <tr><td>Where data lives</td><td>Your infrastructure</td><td>Our hosting</td></tr>
       <tr><td>Model</td><td>Claude Code CLI by default, or Codex CLI; your own Anthropic or OpenAI access</td><td>Claude Code CLI by default, or Codex CLI; your own Anthropic or OpenAI access</td></tr>
-      <tr><td>Agents</td><td>Sandboxed microVM sessions on your agent-server host</td><td>Sandboxed microVM sessions, operated for you</td></tr>
+      <tr><td>Agents</td><td>Isolated sandbox sessions on your agent-server host</td><td>Isolated sandbox sessions, operated for you</td></tr>
       <tr><td>Infrastructure</td><td>You run it</td><td>We run it</td></tr>
       <tr><td>Cost</td><td>Always free (you pay infra + model usage)</td><td>Free for up to 3 users, then from 349 kr per user a month, excluding VAT</td></tr>
     </tbody>
@@ -259,8 +259,8 @@
 
   <h2>What setup involves</h2>
   <p>No install time is published for Maskin. The quickstart tutorial takes about ten minutes after an instance exists, but that is not the install time.</p>
-  <ol><li>Clone the repository from github.com/sindre-ai/maskin.</li><li>Follow the onboarding guide to set up the workspace on infrastructure you control.</li><li>Connect your own Anthropic or OpenAI access.</li><li>Provide an agent-server host that runs the microsandbox and libkrun runtime.</li><li>Give the agent host outbound access to your chosen model provider.</li></ol>
-  <p>The agent-server host is a required dependency: it must run the microsandbox and libkrun runtime, or agents will not start.</p>
+  <ol><li>Clone the repository from github.com/sindre-ai/maskin.</li><li>Follow the onboarding guide to set up the workspace on infrastructure you control.</li><li>Connect your own Anthropic or OpenAI access.</li><li>Provide an agent-server host that runs the agent sandboxes.</li><li>Give the agent host outbound access to your chosen model provider.</li></ol>
+  <p>The agent-server host that runs the agent sandboxes is a dependency to plan for.</p>
 
   <h2>Self-host it yourself</h2>
   <p>Cloning and running Maskin is the fastest way to see whether a self-hosted workspace fits. The source is on GitHub under Apache 2.0 &mdash; fork it, run it on your own infrastructure, connect your own Claude or Codex access, and keep your data on your side of the line. No software license, no seat fee.</p>
@@ -272,9 +272,9 @@
   <h3>Is self-hosted AI right for a company?</h3>
   <p>Self-hosted AI can suit a company that needs custody of workspace data, control of model access, and auditability through open code. With Maskin, the workspace and records run on infrastructure you control, but agent work still goes to your chosen model provider. Check that provider's terms and regions. It is not a fit if you require a fully air-gapped setup or local models.</p>
   <h3>How long does it take to set up a self-hosted AI workspace?</h3>
-  <p>Maskin has not published an install time. Setup involves cloning the repository, following the onboarding guide, connecting Anthropic or OpenAI access, and providing an agent-server host that runs microsandbox and libkrun. The quickstart tutorial takes about ten minutes after an instance exists, but that is not the install time. Agents also need outbound access to your chosen provider.</p>
+  <p>Maskin has not published an install time. Setup involves cloning the repository, following the onboarding guide, connecting Anthropic or OpenAI access, and providing an agent-server host that runs the agent sandboxes. The quickstart tutorial takes about ten minutes after an instance exists, but that is not the install time. Agents also need outbound access to your chosen provider.</p>
   <h3>How hard is self-hosting?</h3>
-  <p>Clone the repository and follow the onboarding guide, then connect your Anthropic or OpenAI access; agents run in sandboxed microVM sessions. The one dependency to plan for is the agent-server host: it has to run the microsandbox and libkrun runtime, and agents won&rsquo;t start without it. Docker is for local development only.</p>
+  <p>Clone the repository and follow the onboarding guide, then connect your Anthropic or OpenAI access; agents run in isolated sandbox sessions. The one dependency to plan for is the agent-server host that runs those sandboxes.</p>
   <h3>Can I switch between managed and self-hosted later?</h3>
   <p>Your workspace&rsquo;s objects, relationships, and files can be read through the API. Maskin is open source under Apache 2.0, so you can run your own instance from the repo; there is no one-click export yet. Moving data between managed and self-hosted is a manual copy that has not been tested. Decide where the workspace should live before you fill it.</p>
   <h3>Can I bring my own model?</h3>

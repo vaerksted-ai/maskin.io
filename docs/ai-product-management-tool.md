@@ -50,7 +50,7 @@ The incumbents’ pivot is the clearest validation of the thesis. In 2026, Atlas
 | Execution | Humans, with AI co-pilot | Humans and agents on the same object model |
 | Validation | Ticket moved to done | Outcome measured against win condition |
 | Who owns work | A human owner | Jointly owned human + agent, human keeps taste |
-| Open source | Rarely | Apache 2.0, auditable and self-hostable |
+| Open source | Rarely | Apache 2.0, auditable |
 
 ## Why open source matters here
 An AI product management tool is a tool of record for how your team decides and works, so it should not be a black box you cannot inspect or leave. Maskin is open source under the Apache 2.0 license, so the improvement path is auditable and testable rather than a vendor you have to trust on faith. Self-hosting is always free — your data, your infra, your model choice. Hosted plans are per user, with a free plan for up to 3 users, then Starter at 349 kr and Pro at 995 kr per user a month, excluding VAT. The positioning is straightforward: a small team can run many agents and get pulled in only for the decisions that need a human.

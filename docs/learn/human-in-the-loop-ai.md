@@ -104,4 +104,4 @@ Read next
 - [Self-hosted AI workspace](/docs/self-hosted-ai-workspace/): Technical teams can run the full ambient loop on their own infrastructure.
 
 ## Design oversight per action class, not per system
-Maskin is the open-source, MCP-native workspace where oversight lives on the object model — per-loop autonomy, an event-sourced audit trail, and tiered approvals enforced at the governance layer. Apache 2.0, self-hostable.
+Maskin is the open-source, MCP-native workspace where oversight lives on the object model — per-loop autonomy, an event-sourced audit trail, and tiered approvals enforced at the governance layer. Apache 2.0, open source.

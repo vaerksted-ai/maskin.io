@@ -7,7 +7,7 @@ The issues people hit most when self-hosting Maskin, and how to fix them. Most c
 Real-time updates use PostgreSQL `LISTEN/NOTIFY` streamed over SSE. Connection poolers (PgBouncer, Supabase's pooled port, etc.) break LISTEN/NOTIFY. Set `DATABASE_URL_DIRECT` to a **non-pooled** connection in addition to `DATABASE_URL`. Also make sure your proxy isn't buffering `/api/events` responses.
 
 ## Agent sessions fail to start
-- **Runtime:** sessions run in microVMs (microsandbox and libkrun) on an agent server, and there is no fallback without that runtime, so confirm the agent server is up and running it. In local development only, sessions start through `/var/run/docker.sock`, so confirm it's mounted into the app container.
+- **Runtime:** sessions run in isolated sandboxes on an agent server, so confirm the agent server is up. If you run Maskin yourself and sessions start through `/var/run/docker.sock`, confirm it's mounted into the app container.
 - **Image missing:** the `agent-base` image must be built/pulled. In production, set `AGENT_BASE_IMAGE` to a full registry path (e.g. `yourorg/agent-base:latest`), not the local `:latest` tag.
 - **Scaling out:** if you use `AGENT_SERVERS`, check each server is reachable and its `AGENT_SERVER_SECRET` matches.
 

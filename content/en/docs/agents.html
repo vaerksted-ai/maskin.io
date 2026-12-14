@@ -64,7 +64,7 @@ shell.tail: t1
     <p>For a wider read on how the OSS agent ecosystem splits &mdash; stateful-agent frameworks (Maskin, Letta, Cheshire Cat), workflow-node builders (n8n, Flowise, Dify), RAG chat frontends, and coding-agent control planes &mdash; see the <a href="/alternatives/self-hosted-ai-agents/">field survey of self-hosted AI agent repos</a>. It maps where Maskin sits in the 2026 landscape and which shape fits which object of work.</p>
 
     <h2>Sessions run in sandboxes</h2>
-    <p>In managed hosting, each run executes in an <strong>ephemeral microVM</strong> started from the <code>agent-base</code> image (Node 20 with the Claude Code CLI, the default, and the Codex CLI pre-installed, running as a non-root user). The sandbox gets the agent's prompt, the relevant workspace context, and credentials injected as environment, then runs to completion and is torn down.</p>
+    <p>Each run executes in an <strong>isolated sandbox</strong> started from the <code>agent-base</code> image (Node 20 with the Claude Code CLI, the default, and the Codex CLI pre-installed, running as a non-root user). The sandbox gets the agent's prompt, the relevant workspace context, and credentials injected as environment, then runs to completion and is torn down. On Maskin cloud, each session runs in its own microVM.</p>
 
     <h2>Session lifecycle</h2>
     <p>A session moves through these states:</p>
@@ -91,7 +91,7 @@ shell.tail: t1
     <p>While a session runs, its output streams live over Server-Sent Events, and the full log is retained and paginated afterward. Each session records token usage — input, output, and cache-read/write — and a computed <code>totalCostUsd</code>, so you can see exactly what each run consumed. For the task-level view above per-call cost &mdash; traces, evals, and drift across the fleet &mdash; see the <a href="/docs/agent-observability/">workspace-as-trace approach to agent observability</a>.</p>
 
     <h2>Scaling beyond one host</h2>
-    <p>Sessions run in ephemeral microVMs (libkrun, managed through microsandbox) on remote agent servers, the path managed hosting uses. Docker is for local development only, and there is no fallback that runs agents without the microVM runtime. Set <code>AGENT_SERVERS</code> to a pool of agent servers: sessions are then enqueued and dispatched to the least-loaded server over HTTPS, with a warm pool to cut cold-start latency. See the <a href="/docs/configuration/">configuration reference</a> for the relevant variables.</p>
+    <p>Sessions run in isolated sandboxes on remote agent servers. On Maskin cloud, each session runs in its own microVM. Set <code>AGENT_SERVERS</code> to a pool of agent servers: sessions are then enqueued and dispatched to the least-loaded server over HTTPS, with a warm pool to cut cold-start latency. See the <a href="/docs/configuration/">configuration reference</a> for the relevant variables.</p>
 
     <div class="callout callout--muted">
       <span class="callout__icon">i</span>
