@@ -49,3 +49,20 @@ test('every homepage keeps a canonical link that matches its fields', () => {
     assert.match(renderHome(doc), new RegExp(`<link rel="canonical" href="${doc.fields.canonical}">`));
   }
 });
+
+test('every visible FAQ answer is identical to its JSON-LD twin', () => {
+  // The i18n lint does not scan JSON-LD for prices, so a wrong price could otherwise ship in the
+  // structured FAQ answer while the visible answer is right. The two are one source of truth.
+  for (const f of listHomes()) {
+    const doc = JSON.parse(fs.readFileSync(f, 'utf8'));
+    const pairs = Object.keys(doc.strings).filter((k) => /^faq\.\d+\.(q|a)$/.test(k));
+    assert.ok(pairs.length > 0, `${f}: no FAQ strings found`);
+    for (const k of pairs) {
+      const [, n, part] = /^faq\.(\d+)\.(q|a)$/.exec(k);
+      const twin = `ld.faq${n}.${part}`;
+      const visibleText = doc.strings[k].replace(/<[^>]*>/g, '');
+      assert.ok(twin in doc.strings, `${f}: ${k} has no JSON-LD twin ${twin}`);
+      assert.equal(doc.strings[twin], visibleText, `${f}: ${twin} differs from the text of ${k}`);
+    }
+  }
+});

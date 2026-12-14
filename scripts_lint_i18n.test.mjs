@@ -121,7 +121,8 @@ test('L8: a link to an external_paths entry resolves, the same link without the 
 // A manifest page with "hidden": true keeps serving but is out of search: absent from the sitemap (L7),
 // noindex (L13). Every other page keeps the old rules.
 
-// L12 price exception (27 Nov 2026): the approved plan ladder is allowed inside id="pricing" only.
+// L12 price exception (closed 14 Dec 2026): the approved ladder is allowed inside id="pricing" and
+// inside the FAQ cost answer (id="faq"), which repeats the numbers in text and JSON-LD.
 function pricingSite(block) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'i18n-lint-'));
   copyDir(path.join(fixtures, 'pass'), dir);
@@ -146,6 +147,16 @@ test('L12 price exception: an approved amount outside the pricing section still 
 test('L12 price exception: an amount that is not on the ladder inside the pricing section fails L12', () => {
   const dir = pricingSite('<section id="pricing"><p>649 kr</p></section>');
   try { assert.deepEqual(ids(run(dir)), ['L12']); } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('L12 price exception: the approved ladder inside the FAQ answer passes', () => {
+  const dir = pricingSite('<section id="faq"><p>Starter er 179 kr, Standard 349 kr, Pro 995 kr.</p></section>');
+  try { assert.deepEqual(run(dir).errors, []); } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('L12 price exception: the JSON-LD twin is not scanned for prices', () => {
+  const dir = pricingSite('<script type="application/ld+json">{"@type":"Answer","inLanguage":"da","text":"Ultra 8.999 kr"}</script>');
+  try { assert.deepEqual(run(dir).errors, []); } finally { fs.rmSync(dir, { recursive: true, force: true }); }
 });
 
 // A typo that carries an approved amount as its ending must not read as approved: 1.349 kr is not 349 kr.
