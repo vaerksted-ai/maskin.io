@@ -1,5 +1,5 @@
 // Cloudflare Pages Function: /capture/prospekting-signup
-// Sign-up endpoint for the Prospekting sign-up page on https://prospekting.vaerksted.ai (a static page that cannot hold a key).
+// Sign-up endpoint for the Prospekt sign-up page on https://prospekt.vaerksted.ai (a static page that cannot hold a key).
 // Flow: validate -> consent check -> Turnstile verify -> Resend contact (no segment).
 // Fails closed: with no RESEND_API_KEY or TURNSTILE_SECRET it returns 503 and stores nothing,
 // and without consent=true nothing is stored. The wording version, source and consent time are stored on the contact.
@@ -12,7 +12,9 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 // The wording stored with each sign-up is the version that was posted.
 const CONSENT_VERSIONS = new Set(["prospekting-v1"]);
 const CONSENT_SOURCE = "prospekting-signup";
-const ALLOWED_ORIGIN = "https://prospekting.vaerksted.ai";
+// The page moved from prospekting.vaerksted.ai to prospekt.vaerksted.ai on 14 Dec 2026.
+// The old host now 301-redirects to the new one, so the form only ever posts from this origin.
+const ALLOWED_ORIGIN = "https://prospekt.vaerksted.ai";
 const SOURCE_RE = /^[A-Za-z0-9_-]{1,40}$/;
 
 interface Env {
