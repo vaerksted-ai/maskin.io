@@ -79,6 +79,14 @@ test("accepts the third wording version and stores it as posted", async () => {
   assert.equal(sent.properties.consent_wording_version, "decision-log-v3");
 });
 
+test("accepts the fourth wording version and stores it as posted", async () => {
+  const { res, json, calls } = await post(valid({ consent_version: "decision-log-v4" }));
+  assert.equal(res.status, 200);
+  assert.deepEqual(json, { ok: true });
+  const sent = JSON.parse(calls.find((c) => c.url === "https://api.resend.com/contacts").init.body);
+  assert.equal(sent.properties.consent_wording_version, "decision-log-v4");
+});
+
 test("accepts the Danish wording version and stores it as posted", async () => {
   const { res, json, calls } = await post(valid({ consent_version: "decision-log-da-v1" }));
   assert.equal(res.status, 200);
