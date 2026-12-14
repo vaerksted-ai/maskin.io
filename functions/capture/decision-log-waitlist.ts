@@ -9,9 +9,11 @@
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 // Wording version set by PMM on the page form (hidden field consent_version).
-// v1 is the wording up to 9 Dec 2026; v2 is the present-tense wording; da-v1 is the Danish page's own consent line.
+// v1 is the wording up to 9 Dec 2026; v2 is the present-tense wording; v3 is the shortened wording agreed 14 Dec 2026
+// ("By signing up, you agree that Vaerksted may email you about Protokol. You can unsubscribe at any time.");
+// da-v1 is the Danish page's own consent line.
 // All stay accepted so the endpoint works before and after the pages deploy. The wording stored with each sign-up is the version that was posted.
-const CONSENT_VERSIONS = new Set(["decision-log-v1", "decision-log-v2", "decision-log-da-v1"]);
+const CONSENT_VERSIONS = new Set(["decision-log-v1", "decision-log-v2", "decision-log-v3", "decision-log-da-v1"]);
 const CONSENT_SOURCE = "decision-log-waitlist";
 const ALLOWED_ORIGIN = "https://protokol.vaerksted.ai";
 const SOURCE_RE = /^[A-Za-z0-9_-]{1,40}$/;

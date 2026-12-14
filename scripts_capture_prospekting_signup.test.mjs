@@ -64,7 +64,7 @@ test("stores a contact with properties and lowercased email", async () => {
 });
 
 test("rejects the Protokol wording versions", async () => {
-  for (const v of ["decision-log-v1", "decision-log-v2", "decision-log-da-v1"]) {
+  for (const v of ["decision-log-v1", "decision-log-v2", "decision-log-v3", "decision-log-da-v1"]) {
     const { res, json, calls } = await post(valid({ consent_version: v }));
     assert.equal(res.status, 400, v);
     assert.equal(json.error, "consent_required");
