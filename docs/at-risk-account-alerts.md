@@ -57,4 +57,4 @@ Read next
 - [The product discovery loop](/marketplace/product-discovery/): The customer feedback loop, the sibling that turns customer signal into shipped bets.
 
 ## Make churn a decision, not a surprise
-You already have the usage and error data. The question is whether it reaches you as a blinking dashboard or as a prepared bet you can act on in the seconds it takes to read it. Stand the churn & expansion loop up on Maskin, where signals become bets with full context and human taste gates. [Open source under Apache 2.0](https://maskin.io/), or start on a hosted plan for a team, and get the next at-risk account alert as a plan, not a ping.
+You already have the usage and error data. The question is whether it reaches you as a blinking dashboard or as a prepared bet you can act on in the seconds it takes to read it. Stand the churn & expansion loop up on Maskin, where signals become bets with full context and human taste gates. [Open source under Apache 2.0](https://github.com/sindre-ai/maskin), or start on a hosted plan for a team, and get the next at-risk account alert as a plan, not a ping.

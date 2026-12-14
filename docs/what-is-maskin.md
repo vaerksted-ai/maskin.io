@@ -65,7 +65,7 @@ Prices are in Danish kroner and exclude VAT. Workspace plans are billed monthly.
 | Ultra | 4,995 kr a month, plus 1,295 kr per extra user | [Book a call](https://maskin.io/bookseb?ref=ai-brief) |
 | Enterprise | Custom | [Book a call](https://maskin.io/bookseb?ref=ai-brief) |
 For growing businesses, pricing is per team rather than per person. The monthly team price is agreed on a call before commitment and excludes VAT. See the [pricing for growing businesses](/small-business/).
-The open-source version is free to self-host, but the team pays for its own infrastructure and model use. Running Maskin as a managed workspace is a separate subscription. The 60-minute onboarding is free either way.
+The open-source version can be self-hosted, and the team pays for its own infrastructure and model use. Running Maskin as a managed workspace is a separate subscription. The 60-minute onboarding is free either way.
 Free, Starter, Pro and Ultra use a Maskin-funded route for AI spend. Self-hosted and Enterprise workspaces use the team’s own Anthropic or OpenAI access. Enterprise teams can bring their own Claude subscription, API key or model endpoint, with no markup on AI spend, as stated on the [homepage](/).
 
 ## How Maskin compares
@@ -86,10 +86,10 @@ Maskin is a product for hiring AI agents, called digital employees, to do specif
 The Free plan costs 0 kr and covers up to 3 users. Starter costs 349 kr per user a month, Pro costs 995 kr per user a month, and Ultra costs 4,995 kr a month plus 1,295 kr per extra user. Enterprise pricing is custom. Prices are in Danish kroner, exclude VAT and are billed monthly. Pricing for growing businesses is per team and agreed on a call.
 
 ### Is there a free plan?
-Yes. The Free plan costs 0 kr and covers up to 3 users. The open-source version can also be self-hosted for free, but the team pays for its own infrastructure and model use. The free 60-minute onboarding session is available either way. Self-hosting Maskin and using a managed workspace are different ways of running the product.
+Yes. The Free plan costs 0 kr and covers up to 3 users. The open-source version can also be self-hosted, but the team pays for its own infrastructure and model use. The free 60-minute onboarding session is available either way. Self-hosting Maskin and using a managed workspace are different ways of running the product.
 
 ### Is Maskin open source and can I self-host it?
-Yes. Maskin is open source under Apache 2.0, and every line is on GitHub. Teams can self-host it on their own infrastructure or use the managed version. Self-hosting the open-source version is free, but infrastructure and model use are paid by the team. Self-hosted workspaces use the team’s own Anthropic or OpenAI access.
+Yes. Maskin is open source under Apache 2.0, and every line is on GitHub. Teams can self-host it on their own infrastructure or use the managed version. Self-hosting the open-source version is available, but infrastructure and model use are paid by the team. Self-hosted workspaces use the team’s own Anthropic or OpenAI access.
 
 ### How does Maskin compare to Productboard?
 Productboard is built to collect feedback and show roadmaps. Maskin keeps the customer signal, decision and result in one record. Maskin does not have a customer portal, voting or roadmap views, and Productboard does not publish prices. Maskin is early-stage and has a hosted version. Productboard may be the better fit if you need its customer-facing portal or roadmap views.
