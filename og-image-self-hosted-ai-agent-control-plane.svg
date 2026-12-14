@@ -11,7 +11,7 @@
   <text x="80" y="98" font-family="Schibsted Grotesk, Inter, system-ui, sans-serif" font-size="20" fill="#8a93a0" letter-spacing="4">SELF-HOSTED AI AGENT CONTROL PLANE</text>
   <text x="80" y="160" font-family="Schibsted Grotesk, Inter, system-ui, sans-serif" font-size="48" font-weight="700" fill="#e8eaee">Twelve for the coding fleet.</text>
   <text x="80" y="216" font-family="Schibsted Grotesk, Inter, system-ui, sans-serif" font-size="48" font-weight="700" fill="#e8eaee">One for the knowledge-work loop.</text>
-  <text x="80" y="258" font-family="Newsreader, Georgia, serif" font-size="22" font-style="italic" fill="#8a93a0">Apache 2.0 &middot; MCP-native &middot; approval-first &middot; self-host free forever</text>
+  <text x="80" y="258" font-family="Newsreader, Georgia, serif" font-size="22" font-style="italic" fill="#8a93a0">Apache 2.0 &middot; MCP-native &middot; approval-first &middot; open source</text>
 
   <!-- Left side: the twelve, uniform kanban-shaped -->
   <g transform="translate(80, 320)">

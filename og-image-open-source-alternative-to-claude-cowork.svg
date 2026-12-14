@@ -65,7 +65,7 @@
     <text x="508" y="82" text-anchor="middle" font-family="Schibsted Grotesk, Inter, sans-serif" font-size="13" font-weight="700" fill="#6a8cff">outcome</text>
     <text x="508" y="96" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#6a8cff">measured vs bet</text>
 
-    <text x="448" y="128" font-family="Newsreader, Georgia, serif" font-size="14" font-style="italic" fill="#e8eaee">Apache 2.0 &#183; self-host free</text>
+    <text x="448" y="128" font-family="Newsreader, Georgia, serif" font-size="14" font-style="italic" fill="#e8eaee">Apache 2.0 &#183; open source</text>
   </g>
 
   <line x1="560" y1="340" x2="560" y2="490" stroke="#23272e" stroke-width="1" stroke-dasharray="3 6"/>

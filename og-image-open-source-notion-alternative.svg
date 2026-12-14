@@ -13,7 +13,7 @@
   <text x="80" y="98" font-family="Schibsted Grotesk, Inter, system-ui, sans-serif" font-size="22" fill="#8a93a0" letter-spacing="4">OPEN SOURCE NOTION ALTERNATIVE</text>
   <text x="80" y="160" font-family="Schibsted Grotesk, Inter, system-ui, sans-serif" font-size="52" font-weight="700" fill="#e8eaee">The object of work is a bet,</text>
   <text x="80" y="222" font-family="Schibsted Grotesk, Inter, system-ui, sans-serif" font-size="52" font-weight="700" fill="#e8eaee">not a page.</text>
-  <text x="80" y="266" font-family="Newsreader, Georgia, serif" font-size="24" font-style="italic" fill="#8a93a0">Apache 2.0 &middot; MCP-native &middot; for AI product management &middot; self-host free forever</text>
+  <text x="80" y="266" font-family="Newsreader, Georgia, serif" font-size="24" font-style="italic" fill="#8a93a0">Apache 2.0 &middot; MCP-native &middot; for AI product management &middot; open source</text>
 
   <!-- Left side: Notion + Custom Agents (page &amp; database, agent bolted on) -->
   <g transform="translate(80, 330)">
