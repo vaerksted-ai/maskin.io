@@ -181,7 +181,6 @@
     "pricing.pro.note": "Pro is the plan we recommend. One user on Pro is 11,940 kr a year, and the included usage covers a steady working month with no top-up.",
     "pricing.trial.note": "Free lasts 14 days or until 50 kr of usage, whichever comes first. A card is required at sign-up. It is a trial, not a permanent free plan.",
     "pricing.usage.note": "Usage belongs to the workspace, not to each person, so adding people does not add usage. When the included usage or the trial runs out, the workspace stops until you upgrade or add credits. A top-up starts at 50 kr and adds credits to one pool that every product in the workspace can draw on.",
-    "pricing.rungs.note": "Pro includes the 29 kr rung of every product. Ultra includes the 59 kr rung. Starter and Standard buy each product's own rung. The 29 kr and 59 kr rungs are priced including VAT; plans and credits are excluding VAT.",
     "pt.price.standard": "349 kr per user a month",
     "pt.users.standard": "2 or 3",
     "pt.usage.standard": "11M tokens",
@@ -192,13 +191,6 @@
     "pt.shared.pro": "Yes",
     "pt.shared.ultra": "Yes",
     "pt.shared.enterprise": "Yes",
-    "pt.row.rungs": "Product rungs",
-    "pt.rungs.free": "Each product's own rung",
-    "pt.rungs.starter": "Each product's own rung",
-    "pt.rungs.standard": "Each product's own rung",
-    "pt.rungs.pro": "29 kr rung of every product",
-    "pt.rungs.ultra": "59 kr rung of every product",
-    "pt.rungs.enterprise": "Negotiated",
-    "pt.footnotes": "All prices on this page are per user, in kroner, billed monthly, and exclude VAT. The 29 kr and 59 kr product rungs are the one exception: they include VAT. The trial workspace runs at most 3 flows. Usage beyond the included amount is bought as credits, from 50 kr."
+    "pt.footnotes": "All prices on this page are per user, in kroner, billed monthly, and exclude VAT. The trial workspace runs at most 3 flows. Usage beyond the included amount is bought as credits, from 50 kr."
   }
 }

@@ -181,7 +181,6 @@
     "pricing.pro.note": "Pro er den plan vi anbefaler. Én bruger på Pro er 11.940 kr om året, og det inkluderede forbrug dækker en fast arbejdsmåned uden at fylde op.",
     "pricing.trial.note": "Gratis varer 14 dage eller til 50 kr forbrug, alt efter hvad der kommer først. Der kræves et kort ved tilmelding. Det er en prøve, ikke en permanent gratis plan.",
     "pricing.usage.note": "Forbruget hører til workspacet, ikke til den enkelte person, så flere personer giver ikke mere forbrug. Når det inkluderede forbrug eller prøven slutter, stopper workspacet, indtil du opgraderer eller tilføjer kreditter. Kreditter starter ved 50 kr og lægges i én pulje, som alle produkter i workspacet kan bruge.",
-    "pricing.rungs.note": "Pro inkluderer 29 kr-trinnet af hvert produkt. Ultra inkluderer 59 kr-trinnet. Starter og Standard køber hvert produkts eget trin. 29 og 59 kr-trinnene er inkl. moms; planer og kreditter er ekskl. moms.",
     "pt.price.standard": "349 kr pr. bruger om måneden",
     "pt.users.standard": "2 eller 3",
     "pt.usage.standard": "11 mio. tokens",
@@ -192,13 +191,6 @@
     "pt.shared.pro": "Ja",
     "pt.shared.ultra": "Ja",
     "pt.shared.enterprise": "Ja",
-    "pt.row.rungs": "Produkttrin",
-    "pt.rungs.free": "Hvert produkts eget trin",
-    "pt.rungs.starter": "Hvert produkts eget trin",
-    "pt.rungs.standard": "Hvert produkts eget trin",
-    "pt.rungs.pro": "29 kr-trinnet af hvert produkt",
-    "pt.rungs.ultra": "59 kr-trinnet af hvert produkt",
-    "pt.rungs.enterprise": "Efter aftale",
-    "pt.footnotes": "Alle priser på denne side er pr. bruger i kroner, faktureres månedligt og er ekskl. moms. Produkttrinnene på 29 kr og 59 kr er den eneste undtagelse. De er inkl. moms. Prøvens workspace kan højst køre 3 Flows. Forbrug ud over det inkluderede købes som kreditter fra 50 kr."
+    "pt.footnotes": "Alle priser på denne side er pr. bruger i kroner, faktureres månedligt og er ekskl. moms. Prøvens workspace kan højst køre 3 Flows. Forbrug ud over det inkluderede købes som kreditter fra 50 kr."
   }
 }
