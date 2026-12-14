@@ -394,20 +394,32 @@
           <div class="pricing-card__name">%%pricing.free.name%%</div>
           <div class="pricing-card__price"><span class="pricing-card__amount">%%pricing.free.amount%%</span><span class="pricing-card__per">%%pricing.free.per%%</span></div>
         </div>
-        <a class="pricing-card__cta btn-primary" href="/signup">%%cta.free%%</a>
+        <p class="pricing-card__tagline">%%pricing.free.tagline%%</p>
+        <a class="pricing-card__cta btn-primary" href="/signup">%%pricing.free.cta%%</a>
       </div>
       <div class="pricing-card">
         <div class="pricing-card__header">
           <div class="pricing-card__name">%%pricing.starter.name%%</div>
           <div class="pricing-card__price"><span class="pricing-card__amount">%%pricing.starter.amount%%</span><span class="pricing-card__per">%%pricing.starter.per%%</span></div>
         </div>
+        <p class="pricing-card__tagline">%%pricing.starter.tagline%%</p>
         <a class="pricing-card__cta btn-secondary" href="https://maskin.io/bookseb">%%cta.book%%</a>
       </div>
       <div class="pricing-card">
         <div class="pricing-card__header">
+          <div class="pricing-card__name">%%pricing.standard.name%%</div>
+          <div class="pricing-card__price"><span class="pricing-card__amount">%%pricing.standard.amount%%</span><span class="pricing-card__per">%%pricing.standard.per%%</span></div>
+        </div>
+        <p class="pricing-card__tagline">%%pricing.standard.tagline%%</p>
+        <a class="pricing-card__cta btn-secondary" href="https://maskin.io/bookseb">%%cta.book%%</a>
+      </div>
+      <div class="pricing-card pricing-card--featured">
+        <div class="pricing-card__badge">%%pricing.pro.badge%%</div>
+        <div class="pricing-card__header">
           <div class="pricing-card__name">%%pricing.pro.name%%</div>
           <div class="pricing-card__price"><span class="pricing-card__amount">%%pricing.pro.amount%%</span><span class="pricing-card__per">%%pricing.pro.per%%</span></div>
         </div>
+        <p class="pricing-card__tagline">%%pricing.pro.tagline%%</p>
         <a class="pricing-card__cta btn-secondary" href="https://maskin.io/bookseb">%%cta.book%%</a>
       </div>
       <div class="pricing-card">
@@ -415,37 +427,49 @@
           <div class="pricing-card__name">%%pricing.ultra.name%%</div>
           <div class="pricing-card__price"><span class="pricing-card__amount">%%pricing.ultra.amount%%</span><span class="pricing-card__per">%%pricing.ultra.per%%</span></div>
         </div>
+        <p class="pricing-card__tagline">%%pricing.ultra.tagline%%</p>
         <a class="pricing-card__cta btn-secondary" href="https://maskin.io/bookseb">%%cta.book%%</a>
       </div>
-      <div class="pricing-card">
+    </div>
+
+    <div class="pricing-band reveal">
+      <div class="pricing-card pricing-card--enterprise">
         <div class="pricing-card__header">
           <div class="pricing-card__name">%%pricing.enterprise.name%%</div>
           <div class="pricing-card__price"><span class="pricing-card__amount">%%pricing.enterprise.amount%%</span><span class="pricing-card__per">%%pricing.enterprise.per%%</span></div>
         </div>
+        <p class="pricing-card__tagline">%%pricing.enterprise.tagline%%</p>
         <a class="pricing-card__cta btn-secondary" href="https://maskin.io/bookseb">%%cta.book%%</a>
       </div>
+    </div>
+
+    <div class="pricing-notes reveal">
+      <p class="pricing-note pricing-note--pro">%%pricing.pro.note%%</p>
+      <p class="pricing-note">%%pricing.trial.note%%</p>
+      <p class="pricing-note">%%pricing.usage.note%%</p>
+      <p class="pricing-note">%%pricing.rungs.note%%</p>
     </div>
 
     <div class="pricing-table-wrap reveal">
       <table class="pricing-table">
         <caption class="sr-only">%%pt.caption%%</caption>
-        <thead><tr><th scope="col"><span class="sr-only">%%pt.feature%%</span></th><th scope="col">%%pricing.free.name%%</th><th scope="col">%%pricing.starter.name%%</th><th scope="col">%%pricing.pro.name%%</th><th scope="col">%%pricing.ultra.name%%</th><th scope="col">%%pricing.enterprise.name%%</th></tr></thead>
+        <thead><tr><th scope="col"><span class="sr-only">%%pt.feature%%</span></th><th scope="col">%%pricing.free.name%%</th><th scope="col">%%pricing.starter.name%%</th><th scope="col">%%pricing.standard.name%%</th><th scope="col">%%pricing.pro.name%%</th><th scope="col">%%pricing.ultra.name%%</th><th scope="col">%%pricing.enterprise.name%%</th></tr></thead>
         <tbody>
-        <tr><th scope="row">%%pt.row.price%%</th><td>%%pt.price.free%%</td><td>%%pt.price.starter%%</td><td>%%pt.price.pro%%</td><td>%%pt.price.ultra%%</td><td>%%pt.price.enterprise%%</td></tr>
-        <tr><th scope="row">%%pt.row.users%%</th><td>%%pt.users.free%%</td><td>%%pt.users.starter%%</td><td>%%pt.users.pro%%</td><td>%%pt.users.ultra%%</td><td>%%pt.users.enterprise%%</td></tr>
-        <tr><th scope="row">%%pt.row.flows%%</th><td>%%pt.flows.free%%</td><td>%%pt.flows.starter%%</td><td>%%pt.flows.pro%%</td><td>%%pt.flows.ultra%%</td><td>%%pt.flows.enterprise%%</td></tr>
-        <tr><th scope="row">%%pt.row.usage%%</th><td>%%pt.usage.free%%</td><td>%%pt.usage.starter%%</td><td>%%pt.usage.pro%%</td><td>%%pt.usage.ultra%%</td><td>%%pt.usage.enterprise%%</td></tr>
-        <tr><th scope="row">%%pt.row.topup%%</th><td>%%pt.topup.free%%</td><td>%%pt.topup.starter%%</td><td>%%pt.topup.pro%%</td><td>%%pt.topup.ultra%%</td><td>%%pt.topup.enterprise%%</td></tr>
+        <tr><th scope="row">%%pt.row.price%%</th><td>%%pt.price.free%%</td><td>%%pt.price.starter%%</td><td>%%pt.price.standard%%</td><td>%%pt.price.pro%%</td><td>%%pt.price.ultra%%</td><td>%%pt.price.enterprise%%</td></tr>
+        <tr><th scope="row">%%pt.row.users%%</th><td>%%pt.users.free%%</td><td>%%pt.users.starter%%</td><td>%%pt.users.standard%%</td><td>%%pt.users.pro%%</td><td>%%pt.users.ultra%%</td><td>%%pt.users.enterprise%%</td></tr>
+        <tr><th scope="row">%%pt.row.usage%%</th><td>%%pt.usage.free%%</td><td>%%pt.usage.starter%%</td><td>%%pt.usage.standard%%</td><td>%%pt.usage.pro%%</td><td>%%pt.usage.ultra%%</td><td>%%pt.usage.enterprise%%</td></tr>
+        <tr><th scope="row">%%pt.row.shared%%</th><td>%%pt.shared.free%%</td><td>%%pt.shared.starter%%</td><td>%%pt.shared.standard%%</td><td>%%pt.shared.pro%%</td><td>%%pt.shared.ultra%%</td><td>%%pt.shared.enterprise%%</td></tr>
+        <tr><th scope="row">%%pt.row.rungs%%</th><td>%%pt.rungs.free%%</td><td>%%pt.rungs.starter%%</td><td>%%pt.rungs.standard%%</td><td>%%pt.rungs.pro%%</td><td>%%pt.rungs.ultra%%</td><td>%%pt.rungs.enterprise%%</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="pricing-topup reveal">%%pt.callout%%</p>
+
+    <p class="pricing-footnotes reveal">%%pt.footnotes%%</p>
 
     <p class="pricing-note reveal">%%pricing.note%%</p>
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════ FOR TECHNICAL TEAMS -->
 <section class="section section--linen" id="technical">
   <div class="wrap">
     <div class="reveal" style="max-width:720px">
