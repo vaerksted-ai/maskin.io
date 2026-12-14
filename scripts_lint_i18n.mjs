@@ -470,7 +470,8 @@ export function lint(opts = {}) {
     for (const [b, re] of bannedRes) if (re.test(text)) err('L12', p.path, `contains banned string "${b}"`);
     // The pricing block and the FAQ cost answer may carry the approved ladder; every other price is
     // still an error. Prices are checked in visible copy only: a JSON-LD block mirrors the visible
-    // answer, and the two are compared at review, so the structured twin is not scanned here.
+    // answer, and scripts_build_home.test.mjs asserts the two are identical, so the structured twin
+    // is not scanned here.
     const body = clean(raw).replace(/<script\b[^>]*type\s*=\s*["']application\/ld\+json["'][^>]*>[\s\S]*?<\/script>/gi, ' ');
     const allowed = [...body.matchAll(PRICE_SECTION_RE)].map((m) => m[0]);
     let restHtml = body;
