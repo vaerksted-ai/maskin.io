@@ -1,14 +1,14 @@
-// Run: node --experimental-strip-types --test scripts_capture_prospekting_waitlist.test.mjs  (Node 22.6+)
+// Run: node --experimental-strip-types --test scripts_capture_prospekting_signup.test.mjs  (Node 22.6+)
 
 import assert from "node:assert/strict";
 import test from "node:test";
-import { onRequestOptions, onRequestPost } from "./functions/capture/prospekting-waitlist.ts";
+import { onRequestOptions, onRequestPost } from "./functions/capture/prospekting-signup.ts";
 
 const VERSION = "prospekting-v1";
 const ENV = { RESEND_API_KEY: "re_test", TURNSTILE_SECRET: "ts_test" };
 
 const req = (body, raw) =>
-  new Request("https://maskin.io/capture/prospekting-waitlist", {
+  new Request("https://maskin.io/capture/prospekting-signup", {
     method: "POST",
     headers: { "content-type": "application/json" },
     body: raw ?? JSON.stringify(body),
@@ -55,7 +55,7 @@ test("stores a contact with properties and lowercased email", async () => {
   assert.equal(sent.email, "a@example.com");
   assert.equal(sent.unsubscribed, false);
   assert.equal(sent.segments, undefined);
-  assert.equal(sent.properties.consent_source, "prospekting-waitlist");
+  assert.equal(sent.properties.consent_source, "prospekting-signup");
   assert.equal(sent.properties.consent_wording_version, VERSION);
   assert.equal("price_view" in sent.properties, false);
   assert.equal("ai_tool" in sent.properties, false);
@@ -158,7 +158,7 @@ test("duplicate address (409) counts as success; other Resend errors are 502", a
 
 test("OPTIONS answers with CORS for prospekting.vaerksted.ai only", async () => {
   const res = await onRequestOptions({
-    request: new Request("https://maskin.io/capture/prospekting-waitlist", {
+    request: new Request("https://maskin.io/capture/prospekting-signup", {
       method: "OPTIONS",
     }),
     env: {},
@@ -181,7 +181,7 @@ test("accepts the urlencoded form the page posts, with the Cloudflare widget fie
       company: "",
     });
     const res = await onRequestPost({
-      request: new Request("https://maskin.io/capture/prospekting-waitlist", {
+      request: new Request("https://maskin.io/capture/prospekting-signup", {
         method: "POST",
         headers: { "content-type": "application/x-www-form-urlencoded" },
         body,
