@@ -33,7 +33,7 @@ More on the product’s [MCP-native design](/docs/what-is-mcp-native/), [agentic
 1. **Hire.** Tell the Maskin Team on a short call which job takes the most time. That job becomes the first hire.
 2. **Brief.** Explain the job in plain words. The Maskin Team sets up the digital employee in the tools you already use.
 3. **Run.** The digital employee runs the job as a Flow in those tools. Results and questions only you can answer appear in For You.
-4. **Widen.** Add work as the digital employee delivers. Start with one job, then add another when the first has earned its place.
+4. **Widen.** Add work as the digital employee delivers. Start with one job, then add another when the first has earned its place. [Hire an AI employee: what to hand over first](/docs/learn/hire-an-ai-employee/) sets out how to choose that first job.
 Each new customer gets a free 60-minute onboarding and setup session with the Maskin Team, live on their own stack. After onboarding, an optional monthly Managed Service can cover business consulting and building or tuning Flows. Its scope and cost are agreed after onboarding. It is monthly and can be cancelled any time.
 A Flow starts in dry run, then can move to semi-autonomous and fully autonomous as its quality holds against its closing condition. If it stops meeting that condition, it automatically returns to dry run.
 See [onboarding details](/onboarding/) or [how to get started](/docs/get-started/).
