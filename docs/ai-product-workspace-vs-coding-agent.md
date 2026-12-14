@@ -46,7 +46,7 @@ The difference is the object model. The row spine below is the same one the [tra
 | Terminal event | “Done” = merged | “Done” = validated |
 | Runtime scope | Code changes only | Code, decisions, research, writing: anything with an outcome |
 | Human role | Reviewer of the diff | Judge of the outcome |
-| Open source | Sometimes (many entrants Apache-2.0 or AGPL) | Apache 2.0, self-hostable |
+| Open source | Sometimes (many entrants Apache-2.0 or AGPL) | Apache 2.0, open source |
 Read the two columns as tiers, not as a scoreboard. The coding-agent column is correct for what a coding agent is for. The AI product workspace column is what the tier above the code looks like when the object of work carries a win condition instead of a task description.
 
 ## Where the two tiers overlap and where they don’t

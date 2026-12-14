@@ -5,7 +5,7 @@
 ## What is MCP-native?
 MCP-native means a product is built around the Model Context Protocol from the start, so agents reach its tools, data and actions through that one open protocol instead of a separate integration added later. In Maskin, the MCP server is how agents connect to the tools your team already uses and to the typed objects in the workspace. A product that only adds an MCP connector afterwards uses MCP, but is not MCP-native.
 **An MCP-native workspace is one built around the Model Context Protocol (MCP) from the first line of code** — the protocol is the substrate on which agents connect to models, tools, and memory, not an integration bolted on afterward.
-For Maskin, that means the MCP server is the connective tissue of the whole product: it is how agents reach the tools your team already uses, how the workspace stays model-agnostic, and how bring-your-own-model becomes a real feature instead of a marketing line. This page explains what MCP is, what “MCP-native” means architecturally for Maskin, and why that design matters for determinism, safety, and scale.
+For Maskin, that means the MCP server is the connective tissue of the whole product: it is how agents reach the tools your team already uses, and how the workspace stays open to any MCP client. This page explains what MCP is, what “MCP-native” means architecturally for Maskin, and why that design matters for determinism, safety, and scale.
 > **Key takeaways**
 > - **MCP is the open wire protocol for AI tool calling** — the standard way a model learns what tools and data it can use, instead of a bespoke pipe per integration.
 > - **MCP-native means the protocol is the foundation of the stack**, not an add-on: Maskin’s MCP server connects agents to models and tools at the base layer.
@@ -77,5 +77,5 @@ Read next
 - [MCP-native workspace](/docs/mcp-native-workspace/): The category, one level up — the four markers that separate it from an app with an MCP integration.
 - [What is a stateful orchestration substrate?](/docs/what-is-a-stateful-orchestration-substrate/): Why stateless agents need a shared store to hand work off.
 
-## Self-host, bring your own model
-The workspace is model-agnostic at the protocol layer. Self-host free, or start on a hosted plan and pick the model that fits your team.
+## Run it on your own infrastructure
+Open source under Apache 2.0. Technical teams can run it on their own infrastructure, or start on a hosted plan. Agents run on Claude by default.
