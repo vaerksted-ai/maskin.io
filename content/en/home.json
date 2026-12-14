@@ -147,6 +147,7 @@
     "extra.after_faq": "",
     "extra.faq_copilot_html": "\n      <div class=\"faq-item\">\n        <div class=\"faq-item__q\">How does this compare to Copilot?\n          <svg class=\"faq-item__q-icon\" viewBox=\"0 0 16 16\" fill=\"none\"><path d=\"M8 2v12M2 8h12\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\"/></svg>\n        </div>\n        <div class=\"faq-item__a\">A general AI assistant helps a person with a task they bring to it. Maskin hires a digital employee that holds a named job and owns the outcome, running as a Flow across the tools the business already uses.</div>\n      </div>\n",
     "extra.faq_copilot_ld": ",\n        {\n          \"@type\": \"Question\",\n          \"name\": \"How does this compare to Copilot?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"A general AI assistant helps a person with a task they bring to it. Maskin hires a digital employee that holds a named job and owns the outcome, running as a Flow across the tools the business already uses.\"\n          }\n        }",
+    "extra.jobs_product": "\n\n    <p class=\"jobs-list__product reveal\"><span class=\"jobs-list__product-label\">Also from Værksted</span> <a href=\"https://skjald.app/?src=maskin\">Skjald, meeting notes written up on your device.</a></p>",
     "pt.caption": "Plan comparison",
     "pt.feature": "Feature",
     "pt.row.price": "Price",

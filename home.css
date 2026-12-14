@@ -1080,6 +1080,10 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .jobs-list__item:first-child{border-top:0}
 .jobs-list__role{font-weight:700;letter-spacing:-.02em;color:var(--ink)}
 .jobs-list__line{color:var(--ink-2);line-height:1.55}
+.jobs-list__product{margin-top:1.125rem;font-size:.9375rem;line-height:1.55;color:var(--ink-2)}
+.jobs-list__product-label{font-family:var(--ff-mono);font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);margin-right:.5rem}
+.jobs-list__product a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
+.jobs-list__product a:hover{text-decoration-color:var(--ink)}
 .example-steps{list-style:none;margin-top:2.25rem;max-width:46rem;display:flex;flex-direction:column;gap:.75rem}
 .example-steps li{display:grid;grid-template-columns:4.5rem 1fr;gap:1rem;padding:.875rem 1.125rem;border:1.5px solid var(--rule);border-radius:10px;background:var(--surface);color:var(--ink-2);line-height:1.5}
 .example-steps__time{font-family:var(--ff-mono);font-size:.8125rem;color:var(--ink-3);font-weight:500}
