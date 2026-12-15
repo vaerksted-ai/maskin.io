@@ -6,13 +6,13 @@ Maskin is a product for hiring AI agents, called digital employees, to do specif
 > - A digital employee holds a named job and works towards an outcome inside a Flow.
 > - Flows read and write shared Items, which keep business records in one place.
 > - Maskin is open source under Apache 2.0, and can be self-hosted or used as a managed service.
-> - Pricing starts at 0 kr for up to 3 users, and paid plans start at 349 kr per user a month, excluding VAT.
+> - Pricing starts with a free trial, and paid plans start at 179 kr per user a month, excluding VAT.
 
 ## Short version
 A chatbot answers a question. A digital employee holds a named job, owns its outcome and runs it inside a Flow. That job might be following up with quiet sales leads, drafting customer replies, or finding overdue invoices and writing reminders. For a worked example, see [how Maskin runs on its own digital employees](/docs/learn/digital-employees/): the live roster and the targets its Product Delivery flow reads each week.
 Maskin is designed for work that should keep running, not just a task someone brings to a chatbot. The job runs as a Flow in the tools the business already uses. Its results and questions that only a person can answer appear in For You.
 A Flow might close on a ranked page, a routed reply, or a shipped bet (a piece of work with a named owner and a stated result). A shared Item can connect a business insight to a bet and then to a task.
-Maskin works for a team of five and a team of fifty, starting with one job in one team. Technical teams can run the open-source version themselves. The starting price is 0 kr for Free, up to 3 users, and the first paid plan is 349 kr per user a month, excluding VAT. See the [pricing for growing businesses](/small-business/).
+Maskin works for a team of five and a team of fifty, starting with one job in one team. Technical teams can run the open-source version themselves. The starting price is 0 kr for the Free trial (14 days or 50 kr of usage), and the first paid plan is 179 kr per user a month, excluding VAT. See the [pricing for growing businesses](/small-business/).
 
 ## Key facts
 | Fact | Details |
@@ -42,7 +42,7 @@ See [onboarding details](/onboarding/) or [how to get started](/docs/get-started
 - **Closing condition:** The outcome a Flow is meant to reach, such as a ranked page, routed reply or shipped bet. It describes the result, not merely an artifact the agent created.
 - **Override rate:** How often a person changes what an agent proposed. It is tracked on the outbound marketplace listing. No specific rate is published here.
 - **Trust level:** A per-Flow state: dry run, semi-autonomous or fully autonomous. It is earned based on whether the Flow meets its closing condition.
-- **Free onboarding:** One 60-minute session costs 0 kr. The Free plan covers up to 3 users.
+- **Free onboarding:** One 60-minute session costs 0 kr. The Free plan is a 14 day or 50 kr trial.
 
 ## What Maskin does (feature checklist)
 - Hires digital employees for specific jobs, such as sales follow-up, customer replies, late invoice reminders, weekly summaries, research and quote drafting.
@@ -59,14 +59,15 @@ Browse the [marketplace](/marketplace/), [connect AI tools](/docs/connect-ai-too
 Prices are in Danish kroner and exclude VAT. Workspace plans are billed monthly.
 | Plan | Price | Call to action |
 | --- | --- | --- |
-| Free | 0 kr, up to 3 users | [Sign up free](https://maskin.io/signup?ref=ai-brief) |
-| Starter | 349 kr per user a month | [Book a call](https://maskin.io/bookseb?ref=ai-brief) |
+| Free | 0 kr for 14 days or 50 kr of usage, card required | [Sign up free](https://maskin.io/signup?ref=ai-brief) |
+| Starter | 179 kr per user a month | [Book a call](https://maskin.io/bookseb?ref=ai-brief) |
+| Standard | 349 kr per user a month | [Book a call](https://maskin.io/bookseb?ref=ai-brief) |
 | Pro | 995 kr per user a month | [Book a call](https://maskin.io/bookseb?ref=ai-brief) |
-| Ultra | 4,995 kr a month, plus 1,295 kr per extra user | [Book a call](https://maskin.io/bookseb?ref=ai-brief) |
+| Ultra | 4,995 kr a month for three users, plus 1,295 kr per extra user | [Book a call](https://maskin.io/bookseb?ref=ai-brief) |
 | Enterprise | Custom | [Book a call](https://maskin.io/bookseb?ref=ai-brief) |
 For growing businesses, pricing is per team rather than per person. The monthly team price is agreed on a call before commitment and excludes VAT. See the [pricing for growing businesses](/small-business/).
 The open-source version can be self-hosted, and the team pays for its own infrastructure and model use. Running Maskin as a managed workspace is a separate subscription. The 60-minute onboarding is free either way.
-Free, Starter, Pro and Ultra use a Maskin-funded route for AI spend. Self-hosted and Enterprise workspaces use the team’s own Anthropic or OpenAI access. Enterprise teams can bring their own Claude subscription, API key or model endpoint, with no markup on AI spend, as stated on the [homepage](/).
+Free, Starter, Standard, Pro and Ultra use a Maskin-funded route for AI spend. Self-hosted and Enterprise workspaces use the team’s own Anthropic or OpenAI access. Enterprise teams can bring their own Claude subscription, API key or model endpoint, with no markup on AI spend, as stated on the [homepage](/).
 
 ## How Maskin compares
 | Option | How it differs from Maskin |
@@ -83,10 +84,10 @@ Maskin is an early-stage product with a hosted version. Its limits include no cu
 Maskin is a product for hiring AI agents, called digital employees, to do specific jobs and own outcomes. Each digital employee runs its job as a Flow and works with shared Items. A chatbot responds to a task someone brings it; a digital employee holds a named job and keeps running it. Maskin is open source under Apache 2.0 and can be self-hosted or used as a managed service.
 
 ### How much does Maskin cost?
-The Free plan costs 0 kr and covers up to 3 users. Starter costs 349 kr per user a month, Pro costs 995 kr per user a month, and Ultra costs 4,995 kr a month plus 1,295 kr per extra user. Enterprise pricing is custom. Prices are in Danish kroner, exclude VAT and are billed monthly. Pricing for growing businesses is per team and agreed on a call.
+The Free plan is a trial of 14 days or 50 kr of usage, whichever ends first, with a card at sign-up. Starter costs 179 kr per user a month, Standard costs 349 kr, Pro costs 995 kr, and Ultra costs 4,995 kr a month for three users plus 1,295 kr per extra user. Enterprise pricing is on request. Prices are in Danish kroner, exclude VAT and are billed monthly. Pricing for growing businesses is per team and agreed on a call.
 
 ### Is there a free plan?
-Yes. The Free plan costs 0 kr and covers up to 3 users. The open-source version can also be self-hosted, but the team pays for its own infrastructure and model use. The free 60-minute onboarding session is available either way. Self-hosting Maskin and using a managed workspace are different ways of running the product.
+Yes. The Free plan is a trial of 14 days or 50 kr of usage, whichever ends first, with a card at sign-up. The open-source version can also be self-hosted, but the team pays for its own infrastructure and model use. The free 60-minute onboarding session is available either way. Self-hosting Maskin and using a managed workspace are different ways of running the product.
 
 ### Is Maskin open source and can I self-host it?
 Yes. Maskin is open source under Apache 2.0, and every line is on GitHub. Teams can self-host it on their own infrastructure or use the managed version. Self-hosting the open-source version is available, but infrastructure and model use are paid by the team. Self-hosted workspaces use the team’s own Anthropic or OpenAI access.
