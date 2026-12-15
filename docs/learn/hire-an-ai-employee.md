@@ -82,7 +82,7 @@ Maskin uses the term digital employee for an AI employee with one defined job. I
 Begin by describing one job in plain words; you don't need technical skills. The Maskin Team sets the agent up in your existing tools and briefs it with you. Start in one team with one job, then add another when the first has earned its place. The monthly price is agreed on a call before you commit.
 
 ### Which job should I hand over first?
-Use the three checks: the job repeats weekly, its output can be checked in a minute, and one named person owns the outcome. Possible first jobs include drafting a first reply to every customer enquiry or chasing overdue invoices with a drafted reminder for each. Don't start with a job nobody owns or an output nobody can verify quickly. A municipality picks the same way: see the [municipal pilot](/solutions/municipalities/), which starts with the completeness check on building cases.
+Use the three checks: the job repeats weekly, its output can be checked in a minute, and one named person owns the outcome. Possible first jobs include drafting a first reply to every customer enquiry or chasing overdue invoices with a drafted reminder for each. Don't start with a job nobody owns or an output nobody can verify quickly. A municipality picks the same way: see the [municipal pilot](/solutions/municipalities/), which starts with the first check of building applications for missing information.
 
 ### Is an AI employee just a chatbot?
 A chatbot answers questions. A digital employee holds one defined job, owns its outcome and runs the job inside your business workflow. It works in tools your team already uses. The distinction is answering questions versus carrying a defined job through a workflow.
