@@ -14,7 +14,8 @@
     "product-usage": { "en": "/marketplace/product-usage/", "da": "/da/produktanalytik/" },
     "presentation-designer": { "en": "/marketplace/presentation-designer/", "da": "/da/praesentationsdesigner/" },
     "lead-qualification": { "en": "/marketplace/lead-qualification/", "da": "/da/leadkvalificering/" },
-    "outbound": { "en": "/marketplace/outbound/", "da": "/da/outbound/" }
+    "outbound": { "en": "/marketplace/outbound/", "da": "/da/outbound/" },
+    "municipalities": { "en": "/solutions/municipalities/", "da": "/kommuner/" }
   },
   "pages": [
     {

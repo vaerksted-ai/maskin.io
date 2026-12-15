@@ -5746,7 +5746,7 @@ The verdict backlog target shows whether the run works. On 9 December 2026 it re
 
 ## A buyer can copy this shape in three steps
 **First, pick one flow whose result you can count.** Write its targets with an owner and a source before you add any agent. Start with a workflow where the outcome matters to the business and can be read without inventing a proxy.
-**Second, hire digital employees for the jobs in that flow.** Give each one job, one outcome, and a named owner. Make the boundaries clear enough that a team can see who shapes the work, who produces it, and who measures the result. Do not start with a broad wish for an agent that can do everything. To choose the first job, see [hire an AI employee: what to hand over first](/docs/learn/hire-an-ai-employee/).
+**Second, hire digital employees for the jobs in that flow.** Give each one job, one outcome, and a named owner. Make the boundaries clear enough that a team can see who shapes the work, who produces it, and who measures the result. Do not start with a broad wish for an agent that can do everything. To choose the first job, see [hire an AI employee: what to hand over first](/docs/learn/hire-an-ai-employee/). For a public-sector version of the same shape, see the [municipal pilot](/solutions/municipalities/): one digital employee on one flow, the completeness check on building cases.
 **Third, read the targets weekly in the open, misses included.** When a number slips, change the job descriptions or the flow so the work addresses the gap. Maskin’s verdict backlog is a concrete example: the target was visible, but the work to meet it had not started until the CTO added the weekday run. The operating shape only became useful when the work changed.
 This is a practical starting point. The buyer’s job is to find the first flow where accountability is blurry, make the outcome countable, and build from what the weekly reading shows.
 
@@ -5854,7 +5854,7 @@ Maskin uses the term digital employee for an AI employee with one defined job. I
 Begin by describing one job in plain words; you don't need technical skills. The Maskin Team sets the agent up in your existing tools and briefs it with you. Start in one team with one job, then add another when the first has earned its place. The monthly price is agreed on a call before you commit.
 
 ### Which job should I hand over first?
-Use the three checks: the job repeats weekly, its output can be checked in a minute, and one named person owns the outcome. Possible first jobs include drafting a first reply to every customer enquiry or chasing overdue invoices with a drafted reminder for each. Don't start with a job nobody owns or an output nobody can verify quickly.
+Use the three checks: the job repeats weekly, its output can be checked in a minute, and one named person owns the outcome. Possible first jobs include drafting a first reply to every customer enquiry or chasing overdue invoices with a drafted reminder for each. Don't start with a job nobody owns or an output nobody can verify quickly. A municipality picks the same way: see the [municipal pilot](/solutions/municipalities/), which starts with the completeness check on building cases.
 
 ### Is an AI employee just a chatbot?
 A chatbot answers questions. A digital employee holds one defined job, owns its outcome and runs the job inside your business workflow. It works in tools your team already uses. The distinction is answering questions versus carrying a defined job through a workflow.
