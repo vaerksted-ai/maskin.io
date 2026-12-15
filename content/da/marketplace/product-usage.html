@@ -1,0 +1,91 @@
+<nav class="mp-crumb" aria-label="Brødkrumme"><a href="/da/marketplace/">Marketplace</a><span aria-hidden="true">/</span><a href="/da/marketplace/#product">Produkt</a><span aria-hidden="true">/</span><span>Product Analytics-flowet</span></nav>
+  <header class="mp-hero">
+    <div class="mp-hero__text">
+      <div class="mp-kind"><span class="mp-ico" aria-hidden="true">PU</span><span>Flow &middot; Produkt</span></div>
+      <h1>Få overblik over produktbrugen hver uge uden at åbne analyseværktøjet.</h1>
+      <p class="mp-lead">Kør Product Analytics i Maskin, så teamet kan beslutte, hvad der skal forbedres, mens Maskin tjekker feedet hver dag og registrerer fund, der udfordrer jeres antagelser, hver med en anbefalet handling.</p>
+      <div class="mp-actions" data-loop-install="product-usage" data-install-position="top"><a class="mp-btn" href="/install/product-usage-loop" data-install-link data-install-slug="product-usage">Installér flowet</a></div>
+      
+    </div>
+  </header>
+  <div class="mp-body">
+    <nav class="mp-toc" aria-label="På denne side"><span class="mp-toc__title">På denne side</span><a href="#the-job">Opgaven</a><a href="#what-your-team-keeps-what-maskin-runs">Det tager teamet sig af, det klarer Maskin</a><a href="#how-the-flow-runs">Sådan kører flowet</a><a href="#what-you-need-to-run-it">Det skal du bruge</a><a href="#trust-surface">Tryghed</a><a href="#example-first-week">Eksempel på den første uge</a><a href="#next">Læs videre</a></nav>
+    <div class="mp-main doc-content">
+  <section class="mp-sec">
+    <h2 id="the-job">Opgaven</h2>
+    <p>Teamet får et skriftligt fund, når ændringer i produktbrugen udfordrer dets antagelser, og ingen opdatering, når intet har ændret sig. Hver mandag gennemgår Maskin de seneste 7 dages brug fra rigtige mennesker i det analyseværktøj, du forbinder, og registrerer hvert resultat, der har ændret sig eller modsiger teamets antagelser, med antallet bag hvert tal og en anbefalet handling. Hver dag sammenligner Maskin også gårsdagen med det sædvanlige niveau og registrerer en afvigelse én gang.</p>
+    <p><strong>Erstatter:</strong> At en person åbner analyseværktøjet hver uge for at gennemgå brugen manuelt.</p>
+    <p><strong>Bliver hos teamet:</strong> At beslutte, om et fund bør ændre en produktbeslutning.</p>
+  </section>
+  <section class="mp-sec">
+    <h2 id="what-your-team-keeps-what-maskin-runs">Det tager teamet sig af, det klarer Maskin</h2>
+    <div class="mp-scroll"><table>
+      <thead><tr><th>Det tager teamet sig af</th><th>Det klarer Maskin</th></tr></thead>
+      <tbody>
+        <tr><td>At beslutte, hvilke antagelser om produktet der skal tages op igen</td><td>Finder brug, der har ændret sig eller modsiger teamets antagelser</td></tr>
+        <tr><td>At beslutte, hvad tallene betyder for en funktion eller et mål</td><td>Medtager antallet bag hvert tal, en anbefalet handling og et link til funktionen eller målet</td></tr>
+        <tr><td>At beslutte, hvad der tæller som kritisk, og hvem der får besked</td><td>Nævner den person, du angiver, når et fund er kritisk, og ingen andre</td></tr>
+        <tr><td>At vælge, hvad der skal undersøges, når der mangler sporing</td><td>Registrerer et fund mærket gap, når manglende sporing står i vejen for et spørgsmål</td></tr>
+        <tr><td>At beslutte, om et fund kræver handling</td><td>Giver hver funktion en vurdering (behold, ret først, forbedr synligheden, stil spørgsmål ved den) og behandler hvert nyt eksternt workspace som en sag</td></tr>
+        <tr><td>At beslutte, om hændelser eller dashboards skal ændres</td><td>Lader hændelser og dashboards være uændrede</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+  <section class="mp-sec">
+    <h2 id="how-the-flow-runs">Sådan kører Flow</h2>
+    <ol class="mp-steps">
+      <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body">Mandag kl. 07:00 UTC læser Maskin afsnittet Setup i Flow og tjekker derefter, om analysefeedet fungerer, ud fra den regel, du angiver dér.</div></li>
+      <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body">Hvis feedet ikke fungerer, siger Maskin det én gang i Flow og stopper uden at registrere noget. Hvis adgangen afvises, siger Maskin det én gang og fortæller, hvem der kan give adgang.</div></li>
+      <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body">Hvis feedet fungerer, gennemgår Maskin de seneste 7 dages brug fra rigtige mennesker, eksklusive interne kontoer og testkontoer.</div></li>
+      <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body">Maskin tjekker aktivering, som du definerer den i Setup, gentagen brug, frafald fordelt på produktområder og mobilhændelser, hvis du sporer dem.</div></li>
+      <li class="mp-step mp-step--close"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body">Maskin registrerer ét fund for hvert resultat, der har ændret sig eller modsiger teamets antagelser, med antallet bag hvert tal, en anbefalet handling og et link til den relevante funktion eller det relevante mål. Et kritisk fund nævner den person, der er angivet i Setup. Hvis manglende sporing står i vejen for et spørgsmål, registrerer Maskin ét fund mærket gap.</div></li>
+      <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body">Hver dag kl. 06:30 UTC sammenligner Maskin gårsdagen med samme ugedag i de seneste fire uger og registrerer en afvigelse én gang, men kun når den bygger på mindst 10 hændelser.</div></li>
+      <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body">Efter hver mandagsgennemgang opdaterer Maskin to faner: Dashboard med en række for hvert eksternt workspace og en vurdering af hver funktion, og Health med oplysninger om, hvor folk går i stå, og hvilke områder af sporingsplanen Maskin kan læse. Maskin skriver også en ugentlig briefing og beder den præsentationsbygger, du angiver i Setup, om at lave den om til en kort præsentation.</div></li>
+      <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body">Fra tirsdag til fredag kl. 07:56 UTC tjekker en ejerkontrol feedet, opdaterer Flow&rsquo;s tre mål med faktiske tal, holder begge faner opdaterede og kører mandagsgennemgangen, hvis den ikke blev kørt. Hvis der ikke er noget nyt i gennemgangen, forbliver den tavs.</div></li>
+      </ol>
+      <figure class="mp-flow"><img src="/marketplace/product-usage/flow.png" width="1600" height="1000" alt="Product Analytics-flow i otte trin: Tjek mandag, om feedet fungerer; sig til og stop, hvis det ikke gør; gennemgå 7 dages faktisk brug; tjek aktivering og frafald; registrer fund med en anbefalet handling; tjek dagligt for afvigelser kl. 06:30 UTC; op til tre briefinger at tage stilling til; og derefter et ejertjek fra tirsdag til fredag, før flowet kører igen." loading="lazy"></figure>
+  </section>
+  <section class="mp-sec">
+    <h2 id="what-you-need-to-run-it">Det skal du bruge</h2>
+    <ul>
+      <li>Installér Flow.</li>
+      <li>Forbind et produktanalyseværktøj, f.eks. PostHog, Mixpanel eller Amplitude.</li>
+      <li>Udfyld afsnittet Setup i Flow-beskrivelsen: dit produkt og dine platforme, analyseværktøjet og projektet, sporingsplanen, hvordan interne brugere skal udelades, hvad der tæller som kritisk, hvem der skal have besked, hvem der har ansvaret for rettelser af sporing, designkontaktpersonen, præsentationsbyggeren, og hvem der fastsætter målene. Tomme linjer udfyldes med gæt baseret på analyseværktøjet og markeres som gæt.</li>
+      <li>Hvis der ikke er forbundet et analyseværktøj, siger mandagsgennemgangen det én gang og stopper. Hvis adgangen afvises, fortæller Maskin, hvem der kan give adgang.</li>
+      <li>Du ser først fanerne Dashboard og Health, som begge er tomme indtil den første gennemgang, samt en tjekliste med otte punkter, som produktanalytikeren gennemgår sammen med dig.</li>
+      <li>Tre mål leveres uden tal: aktiveringsrate, opfølgning på indsigter og områder, der kan læses. Den person, du angiver i Setup, fastsætter tallene og de ansvarlige med udgangspunkt i den første gennemgangs baseline.</li>
+      <li>Product discovery er valgfrit. Flow fungerer uden det.</li>
+    </ul>
+  </section>
+  <section class="mp-sec">
+    <h2 id="trust-surface">Tryghed</h2>
+    <ul>
+      <li><strong>Menneskelige beslutninger:</strong> Teamet beslutter, om et fund bør ændre en produktbeslutning. Maskin sender ikke noget.</li>
+      <li><strong>Dine data forbliver dine:</strong> Maskin læser det analysefeed, du forbinder, og ændrer aldrig hændelser eller dashboards.</li>
+      <li><strong>Stopper sikkert:</strong> Hvis feedet ikke fungerer eller ikke er tilgængeligt, siger Maskin det én gang og stopper uden at registrere fund.</li>
+    </ul>
+  </section>
+  <section class="mp-sec">
+    <h2 id="example-first-week">Eksempel på den første uge</h2>
+    <p>Eksempel med den fiktive virksomhed Brightlane, der laver projektsoftware til arkitekter.</p>
+    <p>Mandag: Analysefeedet fungerer. Maskin gennemgår de seneste 7 dage, bortset fra Brightlane&rsquo;s eget team.</p>
+    <p>Mandag: Teamets mødenotat siger: &ldquo;Det er på mobilen, folk opgiver opsætningen.&rdquo;</p>
+    <p>Mandag: Der spores ingen mobilhændelser, så Maskin registrerer ét fund mærket gap i stedet for at påstå, hvor folk falder fra.</p>
+    <p>Tirsdag: Fanen Health viser fundet og, hvad teamet kan undersøge som det næste.</p>
+    <p>Onsdag: Ejerkontrollen kører og finder ikke noget nyt.</p>
+    <p>Torsdag: Gennemgangen forbliver tavs.</p>
+    <p>Fredag: Brightlane&rsquo;s team beslutter, om de vil tilføje mobilsporing.</p>
+  </section>
+  <section class="mp-sec"><div class="mp-cta">
+      <div class="mp-cta__text"><h2 class="mp-cta__title">Installér dette flow i dit workspace</h2><p class="mp-cta__note">Log ind eller opret en konto, og bekræft derefter flowet i Maskin-appen.</p></div>
+      <p class="mp-actions" data-loop-install="product-usage" data-install-position="bottom"><a class="mp-btn" href="/install/product-usage-loop" data-install-link data-install-slug="product-usage">Installér flowet</a> <a class="mp-btn mp-btn--ghost" href="https://meshfirm.com/bookmagnus" target="_blank" rel="noopener">Book en gennemgang</a></p>
+    </div></section>
+  <section class="mp-sec"><h2 id="next">Læs videre</h2>
+    <ul class="mp-next" style="--mp-read:'Read \2192'">
+      <li><a class="mp-next__name" href="/marketplace/product-discovery/">Product discovery-flow</a><span class="mp-next__short">Det kunderne og markedet siger, samlet i muligheder med dokumentationen bag hver.</span></li>
+      <li><a class="mp-next__name" href="/da/kundernes-stemme/">Customer Voice-flow</a><span class="mp-next__short">Kundebeskeder registreret som skriftlige fund, aldrig besvaret.</span></li>
+      <li><a class="mp-next__name" href="/da/produktudgivelse/">Product Release-flow</a><span class="mp-next__short">Sammenflettet arbejde samlet i en udgivelse med noter, der er bekræftet som aktive.</span></li>
+      <li><a class="mp-next__name" href="/docs/what-is-an-agentic-workspace/">Hvad er et agentisk workspace med AI som udgangspunkt?</a><span class="mp-next__short">Den grundlæggende introduktion til det workspace, disse flows kører i.</span></li>
+    </ul></section>
+    </div>
+  </div>

@@ -1,0 +1,24 @@
+{
+  "fields": {
+    "out": "da/outbound/index.html",
+    "lang": "da",
+    "og_locale": "da_DK",
+    "canonical_path": "da/outbound/",
+    "home_href": "/da/",
+    "hub_href": "/da/marketplace/"
+  },
+  "strings": {
+    "title_tag": "Kør Outbound, der ender med et booket møde &mdash; Maskin",
+    "description": "En digital medarbejder undersøger konti, skriver en personlig første besked, sender den, håndterer svar og afslutter flowet med et booket møde eller et klart fravalg.",
+    "og_title": "Kør Outbound, der ender med et booket møde, ikke en tømt kø.",
+    "tw_title": "Kør Outbound, der ender med et booket møde, ikke en tømt kø.",
+    "og_image": "og-image-outbound.png",
+    "date_published": "2026-12-15T00:00:00Z",
+    "date_modified": "2026-12-15T00:00:00Z",
+    "ld.headline": "Kør Outbound, der ender med et booket møde, ikke en tømt kø.",
+    "ld.name": "Kør Outbound, der ender med et booket møde, ikke en tømt kø.",
+    "ld.crumb_flow": "Outbound-flowet",
+    "ld.description": "En digital medarbejder undersøger konti, skriver en personlig første besked, sender den, håndterer svar og afslutter flowet med et booket møde eller et klart fravalg.",
+    "webpage_extra": ",\n      \"keywords\": \"salgsflow, ai sdr-flow, outbound salgsflow, open source ai sdr, hitl-salg\""
+  }
+}

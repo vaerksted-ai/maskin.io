@@ -10,7 +10,11 @@
     "supplier-watch": { "en": "/marketplace/supplier-watch/", "da": "/da/leverandoerovervaagning/" },
     "customer-voice": { "en": "/marketplace/customer-voice/", "da": "/da/kundernes-stemme/" },
     "meeting-loop": { "en": "/marketplace/meeting-loop/", "da": "/da/moedeindsigt/" },
-    "product-release": { "en": "/marketplace/product-release/", "da": "/da/produktudgivelse/" }
+    "product-release": { "en": "/marketplace/product-release/", "da": "/da/produktudgivelse/" },
+    "product-usage": { "en": "/marketplace/product-usage/", "da": "/da/produktanalytik/" },
+    "presentation-designer": { "en": "/marketplace/presentation-designer/", "da": "/da/praesentationsdesigner/" },
+    "lead-qualification": { "en": "/marketplace/lead-qualification/", "da": "/da/leadkvalificering/" },
+    "outbound": { "en": "/marketplace/outbound/", "da": "/da/outbound/" }
   },
   "pages": [
     {
@@ -103,6 +107,42 @@
       "lang_group": "product-release",
       "follows": "/marketplace/product-release/",
       "checked_on": "2026-12-09"
+    },
+    {
+      "path": "/da/produktanalytik/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "produktanalytik",
+      "lang_group": "product-usage",
+      "follows": "/marketplace/product-usage/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "path": "/da/praesentationsdesigner/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "præsentationsdesigner",
+      "lang_group": "presentation-designer",
+      "follows": "/marketplace/presentation-designer/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "path": "/da/leadkvalificering/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "leadkvalificering",
+      "lang_group": "lead-qualification",
+      "follows": "/marketplace/lead-qualification/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "path": "/da/outbound/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "outbound",
+      "lang_group": "outbound",
+      "follows": "/marketplace/outbound/",
+      "checked_on": "2026-12-15"
     },
     {
       "path": "/da/taerskelvaerdier-udbud/",

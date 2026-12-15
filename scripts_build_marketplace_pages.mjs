@@ -47,15 +47,19 @@ export function listPages() {
 export function renderPage(doc, body, template = fs.readFileSync(doc.fields?.template || TEMPLATE, 'utf8')) {
   for (const f of FIELDS) if (typeof doc.fields?.[f] !== 'string') throw new Error(`fields.${f} is missing`);
   const chrome = readJson(path.join(CONTENT, doc.fields.lang, 'chrome.json'))?.strings || {};
-  const values = { ...doc.fields, main: body, hreflang: hreflangFor(doc.fields.canonical_path) };
-  for (const [k, v] of Object.entries({ ...chrome, ...doc.strings })) values[k] = k.startsWith('ld.') ? JSON.stringify(v).slice(1, -1) : v;
+  const strings = { ...chrome, ...doc.strings };
+  const values = { ...doc.fields, main: body, hreflang: hreflangFor(doc.fields.canonical_path),
+    og_image_width: '1200', og_image_height: '630',
+    og_image_alt_line: strings.og_image_alt ? `\n<meta property="og:image:alt" content="${strings.og_image_alt}">` : '',
+    head_extra_early: '', head_extra: '', body_extra: '', webpage_extra: '', graph_extra: '' };
+  for (const [k, v] of Object.entries(strings)) values[k] = k.startsWith('ld.') ? JSON.stringify(v).slice(1, -1) : v;
   const used = new Set();
   const html = template.replace(/%%([^%]+)%%/g, (_, name) => {
     if (!(name in values)) throw new Error(`template token ${name} has no value`);
     used.add(name);
     return values[name];
   });
-  const unused = Object.keys({ ...doc.fields, ...doc.strings }).filter((k) => !used.has(k) && k !== 'out' && k !== 'template');
+  const unused = Object.keys({ ...doc.fields, ...doc.strings }).filter((k) => !used.has(k) && k !== 'out' && k !== 'template' && k !== 'og_image_alt');
   if (unused.length) throw new Error(`strings not used by the template: ${unused.join(', ')}`);
   // The hub's card grid, group pills and JSON-LD list come from marketplace/flows.json, as before.
   return html.includes('<!-- hub:grid:start -->') ? renderHubRegions(html, loadData(), readJson(path.join(CONTENT, doc.fields.lang, 'hub-data.json'))) : html;

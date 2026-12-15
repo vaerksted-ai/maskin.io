@@ -1,0 +1,24 @@
+{
+  "fields": {
+    "out": "da/praesentationsdesigner/index.html",
+    "lang": "da",
+    "og_locale": "da_DK",
+    "canonical_path": "da/praesentationsdesigner/",
+    "home_href": "/da/",
+    "hub_href": "/da/marketplace/"
+  },
+  "strings": {
+    "title_tag": "AI-præsentationsdesigner: ansæt en til dine præsentationer | Maskin",
+    "description": "En digital medarbejder til præsentationer. Den finder din designstil, gennemgår fortællingen og leverer en færdig præsentation som én HTML-fil.",
+    "og_title": "Ansæt en præsentationsdesigner til færdige præsentationer.",
+    "tw_title": "Ansæt en præsentationsdesigner til færdige præsentationer.",
+    "og_image": "og-image-presentation-designer.png",
+    "date_published": "2026-12-15T00:00:00Z",
+    "date_modified": "2026-12-15T00:00:00Z",
+    "ld.headline": "Ansæt en præsentationsdesigner til færdige præsentationer.",
+    "ld.name": "Ansæt en præsentationsdesigner til færdige præsentationer.",
+    "ld.crumb_flow": "Presentation Designer",
+    "ld.description": "En digital medarbejder til præsentationer. Den finder din designstil, gennemgår fortællingen og leverer en færdig præsentation som én HTML-fil.",
+    "og_image_alt": "Presentation Designer, en agent i Maskin Marketplace"
+  }
+}

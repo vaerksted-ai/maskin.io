@@ -6,7 +6,7 @@
 <title>Get receipts in as drafts | Maskin</title>
 <meta name="description" content="Choose your own bookkeeping system, upload receipts in the chat, and see drafts with uncertain entries marked.">
 
-<!-- Canonical (self-referential, trailing slash). English and Danish twins, hreflang both ways. -->
+<!-- Canonical -->
 <link rel="canonical" href="https://maskin.io/marketplace/accounting/">
 <link rel="alternate" hreflang="en" href="https://maskin.io/marketplace/accounting/">
 <link rel="alternate" hreflang="da" href="https://maskin.io/da/bogforing/">
@@ -64,17 +64,56 @@
       "inLanguage": "en",
       "datePublished": "2026-11-09T00:00:00Z",
       "dateModified": "2026-11-25T00:00:00Z",
-      "image": ["https://maskin.io/marketplace/accounting/accounting-marketplace-1200x628.png"],
-      "author": { "@type": "Organization", "name": "Maskin", "url": "https://maskin.io/" },
-      "publisher": { "@type": "Organization", "name": "Maskin", "url": "https://maskin.io/" },
+      "image": [
+        "https://maskin.io/marketplace/accounting/accounting-marketplace-1200x628.png"
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "Maskin",
+        "url": "https://maskin.io/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Maskin",
+        "url": "https://maskin.io/"
+      },
       "mainEntityOfPage": "https://maskin.io/marketplace/accounting/",
-      "isPartOf": { "@type": "WebSite", "name": "Maskin", "url": "https://maskin.io/" }
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Maskin",
+        "url": "https://maskin.io/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://maskin.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Marketplace",
+          "item": "https://maskin.io/marketplace/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Receipts as drafts",
+          "item": "https://maskin.io/marketplace/accounting/"
+        }
+      ]
     },
     {
       "@type": "VideoObject",
       "name": "årsafslutning: bilag, moms og årsrapport i Maskin",
       "description": "Recording of the 25 November webinar: an agent set up in Maskin reads and matches receipts, with VAT and the annual report in the same run.",
-      "thumbnailUrl": ["https://i.ytimg.com/vi/zhbD6ORkAgs/maxresdefault.jpg"],
+      "thumbnailUrl": [
+        "https://i.ytimg.com/vi/zhbD6ORkAgs/maxresdefault.jpg"
+      ],
       "uploadDate": "2026-11-27",
       "embedUrl": "https://www.youtube.com/embed/zhbD6ORkAgs",
       "contentUrl": "https://www.youtube.com/watch?v=zhbD6ORkAgs",
@@ -84,19 +123,10 @@
         "name": "Maskin",
         "url": "https://maskin.io/"
       }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://maskin.io/" },
-        { "@type": "ListItem", "position": 2, "name": "Marketplace", "item": "https://maskin.io/marketplace/" },
-        { "@type": "ListItem", "position": 3, "name": "Receipts as drafts", "item": "https://maskin.io/marketplace/accounting/" }
-      ]
     }
   ]
 }
 </script>
-
 <style>
   /* Accounting listing: shares the shell used on the other /marketplace/ loop pages. */
   .hero-visual { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--rule); margin: 1.5rem 0 2rem; }
@@ -224,5 +254,6 @@
 </footer>
 
 <script src="/docs/docs.js"></script>
+<script src="/marketplace-events.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kør Outbound, der ender med et booket møde &mdash; Maskin</title>
+<meta name="description" content="En digital medarbejder undersøger konti, skriver en personlig første besked, sender den, håndterer svar og afslutter flowet med et booket møde eller et klart fravalg.">
+
+<!-- Canonical -->
+<link rel="canonical" href="https://maskin.io/da/outbound/">
+<link rel="alternate" hreflang="en" href="https://maskin.io/marketplace/outbound/">
+<link rel="alternate" hreflang="da" href="https://maskin.io/da/outbound/">
+<link rel="alternate" hreflang="x-default" href="https://maskin.io/">
+
+<!-- Favicons -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0d0f13" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://maskin.io/da/outbound/">
+<meta property="og:title" content="Kør Outbound, der ender med et booket møde, ikke en tømt kø.">
+<meta property="og:description" content="En digital medarbejder undersøger konti, skriver en personlig første besked, sender den, håndterer svar og afslutter flowet med et booket møde eller et klart fravalg.">
+<meta property="og:image" content="https://maskin.io/og-image-outbound.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="Maskin">
+<meta property="og:locale" content="da_DK">
+
+<!-- Twitter / X Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@maskin_io">
+<meta name="twitter:title" content="Kør Outbound, der ender med et booket møde, ikke en tømt kø.">
+<meta name="twitter:description" content="En digital medarbejder undersøger konti, skriver en personlig første besked, sender den, håndterer svar og afslutter flowet med et booket møde eller et klart fravalg.">
+<meta name="twitter:image" content="https://maskin.io/og-image-outbound.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Newsreader:ital,wght@0,300;1,300;1,400;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="/docs/docs.css">
+<link rel="stylesheet" href="/marketplace/chrome.css">
+<link rel="stylesheet" href="/marketplace/marketplace.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "headline": "Kør Outbound, der ender med et booket møde, ikke en tømt kø.",
+      "name": "Kør Outbound, der ender med et booket møde, ikke en tømt kø.",
+      "description": "En digital medarbejder undersøger konti, skriver en personlig første besked, sender den, håndterer svar og afslutter flowet med et booket møde eller et klart fravalg.",
+      "url": "https://maskin.io/da/outbound/",
+      "inLanguage": "da",
+      "datePublished": "2026-12-15T00:00:00Z",
+      "dateModified": "2026-12-15T00:00:00Z",
+      "image": [
+        "https://maskin.io/og-image-outbound.png"
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "Maskin",
+        "url": "https://maskin.io/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Maskin",
+        "url": "https://maskin.io/"
+      },
+      "mainEntityOfPage": "https://maskin.io/da/outbound/",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Maskin",
+        "url": "https://maskin.io/"
+      },
+      "keywords": "salgsflow, ai sdr-flow, outbound salgsflow, open source ai sdr, hitl-salg"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Hjem",
+          "item": "https://maskin.io/da/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Marketplace",
+          "item": "https://maskin.io/da/marketplace/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Outbound-flowet",
+          "item": "https://maskin.io/da/outbound/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<nav class="docnav" id="docnav"><div class="wrap docnav__inner"><a class="docnav__logo" href="/da/"><svg width="26" height="26" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="80" height="80" rx="14" fill="#10131a"/><path d="M17 60 L17 20 L40 46 L63 20 L63 60" stroke="#ffffff" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter" fill="none"/></svg>Maskin</a><span class="docnav__tag">Marketplace</span><span class="docnav__spacer"></span><ul class="docnav__links"><li class="docnav__hide-sm"><a href="/da/">Hjem</a></li><li><a href="/docs/">Dokumentation</a></li><li><a href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener">GitHub</a></li><li class="docnav__hide-sm"><a href="https://meshfirm.com/bookmagnus" target="_blank" rel="noopener">Book et møde</a></li><li class="mp-menu"><details class="mp-menu__d"><summary aria-label="Menu">Menu</summary><ul class="mp-menu__list"><li><a href="/da/">Hjem</a></li><li><a href="/docs/">Dokumentation</a></li><li><a href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://meshfirm.com/bookmagnus" target="_blank" rel="noopener">Book et møde</a></li></ul></details></li><li><button class="theme-toggle" id="themeToggle" aria-label="Skift mørk tilstand" title="Skift mørk tilstand"><svg class="theme-toggle__sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><svg class="theme-toggle__moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button></li></ul></div></nav>
+
+<noscript><div class="wrap" style="padding:1rem 0"><a href="/da/">&larr; Maskin forside</a> &middot; <a href="https://github.com/sindre-ai/maskin">GitHub</a></div></noscript>
+<main class="wrap mp" id="mp">
+<style>
+      .waitlist { display: flex; gap: .6rem; flex-wrap: wrap; padding: 1.25rem; border: 1px solid var(--rule); border-radius: 12px; background: var(--surface); margin: 0 0 .5rem; }
+      .waitlist__input { flex: 1 1 240px; padding: .7rem .9rem; border: 1px solid var(--rule); border-radius: 8px; font: inherit; background: var(--linen); color: var(--ink); }
+      .waitlist__input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+      .waitlist__submit { padding: .7rem 1.1rem; border-radius: 8px; border: 0; background: var(--ink); color: var(--linen); font-family: var(--ff-display); font-weight: 600; cursor: pointer; }
+      .waitlist__submit:hover { background: var(--ink-2); }
+      .waitlist__status { flex: 1 1 100%; margin: .5rem 0 0; font-family: var(--ff-mono); font-size: .82rem; color: var(--ink-3); min-height: 1.2em; }
+      .waitlist__fallback { font-size: .85rem; color: var(--ink-3); margin: 0 0 2rem; }
+      .waitlist__challenge { flex: 1 1 100%; margin: .25rem 0 0; min-height: 65px; }
+      .waitlist__consent { flex: 1 1 100%; display: flex; gap: .55rem; align-items: flex-start; font-size: .88rem; color: var(--ink-2); margin: .25rem 0 0; line-height: 1.4; }
+      .waitlist__consent input[type=checkbox] { margin-top: .25rem; accent-color: var(--accent); flex: 0 0 auto; }
+      .waitlist__consent a { color: inherit; text-decoration: underline; }
+      .waitlist__status[data-tone=error] { color: var(--accent, #b04747); }
+      .waitlist__status[data-tone=success] { color: var(--ink); }
+      .positioning-line { font-family: var(--ff-serif); font-size: 1.15rem; font-style: italic; color: var(--ink-2); margin: 1.75rem 0 2.5rem; border-left: 3px solid var(--accent); padding: .25rem 0 .25rem 1rem; }
+      .primitives { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin: 1.5rem 0 3rem; }
+      .primitive { padding: 1.25rem; border: 1px solid var(--rule); border-radius: 12px; background: var(--surface); }
+      .primitive__name { font-family: var(--ff-display); font-weight: 600; font-size: 1.05rem; margin: 0 0 .5rem; color: var(--ink); }
+      .primitive__def { font-size: .9rem; color: var(--ink-2); margin: 0; line-height: 1.55; }
+      .visually-hidden { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); border:0; }
+    </style>
+  <nav class="mp-crumb" aria-label="Brødkrumme"><a href="/da/marketplace/">Marketplace</a><span aria-hidden="true">/</span><a href="/da/marketplace/#sales">Salg</a><span aria-hidden="true">/</span><span>Outbound-flowet</span></nav>
+  <header class="mp-hero">
+    <div class="mp-hero__text">
+      <div class="mp-kind"><span class="mp-ico" aria-hidden="true">OU</span><span>Flow &middot; Salg</span></div>
+      <h1>Kør Outbound, der ender med et booket møde, ikke en tømt kø.</h1>
+      <p class="mp-lead">En digital medarbejder undersøger konti, skriver en personlig første besked, sender den, håndterer svar og afslutter flowet med et booket møde eller et klart fravalg.</p>
+      
+      <p class="mp-note">Dette flow kan endnu ikke installeres. Indtil da kan du <a href="/signup">prøve Maskin</a>.</p>
+    </div>
+  </header>
+  <div class="mp-body">
+    <nav class="mp-toc" aria-label="På denne side"><span class="mp-toc__title">På denne side</span><a href="#what-a-cold-email-flow-gets-you">Det får du med et flow til kolde e-mails</a><a href="#the-seven-step-cold-email-flow">Flowet til kolde e-mails i syv trin</a><a href="#what-this-flow-is-built-with">Det er flowet bygget med</a><a href="#cold-email-vs-outbound-sales-when-the-cl">Kolde e-mails kontra Outbound-salg: Hvornår er en lukket AI SDR SaaS stadig det rigtige valg?</a><a href="#next">Læs videre</a></nav>
+    <div class="mp-main doc-content">
+  <section class="mp-sec mp-intro">
+    <p>Outbound-flowet afslutter på resultatet (et booket møde eller et klart fravalg), ikke på aktiviteten (e-mails i kø). Et signal sætter det i gang &mdash; en ansættelse, der matcher ICP, en finansieringsrunde eller et jobopslag. En digital medarbejder undersøger kontoen, udarbejder sekvensen, følger svarene og booker enten mødet eller arkiverer leadet. Hvert kontaktpunkt registreres typet på det samme kontoobjekt, så intet skal indtastes igen mellem berigelsesværktøjet, afsenderen og CRM-systemet.</p>
+    <p class="positioning-line">Til produktteams, hvor det første salgsarbejde varetages af grundlæggeren eller en produktchef, og som endnu ikke har råd til en stak værktøjer bygget op omkring en sælger.</p>
+    <p class="loop-video-note">Der er endnu ingen gennemgangsvideo til dette flow.</p>
+  </section>
+  <section class="mp-sec">
+    <h2 id="what-a-cold-email-flow-gets-you">Det får du med et flow til kolde e-mails</h2>
+    <p>Outbound-flowet lukker afstanden mellem »denne konto matchede vores ICP« og »et positivt svar ligger i kontoejerens indbakke«. En digital medarbejder omsætter signaler til bookede møder eller klare fravalg ved at undersøge konti, skrive personlige første beskeder, sende dem og dirigere svar til dit salgsteam. Fordelen i forhold til lukket AI SDR SaaS ligger ikke i modellen &mdash; den ligger i flowets opbygning og revisionssporet. Det samme arbejdsområde kører også <a href="/marketplace/content-marketing/">flowet til content marketing</a>, som udgiver ugentlige opslag på LinkedIn, Instagram, Facebook og YouTube sideløbende med opsøgende kontakt.</p>
+    <ul>
+      <li><strong>Hvert lead, hver besked og hvert svar kan forespørges som en række.</strong> Tilstanden ligger i Maskins typede objektgraf, ikke i en leverandørs dashboard. Det er det revisionsspor, din GTM-leder ønsker.</li>
+      <li><strong>Flowet måler sin egen kvalitet.</strong> Det registrerer, hvor ofte <a href="/docs/learn/human-in-the-loop-ai/">en person</a> ændrer et udkast, før det sendes. En ændringsrate på 0 % betyder, at ingen læser med; over 20 % betyder, at modellen rammer ved siden af.</li>
+      <li><strong>Du har din egen afsenderkanal.</strong> LinkedIn via Unipiles MCP eller et opvarmet e-maildomæne via Postmark eller Resend &mdash; ikke en delt pulje, der får dit primære domæne på en sortliste, når en promptregression opstår.</li>
+    </ul>
+  </section>
+  <section class="mp-sec">
+    <h2 id="the-seven-step-cold-email-flow">Flowet til kolde e-mails i syv trin</h2>
+    <ol class="mp-steps">
+      <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body"><strong class="mp-step__title">Signal</strong> Et lead matcher ICP, eller en udløsende begivenhed finder sted &mdash; et jobskifte, en finansieringsrunde eller en konkurrentkunde, der viser kontoaktivitet.</div></li>
+      <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body"><strong class="mp-step__title">Undersøgelse</strong> En agent beriger kontoen og kontakten, henter offentlige signaler fra de seneste 90 dage og udarbejder en hypotese om, hvorfor det er relevant nu.</div></li>
+      <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body"><strong class="mp-step__title">Udkast</strong> En agent skriver den første besked, tilpasset det undersøgte signal og afsenderens stemme.</div></li>
+      <li class="mp-step mp-step--approval"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body"><strong class="mp-step__title">Gennemgang af udkast</strong> En person gennemgår hvert udkast eller et udsnit, når mængden gør det nødvendigt, før det sendes. Ændringsraten følges over tid.</div></li>
+      <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body"><strong class="mp-step__title">Send</strong> Beskeden sendes gennem afsenderkanalen (LinkedIn via Unipile eller et opvarmet e-maildomæne via Postmark eller Resend).</div></li>
+      <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body"><strong class="mp-step__title">Håndtering af svar</strong> Svar klassificeres som positive (sendes til kontoejeren som en potentiel booket samtale), indvendinger (sendes tilbage til agenten til opfølgningssekvensen) eller afmeldinger (respekteres og undertrykkes).</div></li>
+      <li class="mp-step mp-step--close"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body"><strong class="mp-step__title">Afslut</strong> Et møde bliver booket, eller sekvensen afsluttes uden konvertering efter N kontaktforsøg. Resultatet opdaterer flowets målinger af vinderaten.</div></li>
+      </ol>
+      <div class="mp-strip" aria-hidden="true"><div class="mp-strip__item"><div class="mp-strip__node"><span class="mp-step__n"></span><span>Signal</span></div></div><div class="mp-strip__item"><div class="mp-strip__node"><span class="mp-step__n"></span><span>Undersøgelse</span></div></div><div class="mp-strip__item"><div class="mp-strip__node"><span class="mp-step__n"></span><span>Udkast</span></div></div><div class="mp-strip__item mp-step--approval"><div class="mp-strip__node"><span class="mp-step__n"></span><span>Gennemgang af udkast</span></div></div><div class="mp-strip__item"><div class="mp-strip__node"><span class="mp-step__n"></span><span>Send</span></div></div><div class="mp-strip__item"><div class="mp-strip__node"><span class="mp-step__n"></span><span>Håndtering af svar</span></div></div><div class="mp-strip__item mp-step--close"><div class="mp-strip__node"><span class="mp-step__n"></span><span>Afslut</span></div></div></div>
+      <p class="mp-legend">En person bekræfter de gule trin. Det blå trin markerer betingelsen for afslutning.</p>
+  </section>
+  <section class="mp-sec">
+    <h2 id="what-this-flow-is-built-with">Det er flowet bygget med</h2>
+    <p>Navnene er de samme på alle flowsider, så opbygningen kan bruges flere steder. Bevidst placeret længere nede på siden &mdash; det er flowet, der afslutter; byggestenene er blot delene. I en flowoversigt vises agenter / MCP'er / færdigheder som komponenter, flowet er »bygget med«, aldrig som selvstændige sektioner på øverste niveau i Marketplace.</p>
+    <div class="primitives">
+      <div class="primitive">
+        <p class="primitive__name">Flow</p>
+        <p class="primitive__def">En lukket cyklus: noget sætter den i gang (et signal, en tidsplan, et klik), agenterne udfører arbejdet, hver agent står til ansvar for sin egen opgave, og flowet slutter med et konkret resultat &mdash; ikke med <em>færdig for nu</em>. Alle oversigter på Marketplace er flows. Maskin-flows har typede resultater og vurderinger, der bevares på tværs af værktøjer, ikke en planlagt kørsel i ét produkt.</p>
+      </div>
+      <div class="primitive">
+        <p class="primitive__name">Agent</p>
+        <p class="primitive__def">En navngiven rolle, som en model udfører &mdash; en SEO-analytiker, en syntetisator af discovery eller en Outbound-skribent. Ikke en <em>AI-kollega</em>, men en rolle med en jobbeskrivelse, værktøjer, den kan bruge, og kontrolpunkter, den skal passere, før arbejdet forlader arbejdsområdet.</p>
+      </div>
+      <div class="primitive">
+        <p class="primitive__name">MCP</p>
+        <p class="primitive__def">Forbindelsen, en agent bruger til at få adgang til de værktøjer, dit team allerede bruger &mdash; CRM-systemet, dokumenterne, indbakken og analyserne. Hvis et menneske på dit team kan logge ind og klikke, kan en MCP-baseret agent få den samme adgang under de samme kontrolpunkter.</p>
+      </div>
+      <div class="primitive">
+        <p class="primitive__name">Færdighed</p>
+        <p class="primitive__def">En samlet funktion, du knytter til en agent &mdash; <em>skriv en opfølgning i vores tone</em>, <em>opsummér et kundemøde ud fra vores discovery-skabelon</em>. Færdigheder er de genanvendelige dele af dømmekraft, som dit team allerede udvikler uden at være klar over det.</p>
+      </div>
+    </div>
+    <p>Det fulde konceptkort: <a href="/docs/agent-skills-vs-mcp-vs-cursor-rules-vs-workflows/">Agentfærdigheder kontra MCP, Cursor-regler og workflows</a> forklarer, hvor hvert lag hører til. Konkret trinvis opbygning: <a href="/docs/how-to-build-ai-sdr-loop/">Sådan bygger du et AI SDR-flow i Maskin</a>. Ærligt overblik over OSS-landskabet: <a href="/alternatives/open-source-ai-sdr/">Open source AI SDR</a>.</p>
+  </section>
+  <section class="mp-sec">
+    <h2 id="cold-email-vs-outbound-sales-when-the-cl">Kolde e-mails kontra Outbound-salg: Hvornår er en lukket AI SDR SaaS stadig det rigtige valg?</h2>
+    <p>Dit team skal selv tage ansvar for leveringsdygtighed og promptkvalitet for at køre en AI SDR godt. Hvis teamet ikke kan tage ansvar for begge dele, kan en serviceaftale med en lukket AI SDR-leverandør dække arbejdet, og 11x, Artisan, Qualified, SalesForge og AiSDR er alle rimelige valg. Flowet er bedst, når teamet allerede kører sin egen Outbound-stak og hellere vil eje tilstanden end leje den. Begge valg kan forsvares; det er påstanden om det modsatte, der får det meste OSS-alternativindhold til at lyde som salgstekst. Outbound forudsætter også, at nogen allerede har besluttet, hvilke konti der er værd at kontakte; på inbound-siden af samme spørgsmål gennemgår <a href="/da/leadkvalificering/">flowet til leadkvalificering</a> hvert lead og sender kun dem videre, der er værd at bruge en sælgers tid på.</p>
+  </section>
+  
+  <section class="mp-sec"><h2 id="next">Læs videre</h2>
+    <ul class="mp-next" style="--mp-read:'Read \2192'">
+      <li><a class="mp-next__name" href="/docs/how-to-build-ai-sdr-loop/">Sådan bygger du et AI SDR-flow</a><span class="mp-next__short">Den konkrete opbygning i syv trin til at køre et AI SDR-flow på Maskins typede objektgraf.</span></li>
+      <li><a class="mp-next__name" href="/alternatives/open-source-ai-sdr/">Open source AI SDR</a><span class="mp-next__short">Ærligt overblik over de seks OSS AI SDR-repositorier og prisforskellen i forhold til lukket SaaS.</span></li>
+      <li><a class="mp-next__name" href="/marketplace/seo-publishing/">SEO-publiceringsflowet</a><span class="mp-next__short">Fra søgeordsklynge til indekseret placering på dit eget website uden at skrive HTML i hånden.</span></li>
+    </ul></section>
+    </div>
+  </div>
+</main>
+
+<footer class="mp-footer">
+  <div class="wrap mp-footer__inner">
+    <span class="mp-footer__brand"><svg width="22" height="22" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="80" height="80" rx="14" fill="#10131a"/><path d="M17 60 L17 20 L40 46 L63 20 L63 60" stroke="#ffffff" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter" fill="none"/></svg>Maskin</span>
+    <ul class="mp-footer__links">
+      <li><a href="/da/">Hjem</a></li>
+      <li><a href="/da/marketplace/">Marketplace</a></li>
+      <li><a href="/docs/">Dokumentation</a></li>
+      <li><a href="/changelog/">Ændringslog</a></li>
+      <li><a href="/privacy/">Privatlivspolitik</a></li>
+      <li><a href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://meshfirm.com/bookmagnus" target="_blank" rel="noopener">Book et møde</a></li>
+      <li><!--email_off--><a href="mailto:ai@maskin.io">Kontakt</a><!--/email_off--></li>
+    </ul>
+    <span class="mp-footer__copy">&copy; 2026 <a href="https://vaerksted.ai" target="_blank" rel="noopener">V&aelig;rksted</a> &middot; Apache 2.0</span>
+  </div>
+</footer>
+
+<script src="/docs/docs.js"></script>
+<script src="/marketplace-events.js" defer></script>
+</body>
+</html>
