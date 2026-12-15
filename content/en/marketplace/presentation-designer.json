@@ -1,0 +1,24 @@
+{
+  "fields": {
+    "out": "marketplace/presentation-designer/index.html",
+    "lang": "en",
+    "og_locale": "en_US",
+    "canonical_path": "marketplace/presentation-designer/",
+    "home_href": "/",
+    "hub_href": "/marketplace/"
+  },
+  "strings": {
+    "title_tag": "AI presentation designer: hire one for your decks | Maskin",
+    "description": "A digital employee for decks. It looks for your design style, checks the story, and delivers a finished deck as one HTML file.",
+    "og_title": "Hire a presentation designer for finished decks.",
+    "tw_title": "Hire a presentation designer for finished decks.",
+    "og_image": "og-image-presentation-designer.png",
+    "date_published": "2026-11-27T00:00:00Z",
+    "date_modified": "2026-12-01T00:00:00Z",
+    "ld.headline": "AI presentation designer for finished decks",
+    "ld.name": "AI presentation designer for finished decks",
+    "ld.crumb_flow": "Presentation Designer",
+    "ld.description": "A digital employee for decks. It looks for your design style, checks the story, and delivers a finished deck as one HTML file.",
+    "og_image_alt": "Presentation Designer, an agent in the Maskin Marketplace"
+  }
+}

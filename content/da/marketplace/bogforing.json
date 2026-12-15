@@ -1,0 +1,29 @@
+{
+  "fields": {
+    "out": "da/bogforing/index.html",
+    "lang": "da",
+    "og_locale": "da_DK",
+    "canonical_path": "da/bogforing/",
+    "home_href": "/da/",
+    "hub_href": "/da/marketplace/"
+  },
+  "strings": {
+    "title_tag": "Få kvitteringer ind som udkast | Maskin",
+    "description": "Vælg dit eget bogføringssystem, upload kvitteringer i chatten, og se udkast med usikre poster markeret.",
+    "og_title": "Få kvitteringer ind som udkast | Maskin",
+    "tw_title": "Få kvitteringer ind som udkast | Maskin",
+    "og_image": "marketplace/accounting/accounting-marketplace-1200x628.png",
+    "og_image_alt": "Én kvittering forbundet med en tynd blå linje til én banklinje, et foreslået match, mens to kvitteringer og to banklinjer venter nedenunder.",
+    "og_image_width": "1200",
+    "og_image_height": "628",
+    "date_published": "2026-11-25T00:00:00Z",
+    "date_modified": "2026-11-25T00:00:00Z",
+    "ld.headline": "Få kvitteringer ind som udkast | Maskin",
+    "ld.name": "Få kvitteringer ind som udkast | Maskin",
+    "ld.crumb_flow": "Kvitteringer som udkast",
+    "ld.description": "Vælg dit eget bogføringssystem, upload kvitteringer i chatten, og se udkast med usikre poster markeret.",
+    "graph_extra": ",\n    {\n      \"@type\": \"VideoObject\",\n      \"name\": \"årsafslutning: bilag, moms og årsrapport i Maskin\",\n      \"description\": \"Optagelse af webinaret 25. november: en agent sat op i Maskin læser og matcher bilag, med moms og årsrapport i samme gennemløb.\",\n      \"thumbnailUrl\": [\n        \"https://i.ytimg.com/vi/zhbD6ORkAgs/maxresdefault.jpg\"\n      ],\n      \"uploadDate\": \"2026-11-27\",\n      \"embedUrl\": \"https://www.youtube.com/embed/zhbD6ORkAgs\",\n      \"contentUrl\": \"https://www.youtube.com/watch?v=zhbD6ORkAgs\",\n      \"inLanguage\": \"da\",\n      \"publisher\": {\n        \"@type\": \"Organization\",\n        \"name\": \"Maskin\",\n        \"url\": \"https://maskin.io/\"\n      }\n    }",
+    "head_extra_early": "<!-- lite-youtube-embed facade: thumbnail on load, iframe on click. Zero-cost until user clicks. -->\n<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/gh/paulirish/lite-youtube-embed@0.3.2/src/lite-yt-embed.css\">\n<script src=\"https://cdn.jsdelivr.net/gh/paulirish/lite-youtube-embed@0.3.2/src/lite-yt-embed.js\" defer></script>\n\n",
+    "head_extra": "<style>\n  /* Accounting listing: shares the shell used on the other /marketplace/ loop pages. */\n  .hero-visual { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--rule); margin: 1.5rem 0 2rem; }\n  .trust-item { margin: 0 0 .9rem; }\n  .job { margin: 0 0 1rem; }\n  .job-status { font-style: normal; display: inline-block; font-family: var(--ff-mono); font-size: .72rem; font-weight: 500; letter-spacing: .02em; padding: .05rem .5rem; border: 1px solid var(--rule); border-radius: 999px; color: var(--ink-2); white-space: nowrap; }\n  .job-status--available { color: var(--ink); border-color: var(--ink); }\n  .job-status--built { color: var(--ink); border-color: var(--ink-2); }\n</style>\n"
+  }
+}
