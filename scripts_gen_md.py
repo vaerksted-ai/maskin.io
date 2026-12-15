@@ -64,6 +64,7 @@ ORDER = [
   "docs/agent-inbox/index.html",
   "docs/composable-ai-agents-vs-ai-employees/index.html",
   "docs/learn/digital-employees/index.html",
+  "docs/learn/hire-an-ai-employee/index.html",
   "docs/how-to-build-ai-sdr-loop/index.html",
   "marketplace/seo-publishing/index.html",
   "marketplace/outbound/index.html",

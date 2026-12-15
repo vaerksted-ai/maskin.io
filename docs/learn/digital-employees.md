@@ -75,7 +75,7 @@ The verdict backlog target shows whether the run works. On 9 December 2026 it re
 
 ## A buyer can copy this shape in three steps
 **First, pick one flow whose result you can count.** Write its targets with an owner and a source before you add any agent. Start with a workflow where the outcome matters to the business and can be read without inventing a proxy.
-**Second, hire digital employees for the jobs in that flow.** Give each one job, one outcome, and a named owner. Make the boundaries clear enough that a team can see who shapes the work, who produces it, and who measures the result. Do not start with a broad wish for an agent that can do everything.
+**Second, hire digital employees for the jobs in that flow.** Give each one job, one outcome, and a named owner. Make the boundaries clear enough that a team can see who shapes the work, who produces it, and who measures the result. Do not start with a broad wish for an agent that can do everything. To choose the first job, see [hire an AI employee: what to hand over first](/docs/learn/hire-an-ai-employee/).
 **Third, read the targets weekly in the open, misses included.** When a number slips, change the job descriptions or the flow so the work addresses the gap. Maskin’s verdict backlog is a concrete example: the target was visible, but the work to meet it had not started until the CTO added the weekday run. The operating shape only became useful when the work changed.
 This is a practical starting point. The buyer’s job is to find the first flow where accountability is blurry, make the outcome countable, and build from what the weekly reading shows.
 
