@@ -33,8 +33,8 @@ const PRICE_RE = /(\$|€|£)\s?\d|\d\s?(kr\.?|SEK|DKK|EUR|USD)(?![\p{L}\p{N}])/
 // answer, which repeats the same numbers in text and in its JSON-LD twin. Scoped to those two
 // sections and to these exact amounts, so prose elsewhere still fails. 29 kr and 59 kr are the
 // product rungs, and 50 kr is the trial and credit minimum. Danish pages may use the Danish
-// thousands separator (4.995 kr), so both forms are listed.
-const APPROVED_PLAN_PRICES = ['0 kr', '179 kr', '29 kr', '349 kr', '50 kr', '59 kr', '995 kr', '1,295 kr', '1.295 kr', '4,995 kr', '4.995 kr', '11,940 kr', '11.940 kr'];
+// thousands separator (4.995 kr) and Swedish pages a non-breaking space (4 995 kr), so all forms are listed.
+const APPROVED_PLAN_PRICES = ['0 kr', '179 kr', '29 kr', '349 kr', '50 kr', '59 kr', '995 kr', '1,295 kr', '1.295 kr', '4,995 kr', '4.995 kr', '11,940 kr', '11.940 kr', '4 995 kr', '1 295 kr', '11 940 kr'];
 const PRICE_SECTION_RE = /<section\b[^>]*\bid\s*=\s*["'](?:pricing|faq)["'][^>]*>[\s\S]*?<\/section>/gi;
 // The lookbehind stops an approved amount from matching inside a longer number: without it "1.349 kr"
 // or "1995 kr" would be read as "349 kr" or "995 kr" and slip past the check that they are not on the ladder.

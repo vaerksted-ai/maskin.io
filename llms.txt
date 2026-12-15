@@ -152,7 +152,7 @@ Setup in one line — connect Claude to a Maskin instance over MCP, then ask Cla
 
 ## Svenska (Swedish)
 
-- [Maskin på svenska](https://maskin.io/sv/): Kort presentation av Maskin på svenska: en öppen arbetsyta där AI-agenter och människor arbetar på samma objekt och en människa godkänner innan något lämnar företaget.
+- [Maskin på svenska](https://maskin.io/sv/): Maskin på svenska: anställ digitala medarbetare för konkreta jobb som säljuppföljning, kundsvar och förfallna fakturor, med priser, vanliga frågor och öppen källkod.
 - [AI-agenter: guide för svenska företag](https://maskin.io/sv/ai-agenter/): Vilka jobb ett svenskt företag kan ge till en AI-agent, var gränsen går, hur godkännandena fördelas och vad det kostar.
 
 ## Start here
