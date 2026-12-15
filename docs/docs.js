@@ -63,6 +63,7 @@
       { label: "Agent Inbox", href: "/docs/agent-inbox/", nested: true },
       { label: "Composable AI agents vs AI employees", href: "/docs/composable-ai-agents-vs-ai-employees/" },
       { label: "How Maskin runs on digital employees", href: "/docs/learn/digital-employees/", nested: true },
+      { label: "Hire an AI employee", href: "/docs/learn/hire-an-ai-employee/" },
       { label: "Human in the loop", href: "/docs/learn/human-in-the-loop/" },
       { label: "Human in the loop AI", href: "/docs/learn/human-in-the-loop-ai/", nested: true },
       { label: "What are agent skills?", href: "/docs/learn/agent-skills/" },
