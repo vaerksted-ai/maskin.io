@@ -26,7 +26,7 @@
     "ld.faq3.q": "Is this just a chatbot?",
     "ld.faq3.a": "No. A chatbot answers questions. A digital employee holds a job, owns its outcome and runs it inside a Flow.",
     "ld.faq4.q": "What does it cost?",
-    "ld.faq4.a": "Plans are priced per user, in kroner and excluding VAT, billed monthly. Free is a 14 day trial or 50 kr of usage, whichever ends first, with a card at sign-up. Then Starter is 179 kr, Standard 349 kr, Pro 995 kr, and Ultra 4,995 kr a month for three users plus 1,295 kr per extra user. Enterprise is on request. Every new customer also gets a free 60 minute onboarding and setup session.",
+    "ld.faq4.a": "Prices are in kroner, excluding VAT, billed monthly. Free is a 14 day trial or 50 kr of usage, whichever ends first, with a card at sign-up. Then Starter is 179 kr, Standard 349 kr and Pro 995 kr, each per user and month. Ultra is 4,995 kr a month for three users, plus 1,295 kr per extra user. Enterprise is on request. Every new customer also gets a free 60 minute onboarding and setup session.",
     "ld.faq5.q": "How does this compare to Productboard or roadmap tools?",
     "ld.faq5.a": "Productboard is built to collect feedback and show roadmaps. Maskin keeps the customer signal, the decision and the result in one record, and it has no customer portal or roadmap views. Read the Productboard comparison.",
     "ld.faq6.q": "What happened to loops and objects?",
@@ -87,8 +87,8 @@
     "charge.title": "Choose what each employee can reach.",
     "charge.sub": "You pick each digital employee's job and which integrations it can use, read only or read and write. Hire one to chase late invoices and give it your accounting tool, nothing else. Every session is logged, so you can ask why it did something.",
     "pricing.tag": "Pricing",
-    "pricing.title": "Simple pricing, per user.",
-    "pricing.sub": "Plans are priced per user, in kroner and excluding VAT, billed monthly. Free is a 14 day trial or 50 kr of usage, whichever ends first, and needs a card at sign-up.",
+    "pricing.title": "Simple pricing.",
+    "pricing.sub": "Prices are in kroner, excluding VAT, billed monthly. Starter, Standard and Pro are per user and month. Ultra is 4,995 kr a month for three users, plus 1,295 kr per extra user. Free is a 14 day trial or 50 kr of usage, whichever ends first, and needs a card at sign-up.",
     "pricing.free.name": "Free",
     "pricing.free.amount": "0 kr",
     "pricing.free.per": "for the first 14 days",
@@ -122,7 +122,7 @@
     "faq.3.q": "Is this just a chatbot?",
     "faq.3.a": "No. A chatbot answers questions. A digital employee holds a job, owns its outcome and runs it inside a Flow.",
     "faq.4.q": "What does it cost?",
-    "faq.4.a": "Plans are priced per user, in kroner and excluding VAT, billed monthly. Free is a 14 day trial or 50 kr of usage, whichever ends first, with a card at sign-up. Then Starter is 179 kr, Standard 349 kr, Pro 995 kr, and Ultra 4,995 kr a month for three users plus 1,295 kr per extra user. Enterprise is on request. Every new customer also gets a free 60 minute onboarding and setup session.",
+    "faq.4.a": "Prices are in kroner, excluding VAT, billed monthly. Free is a 14 day trial or 50 kr of usage, whichever ends first, with a card at sign-up. Then Starter is 179 kr, Standard 349 kr and Pro 995 kr, each per user and month. Ultra is 4,995 kr a month for three users, plus 1,295 kr per extra user. Enterprise is on request. Every new customer also gets a free 60 minute onboarding and setup session.",
     "faq.5.q": "How does this compare to Productboard or roadmap tools?",
     "faq.5.a": "Productboard is built to collect feedback and show roadmaps. Maskin keeps the customer signal, the decision and the result in one record, and it has no customer portal or roadmap views. <a href=\"/alternatives/productboard/\">Read the Productboard comparison</a>.",
     "faq.6.q": "What happened to loops and objects?",
@@ -182,6 +182,6 @@
     "pt.shared.pro": "Yes",
     "pt.shared.ultra": "Yes",
     "pt.shared.enterprise": "Yes",
-    "pt.footnotes": "All prices on this page are per user, in kroner, billed monthly, and exclude VAT. The trial workspace runs at most 3 flows. Usage beyond the included amount is bought as credits, from 50 kr."
+    "pt.footnotes": "Prices are in kroner, billed monthly, and exclude VAT. Starter, Standard and Pro are per user and month. Ultra is 4,995 kr a month for three users, plus 1,295 kr per extra user. The trial workspace runs at most 3 flows. Usage beyond the included amount is bought as credits, from 50 kr."
   }
 }
