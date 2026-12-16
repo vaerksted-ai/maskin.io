@@ -26,7 +26,7 @@
     "ld.faq3.q": "Er det bare en chatbot?",
     "ld.faq3.a": "Nej. En chatbot besvarer spørgsmål. En digital medarbejder varetager en opgave, har ansvar for resultatet og udfører den i et Flow.",
     "ld.faq4.q": "Hvad koster det?",
-    "ld.faq4.a": "Priserne er pr. bruger, i kroner og ekskl. moms, og faktureres månedligt. Gratis er en prøve på 14 dage eller 50 kr forbrug, alt efter hvad der slutter først, og kræver et kort ved tilmelding. Derefter koster Starter 179 kr, Standard 349 kr, Pro 995 kr, og Ultra 4.995 kr om måneden for tre brugere plus 1.295 kr pr. ekstra bruger. Enterprise er efter aftale. Hver ny kunde får desuden en gratis introduktion og opsætning på 60 minutter.",
+    "ld.faq4.a": "Priserne er i kroner og ekskl. moms og faktureres månedligt. Gratis er en prøve på 14 dage eller 50 kr forbrug, alt efter hvad der slutter først, og kræver et kort ved tilmelding. Derefter koster Starter 179 kr, Standard 349 kr og Pro 995 kr, hver pr. bruger om måneden. Ultra er 4.995 kr om måneden for tre brugere, plus 1.295 kr pr. ekstra bruger. Enterprise er efter aftale. Hver ny kunde får desuden en gratis introduktion og opsætning på 60 minutter.",
     "ld.faq5.q": "Hvordan adskiller det sig fra Productboard eller værktøjer til produktplaner?",
     "ld.faq5.a": "Productboard er bygget til at indsamle feedback og vise produktplaner. Maskin samler kundernes input, beslutningen og resultatet i ét Item. Der er ikke nogen kundeportal eller visning af produktplaner. Læs sammenligningen med Productboard.",
     "ld.faq6.q": "Hvad skete der med loops og objects?",
@@ -87,8 +87,8 @@
     "charge.title": "Vælg, hvad hver medarbejder må få adgang til.",
     "charge.sub": "Du vælger, hvad hver digital medarbejder skal lave, og hvilke integrationer den må bruge, og om den kun må læse eller også skrive. Ansæt en til at rykke for sene fakturaer, og giv den adgang til dit regnskabsværktøj, ikke andet. Hver session bliver logget, så du kan se, hvad den gjorde, og spørge hvorfor.",
     "pricing.tag": "Priser",
-    "pricing.title": "Enkel pris pr. bruger.",
-    "pricing.sub": "Priserne er pr. bruger, i kroner og ekskl. moms, og faktureres månedligt. Gratis er en prøve på 14 dage eller 50 kr forbrug, alt efter hvad der slutter først, og kræver et kort ved tilmelding.",
+    "pricing.title": "Enkle priser.",
+    "pricing.sub": "Priserne er i kroner og ekskl. moms og faktureres månedligt. Starter, Standard og Pro er pr. bruger om måneden. Ultra er 4.995 kr om måneden for tre brugere, plus 1.295 kr pr. ekstra bruger. Gratis er en prøve på 14 dage eller 50 kr forbrug, alt efter hvad der slutter først, og kræver et kort ved tilmelding.",
     "pricing.free.name": "Gratis",
     "pricing.free.amount": "0 kr",
     "pricing.free.per": "de første 14 dage",
@@ -122,7 +122,7 @@
     "faq.3.q": "Er det bare en chatbot?",
     "faq.3.a": "Nej. En chatbot besvarer spørgsmål. En digital medarbejder varetager en opgave, har ansvar for resultatet og udfører den i et Flow.",
     "faq.4.q": "Hvad koster det?",
-    "faq.4.a": "Priserne er pr. bruger, i kroner og ekskl. moms, og faktureres månedligt. Gratis er en prøve på 14 dage eller 50 kr forbrug, alt efter hvad der slutter først, og kræver et kort ved tilmelding. Derefter koster Starter 179 kr, Standard 349 kr, Pro 995 kr, og Ultra 4.995 kr om måneden for tre brugere plus 1.295 kr pr. ekstra bruger. Enterprise er efter aftale. Hver ny kunde får desuden en gratis introduktion og opsætning på 60 minutter.",
+    "faq.4.a": "Priserne er i kroner og ekskl. moms og faktureres månedligt. Gratis er en prøve på 14 dage eller 50 kr forbrug, alt efter hvad der slutter først, og kræver et kort ved tilmelding. Derefter koster Starter 179 kr, Standard 349 kr og Pro 995 kr, hver pr. bruger om måneden. Ultra er 4.995 kr om måneden for tre brugere, plus 1.295 kr pr. ekstra bruger. Enterprise er efter aftale. Hver ny kunde får desuden en gratis introduktion og opsætning på 60 minutter.",
     "faq.5.q": "Hvordan adskiller det sig fra Productboard eller værktøjer til produktplaner?",
     "faq.5.a": "Productboard er bygget til at indsamle feedback og vise produktplaner. Maskin samler kundernes input, beslutningen og resultatet i ét Item. Der er ikke nogen kundeportal eller visning af produktplaner. <a href=\"/alternatives/productboard/\">Læs sammenligningen med Productboard</a>.",
     "faq.6.q": "Hvad skete der med loops og objects?",
@@ -182,6 +182,6 @@
     "pt.shared.pro": "Ja",
     "pt.shared.ultra": "Ja",
     "pt.shared.enterprise": "Ja",
-    "pt.footnotes": "Alle priser på denne side er pr. bruger i kroner, faktureres månedligt og er ekskl. moms. Prøvens workspace kan højst køre 3 Flows. Forbrug ud over det inkluderede købes som kreditter fra 50 kr."
+    "pt.footnotes": "Priserne er i kroner, faktureres månedligt og er ekskl. moms. Starter, Standard og Pro er pr. bruger om måneden. Ultra er 4.995 kr om måneden for tre brugere, plus 1.295 kr pr. ekstra bruger. Prøvens workspace kan højst køre 3 Flows. Forbrug ud over det inkluderede købes som kreditter fra 50 kr."
   }
 }
