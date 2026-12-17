@@ -26,7 +26,7 @@ Maskin works for a team of five and a team of fifty, starting with one job in on
 | Vocabulary | A Flow is a repeating job. An Item is the shared record that Flows read and write. Items come as insights, bets and tasks. |
 | Bet | A time-bounded piece of work with a named owner and a stated result that shows whether it worked. An insight (something you learned) can lead to a bet, and a bet breaks into tasks (the work that delivers it). See [bet vs backlog](/docs/bet-vs-backlog/). |
 A digital employee can be assigned a job and given access to integrations as read-only or read and write. Every session is logged, so a person can ask why the agent did something.
-The Maskin Team uses AI agents for its own sales follow-up, marketing and product work. People make the calls.
+The Maskin Team runs its own sales follow-up, marketing and product work with digital employees.
 More on the product’s [MCP-native design](/docs/what-is-mcp-native/), [agentic workspace](/docs/what-is-an-agentic-workspace/) and [concepts](/docs/concepts/).
 
 ## How it works in four steps
