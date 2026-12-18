@@ -505,6 +505,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://maskin.io/da/ai-storskalaprojekter/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://maskin.io/da/marketplace/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
