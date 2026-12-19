@@ -7,10 +7,10 @@
     "home_href": "/"
   },
   "strings": {
-    "meta.description": "Hire digital employees accountable for outcomes, like sales follow-up to quiet leads, in Flows. Plans from 179 kr per user a month, excl. VAT. Pro 995 kr. 14 day trial.",
+    "meta.description": "Maskin is the AI workspace where you hire digital employees for one job, like following up with quiet leads. They run as Flows in the tools you use.",
     "meta.og_title": "Hire digital employees. Get the work done.",
     "ld.description": "Maskin lets a business hire digital employees for specific jobs, such as sales follow-up, customer replies and late invoices, each accountable for the outcome in a Flow and doing the work in the tools the business already uses, on a platform that is open source under Apache 2.0 and can run on a team's own infrastructure or as a managed service.",
-    "meta.title": "Maskin: hire digital employees and get the work done",
+    "meta.title": "Maskin: AI digital employees for one job",
     "ld.os": "Web, Docker (self-hosted), Linux, macOS, Windows",
     "ld.feature1": "MCP-native — drive the workspace from Claude Code or Claude Desktop",
     "ld.feature2": "Shared workspace for humans and AI agents",
