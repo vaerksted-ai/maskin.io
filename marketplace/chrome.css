@@ -12,6 +12,13 @@
 .docnav__links .mp-menu__list a { display: flex; align-items: center; min-height: 44px; padding: 0 .85rem; border-radius: 10px; font-size: .95rem; color: var(--ink); }
 .docnav__links .mp-menu__list a:hover { background: var(--linen); }
 
+/* Tablet: on pages that carry the language switcher, docs.css hides Home and Book a meeting at 959px and
+   below (and the switcher pushes GitHub out with them), so the menu carries all four links there too. */
+@media (max-width: 959px) {
+  .docnav__links--lang .mp-menu { display: block; }
+  .docnav__links--lang > li:not(.mp-menu):has(> a) { display: none; }
+}
+
 @media (max-width: 560px) {
   .mp-menu { display: block; }
   /* Docs and GitHub live in the menu on a phone, so the bar keeps only the menu and the theme toggle. */
