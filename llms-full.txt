@@ -134,8 +134,12 @@ Questions or issues? Open an issue on [GitHub](https://github.com/sindre-ai/mask
 # Connect Maskin to your AI tool
 Add Maskin to Claude Code, Codex, Copilot Studio or Grok in a few minutes. Each section has one command or one address to copy, the sign-in that works today, and one first thing to try.
 
+## Claude.ai
+You can add Maskin to Claude.ai from Settings, MCP. You approve the connection on a Maskin page, choose one workspace, and can disconnect any time.
+Claude Code, Codex, Copilot Studio and Grok use a Maskin key.
+
 ## Before you start
-All four tools connect to the same MCP server and sign in with a Maskin key. You need two things from your Maskin workspace:
+The four tools below connect to the same MCP server and sign in with a Maskin key. You need two things from your Maskin workspace:
 1. In Maskin, open **Settings → MCP** and choose the **Other** tab. Under **Headers** it shows an `Authorization: Bearer ank_…` line with your Maskin key already filled in. Copy the key (the part after `Bearer`). Keep it private: anyone with it can act in your workspace.
 2. On the same tab, the **X-Workspace-Id** line holds your workspace ID (a UUID). Copy that too.
 The same tab shows the server address, `https://maskin.io/mcp`. If you run Maskin yourself, use `https://<your-maskin-host>/mcp` instead (see [Self-hosted setup](/docs/get-started/self-hosted/)). The **Claude Code** tab on that page shows the Claude Code command already filled in with your key.
@@ -410,6 +414,10 @@ MCP tools are the callable operations a Model Context Protocol server exposes to
 > - Object types (`insight`, `bet`, `task`, `knowledge`, `loop`, `content`, plus custom types) are workspace-configurable — call `get_workspace_schema` to see the live list, valid statuses, and metadata fields.
 > - `knowledge` is the durable, curated reference layer: statused `draft → validated → deprecated`, carrying `summary`, `doc_type`, `confidence`, and a review cadence.
 > - `loop` is a named, iterative multi-agent process that wraps triggers + agents around a pipeline of object states — objects of any type flow through it via the `in_loop` edge. Loops are created with `create_loop`, not `create_objects`.
+
+## Connect a client to Maskin
+You can add Maskin to Claude.ai from Settings, MCP. You approve the connection on a Maskin page, choose one workspace, and can disconnect any time.
+For Claude Code, Codex, Copilot Studio and Grok, see [Connect your AI tool](/docs/connect-ai-tools/).
 
 ## The MCP tools Maskin exposes
 Maskin's MCP server surfaces its verbs under the `mcp__maskin__` namespace. Each tool has a JSONSchema-defined parameter shape and validates its input server-side; type-specific validity (statuses, required fields, enum values) is enforced on the write path against `settings.statuses.<type>` and workspace-configured field schemas.

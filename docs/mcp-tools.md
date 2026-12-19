@@ -12,6 +12,10 @@ MCP tools are the callable operations a Model Context Protocol server exposes to
 > - `knowledge` is the durable, curated reference layer: statused `draft → validated → deprecated`, carrying `summary`, `doc_type`, `confidence`, and a review cadence.
 > - `loop` is a named, iterative multi-agent process that wraps triggers + agents around a pipeline of object states — objects of any type flow through it via the `in_loop` edge. Loops are created with `create_loop`, not `create_objects`.
 
+## Connect a client to Maskin
+You can add Maskin to Claude.ai from Settings, MCP. You approve the connection on a Maskin page, choose one workspace, and can disconnect any time.
+For Claude Code, Codex, Copilot Studio and Grok, see [Connect your AI tool](/docs/connect-ai-tools/).
+
 ## The MCP tools Maskin exposes
 Maskin's MCP server surfaces its verbs under the `mcp__maskin__` namespace. Each tool has a JSONSchema-defined parameter shape and validates its input server-side; type-specific validity (statuses, required fields, enum values) is enforced on the write path against `settings.statuses.<type>` and workspace-configured field schemas.
 Coding agents are MCP clients too. On [the open-source AI coding agent shortlist](/alternatives/open-source-ai-coding-agent/), Cline is MCP-native and Goose builds its tool use on MCP, so either can call the verbs below.

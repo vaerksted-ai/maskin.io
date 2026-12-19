@@ -3,8 +3,12 @@
 # Connect Maskin to your AI tool
 Add Maskin to Claude Code, Codex, Copilot Studio or Grok in a few minutes. Each section has one command or one address to copy, the sign-in that works today, and one first thing to try.
 
+## Claude.ai
+You can add Maskin to Claude.ai from Settings, MCP. You approve the connection on a Maskin page, choose one workspace, and can disconnect any time.
+Claude Code, Codex, Copilot Studio and Grok use a Maskin key.
+
 ## Before you start
-All four tools connect to the same MCP server and sign in with a Maskin key. You need two things from your Maskin workspace:
+The four tools below connect to the same MCP server and sign in with a Maskin key. You need two things from your Maskin workspace:
 1. In Maskin, open **Settings → MCP** and choose the **Other** tab. Under **Headers** it shows an `Authorization: Bearer ank_…` line with your Maskin key already filled in. Copy the key (the part after `Bearer`). Keep it private: anyone with it can act in your workspace.
 2. On the same tab, the **X-Workspace-Id** line holds your workspace ID (a UUID). Copy that too.
 The same tab shows the server address, `https://maskin.io/mcp`. If you run Maskin yourself, use `https://<your-maskin-host>/mcp` instead (see [Self-hosted setup](/docs/get-started/self-hosted/)). The **Claude Code** tab on that page shows the Claude Code command already filled in with your key.
