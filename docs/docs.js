@@ -15,22 +15,22 @@
       { label: "Product teams", href: "/solutions/product-teams/" }
     ]},
     { title: "Marketplace", items: [
-      { label: "All loops", href: "/marketplace/" },
-      { label: "The SEO publishing loop", href: "/marketplace/seo-publishing/", nested: true },
-      { label: "The outbound loop", href: "/marketplace/outbound/", nested: true },
-      { label: "The lead qualification loop", href: "/marketplace/lead-qualification/", nested: true },
-      { label: "The LLM knowledge wiki loop", href: "/marketplace/knowledge-wiki/", nested: true },
-      { label: "The content marketing flow", href: "/marketplace/content-marketing/", nested: true },
+      { label: "All Flows", href: "/marketplace/" },
+      { label: "The SEO publishing Flow", href: "/marketplace/seo-publishing/", nested: true },
+      { label: "The outbound Flow", href: "/marketplace/outbound/", nested: true },
+      { label: "The lead qualification Flow", href: "/marketplace/lead-qualification/", nested: true },
+      { label: "The LLM knowledge wiki Flow", href: "/marketplace/knowledge-wiki/", nested: true },
+      { label: "The content marketing Flow", href: "/marketplace/content-marketing/", nested: true },
       { label: "Presentation Designer", href: "/marketplace/presentation-designer/", nested: true },
       { label: "Supplier Watch", href: "/marketplace/supplier-watch/", nested: true },
-      { label: "The product delivery loop", href: "/marketplace/product-delivery/", nested: true },
+      { label: "The product delivery Flow", href: "/marketplace/product-delivery/", nested: true },
       { label: "Månedens bilag (dansk)", href: "/marketplace/accounting/", nested: true },
       { label: "AI customer feedback loop", href: "/loops/ai-customer-feedback-loop/", nested: true },
       { label: "Competitor watch", href: "/marketplace/competitor-watch/", nested: true },
       { label: "Signal Intake", href: "/marketplace/signal-intake/", nested: true },
       { label: "Competitive intelligence loop: how it works", href: "/loops/competitive-intelligence/", nested: true },
       { label: "Loops that graduate: the trust ladder", href: "/loops/loops-that-graduate/", nested: true },
-      // TEMP-SWAP (task 9bf88671): /marketplace/product-discovery/ + "The product discovery loop"
+      // TEMP-SWAP (task 9bf88671): /marketplace/product-discovery/ + "The product discovery Flow"
       // is published-not-live in the Public Marketplace bet. Mirrors commits 512b1f1 / 2a327bd's
       // Related-loops treatment. Revert to product-discovery in the same push that flips it live.
       { label: "Agentic workspace vs knowledge space", href: "/docs/agentic-workspace-vs-knowledge-space/", nested: true }
