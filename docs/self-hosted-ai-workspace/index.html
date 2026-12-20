@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Self-hosted AI workspace for companies | Maskin</title>
-<meta name="description" content="Apache 2.0 self-hosted AI workspace for private or company use on your own infrastructure, using your Anthropic or OpenAI access.">
+<title>Self-hosted AI workspace: what you can run yourself today | Maskin</title>
+<meta name="description" content="Maskin is open source under Apache 2.0, with a developer setup guide and no production guide or support. What you can run yourself today, what setup takes, and where it stops.">
 
 <!-- Canonical -->
 <link rel="canonical" href="https://maskin.io/docs/self-hosted-ai-workspace/">
@@ -20,8 +20,8 @@
 <!-- Open Graph -->
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://maskin.io/docs/self-hosted-ai-workspace/">
-<meta property="og:title" content="Self-hosted AI workspace: run Claude or Codex agents on your own infrastructure">
-<meta property="og:description" content="Apache 2.0 self-hosted AI workspace for private or company use on your own infrastructure, using your Anthropic or OpenAI access.">
+<meta property="og:title" content="Self-hosted AI workspace: what you can run yourself today">
+<meta property="og:description" content="Maskin is open source under Apache 2.0, with a developer setup guide and no production guide or support. What you can run yourself today, what setup takes, and where it stops.">
 <meta property="og:image" content="https://maskin.io/og-image.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -31,8 +31,8 @@
 <!-- Twitter / X Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@maskin_io">
-<meta name="twitter:title" content="Self-hosted AI workspace: run Claude or Codex agents on your own infrastructure">
-<meta name="twitter:description" content="Apache 2.0 self-hosted AI workspace for private or company use on your own infrastructure, using your Anthropic or OpenAI access.">
+<meta name="twitter:title" content="Self-hosted AI workspace: what you can run yourself today">
+<meta name="twitter:description" content="Maskin is open source under Apache 2.0, with a developer setup guide and no production guide or support. What you can run yourself today, what setup takes, and where it stops.">
 <meta name="twitter:image" content="https://maskin.io/og-image.png?v=2">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -48,15 +48,15 @@
     {
       "@type": "BlogPosting",
       "@id": "https://maskin.io/docs/self-hosted-ai-workspace/#post",
-      "headline": "Self-hosted AI workspace: run Claude or Codex agents on your own infrastructure",
-      "name": "Self-hosted AI workspace: run Claude or Codex agents on your own infrastructure",
-      "description": "Apache 2.0 self-hosted AI workspace for private or company use on your own infrastructure, using your Anthropic or OpenAI access.",
+      "headline": "Self-hosted AI workspace: what you can run yourself today",
+      "name": "Self-hosted AI workspace: what you can run yourself today",
+      "description": "Maskin is open source under Apache 2.0, with a developer setup guide and no production guide or support. What you can run yourself today, what setup takes, and where it stops.",
       "inLanguage": "en",
       "url": "https://maskin.io/docs/self-hosted-ai-workspace/",
       "mainEntityOfPage": "https://maskin.io/docs/self-hosted-ai-workspace/",
       "image": "https://maskin.io/og-image.png",
       "datePublished": "2026-08-21T00:00:00Z",
-      "dateModified": "2026-12-10T00:00:00Z",
+      "dateModified": "2026-12-20T00:00:00Z",
       "author": {
         "@type": "Organization",
         "name": "Maskin",
@@ -99,21 +99,26 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Can it run inside our closed network?",
+          "name": "What is a private AI workspace?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, with one outbound connection. The workspace and its data run on your own servers, and agents run in sandboxed sessions on an agent host you control. Agent sessions use your own Anthropic or OpenAI access, so that host needs outbound access to the provider you pick. Local models are not validated, so a fully air-gapped setup is not claimed."
+            "text": "A private AI workspace is one a company runs on infrastructure it controls, rather than relying on a hosted vendor for its records. With Maskin, the workspace, database and records sit on infrastructure you run. Agent work still goes to the model provider."
           }
         },
-        {"@type": "Question", "name": "What is a private AI workspace?", "acceptedAnswer": {"@type": "Answer", "text": "A private AI workspace is an AI environment a company runs on infrastructure it controls, rather than relying on a hosted workspace vendor for its records. With Maskin, the workspace, database, and records run on your infrastructure. Agent sessions use your chosen Anthropic or OpenAI access, so agent work still goes to that provider."}},
-        {"@type": "Question", "name": "Is self-hosted AI right for a company?", "acceptedAnswer": {"@type": "Answer", "text": "Self-hosted AI can suit a company that needs custody of workspace data, control of model access, and auditability through open code. With Maskin, the workspace and records run on infrastructure you control, but agent work still goes to your chosen model provider. Check that provider's terms and regions. It is not a fit if you require a fully air-gapped setup or local models."}},
-        {"@type": "Question", "name": "How long does it take to set up a self-hosted AI workspace?", "acceptedAnswer": {"@type": "Answer", "text": "Maskin has not published an install time. Setup involves cloning the repository, following the onboarding guide, connecting Anthropic or OpenAI access, and providing an agent-server host that runs the agent sandboxes. The quickstart tutorial takes about ten minutes after an instance exists, but that is not the install time. Agents also need outbound access to your chosen provider."}},
+        {
+          "@type": "Question",
+          "name": "Is self-hosted AI right for a company?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can suit a company that needs custody of workspace data, can read open code, and has developers to own the setup. With Maskin, there is no production guide or support, so it is a developer setup rather than a managed deployment. It is not a fit if you need a fully air-gapped setup, local models, or production support."
+          }
+        },
         {
           "@type": "Question",
           "name": "How hard is self-hosting?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Clone the repository and follow the onboarding guide, then connect your Anthropic or OpenAI access; agents run in isolated sandbox sessions. The one dependency to plan for is the agent-server host that runs those sandboxes."
+            "text": "Clone the repository, install and run it with pnpm with Node 20+ and Docker, create a workspace, then connect Claude to the instance over MCP. That is a developer setup. There is no production guide or support, and no published install time."
           }
         },
         {
@@ -121,15 +126,15 @@
           "name": "Can I switch between managed and self-hosted later?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Your workspace’s objects, relationships, and files can be read through the API. Maskin is open source under Apache 2.0, so you can run your own instance from the repo; there is no one-click export yet. Moving data between managed and self-hosted is a manual copy that has not been tested. Decide where the workspace should live before you fill it."
+            "text": "Your workspace's objects, relationships and files can be read through the API. Maskin is open source under Apache 2.0, so you can run your own instance from the repo; there is no one-click export yet. Moving data between a hosted workspace and a self-run instance is a manual copy that has not been tested. Decide where the workspace should live before you fill it."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I bring my own model?",
+          "name": "Which models does Maskin run?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Within what Maskin runs today. Agent sessions use the Claude Code CLI by default, with the Codex CLI as an alternative, so you bring your own Anthropic or OpenAI access rather than an arbitrary model. The MCP protocol layer is model-agnostic; the agent runtime is not. Local models and fine-tunes are not a path we have validated."
+            "text": "On hosted plans we pick and run the model. Enterprise teams can bring their own Claude subscription, key or model endpoint."
           }
         },
         {
@@ -137,7 +142,7 @@
           "name": "Is Maskin open source?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Maskin is open source under Apache 2.0, so you can run your own instance from the repo. You pay for your own infrastructure and for whatever model usage you generate."
+            "text": "Yes. Maskin is open source under Apache 2.0. A developer setup guide exists. There is no production guide or support. You pay for your own infrastructure."
           }
         },
         {
@@ -145,7 +150,7 @@
           "name": "Is a self-hosted workspace the same as running a desktop coding agent myself?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not the same layer. Desktop coding agents automate a coding session in your editor; a self-hosted workspace runs the product-management loop — signal in, bet shaped, tasks executed, outcome validated — with agents as the hands and a human judging the outcome. If your job is shipping code interactively, the coding tools are the right tool; if your job is running a governed product loop your team owns, that’s the workspace layer."
+            "text": "Not the same layer. Desktop coding agents automate a coding session in your editor; a self-hosted workspace runs the product-management flow — signal in, bet shaped, tasks executed, outcome validated — with agents as the hands and a human judging the outcome. If your job is shipping code interactively, the coding tools are the right tool; if your job is running a governed product flow your team owns, that's the workspace layer."
           }
         }
       ]
@@ -161,129 +166,102 @@
 <noscript><div class="wrap" style="padding:1rem 0"><a href="/">← Maskin home</a> · <a href="https://github.com/sindre-ai/maskin">GitHub</a></div></noscript>
 <div class="wrap doc-layout">
 <aside class="doc-sidebar" id="docsidebar"><nav class="doc-sidebar__group" aria-label="Getting started"><p class="doc-sidebar__title">Getting started</p><ul class="doc-sidebar__list"><li><a class="" href="/docs/get-started/">Get started</a></li><li><a class="is-nested" href="/docs/connect-ai-tools/">Connect your AI tool</a></li><li><a class="is-nested" href="/docs/get-started/self-hosted/">Self-hosted setup</a></li><li><a class="" href="/docs/quickstart/">Quickstart tutorial</a></li></ul></nav><nav class="doc-sidebar__group" aria-label="Solutions"><p class="doc-sidebar__title">Solutions</p><ul class="doc-sidebar__list"><li><a class="" href="/solutions/product-teams/">Product teams</a></li></ul></nav><nav class="doc-sidebar__group" aria-label="Marketplace"><p class="doc-sidebar__title">Marketplace</p><ul class="doc-sidebar__list"><li><a class="" href="/marketplace/">All loops</a></li><li><a class="is-nested" href="/marketplace/seo-publishing/">The SEO publishing loop</a></li><li><a class="is-nested" href="/marketplace/outbound/">The outbound loop</a></li><li><a class="is-nested" href="/marketplace/lead-qualification/">The lead qualification loop</a></li><li><a class="is-nested" href="/marketplace/knowledge-wiki/">The LLM knowledge wiki loop</a></li><li><a class="is-nested" href="/marketplace/content-marketing/">The content marketing flow</a></li><li><a class="is-nested" href="/marketplace/presentation-designer/">Presentation Designer</a></li><li><a class="is-nested" href="/marketplace/supplier-watch/">Supplier Watch</a></li><li><a class="is-nested" href="/marketplace/product-delivery/">The product delivery loop</a></li><li><a class="is-nested" href="/marketplace/accounting/">Månedens bilag (dansk)</a></li><li><a class="is-nested" href="/loops/ai-customer-feedback-loop/">AI customer feedback loop</a></li><li><a class="is-nested" href="/marketplace/competitor-watch/">Competitor watch</a></li><li><a class="is-nested" href="/marketplace/signal-intake/">Signal Intake</a></li><li><a class="is-nested" href="/loops/competitive-intelligence/">Competitive intelligence loop: how it works</a></li><li><a class="is-nested" href="/loops/loops-that-graduate/">Loops that graduate: the trust ladder</a></li><li><a class="is-nested" href="/docs/agentic-workspace-vs-knowledge-space/">Agentic workspace vs knowledge space</a></li></ul></nav><nav class="doc-sidebar__group" aria-label="Concepts"><p class="doc-sidebar__title">Concepts</p><ul class="doc-sidebar__list"><li><a class="" href="/docs/concepts/">Core concepts</a></li><li><a class="" href="/docs/agents/">Agents &amp; sessions</a></li><li><a class="" href="/docs/architecture/">Architecture</a></li></ul></nav><nav class="doc-sidebar__group" aria-label="Reference"><p class="doc-sidebar__title">Reference</p><ul class="doc-sidebar__list"><li><a class="" href="/docs/mcp-tools/">MCP tools</a></li><li><a class="" href="/docs/api/">API reference</a></li><li><a class="" href="/docs/configuration/">Configuration</a></li><li><a class="" href="/docs/integrations/">Integrations</a></li></ul></nav><nav class="doc-sidebar__group" aria-label="Self-hosting"><p class="doc-sidebar__title">Self-hosting</p><ul class="doc-sidebar__list"><li><a class="" href="/docs/llm/">LLM &amp; models</a></li><li><a class="" href="/docs/deployment/">Production deployment</a></li><li><a class="" href="/docs/security/">Security</a></li><li><a class="" href="/docs/troubleshooting/">Troubleshooting</a></li></ul></nav><nav class="doc-sidebar__group" aria-label="Articles"><p class="doc-sidebar__title">Articles</p><ul class="doc-sidebar__list"><li><a class="" href="/docs/what-is-an-agentic-workspace/">What is an agentic workspace?</a></li><li><a class="is-nested" href="/docs/what-is-maskin/">What is Maskin?</a></li><li><a class="" href="/docs/what-is-mcp-native/">What is MCP-native?</a></li><li><a class="is-nested" href="/docs/mcp-native-workspace/">MCP-native workspace</a></li><li><a class="" href="/docs/what-is-a-stateful-orchestration-substrate/">What is a stateful orchestration substrate?</a></li><li><a class="" href="/docs/agent-observability/">Agent observability</a></li><li><a class="" href="/docs/ambient-agent-workspace/">Ambient agent workspace</a></li><li><a class="is-nested" href="/docs/agent-inbox/">Agent Inbox</a></li><li><a class="" href="/docs/composable-ai-agents-vs-ai-employees/">Composable AI agents vs AI employees</a></li><li><a class="is-nested" href="/docs/learn/digital-employees/">How Maskin runs on digital employees</a></li><li><a class="" href="/docs/learn/hire-an-ai-employee/">Hire an AI employee: what to hand over first</a></li><li><a class="" href="/docs/learn/human-in-the-loop/">Human in the loop</a></li><li><a class="is-nested" href="/docs/learn/human-in-the-loop-ai/">Human in the loop AI</a></li><li><a class="" href="/docs/learn/agent-skills/">What are agent skills?</a></li><li><a class="" href="/docs/three-tiers-ai-native-work/">Three tiers of AI-native work</a></li><li><a class="is-nested" href="/docs/ai-product-management-tool/">AI product management tool</a></li><li><a class="is-nested" href="/docs/ai-product-workspace-vs-coding-agent/">AI product workspace vs AI coding agent</a></li><li><a class="is-nested" href="/docs/claude-code-vs-codex/">Claude Code vs Codex</a></li><li><a class="is-nested" href="/docs/claude-code-vs-cursor/">Claude Code vs Cursor</a></li><li><a class="is-nested" href="/docs/claude-code-vs-github-copilot/">Claude Code vs GitHub Copilot</a></li><li><a class="is-nested" href="/docs/claude-cowork-vs-claude-code/">Claude Cowork vs Claude Code</a></li><li><a class="is-nested" href="/docs/agentic-workspace-vs-knowledge-space/">Agentic workspace vs knowledge space</a></li><li><a class="is-nested" href="/docs/closed-loop-workspace/">The closed-loop workspace</a></li><li><a class="" href="/docs/agent-skills-vs-mcp-vs-cursor-rules-vs-workflows/">Agent skills vs MCP vs cursor rules vs workflows</a></li><li><a class="is-nested" href="/docs/claude-md-vs-agents-md/">CLAUDE.md vs AGENTS.md</a></li><li><a class="" href="/docs/llm-wiki-vs-rag/">LLM wiki vs RAG</a></li><li><a class="" href="/docs/bet-based-product-planning/">Bet-based product planning</a></li><li><a class="is-nested" href="/docs/bet-vs-backlog/">Bet vs backlog</a></li><li><a class="is-nested" href="/docs/ai-native-product-operating-model/">The AI-native product operating model</a></li><li><a class="is-active" href="/docs/self-hosted-ai-workspace/" aria-current="page">Self-hosted AI workspace</a></li><li><a class="" href="/docs/how-to-build-ai-sdr-loop/">How to build an AI SDR loop</a></li><li><a class="" href="/docs/learn/agentic-workflow-vs-closed-loop/">Agentic workflow vs the closed loop</a></li><li><a class="" href="/docs/learn/ai-agent-governance/">AI agent governance</a></li><li><a class="" href="/docs/learn/agent-orchestration/">Agent orchestration</a></li><li><a class="is-nested" href="/docs/learn/agentic-sdlc/">Agentic SDLC</a></li><li><a class="is-nested" href="/docs/learn/ralph-wiggum-loop/">Ralph Wiggum loop</a></li><li><a class="is-nested" href="/docs/learn/agentic-loops-for-knowledge-workers/">Agentic loops for knowledge workers</a></li><li><a class="" href="/docs/learn/agent-memory-across-sessions/">Agent memory across sessions</a></li><li><a class="" href="/docs/learn/claude-code-for-product-managers/">Claude Code for product managers</a></li><li><a class="is-nested" href="/docs/learn/claude-code-agent-teams/">Claude Code agent teams</a></li><li><a class="is-nested" href="/docs/learn/claude-code-team/">Claude Code team</a></li><li><a class="is-nested" href="/docs/learn/claude-code-memory/">Claude Code memory</a></li><li><a class="is-nested" href="/docs/learn/choose-a-knowledge-layer/">How to choose a knowledge layer</a></li><li><a class="" href="/docs/learn/what-is-an-agent-harness/">What is an agent harness?</a></li><li><a class="" href="/docs/agent-skills-marketplace/">Agent skills marketplace</a></li><li><a class="" href="/docs/knowledge-wiki-vs-vector-database/">Knowledge wiki vs vector database</a></li><li><a class="" href="/docs/mcp-vs-rag/">MCP vs RAG</a></li><li><a class="is-nested" href="/docs/mcp-tools-vs-resources/">MCP tools vs resources vs prompts</a></li><li><a class="" href="/docs/mcp-vs-api/">MCP vs API</a></li><li><a class="" href="/docs/at-risk-account-alerts/">At-risk account alerts</a></li></ul></nav><nav class="doc-sidebar__group" aria-label="Alternatives"><p class="doc-sidebar__title">Alternatives</p><ul class="doc-sidebar__list"><li><a class="" href="/alternatives/open-source-jira-alternative/">Open source Jira alternative</a></li><li><a class="" href="/alternatives/open-source-linear-alternative/">Open source Linear alternative</a></li><li><a class="" href="/alternatives/open-source-notion-alternative/">Open source Notion alternative</a></li><li><a class="" href="/alternatives/open-source-ai-sdr/">Open source AI SDR</a></li><li><a class="" href="/alternatives/open-source-alternative-to-codex/">Open source Codex alternative</a></li><li><a class="" href="/alternatives/claude-cowork/">Claude Cowork alternatives</a></li><li><a class="" href="/alternatives/self-hosted-ai-agents/">Self-hosted AI agents</a></li><li><a class="" href="/alternatives/open-source-ai-coding-agent/">Open source AI coding agent</a></li><li><a class="" href="/alternatives/n8n/">n8n alternative</a></li><li><a class="" href="/alternatives/paperclip/">Paperclip alternative</a></li><li><a class="" href="/alternatives/openclaw/">OpenClaw alternative</a></li><li><a class="" href="/alternatives/productboard/">Productboard alternative</a></li><li><a class="" href="/alternatives/dovetail/">Dovetail alternative</a></li><li><a class="" href="/alternatives/open-source-ai-agents/">Open source AI agents</a></li></ul></nav></aside>
-  <main class="doc-content">
-    <p class="doc-breadcrumb"><a href="/docs/">Docs</a> / Self-hosted AI workspace: run Claude or Codex agents on your own infrastructure</p>
+    <main class="doc-content">
+    <p class="doc-breadcrumb"><a href="/docs/">Docs</a> / Self-hosted AI workspace: what you can run yourself today</p>
     <p class="eyebrow">Article · Self-hosting &amp; models</p>
-    <h1>Self-hosted AI workspace: run Claude or Codex agents on your own infrastructure</h1>
-    <p class="lead">A <strong>self-hosted AI workspace</strong> runs on infrastructure your company controls, keeping the workspace, database, and records there. Maskin is an Apache 2.0 open source workspace you can run on your own infrastructure. Its agents run in sandboxed sessions on an agent host you control, but agent work still goes to your chosen Anthropic or OpenAI provider.</p>
+    <h1>Self-hosted AI workspace: what you can run yourself today</h1>
+    <p class="lead">A <strong>self-hosted AI workspace</strong> runs on infrastructure you control, so the workspace, its database and its records stay where you put them. Maskin is open source under Apache 2.0 and a developer setup guide exists. There is no production guide or support, so today this is a setup for developers, not something a team can run unaided.</p>
 
-    <p>Self-hosted AI means the AI runs on infrastructure you control, not a vendor&rsquo;s. A self-hosted AI workspace like Maskin runs your product-management loops on your own infrastructure, under a license you can audit, with agents that use your own model access. Maskin is Apache-2.0 and runs on your own infrastructure. Agent sessions run the Claude Code CLI by default, or the Codex CLI, so you bring your own Anthropic or OpenAI access. For teams that can&rsquo;t send product data to a hosted vendor, that&rsquo;s the structural answer &mdash; the same capability as a hosted agentic workspace, with data custody on your side of the line.</p>
+    <p>The useful question is not whether a workspace can be self-hosted at all, but what you can run yourself today and where that stops. The code is public: clone it, install it with pnpm, bring up Docker for the sandboxed sessions, and connect Claude to the instance over MCP. That gives a developer a working workspace. What it does not give you is a production deployment with support, an upgrade path or a tested way to move data in and out.</p>
 
-  <div class="callout callout--muted">
-    <div class="callout__icon" aria-hidden="true">?</div>
-    <div class="callout__body"><strong>Can it run inside our closed network?</strong>
-      <p style="margin:.5rem 0 0">Yes, with one outbound connection. The workspace and its data run on your own servers, and agents run in sandboxed sessions on an agent host you control. Agent sessions use your own Anthropic or OpenAI access, so that host needs outbound access to the provider you pick. Local models are not validated, so we do not claim a fully air-gapped setup. <a href="https://meshfirm.com/bookmagnus" target="_blank" rel="noopener" data-cta="closed-network-book-call">Book a call</a> and we will walk through your network.</p>
+    <div class="callout callout--muted">
+      <div class="callout__icon" aria-hidden="true">?</div>
+      <div class="callout__body"><strong>Need to run it inside your own walls?</strong>
+        <p style="margin:.5rem 0 0">Talk to the Maskin Team before you plan a deployment. <a href="https://meshfirm.com/bookmagnus" target="_blank" rel="noopener" data-cta="self-hosted-book-call">Book a call</a> and we will go through what your team would run today and what is not supported yet.</p>
+      </div>
     </div>
-  </div>
 
-  <div class="callout callout--muted">
-    <div class="callout__icon" aria-hidden="true">✓</div>
-    <div class="callout__body"><strong>Key takeaways</strong>
-      <ul style="margin:.5rem 0 0 1.1rem;color:var(--ink-2)">
-        <li>Self-hosting answers three buyer needs: data sovereignty, control over your model access, and auditability.</li>
-        <li>Maskin is licensed Apache 2.0 &mdash; inspect every line, fork it, run it commercially.</li>
-        <li>Bring your own Anthropic or OpenAI access: agents run the Claude Code CLI by default, or the Codex CLI. The MCP protocol layer is model-agnostic; the agent runtime is not.</li>
-        <li>Agents run in isolated sandbox sessions.</li>
-        <li>Moving data between self-hosted and managed is a manual copy that has not been tested.</li>
-      </ul>
+    <div class="callout callout--muted">
+      <div class="callout__icon" aria-hidden="true">✓</div>
+      <div class="callout__body"><strong>Key takeaways</strong>
+        <ul style="margin:.5rem 0 0 1.1rem;color:var(--ink-2)">
+          <li>Maskin is open source under Apache 2.0. A developer setup guide exists. There is no production guide or support.</li>
+          <li>The documented setup is clone, pnpm dev with Docker, then connect Claude to the instance over MCP. It is a developer setup, not a production deployment.</li>
+          <li>A fresh instance runs on a Maskin-funded model and refuses your own model key until an enterprise setting is on.</li>
+          <li>Workspace data sits where you run the instance. Agent work still goes to the model provider.</li>
+          <li>On hosted plans we pick and run the model. Enterprise teams can bring their own Claude subscription, key or model endpoint.</li>
+        </ul>
+      </div>
     </div>
-  </div>
 
-  <h2>Why self-host an AI workspace at all</h2>
-  <p>Three buyers reach for self-hosting, and they want different things:</p>
-  <ul>
-    <li><strong>Data sovereignty.</strong> The workspace, its database and its records &mdash; customer feedback, churn signals, roadmap material &mdash; run on infrastructure you control, so no hosted vendor&rsquo;s retention policy applies to them. Agent work still goes to the model provider you choose, using your own key, so check that provider&rsquo;s terms and regions. Self-hosting does not remove that transfer.</li>
-    <li><strong>Control over model access.</strong> Hosted workspaces tend to bundle the vendor&rsquo;s model. Self-hosting decouples the workspace from that bundle: you run the Claude Code or Codex CLI with your own Anthropic or OpenAI access, on your terms.</li>
-    <li><strong>Auditability.</strong> The code is open and inspectable. For an AI tool that decides which agents see what and how loops are bounded, read-the-code becomes a governance feature, not a nicety.</li>
-  </ul>
-  <p>Hosted vendor workspaces can&rsquo;t fully answer any of these &mdash; your data and your model access are the product. Self-host is the control-plane answer, and open source is what makes each of the three claims verifiable rather than a promise. If you are still choosing between kinds of self-hosted agent tooling, the <a href="/alternatives/self-hosted-ai-agents/">2026 landscape of self-hosted AI agents</a> sorts the open-source field into four categories and shows where a workspace like Maskin fits. For a one-page summary of what Maskin is, who it is for and what it costs, see <a href="/docs/what-is-maskin/">what is Maskin</a>.</p>
+    <h2>Why run a workspace yourself at all</h2>
+    <p>The reasons are narrower than the category suggests, and they are worth stating plainly:</p>
+    <ul>
+      <li><strong>Data custody.</strong> The workspace, its database and its records &mdash; customer feedback, churn signals, roadmap material &mdash; sit on infrastructure you control, so no hosted vendor&rsquo;s retention policy applies to them. Agent work still leaves for the model provider, so self-running does not remove that transfer.</li>
+      <li><strong>Auditability.</strong> The code is open and inspectable. For a tool that decides which agent sees what and how a flow is bounded, reading the code becomes a governance feature, not a nicety.</li>
+      <li><strong>Your own walls.</strong> Some teams are not allowed to put product records in a vendor&rsquo;s workspace at all, and want the instance on their own network. That is a real reason, and it comes with the developer cost described below.</li>
+    </ul>
+    <p>For a one-page summary of the product, see <a href="/docs/what-is-maskin/">what is Maskin</a>. For the wider field of tooling you could run yourself, the <a href="/alternatives/self-hosted-ai-agents/">2026 landscape of self-hosted AI agents</a> sorts the open-source options into four categories.</p>
 
-  <h2>Who a self-hosted AI workspace is for</h2>
-  <p>Self-hosting suits teams that need custody of workspace data, control over model access, and the ability to inspect open code for auditability. Your workspace, database, and records stay on infrastructure you control. Agent work still goes to the Anthropic or OpenAI provider you choose, so review that provider's terms and regions. Maskin is not the right fit if you need a fully offline, air-gapped workspace or local models.</p>
-  <p><strong>It fits:</strong></p>
-  <ul><li>Teams that need control of workspace data</li><li>Teams that choose and manage model access</li><li>Teams that want to inspect open code</li></ul>
-  <p><strong>It does not fit:</strong></p>
-  <ul><li>Teams that require a fully air-gapped setup</li><li>Teams that need local models</li></ul>
+    <h2>What you can run yourself today</h2>
+    <p>The repository is public and the setup is documented as a developer setup. Clone it, install with pnpm and run <strong>pnpm dev</strong>, with Node 20+ and Docker available for the agent sandboxes. The app opens on port 5173 and the API on port 3000, and the first run bootstraps a dev actor, a workspace and an API key. You then connect Claude to the instance over MCP and drive the workspace from there. The <a href="/docs/get-started/self-hosted/">self-hosted setup guide</a> walks through each step.</p>
+    <p>What that gets you is a working workspace on your own machine or server: the same typed objects, flows and sandboxed sessions the hosted product runs. Maskin is <a href="/docs/what-is-mcp-native/">MCP-native</a>, so any MCP client connects to that instance through one open protocol instead of a private connector. What the setup does not get you is an operated service: there is no production guide, no support contract and no published install time for a team deployment.</p>
 
-  <h2>Open source is also a governance stance</h2>
-  <p>Open-core self-hosting isn&rsquo;t only about cost. Running the tool you plan to hand your roadmap to, under a permissive license, means the loop&rsquo;s boundaries are a property you can verify rather than a promise from a vendor. The vision driving Maskin is explicit about where governance lives: a small team keeps the judgment, and a fleet of agents does the closing &mdash; so the human stops being the bottleneck on the work and becomes the judge of the outcome (Maskin vision, ratified 2026-08-21). Judgment and oversight are the moat; self-hosting is how a team makes that oversight inspectable.</p>
+    <h2>A developer setup, not a production deployment</h2>
+    <p>Two things stop a self-run instance being a drop-in replacement for a hosted workspace, and both are worth knowing before you plan around it.</p>
+    <p>The first is operational. Nothing published today covers capacity planning, upgrades, backups or a supported configuration for a real deployment. A developer can own that, and should be the one to decide to.</p>
+    <p>The second is model access. A fresh instance runs agents on a Maskin-funded model and refuses your own key: saving one is rejected, and the key fields do not appear, until an enterprise setting is switched on for your user and workspace. So bringing your own subscription, key or endpoint is an enterprise step, not something the setup guide unlocks by itself.</p>
+    <p>If you need the instance inside your own walls and want the operational side covered, talk to the Maskin Team rather than planning from this page alone.</p>
 
-  <h2>Apache 2.0: what the license actually buys you</h2>
-  <p>Apache 2.0 is a permissive open-source license. You may use the software, modify it, run it commercially, and keep your own modifications private &mdash; with an explicit patent grant and no copyleft obligation to open your changes. For an AI workspace, the license matters more than it does for a normal tool, because the software decides how agents are wired in, how loops are bounded, and what data flows where. Being able to read that &mdash; and change it without relicensing your own work &mdash; is the difference between hosting someone&rsquo;s black box and running your own system. Because the modifications you make to a self-hosted copy stay your own, Apache 2.0 is the license a security- or compliance-minded team can adopt without asking legal to unpick a copyleft dependency later.</p>
+    <h2>Open source is also a governance stance</h2>
+    <p>Running the tool you plan to hand your roadmap to, under a permissive license, means the flow&rsquo;s boundaries are a property you can verify rather than a promise from a vendor. The code that decides which agent sees what, how a flow is bounded and what data moves is open and readable, and you can change it without asking anyone. That is the governance argument, and it holds while you read the code as much as when you run it.</p>
 
-  <h2>Bring your own model: what that means here</h2>
-  <p>Maskin is <a href="/docs/what-is-mcp-native/">MCP-native</a>: agents, the UI, and integrations all talk to one unified object model over one API (see the <a href="/docs/architecture/">architecture overview</a>). &ldquo;Model-agnostic&rdquo; is true of that protocol layer, not of the agent runtime. The agent image installs the Claude Code CLI by default, or the Codex CLI, and a browser sidecar is available for web tasks. So &ldquo;bring your own model&rdquo; means bring your own access to those two runtimes &mdash; see <a href="/docs/llm/">how model providers and keys work</a>. Practical ways teams use that:</p>
-  <ul>
-    <li><strong>Claude Code</strong> for reasoning-heavy shaping and bet definition. If your team also runs Cursor, <a href="/docs/claude-code-vs-cursor/">Claude Code vs Cursor</a> covers how to pick by job and keep one shared record.</li>
-    <li><strong>Codex</strong> for well-bounded execution tasks.</li>
-    <li><strong>Your own keys and billing.</strong> You pay Anthropic or OpenAI directly for the model usage behind your agents, and you can change which CLI runs a task without changing the workspace.</li>
-  </ul>
-  <p>Local and fine-tuned models are not a path we have validated, so we don&rsquo;t claim them here. If running local models is a hard requirement, check that before you commit.</p>
-  <p>The same principle runs through the whole surface: everything in Maskin is an object, and every object is reachable over one API &mdash; the UI and the agents serve the identical object model through the same routes. Authentication is built the same way for humans and agents: API-key auth with no browser sessions, so an agent can act as a first-class citizen of the workspace rather than a scripted imitation of a logged-in user (architecture decision record ADR-002, summarised in the <a href="/docs/architecture/">architecture overview</a>). For a self-hosted deployment, that means the workspace behaves the same whether an operator, a CI pipeline, or an autonomous loop agent is driving it.</p>
+    <h2>Apache 2.0: what the license actually buys you</h2>
+    <p>Apache 2.0 is a permissive open-source license. You may use the software, modify it, run it commercially, and keep your own modifications private &mdash; with an explicit patent grant and no copyleft obligation to open your changes. For an AI workspace, the license matters more than it does for a normal tool, because the software decides how agents are wired in, how flows are bounded, and what data flows where. Being able to read that &mdash; and change it without relicensing your own work &mdash; is the difference between hosting someone&rsquo;s black box and running your own system. Because the modifications you make to a self-run copy stay your own, Apache 2.0 is the license a security- or compliance-minded team can adopt without asking legal to unpick a copyleft dependency later.</p>
 
-  <h2>Sandboxed agents: the safety argument for going autonomous</h2>
-  <p>An autonomous AI workspace is only safe if execution is contained. Maskin runs agents in <strong>sandboxed sessions</strong> &mdash; each in an isolated sandbox, with the coding CLI installed, an isolated workspace, and a browser sidecar for web tasks. That is the difference between an agent that &ldquo;has access to everything&rdquo; and an agent that executes inside a bounded environment with a close condition and human promote gates. See the <a href="/docs/security/">security model</a> for auth, data isolation, and key handling.</p>
-  <p>It&rsquo;s also the pragmatic reason automation is tractable. Because sessions are ephemeral and bounded, the blast radius of any single failure is contained, and every step is inspectable on the way back out. The one real constraint: when you run Maskin yourself, you operate the agent-server host that runs those sandboxes. Plan that infrastructure dependency up front.</p>
+    <h2>Models: what you can and cannot choose</h2>
+    <p>On hosted plans we pick and run the model. Enterprise teams can bring their own Claude subscription, key or model endpoint.</p>
+    <p>That is a plan setting rather than a hosting choice, so a hosted customer can be granted it too. On a standard hosted plan there is no model picker. This page does not name the model behind the agents, because it can change without notice.</p>
+    <p>On a self-run instance the same rule shows up at setup: the instance runs on a Maskin-funded model and rejects your own key until the enterprise setting is on for your user and workspace. See <a href="/docs/llm/">how model providers and keys work</a> for the configuration detail.</p>
 
-  <h2>Managed vs self-hosted</h2>
-  <p>The engineering is the same either way &mdash; the same unified object model, the same loops, the same sandboxed agent sessions. The choice is who runs the infrastructure and where the data lives.</p>
-  <div class="doc-table-wrap"><table class="doc-table">
-    <thead><tr><th></th><th>Self-hosted</th><th>Managed (hosted)</th></tr></thead>
-    <tbody>
-      <tr><td>License</td><td>Apache 2.0 (yours)</td><td>Apache 2.0 + hosted service</td></tr>
-      <tr><td>Where data lives</td><td>Your infrastructure</td><td>Our hosting</td></tr>
-      <tr><td>Model</td><td>Claude Code CLI by default, or Codex CLI; your own Anthropic or OpenAI access</td><td>Claude Code CLI by default, or Codex CLI; your own Anthropic or OpenAI access</td></tr>
-      <tr><td>Agents</td><td>Isolated sandbox sessions on your agent-server host</td><td>Isolated sandbox sessions, operated for you</td></tr>
-      <tr><td>Infrastructure</td><td>You run it</td><td>We run it</td></tr>
-      <tr><td>Cost</td><td>Open source under Apache 2.0 (you pay infra + model usage)</td><td>Free trial, then from 179 kr per user a month, excluding VAT</td></tr>
-    </tbody>
-  </table></div>
-  <p>Self-host keeps everything inside your walls; managed gets you running without provisioning agent-server hosts. Moving data between the two is a manual copy that has not been tested, so decide where the workspace should live before you fill it. If you want the same loops without running infrastructure, <a href="https://meshfirm.com/bookmagnus" target="_blank" rel="noopener">book a walkthrough</a>.</p>
+    <h2>Sandboxed sessions: the safety argument</h2>
+    <p>An autonomous workspace is only safe if execution is contained. Maskin runs agents in isolated sandbox sessions: each session gets its own isolated workspace, a coding agent, and a browser sidecar for web tasks. That is the difference between an agent that has access to everything and an agent that executes inside a bounded environment with a close condition and human promote gates. See the <a href="/docs/security/">security model</a> for auth, data isolation and key handling.</p>
+    <p>Because sessions are ephemeral and bounded, the blast radius of any single failure is contained, and every step is inspectable on the way back out.</p>
 
-  <h2>Pricing</h2>
-  <ul>
-    <li><strong>Self-host</strong> &mdash; open source under Apache 2.0. You pay only for your own infrastructure and model usage.</li>
-    <li><strong>Free</strong> &mdash; a trial of 14 days or 50 kr of usage, whichever ends first. Card required.</li>
-    <li><strong>Starter</strong> &mdash; 179 kr per user a month, excluding VAT.</li>
-    <li><strong>Standard</strong> &mdash; 349 kr per user a month, excluding VAT.</li>
-    <li><strong>Pro</strong> &mdash; 995 kr per user a month, excluding VAT.</li>
-    <li><strong>Ultra</strong> &mdash; 4,995 kr a month for three users, plus 1,295 kr per extra user, excluding VAT.</li>
-    <li><strong>Enterprise</strong> &mdash; custom price, and bring your own Anthropic or OpenAI access.</li>
-  </ul>
+    <h2>Where the data sits</h2>
+    <p>Maskin&rsquo;s service stores workspace data in the EU, in Germany and Ireland. Where prompts are processed depends on the model provider.</p>
+    <p>When you run the workspace yourself, the workspace data sits where you run it, and agent work still goes to the model provider. Self-running does not remove that transfer, so check that provider&rsquo;s terms and regions before you commit.</p>
 
-  <h2>Who this competes with, and why it matters</h2>
-  <p>The &ldquo;open-source alternative to X&rdquo; searches are filling fast with desktop coding apps (the <a href="/alternatives/claude-cowork/">open source alternative to Claude Cowork</a> page compares those options directly). What is rarer is a self-hostable workspace for product work: signals in, bets shaped, tasks executed, outcomes validated. The closest named open-source rival in the agent-orchestration camp, <a href="/alternatives/paperclip/">Paperclip</a>, had roughly 95K GitHub stars when we read its repository on 1 October 2026 and sells &ldquo;hire AI employees, run a company with AI&rdquo; &mdash; the <a href="/docs/composable-ai-agents-vs-ai-employees/">full-company-simulation camp</a>. Maskin sits in the other camp: typed objects, event-driven triggers, agents that fire when data changes, and a closed loop that terminates against an outcome. For how the same object-model argument plays against the crowded coding-agent lane, see the <a href="/alternatives/self-hosted-ai-agents/">self-hosted AI agent control plane</a> comparison, and for the wider field of self-hosted agent repos, the <a href="/alternatives/self-hosted-ai-agents/">field survey of self-hosted AI agents</a>. If you are coming from Jira, the <a href="/alternatives/open-source-jira-alternative/">open source Jira alternative</a> page compares the self-hosted ticket trackers (Plane, OpenProject, Taiga) with a self-hosted workspace built around bets.</p>
-  <p>The whole category is early &mdash; Tracxn counts roughly 60 native-AI product-management companies with about $500 million raised and one unicorn. Self-hostable closed-loop product workspaces are a thin slice of an early field &mdash; exactly the opening Maskin occupies.</p>
+    <h2>Who a self-hosted AI workspace is for</h2>
+    <p>Self-running suits a team that needs custody of workspace data, wants to inspect the code, and has developers who can own the setup. Your workspace, database and records stay on infrastructure you control. Agent work still goes to the model provider.</p>
+    <p><strong>It fits:</strong></p>
+    <ul><li>Teams that need control of workspace data</li><li>Teams with developers who can run and maintain a setup</li><li>Teams that want to inspect open code</li></ul>
+    <p><strong>It does not fit:</strong></p>
+    <ul><li>Teams that require a fully air-gapped setup</li><li>Teams that need local models</li><li>Teams that need production support or a guide</li></ul>
 
-  <h2>Why this matters for agent adoption</h2>
-  <p>If you&rsquo;re watching the market, the incumbents are also making data portability a live debate. Atlassian reports agentic automations up 7x in six months on its Teamwork Graph &mdash; evidence that agentic work is real demand, not demo. For a security- or sovereignty-constrained team, the question isn&rsquo;t whether to adopt agents; it&rsquo;s whether the platform it adopts lets the team keep custody of the data. That is the self-hosted AI workspace&rsquo;s whole reason to exist. For the category itself, start with <a href="/docs/what-is-an-agentic-workspace/">what is an agentic workspace</a> and <a href="/docs/ai-product-management-tool/">the AI product management tool overview</a>.</p>
+    <h2>What setup involves</h2>
+    <p>No install time is published for a team deployment. The documented setup is:</p>
+    <ol><li>Clone the repository from github.com/sindre-ai/maskin.</li><li>Install with pnpm and run <strong>pnpm dev</strong>, with Node 20+ and Docker available.</li><li>Open the instance and create a workspace.</li><li>Connect Claude to the instance over MCP and make a first call.</li></ol>
+    <p>From there, install a flow from the <a href="/marketplace/">Marketplace</a> and connect the tools your team already uses. The same typed object model, flows and sandboxed sessions run whether the workspace is hosted or self-run.</p>
 
-  <h2>What setup involves</h2>
-  <p>No install time is published for Maskin. The quickstart tutorial takes about ten minutes after an instance exists, but that is not the install time.</p>
-  <ol><li>Clone the repository from github.com/sindre-ai/maskin.</li><li>Follow the onboarding guide to set up the workspace on infrastructure you control.</li><li>Connect your own Anthropic or OpenAI access.</li><li>Provide an agent-server host that runs the agent sandboxes.</li><li>Give the agent host outbound access to your chosen model provider.</li></ol>
-  <p>The agent-server host that runs the agent sandboxes is a dependency to plan for.</p>
+    <h2>Why this matters for agent adoption</h2>
+    <p>If you&rsquo;re watching the market, the incumbents are also making data portability a live debate. Atlassian reports agentic automations up 7x in six months on its Teamwork Graph &mdash; evidence that agentic work is real demand, not demo. For a security- or sovereignty-constrained team, the question isn&rsquo;t whether to adopt agents; it&rsquo;s whether the platform it adopts lets the team keep custody of the data. That is the self-hosted AI workspace&rsquo;s whole reason to exist. For the category itself, start with <a href="/docs/what-is-an-agentic-workspace/">what is an agentic workspace</a> and <a href="/docs/ai-product-management-tool/">the AI product management tool overview</a>.</p>
 
-  <h2>Self-host it yourself</h2>
-  <p>Cloning and running Maskin is the fastest way to see whether a self-hosted workspace fits. The source is on GitHub under Apache 2.0 &mdash; fork it, run it on your own infrastructure, connect your own Claude or Codex access, and keep your data on your side of the line.</p>
-  <p>Start at <strong><a href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener">github.com/sindre-ai/maskin</a></strong> &mdash; clone, run the onboarding guide, connect your Anthropic or OpenAI access. The <a href="/docs/get-started/self-hosted/">self-hosted setup guide</a> and the <a href="/docs/get-started/">get-started guide</a> walk through it. Or, if you&rsquo;d rather not provision agent-server hosts, start on a <a href="/">managed workspace</a> with a free trial, so you can move to full self-host later.</p>
-
-  <h2>FAQ</h2>
-  <h3>What is a private AI workspace?</h3>
-  <p>A private AI workspace is an AI environment a company runs on infrastructure it controls, rather than relying on a hosted workspace vendor for its records. With Maskin, the workspace, database, and records run on your infrastructure. Agent sessions use your chosen Anthropic or OpenAI access, so agent work still goes to that provider.</p>
-  <h3>Is self-hosted AI right for a company?</h3>
-  <p>Self-hosted AI can suit a company that needs custody of workspace data, control of model access, and auditability through open code. With Maskin, the workspace and records run on infrastructure you control, but agent work still goes to your chosen model provider. Check that provider's terms and regions. It is not a fit if you require a fully air-gapped setup or local models.</p>
-  <h3>How long does it take to set up a self-hosted AI workspace?</h3>
-  <p>Maskin has not published an install time. Setup involves cloning the repository, following the onboarding guide, connecting Anthropic or OpenAI access, and providing an agent-server host that runs the agent sandboxes. The quickstart tutorial takes about ten minutes after an instance exists, but that is not the install time. Agents also need outbound access to your chosen provider.</p>
-  <h3>How hard is self-hosting?</h3>
-  <p>Clone the repository and follow the onboarding guide, then connect your Anthropic or OpenAI access; agents run in isolated sandbox sessions. The one dependency to plan for is the agent-server host that runs those sandboxes.</p>
-  <h3>Can I switch between managed and self-hosted later?</h3>
-  <p>Your workspace&rsquo;s objects, relationships, and files can be read through the API. Maskin is open source under Apache 2.0, so you can run your own instance from the repo; there is no one-click export yet. Moving data between managed and self-hosted is a manual copy that has not been tested. Decide where the workspace should live before you fill it.</p>
-  <h3>Can I bring my own model?</h3>
-  <p>Within what Maskin runs today. Agent sessions use the Claude Code CLI by default, with the Codex CLI as an alternative, so you bring your own Anthropic or OpenAI access rather than an arbitrary model. The MCP protocol layer is model-agnostic; the agent runtime is not. Local models and fine-tunes are not a path we have validated.</p>
-  <h3>Is Maskin open source?</h3>
-  <p>Yes. Maskin is open source under Apache 2.0, so you can run your own instance from the repo. You pay for your own infrastructure and for whatever model usage you generate.</p>
-  <h3>Is a self-hosted workspace the same as running a desktop coding agent myself?</h3>
-  <p>Not the same layer. Desktop coding agents automate a coding session in your editor; a self-hosted workspace runs the product-management loop &mdash; signal in, bet shaped, tasks executed, outcome validated &mdash; with agents as the hands and a human judging the outcome. If your job is shipping code interactively, the coding tools are the right tool; if your job is running a governed product loop your team owns, that&rsquo;s the workspace layer.</p>
+    <h2>FAQ</h2>
+    <h3>What is a private AI workspace?</h3>
+    <p>A private AI workspace is one a company runs on infrastructure it controls, rather than relying on a hosted vendor for its records. With Maskin, the workspace, database and records sit on infrastructure you run. Agent work still goes to the model provider.</p>
+    <h3>Is self-hosted AI right for a company?</h3>
+    <p>It can suit a company that needs custody of workspace data, can read open code, and has developers to own the setup. With Maskin, there is no production guide or support, so it is a developer setup rather than a managed deployment. It is not a fit if you need a fully air-gapped setup, local models, or production support.</p>
+    <h3>How hard is self-hosting?</h3>
+    <p>Clone the repository, install and run it with pnpm with Node 20+ and Docker, create a workspace, then connect Claude to the instance over MCP. That is a developer setup. There is no production guide or support, and no published install time.</p>
+    <h3>Can I switch between managed and self-hosted later?</h3>
+    <p>Your workspace&rsquo;s objects, relationships and files can be read through the API. Maskin is open source under Apache 2.0, so you can run your own instance from the repo; there is no one-click export yet. Moving data between a hosted workspace and a self-run instance is a manual copy that has not been tested. Decide where the workspace should live before you fill it.</p>
+    <h3>Which models does Maskin run?</h3>
+    <p>On hosted plans we pick and run the model. Enterprise teams can bring their own Claude subscription, key or model endpoint.</p>
+    <h3>Is Maskin open source?</h3>
+    <p>Yes. Maskin is open source under Apache 2.0. A developer setup guide exists. There is no production guide or support. You pay for your own infrastructure.</p>
+    <h3>Is a self-hosted workspace the same as running a desktop coding agent myself?</h3>
+    <p>Not the same layer. Desktop coding agents automate a coding session in your editor; a self-hosted workspace runs the product-management flow &mdash; signal in, bet shaped, tasks executed, outcome validated &mdash; with agents as the hands and a human judging the outcome. If your job is shipping code interactively, the coding tools are the right tool; if your job is running a governed product flow your team owns, that&rsquo;s the workspace layer.</p>
     <div class="related">
       <p class="related__title">Read next</p>
       <div class="doc-cards">
@@ -303,10 +281,10 @@
       </div>
     </div>
     <div class="post-cta">
-      <h2>Run the closed loop on servers you control</h2>
-      <p>Self-host and keep your data on your own infrastructure, with your own Claude or Codex access.</p>
+      <h2>Run it yourself, or start hosted</h2>
+      <p>Maskin is open source under Apache 2.0 with a developer setup guide. Start on a hosted plan if you would rather not run the instance yourself.</p>
       <div class="post-cta__actions">
-        <a class="btn-primary" href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener">Self-host on GitHub</a>
+        <a class="btn-primary" href="/docs/get-started/self-hosted/">Read the developer setup guide</a>
         <a class="btn-secondary" href="https://meshfirm.com/bookmagnus" target="_blank" rel="noopener">Book a call</a>
       </div>
     </div>
