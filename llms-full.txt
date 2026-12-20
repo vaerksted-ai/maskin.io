@@ -978,6 +978,113 @@ Full variable list: [configuration reference](/docs/configuration/).
 
 ---
 
+> Source: https://maskin.io/docs/self-hosted-ai-workspace/
+
+# Self-hosted AI workspace: what you can run yourself today
+A **self-hosted AI workspace** runs on infrastructure you control, so the workspace, its database and its records stay where you put them. Maskin is open source under Apache 2.0 and a developer setup guide exists. There is no production guide or support, so today this is a setup for developers, not something a team can run unaided.
+The useful question is not whether a workspace can be self-hosted at all, but what you can run yourself today and where that stops. The code is public: clone it, install it with pnpm, bring up Docker for the sandboxed sessions, and connect Claude to the instance over MCP. That gives a developer a working workspace. What it does not give you is a production deployment with support, an upgrade path or a tested way to move data in and out.
+> ?
+> **Need to run it inside your own walls?**
+> Talk to the Maskin Team before you plan a deployment. [Book a call](https://meshfirm.com/bookmagnus) and we will go through what your team would run today and what is not supported yet.
+> ✓
+> **Key takeaways**
+> - Maskin is open source under Apache 2.0. A developer setup guide exists. There is no production guide or support.
+> - The documented setup is clone, pnpm dev with Docker, then connect Claude to the instance over MCP. It is a developer setup, not a production deployment.
+> - A fresh instance runs on a Maskin-funded model and refuses your own model key until an enterprise setting is on.
+> - Workspace data sits where you run the instance. Agent work still goes to the model provider.
+> - On hosted plans we pick and run the model. Enterprise teams can bring their own Claude subscription, key or model endpoint.
+
+## Why run a workspace yourself at all
+The reasons are narrower than the category suggests, and they are worth stating plainly:
+- **Data custody.** The workspace, its database and its records — customer feedback, churn signals, roadmap material — sit on infrastructure you control, so no hosted vendor’s retention policy applies to them. Agent work still leaves for the model provider, so self-running does not remove that transfer.
+- **Auditability.** The code is open and inspectable. For a tool that decides which agent sees what and how a flow is bounded, reading the code becomes a governance feature, not a nicety.
+- **Your own walls.** Some teams are not allowed to put product records in a vendor’s workspace at all, and want the instance on their own network. That is a real reason, and it comes with the developer cost described below.
+For a one-page summary of the product, see [what is Maskin](/docs/what-is-maskin/). For the wider field of tooling you could run yourself, the [2026 landscape of self-hosted AI agents](/alternatives/self-hosted-ai-agents/) sorts the open-source options into four categories.
+
+## What you can run yourself today
+The repository is public and the setup is documented as a developer setup. Clone it, install with pnpm and run **pnpm dev**, with Node 20+ and Docker available for the agent sandboxes. The app opens on port 5173 and the API on port 3000, and the first run bootstraps a dev actor, a workspace and an API key. You then connect Claude to the instance over MCP and drive the workspace from there. The [self-hosted setup guide](/docs/get-started/self-hosted/) walks through each step.
+What that gets you is a working workspace on your own machine or server: the same typed objects, flows and sandboxed sessions the hosted product runs. Maskin is [MCP-native](/docs/what-is-mcp-native/), so any MCP client connects to that instance through one open protocol instead of a private connector. What the setup does not get you is an operated service: there is no production guide, no support contract and no published install time for a team deployment.
+
+## A developer setup, not a production deployment
+Two things stop a self-run instance being a drop-in replacement for a hosted workspace, and both are worth knowing before you plan around it.
+The first is operational. Nothing published today covers capacity planning, upgrades, backups or a supported configuration for a real deployment. A developer can own that, and should be the one to decide to.
+The second is model access. A fresh instance runs agents on a Maskin-funded model and refuses your own key: saving one is rejected, and the key fields do not appear, until an enterprise setting is switched on for your user and workspace. So bringing your own subscription, key or endpoint is an enterprise step, not something the setup guide unlocks by itself.
+If you need the instance inside your own walls and want the operational side covered, talk to the Maskin Team rather than planning from this page alone.
+
+## Open source is also a governance stance
+Running the tool you plan to hand your roadmap to, under a permissive license, means the flow’s boundaries are a property you can verify rather than a promise from a vendor. The code that decides which agent sees what, how a flow is bounded and what data moves is open and readable, and you can change it without asking anyone. That is the governance argument, and it holds while you read the code as much as when you run it.
+
+## Apache 2.0: what the license actually buys you
+Apache 2.0 is a permissive open-source license. You may use the software, modify it, run it commercially, and keep your own modifications private — with an explicit patent grant and no copyleft obligation to open your changes. For an AI workspace, the license matters more than it does for a normal tool, because the software decides how agents are wired in, how flows are bounded, and what data flows where. Being able to read that — and change it without relicensing your own work — is the difference between hosting someone’s black box and running your own system. Because the modifications you make to a self-run copy stay your own, Apache 2.0 is the license a security- or compliance-minded team can adopt without asking legal to unpick a copyleft dependency later.
+
+## Models: what you can and cannot choose
+On hosted plans we pick and run the model. Enterprise teams can bring their own Claude subscription, key or model endpoint.
+That is a plan setting rather than a hosting choice, so a hosted customer can be granted it too. On a standard hosted plan there is no model picker. This page does not name the model behind the agents, because it can change without notice.
+On a self-run instance the same rule shows up at setup: the instance runs on a Maskin-funded model and rejects your own key until the enterprise setting is on for your user and workspace. See [how model providers and keys work](/docs/llm/) for the configuration detail.
+
+## Sandboxed sessions: the safety argument
+An autonomous workspace is only safe if execution is contained. Maskin runs agents in isolated sandbox sessions: each session gets its own isolated workspace, a coding agent, and a browser sidecar for web tasks. That is the difference between an agent that has access to everything and an agent that executes inside a bounded environment with a close condition and human promote gates. See the [security model](/docs/security/) for auth, data isolation and key handling.
+Because sessions are ephemeral and bounded, the blast radius of any single failure is contained, and every step is inspectable on the way back out.
+
+## Where the data sits
+Maskin’s service stores workspace data in the EU, in Germany and Ireland. Where prompts are processed depends on the model provider.
+When you run the workspace yourself, the workspace data sits where you run it, and agent work still goes to the model provider. Self-running does not remove that transfer, so check that provider’s terms and regions before you commit.
+
+## Who a self-hosted AI workspace is for
+Self-running suits a team that needs custody of workspace data, wants to inspect the code, and has developers who can own the setup. Your workspace, database and records stay on infrastructure you control. Agent work still goes to the model provider.
+**It fits:**
+- Teams that need control of workspace data
+- Teams with developers who can run and maintain a setup
+- Teams that want to inspect open code
+**It does not fit:**
+- Teams that require a fully air-gapped setup
+- Teams that need local models
+- Teams that need production support or a guide
+
+## What setup involves
+No install time is published for a team deployment. The documented setup is:
+1. Clone the repository from github.com/sindre-ai/maskin.
+2. Install with pnpm and run **pnpm dev**, with Node 20+ and Docker available.
+3. Open the instance and create a workspace.
+4. Connect Claude to the instance over MCP and make a first call.
+From there, install a flow from the [Marketplace](/marketplace/) and connect the tools your team already uses. The same typed object model, flows and sandboxed sessions run whether the workspace is hosted or self-run.
+
+## Why this matters for agent adoption
+If you’re watching the market, the incumbents are also making data portability a live debate. Atlassian reports agentic automations up 7x in six months on its Teamwork Graph — evidence that agentic work is real demand, not demo. For a security- or sovereignty-constrained team, the question isn’t whether to adopt agents; it’s whether the platform it adopts lets the team keep custody of the data. That is the self-hosted AI workspace’s whole reason to exist. For the category itself, start with [what is an agentic workspace](/docs/what-is-an-agentic-workspace/) and [the AI product management tool overview](/docs/ai-product-management-tool/).
+
+## FAQ
+
+### What is a private AI workspace?
+A private AI workspace is one a company runs on infrastructure it controls, rather than relying on a hosted vendor for its records. With Maskin, the workspace, database and records sit on infrastructure you run. Agent work still goes to the model provider.
+
+### Is self-hosted AI right for a company?
+It can suit a company that needs custody of workspace data, can read open code, and has developers to own the setup. With Maskin, there is no production guide or support, so it is a developer setup rather than a managed deployment. It is not a fit if you need a fully air-gapped setup, local models, or production support.
+
+### How hard is self-hosting?
+Clone the repository, install and run it with pnpm with Node 20+ and Docker, create a workspace, then connect Claude to the instance over MCP. That is a developer setup. There is no production guide or support, and no published install time.
+
+### Can I switch between managed and self-hosted later?
+Your workspace’s objects, relationships and files can be read through the API. Maskin is open source under Apache 2.0, so you can run your own instance from the repo; there is no one-click export yet. Moving data between a hosted workspace and a self-run instance is a manual copy that has not been tested. Decide where the workspace should live before you fill it.
+
+### Which models does Maskin run?
+On hosted plans we pick and run the model. Enterprise teams can bring their own Claude subscription, key or model endpoint.
+
+### Is Maskin open source?
+Yes. Maskin is open source under Apache 2.0. A developer setup guide exists. There is no production guide or support. You pay for your own infrastructure.
+
+### Is a self-hosted workspace the same as running a desktop coding agent myself?
+Not the same layer. Desktop coding agents automate a coding session in your editor; a self-hosted workspace runs the product-management flow — signal in, bet shaped, tasks executed, outcome validated — with agents as the hands and a human judging the outcome. If your job is shipping code interactively, the coding tools are the right tool; if your job is running a governed product flow your team owns, that’s the workspace layer.
+Read next
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The category — how humans and agents share one closed loop.
+- [What is MCP-native?](/docs/what-is-mcp-native/): The open protocol behind one object model for humans and agents.
+- [AI product management tool](/docs/ai-product-management-tool/): Why the object of work is a bet, not a ticket.
+
+## Run it yourself, or start hosted
+Maskin is open source under Apache 2.0 with a developer setup guide. Start on a hosted plan if you would rather not run the instance yourself.
+
+
+---
+
 > Source: https://maskin.io/docs/security/
 
 # Security
@@ -2407,6 +2514,91 @@ Read next
 
 ## CTOs: test your agent knowledge setup
 Book a meeting and bring ten real questions your agents get asked. We’ll score them together and read the result.
+
+
+---
+
+> Source: https://maskin.io/docs/what-is-mcp-native/
+
+# What is MCP-native? Why Maskin is built on the Model Context Protocol
+
+## What is MCP-native?
+MCP-native means a product is built around the Model Context Protocol from the start, so agents reach its tools, data and actions through that one open protocol instead of a separate integration added later. In Maskin, the MCP server is how agents connect to the tools your team already uses and to the typed objects in the workspace. A product that only adds an MCP connector afterwards uses MCP, but is not MCP-native.
+**An MCP-native workspace is one built around the Model Context Protocol (MCP) from the first line of code** — the protocol is the substrate on which agents connect to models, tools, and memory, not an integration bolted on afterward.
+For Maskin, that means the MCP server is the connective tissue of the whole product: it is how agents reach the tools your team already uses, and how the workspace stays open to any MCP client. This page explains what MCP is, what “MCP-native” means architecturally for Maskin, and why that design matters for determinism, safety, and scale.
+> **Key takeaways**
+> - **MCP is the open wire protocol for AI tool calling** — the standard way a model learns what tools and data it can use, instead of a bespoke pipe per integration.
+> - **MCP-native means the protocol is the foundation of the stack**, not an add-on: Maskin’s MCP server connects agents to models and tools at the base layer.
+> - **It gives you one integration surface** — one MCP server, any MCP client, and tools added once instead of a connector per pair.
+> - **The architecture is composable infrastructure** — typed objects, event-driven triggers, bounded human-gated loops — not a full-company simulation.
+> - **It’s the anti-lock-in move** — an open protocol keeps your tools and data independent of any one vendor’s API.
+
+## What is MCP (the Model Context Protocol)?
+MCP is an open protocol that standardizes how an AI model discovers and calls tools, and how tools feed context back. Before MCP, every AI integration was a bespoke pipe: a custom connector per tool, per vendor, per model. With MCP, an agent can be handed a list of typed tools and data sources and reason over them on a single contract. The model asks “what can I use?” and the protocol answers with a machine-readable description of the available tools — then the agent calls them the same way, regardless of which model or which tool is on the other end. Tools are one of three things a server can expose; the other two are [resources and prompts](/docs/mcp-tools-vs-resources/), which a person or the application triggers instead of the model.
+The practical effect is that integration work collapses. Instead of N tools × M models connectors, you build one MCP server and any MCP-capable client can use it. MCP sits on top of ordinary APIs rather than replacing them, and [MCP vs API](/docs/mcp-vs-api/) sets out when a plain API is enough. That is why being “MCP-native” is not a cosmetic claim: when the protocol is the substrate rather than a wrapper, the whole stack inherits its portability, which is exactly what makes the tool layer portable in the first place.
+
+## What does “MCP-native” mean architecturally for Maskin?
+For an agent workspace, MCP-native is a property of the whole stack, not a single module. In Maskin’s case the architecture (verified against the [`github.com/sindre-ai/maskin`](https://github.com/sindre-ai/maskin) repo, last true 2026-08-21) is built around it in four concrete ways:
+- **Agents connect to tools over MCP.** The MCP server (`packages/mcp`, built on the `@modelcontextprotocol/sdk`) speaks stdio and HTTP, and it is how agents reach the tools a product team already has in play — Slack, Linear, GitHub, Intercom, PostHog, HubSpot, Gmail, and Google Calendar among the connected actors and events. Your stack stays wired in; Maskin doesn’t ask you to move your work into a silo for the agents to see it.
+- **The object model is typed and machine-readable.** Insights, bets, and tasks are all `objects` in one schema, connected by typed relationships and served to the UI and to agents through the same API — “everything is an API.” Agents don’t parse free-form notes; they read, create, and transition first-class typed objects. See [core concepts](/docs/concepts/) for the object model.
+- **Triggers are event-driven.** A `trigger-runner` fires agents on cron schedules or on data changes. Work enters when a signal changes, not only when a human happens to ask.
+- **Agents run in sandboxed sessions.** The runtime spawns ephemeral isolated sandboxes running a coding agent, plus a browser sidecar for web tasks. Isolation is a design decision, not a hardening afterthought — see [agents & sessions](/docs/agents/).
+That last point is worth stressing: MCP is the protocol, and the session model is where the safety lives. The protocol decides *what an agent can reach*; the sandboxed session decides *how much it can touch while working*. Both are first-class parts of an MCP-native design.
+There is a related boundary worth naming here, because it is the one teams trip over. MCP is the protocol layer — it governs *what an agent can call*, the typed tools and objects it reaches over the wire. What an agent *loads and executes* is a different kind of primitive: [agent skills](/docs/learn/agent-skills/) are reusable capability packages you author once, stored as a folder the agent reads into its own context when a task matches — no protocol call required, and no tie to a single model or integration. A tool is called over MCP; a skill is loaded into the agent. Both matter to an MCP-native design, and they are not the same thing.
+For the workspace-scale version of these four markers — what “MCP-native” looks like when it’s a property of the whole product surface, plus the marketplace-vs-category and AI21 “workspace-as-sandbox” disambiguations — see the definitional companion: [MCP-native workspace: a category, not a checkbox](/docs/mcp-native-workspace/).
+
+## What does an open protocol buy you?
+One server, any MCP client, tools added once. You write the tools into a single MCP server, and every MCP-capable client can call them: the workspace UI, an agent session, an editor, a chat app. Add a tool and it appears to every client at the same time; add a client and it inherits the whole tool surface without a new connector. The [MCP tools reference](/docs/mcp-tools/) lists the verbs agents call on each object type.
+That is the clearest way to see what the protocol buys. A closed, vendor-hosted workspace couples the product to a bespoke integration per client. MCP-native inverts that: the contract is public, so adding or replacing a client is a configuration change rather than a re-platforming project. For a team that wants its own tools reachable from several clients without a connector project, that is the difference between a workspace and another silo.
+
+## What is composable infrastructure, and why is Maskin built in that camp?
+In early 2026 the agent-workspace market [split into two visible camps](/docs/composable-ai-agents-vs-ai-employees/). One is **full-company simulation** — products that orchestrate an org chart of AI employees, each with a title and a budget, such as the open-source [Paperclip](/alternatives/paperclip/) (about 95K GitHub stars as of 1 October 2026; we have not run it in production, so we make no claim about its reliability). The other is **composable infrastructure** — typed objects, event-driven triggers, and small agents that fire when data changes and are safe to run in production. Maskin is built in the latter camp.
+Maskin treats work as a loop, not a one-shot prompt. A prompt produces text; a loop produces a shipped, validated outcome. Under the composable model, each agent does a narrow, well-defined job on typed objects; the loop is bounded by a close condition and human promote gates. Read more in [what is an agentic workspace](/docs/what-is-an-agentic-workspace/) and [bet-based product planning](/docs/bet-based-product-planning/).
+The market context reinforces the timing. Tracxn counts roughly 60 companies in native-AI product management with about $500M raised over a decade and a single unicorn — early and fast-forming. Incumbents are staking the same ground: Atlassian opened its Teamwork Graph as an agent layer via Rovo, reporting use by 90%+ of its enterprise cloud customers and a 7× rise in agentic automations over six months (Atlassian Team ’26, May 2026). Notion shipped Custom Agents and a Developer Platform in early 2026, and Linear released its agent grounded in roadmap, code, and issues (TechCrunch, May 13 2026; Linear changelog, Mar 2026). The debate is no longer whether agents belong in the workspace; it is which architecture makes them trustworthy — and composable infrastructure is the answer that survives contact with production.
+
+## How does the MCP server connect agents to your stack?
+The MCP server is the single integration surface, which is what turns “MCP-native” from a noun into a practical advantage. Instead of maintaining one custom connector per tool, Maskin exposes the tools your team already uses through the protocol, so agents can act on real data rather than on screenshots of it — see [integrations](/docs/integrations/) for the current list, and the [MCP tools reference](/docs/mcp-tools/) for the verbs agents call on each object type:
+- **Slack and Gmail** — signals arrive as insights; conversations stay where they are.
+- **Linear and GitHub** — work and code context feed bets and tasks without leaving the tools engineers already live in.
+- **Intercom and HubSpot** — customer conversations and contact context flow into product decisions.
+- **PostHog** — product analytics surface as signals that can trigger a loop when a metric moves.
+The result is that an agent doesn’t need special permission slips for each tool, because it only ever acts through the one typed contract. And because triggers are event-driven on top of that same backbone, a change in any connected source — a spike in PostHog, a support thread in Intercom, a pushed branch in GitHub — can enter the loop without anyone asking. For the wire-versus-retrieval cut this design turns on, [why MCP replaces RAG for tool access](/docs/mcp-vs-rag/) walks the protocol-versus-mechanism split in detail.
+The same substrate holds for compiled team memory: [the wiki lives in one place, agents reach it over MCP](/marketplace/knowledge-wiki/), and a coding agent, a research agent, and a support agent all read the same pages under the same gates without anyone copying content between products.
+
+## How does composable infrastructure deliver determinism, safety, and scale?
+Composability isn’t a philosophy; it maps to three concrete production properties that matter to any team running agents on real work:
+- **Determinism.** An event fires an agent; the agent acts; the outcome is a state change you can inspect in the object model and the event-sourced audit trail. Every transition is recorded, so behavior is explainable and auditable rather than opaque — that same substrate carries [the workspace-as-trace approach to agent observability](/docs/agent-observability/) as a side effect.
+- **Safety.** Agents execute in isolated sandbox sessions, and human promote gates bound the closed loop. The protocol defines what they can reach; the sandbox defines how far they can go. See [security](/docs/security/).
+- **Scale.** A small team can run many agents because each one owns a narrow, well-defined role on typed objects. Load is delegated to many bounded loops rather than a few monolithic agents, sidestepping the wall where a handful of agents each carry too many responsibilities to be trusted.
+
+## Getting started
+Pick a flow from the [Marketplace](/marketplace/) — customer feedback, market signals, churn, lost deals, or [competitive intelligence](/marketplace/competitor-watch/) — and connect your own tools once. Because the integration layer is a public protocol, adding your own tool means writing an MCP server once rather than building a bespoke connector for every client. The core flow, the typed object model and the sandboxed agent runtime work the same way on a hosted plan or a self-run instance. Developers who want to run it themselves can follow the [developer setup guide](/docs/get-started/self-hosted/); everyone else can start on a hosted plan and add flows from the marketplace.
+
+## FAQ
+
+### Do I need to be an MCP expert to use Maskin?
+No. MCP is how the workspace connects under the hood, not something you have to operate day to day. Your administrator connects the tools the team already uses and picks a model, and agents work through the unified typed backend from there. The MCP layer is what makes that integration clean — it is the opposite of a product that demands protocol knowledge from every user. If you do want to add a custom tool later, that’s where a working knowledge of MCP pays off, because one server exposes the tool to every model.
+
+### Which models work with Maskin?
+On hosted plans we pick and run the model. Enterprise teams can bring their own Claude subscription, key or model endpoint.
+
+### Is MCP tied to one vendor?
+No. MCP is an open protocol, not a proprietary API. Any MCP-capable client can connect to a Maskin workspace, and any MCP server can be added to it. That is the difference between a product built on a public contract and one built on proprietary plumbing.
+
+### What is the difference between MCP-native and just using MCP?
+MCP-native means the product is built around the protocol from the start, while a product that merely uses MCP adds it afterwards. A product can use MCP and still treat it as a bolt-on — one integration among several, with the core built on proprietary plumbing. An MCP-native product is constructed around the protocol from the start: agents, tools, triggers, and the typed object backend all assume MCP as the integration surface. For Maskin that is a load-bearing architectural decision, not a feature flag, and it is what keeps a self-run instance and tool portability coherent in one system.
+
+### Is the composable-infrastructure approach safe to run in production?
+More so, by design, than a full-company simulation. Composability maps directly to inspectability: every action is a typed object transition in an event-sourced audit trail, agents run in isolated sandbox sessions, and human promote gates bound the loop. That does not mean there is no risk — LLM cost and latency at volume, and the operational complexity of sandboxed session orchestration, are real open concerns named in the architecture notes. But the failure surface is small, narrow, and auditable, which is the property teams need before putting agents on real work.
+Read next
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone — how humans and agents share one closed loop.
+- [Self-hosted AI workspace](/docs/self-hosted-ai-workspace/): What you can run yourself today, and where the setup stops.
+- [AI product management tool](/docs/ai-product-management-tool/): Why the primary unit of work is a bet, not a ticket.
+- [MCP-native workspace](/docs/mcp-native-workspace/): The category, one level up — the four markers that separate it from an app with an MCP integration.
+- [What is a stateful orchestration substrate?](/docs/what-is-a-stateful-orchestration-substrate/): Why stateless agents need a shared store to hand work off.
+
+## Connect your tools over one protocol
+Maskin is open source under Apache 2.0 with a developer setup guide, or start on a hosted plan. Pick a flow from the Marketplace and connect your stack once.
 
 
 ---
