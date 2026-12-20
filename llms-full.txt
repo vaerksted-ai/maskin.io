@@ -6743,10 +6743,10 @@ For the pattern behind this flow, read [competitive intelligence loop: how it wo
 - **No custom tabs:** the briefing and the long view are pages in your workspace, created on the first run.
 
 ## Example week of competitor monitoring
-Example briefing, week of 9 March, for a fictional company, Brightlane (project software for architects).
-**Quick read:** Threat level Medium (since 2 March). A rival, Plotwise, cut its entry price by 30% and launched a free tier. Nothing forces a change yet, but the pricing page claim “cheapest for studios” is now weak.
+Example briefing, week of 21 December, for a fictional company, Brightlane (project software for architects).
+**Quick read:** Threat level Medium (since 14 December). A rival, Plotwise, cut its entry price by 30% and launched a free tier. Nothing forces a change yet, but the pricing page claim “cheapest for studios” is now weak.
 **Act now:** Head of marketing reviews the “cheapest for studios” line by Friday.
-**Competitors:** Plotwise, 4 March, new free tier (source link, confidence High). Studiolane, 6 March, hired a head of partnerships from a large CAD vendor (source link, confidence Medium).
+**Competitors:** Plotwise, 16 December, new free tier (source link, confidence High). Studiolane, 18 December, hired a head of partnerships from a large CAD vendor (source link, confidence Medium).
 **Personal agents:** a personal sketching assistant launched voice notes that turn into tasks. What we can learn: first-run setup takes one minute.
 **Category:** two large design-tool vendors added AI search to their base plans (2 sources, confidence Medium).
 **Watch next:** whether Plotwise’s free tier has a seat limit. Whether Studiolane announces a partner programme.
