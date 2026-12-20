@@ -12,8 +12,8 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<meta name="theme-color" content="#111110" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#FAFAF8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0f13" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://maskin.io/da/ai-agenter/">
@@ -25,7 +25,7 @@
 <meta property="og:site_name" content="Maskin">
 <meta property="og:locale" content="da_DK">
 <meta property="article:published_time" content="2026-10-23T00:00:00Z">
-<meta property="article:modified_time" content="2026-11-09T00:00:00Z">
+<meta property="article:modified_time" content="2026-12-08T00:00:00Z">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@maskin_io">
@@ -54,7 +54,7 @@
       "mainEntityOfPage": "https://maskin.io/da/ai-agenter/",
       "image": "https://maskin.io/og-image.png",
       "datePublished": "2026-10-23T00:00:00Z",
-      "dateModified": "2026-11-09T00:00:00Z",
+      "dateModified": "2026-12-08T00:00:00Z",
       "author": {
         "@type": "Organization",
         "name": "Maskin",
@@ -130,7 +130,7 @@
           "name": "Er AI-agenter sikre at bruge med persondata?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Det afhænger af opsætningen, ikke af teknologien alene. Afklar, hvilken modeludbyder der får data, og hvor de behandles. Kræv en databehandleraftale, hvis der indgår persondata. Giv agenten mindst mulig adgang, og gem en log. Er kravene strenge, kan selvhosting være en mulighed. Vurder det med jeres egen rådgiver."
+            "text": "Det afhænger af opsætningen, ikke af teknologien alene. Afklar, hvilken modeludbyder der får data, og hvor de behandles. Kræv en databehandleraftale, hvis der indgår persondata. Giv agenten mindst mulig adgang, og gem en log. Er kravene strenge, kan selvhosting være en mulighed. Vurder det med jeres egen rådgiver. Køber I som kommune eller statslig myndighed, gælder der også indkøbsregler: se tærskelværdier og udbud."
           }
         },
         {
@@ -167,6 +167,14 @@
         },
         {
           "@type": "Question",
+          "name": "Kan en AI-agent gå amok, og hvem kan slukke den?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, en agent kan lave fejl, men den kan kun gøre det, den har fået adgang til, og nogen skal på forhånd være udpeget til at stoppe den. Start med læseadgang, og giv først skriveadgang, når I har set den arbejde. Giv den aldrig ret til at slette, kun til at mærke og flytte. I Maskin har hver agent sin egen navngivne identitet og sine egne tilladelser, og ændringer registreres med agentens navn. Udpeg en navngiven ejer, som får besked ved fejl, og aftal, hvem der må trække tilladelser tilbage eller deaktivere agenten."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Dækker vores cyberforsikring skade fra en AI-agent?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -181,11 +189,11 @@
 </head>
 <body>
 
-<nav class="docnav" id="docnav"><div class="wrap docnav__inner"><a class="docnav__logo" href="/da/"><svg width="26" height="26" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="80" height="80" rx="14" fill="#111110"/><path d="M17 60 L17 20 L40 46 L63 20 L63 60" stroke="#FAFAF8" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter" fill="none"/></svg>Maskin</a><span class="docnav__spacer"></span><ul class="docnav__links"><li class="docnav__hide-sm"><a href="/da/">Forside</a></li><li><a href="/docs/" lang="en">Docs</a></li><li><a href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener" lang="en">GitHub</a></li><li class="docnav__cta-wrap"><a class="docnav__cta" href="/bookseb" target="_blank" rel="noopener" data-track="docs_book_meeting_click" data-position="nav">Book et møde</a></li><li><button class="theme-toggle" id="themeToggle" aria-label="Skift mellem lyst og mørkt tema" title="Skift mellem lyst og mørkt tema"><svg class="theme-toggle__sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><svg class="theme-toggle__moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button></li></ul></div></nav>
+<nav class="docnav" id="docnav"><div class="wrap docnav__inner"><a class="docnav__logo" href="/da/"><svg width="26" height="26" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="80" height="80" rx="14" fill="#10131a"/><path d="M17 60 L17 20 L40 46 L63 20 L63 60" stroke="#ffffff" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter" fill="none"/></svg>Maskin</a><span class="docnav__spacer"></span><ul class="docnav__links"><li class="docnav__hide-sm"><a href="/da/">Forside</a></li><li><a href="/docs/" lang="en">Docs</a></li><li><a href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener" lang="en">GitHub</a></li><li class="docnav__cta-wrap"><a class="docnav__cta" href="/bookseb" target="_blank" rel="noopener" data-track="docs_book_meeting_click" data-position="nav">Book et møde</a></li><li><button class="theme-toggle" id="themeToggle" aria-label="Skift mellem lyst og mørkt tema" title="Skift mellem lyst og mørkt tema"><svg class="theme-toggle__sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><svg class="theme-toggle__moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button></li></ul></div></nav>
 
 <noscript><div class="wrap" style="padding:1rem 0"><a href="/da/">&larr; Forside</a> &middot; <a href="https://github.com/sindre-ai/maskin">GitHub</a></div></noscript>
 <div class="wrap doc-layout">
-<aside class="doc-sidebar" id="docsidebar"><nav class="doc-sidebar__group" aria-label="Dansk"><p class="doc-sidebar__title">Dansk</p><ul class="doc-sidebar__list"><li><a href="/da/">Maskin på dansk</a></li><li><a href="/da/hvad-er-en-ai-agent/">Hvad er en AI-agent?</a></li><li><a class="is-active" aria-current="page" href="/da/ai-agenter/">AI-agenter</a></li><li><a href="/da/ai-automatisering/">AI-automatisering</a></li><li><a href="/da/ai-vaerktoejer/">AI-værktøjer</a></li></ul></nav><nav class="doc-sidebar__group" aria-label="Relateret (engelsk)"><p class="doc-sidebar__title">Relateret (engelsk)</p><ul class="doc-sidebar__list"><li><a class="" href="/docs/what-is-an-agentic-workspace/" lang="en">What is an agentic workspace?</a></li><li><a class="" href="/docs/learn/human-in-the-loop-ai/" lang="en">Human in the loop AI</a></li><li><a class="" href="/docs/integrations/" lang="en">Integrations</a></li></ul></nav></aside>
+<aside class="doc-sidebar" id="docsidebar"><nav class="doc-sidebar__group" aria-label="Dansk"><p class="doc-sidebar__title">Dansk</p><ul class="doc-sidebar__list"><li><a href="/da/">Maskin på dansk</a></li><li><a href="/da/hvad-er-en-ai-agent/">Hvad er en AI-agent?</a></li><li><a class="is-active" aria-current="page" href="/da/ai-agenter/">AI-agenter</a></li><li><a href="/da/ai-automatisering/">AI-automatisering</a></li><li><a href="/da/konkurrentanalyse/">Konkurrentanalyse</a></li><li><a href="/da/taerskelvaerdier-udbud/">Tærskelværdier og udbud</a></li><li><a href="/da/ai-storskalaprojekter/">AI-storskalaprojekter</a></li><li><a href="/da/ai-vaerktoejer/">AI-værktøjer</a></li><li><a href="/da/saet-stroem/">Sæt strøm til din forretning</a></li><li><a href="/da/bogforing/">Få kvitteringer ind som udkast</a></li></ul></nav><nav class="doc-sidebar__group" aria-label="Relateret (engelsk)"><p class="doc-sidebar__title">Relateret (engelsk)</p><ul class="doc-sidebar__list"><li><a class="" href="/docs/what-is-an-agentic-workspace/" lang="en">What is an agentic workspace?</a></li><li><a class="" href="/docs/learn/human-in-the-loop-ai/" lang="en">Human in the loop AI</a></li><li><a class="" href="/docs/integrations/" lang="en">Integrations</a></li></ul></nav></aside>
   <main class="doc-content">
     <p class="doc-breadcrumb"><a href="/da/">Forside</a> / AI-agenter</p>
     <p class="eyebrow">Guide</p>
@@ -223,12 +231,12 @@
 
     <h3>Opfølgning på nye leads</h3>
     <p>En henvendelse kommer ind via formular eller mail. Agenten slår virksomheden op i jeres CRM og på jeres egen hjemmeside, finder tidligere kontakt, skriver et udkast til svar og foreslår næste skridt, fx at booke et møde. Sælgeren læser udkastet og sender det.</p>
-    <p>Her går det oftest galt ved pris og leveringstid. Agenten skriver pænt, men forkert. Løsningen er at give den adgang til de oplysninger, I har godkendt, og at lade den markere, når svaret ikke findes i dem. Den fulde gennemgang med et konkret eksempel står i <a href="/da/ai-automatisering/">AI-automatisering: de første opgaver at automatisere</a>.</p>
+    <p>Her går det oftest galt ved pris og leveringstid. Agenten skriver pænt, men forkert. Løsningen er at give den adgang til de oplysninger, I har godkendt, og at lade den markere, når svaret ikke findes i dem. Den fulde gennemgang med et konkret eksempel står i <a href="/da/ai-automatisering/">AI-automatisering: de første opgaver at automatisere</a>. Vil du se en agent tage et af jobbene, før du beslutter dig, viser <a href="/da/saet-stroem/">de gratis webinarer i Sæt strøm til din forretning</a> både kundeservice og salg, og du godkender selv det, der sendes.</p>
 
     <h3>Ugentlige rapporter</h3>
     <p>Agenten henter tal fra regneark, CRM eller økonomisystem, sammenligner med forrige uge og skriver fem linjer om, hvad der har ændret sig, og hvorfor det er værd at kigge på. Det er en af de sikreste første opgaver, fordi rapporten er intern, og fejl opdages hurtigt.</p>
     <p>Kræv, at rapporten viser kilden til hvert tal: hvilket felt, hvilken dato. Så kan den, der læser, kontrollere et tal på ti sekunder, og I opdager med det samme, hvis agenten har hentet det forkerte felt. Stikprøv de første uger.</p>
-    <p>I en ugentlig rapport kan I følge antallet af forsinkede leverancer, så driftsledelsen kan se, hvor meget der kræver opfølgning.</p>
+    <p>I en ugentlig rapport kan I følge antallet af forsinkede leverancer, så driftsledelsen kan se, hvor meget der kræver opfølgning. Samme mønster gælder, når I følger konkurrenterne: agenten samler, et menneske vurderer, som beskrevet i <a href="/da/konkurrentanalyse/">konkurrentanalyse som ugentlig rutine</a>. Hvis I driver en produktionsvirksomhed, kan <a href="/rapport/produktionsvirksomhed/">rapporten “Den konkurrencedygtige produktionsvirksomhed”</a> give jer et konkret næste skridt fra ugentlige rapporter til hurtigere beslutninger.</p>
 
     <h3>Indbakken</h3>
     <p>Mange virksomheder har en fælles postkasse som info@ eller kontakt@. Agenten sorterer mails i kategorier (tilbud, faktura, support, andet), mærker dem og foreslår et svar. Sorteringen kan køre uden godkendelse, men svar skal et menneske godkende.</p>
@@ -313,6 +321,7 @@
       <li>Kør i fire uger med godkendelse på alt, og notér hver gang et menneske retter noget.</li>
       <li>Mål gennemgangstid og rettelser, og flyt kun handlinger ned i niveau, hvis tallene bakker det op.</li>
     </ol>
+    <p>Er I i tvivl om, hvor langt virksomheden er med AI i dag, kan <a href="/rapport/ai-modenhed/">rapporten “AI-modenhed i danske virksomheder”</a> placere jer på en skala fra 0 til 6 ud fra, hvad medarbejderne faktisk gjorde den seneste måned.</p>
 
     <h2>Hvad I får med Maskin</h2><p>Hver agent har sin egen navngivne identitet og sine egne tilladelser. I kan for eksempel give den lov til at udarbejde et udkast, men ikke sende det. Adgangen sættes efter handlingstype, så en agent ikke arbejder via et fælles login.</p><ul><li>Godkendelsesniveauet sættes for hver type handling på det konkrete objekt. Agenten kan køre selv, kræve stikprøvekontrol eller vente på et ja. Agenten vælger ikke selv niveauet.</li><li>Alle ændringer fra en agent bliver registreret med navnet på den, der udførte dem. I kan slå op, hvad en bestemt agent har ændret.</li><li>Maskin er open source under Apache 2.0. Selvhosting er gratis, og der findes også en hostet udgave.</li></ul><p>Der er også klare begrænsninger. Maskins hjemmeside og dokumentation er på engelsk i dag, og Maskin er ikke en træk-og-slip-bygger. Det passer bedst, når flere personer arbejder videre på de samme indsigter, beslutninger eller opgaver, så agentens arbejde indgår i en fælles arbejdsgang.</p>
     <p>Se også (på engelsk): <a href="/docs/learn/ai-agent-governance/" lang="en">AI agent governance</a> og <a href="/docs/learn/human-in-the-loop-ai/" lang="en">What is human in the loop AI</a>.</p>
@@ -325,7 +334,7 @@
     <p>Prisen består af modelforbrug, platform eller drift, opsætning og gennemgangstid. Gennemgangstiden glemmes oftest og er ofte den største post. Regn på den enkelte opgave: tid i dag, gange antal pr. måned, mod tid til at godkende plus opsætning. Hvis gennemgangen tager lige så lang tid som opgaven, er den ikke værd at automatisere.</p>
 
     <h3>Er AI-agenter sikre at bruge med persondata?</h3>
-    <p>Det afhænger af opsætningen, ikke af teknologien alene. Afklar, hvilken modeludbyder der får data, og hvor de behandles. Kræv en databehandleraftale, hvis der indgår persondata. Giv agenten mindst mulig adgang, og gem en log. Er kravene strenge, kan selvhosting være en mulighed. Vurder det med jeres egen rådgiver.</p>
+    <p>Det afhænger af opsætningen, ikke af teknologien alene. Afklar, hvilken modeludbyder der får data, og hvor de behandles. Kræv en databehandleraftale, hvis der indgår persondata. Giv agenten mindst mulig adgang, og gem en log. Er kravene strenge, kan selvhosting være en mulighed. Vurder det med jeres egen rådgiver. Køber I som kommune eller statslig myndighed, gælder der også indkøbsregler: se <a href="/da/taerskelvaerdier-udbud/">tærskelværdier og udbud</a>. Et eksempel på en afgrænset opgave i en kommune er <a href="/kommuner/">det første tjek af byggeansøgninger for mangler</a>. Vil I se, hvilke områder KL's AI-storskalaprojekter dækker, har vi sorteret dem i <a href="/da/ai-storskalaprojekter/">AI-storskalaprojekter: hvad de syv projekter dækker</a>.</p>
 
     <h3>Kan en AI-agent erstatte en medarbejder?</h3>
     <p>Ikke som helhed. En agent kan overtage enkelte, afgrænsede opgaver, men kan ikke bære ansvar, forstå en kunderelation eller træffe beslutninger med konsekvenser. Realistisk frigør den tid fra rutinearbejde, så medarbejderen bruger mere tid på vurdering og kontakt. Tænk i opgaver, ikke i stillinger.</p>
@@ -338,6 +347,9 @@
 
     <h3>Hvad bør en driftschef kræve, før en AI-agent må sende noget ud?</h3>
     <p>I bør udpege en navngiven ejer, som følger agentens adgang og resultater. Kræv et menneskeligt ja til alt, der sendes ud af virksomheden, også beskeder til kunder. Giv kun adgang til de oplysninger og handlinger, opgaven kræver. Sørg for en log, der viser agentens ændringer og hvem der udførte dem, og aftal på forhånd, hvem der kan stoppe agenten, og hvordan adgangen slås fra.</p>
+
+    <h3>Kan en AI-agent gå amok, og hvem kan slukke den?</h3>
+    <p>Ja, en agent kan lave fejl, men den kan kun gøre det, den har fået adgang til, og nogen skal på forhånd være udpeget til at stoppe den. Start med læseadgang, og giv først skriveadgang, når I har set den arbejde. Giv den aldrig ret til at slette, kun til at mærke og flytte. I Maskin har hver agent sin egen navngivne identitet og sine egne tilladelser, og ændringer registreres med agentens navn. Udpeg en navngiven ejer, som får besked ved fejl, og aftal, hvem der må trække tilladelser tilbage eller deaktivere agenten.</p>
 
     <h3>Dækker vores cyberforsikring skade fra en AI-agent?</h3>
     <p>Det afhænger af policens ordlyd. Tag spørgsmålet op med jeres forsikringsselskab eller forsikringsrådgiver, og spørg konkret til skade forvoldt af en AI-agent, der handler selv. Maskin giver jer tre ting at svare med. Hver agent har sin egen navngivne identitet og sine egne tilladelser, så I kan udpege en ejer pr. agent. Ændringer registreres med navnet på den, der udførte dem, så I kan slå op, hvad en bestemt agent har ændret. I kan stoppe agenten ved at trække tilladelser tilbage eller deaktivere den.</p>

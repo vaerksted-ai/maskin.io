@@ -1,0 +1,18 @@
+{
+  "fields": {
+    "out": "da/marketplace/index.html",
+    "lang": "da",
+    "og_locale": "da_DK",
+    "canonical_path": "da/marketplace/",
+    "home_href": "/da/",
+    "hub_href": "/da/marketplace/",
+    "template": "templates/marketplace-hub/index.html"
+  },
+  "strings": {
+    "title_tag": "Maskin Marketplace: Flows til dit team",
+    "description": "Se flows i Maskin Marketplace til marketing, salg, produkt og vidensarbejde. Hvert flow ender med et konkret resultat.",
+    "og_title": "Maskin Marketplace: Flows til dit team",
+    "tw_title": "Maskin Marketplace: Flows til dit team",
+    "og_image": "og-image-marketplace.png"
+  }
+}

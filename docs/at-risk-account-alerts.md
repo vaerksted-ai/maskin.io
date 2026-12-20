@@ -4,14 +4,14 @@
 **At-risk account alerts turn the early signals of churn (dropping usage plus rising error rates) into a shaped bet to save the account, fired with full context instead of a bare dashboard notification.** The loop replaces a wall of alerts you scroll past with one at-risk alert you can act on, because the signal has already become a bet.
 > ✓
 > **Key takeaways**
-> The churn & expansion loop is usage-drop + error-spike → bet → at-risk alert with full context.
-> Signals stay as dashboard noise until they become a bet; the bet is what makes them actionable.
-> The point of an at-risk alert is not to fire more loudly. It is to carry full context and a prepared recovery bet.
-> The loop is one of Maskin’s five [marketplace loops](/marketplace/), alongside the customer feedback loop ([product discovery](/marketplace/product-discovery/)).
-> Agents run detection and triage; humans keep the decision on the recovery bet.
+> - The churn & expansion loop is usage-drop + error-spike → bet → at-risk alert with full context.
+> - Signals stay as dashboard noise until they become a bet; the bet is what makes them actionable.
+> - The point of an at-risk alert is not to fire more loudly. It is to carry full context and a prepared recovery bet.
+> - The loop is one of Maskin’s five [marketplace loops](/marketplace/), alongside the customer feedback loop ([product discovery](/marketplace/product-discovery/)).
+> - Agents run detection and triage; humans keep the decision on the recovery bet.
 
 ## What at-risk account alerts are
-The direct answer: an at-risk account alert is a notification that an account is on a path to churn, produced automatically from a falling success signal and a rising problem signal, and delivered with enough context that a human can act immediately. The two signals a churn & expansion loop watches are usage (is the account using less than it was?) and errors (is the product failing them?). When both move the wrong way at once, that is not noise, it is a leading indicator.
+The direct answer: an at-risk account alert is a notification that an account is on a path to churn, produced automatically from a falling success signal and a rising problem signal, and delivered with enough context that a human can act immediately. The two signals a churn & expansion loop watches are usage (is the account using less than it was?) and errors (is the product failing them?). When both move the wrong way at once, that is not noise, it is a leading indicator. For a weekly read of usage that is not about churn, the [product usage flow](/marketplace/product-usage/) files a finding only when usage changes what your team believes.
 The failure it fixes is familiar: every product generates a steady stream of dashboards and alerts, and every account team learns to ignore most of them. The volume is why churn signals are usually noticed late, when the account is already reducing seats or has decided to leave. At-risk alerts in this loop win by converting the signal into a [bet](/docs/bet-based-product-planning/) (a bounded plan to recover the account) so the alert is not a blinking light but a prepared action.
 
 ## The churn & expansion loop: signal, then action
@@ -50,6 +50,11 @@ A human keeps the judgement calls. An agent runs the mechanical part (detecting 
 ### Can the same loop handle expansion, not just churn?
 Yes. The churn & expansion loop runs both directions. At-risk detection keeps accounts from leaving, and the same model surfaces expansion opportunity when healthy usage rises and adoption grows: instead of waiting for at-risk signals, the loop can shape an expansion bet for accounts that are clearly getting value. The mechanism is identical (a signal becomes a shaped bet with a win condition); only the direction of the outcome differs.
 Read next
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The category the churn & expansion loop runs inside: humans and agents on one typed object graph.
+- [Bet-based product planning](/docs/bet-based-product-planning/): Why a signal has to become a shaped, time-boxed bet before it is actionable.
+- [Bet vs backlog](/docs/bet-vs-backlog/): The difference between a bet with a win condition and a row nobody owns.
+- [The closed-loop workspace](/docs/closed-loop-workspace/): Trigger, agents, human gate, measured outcome: the shape every Maskin loop shares.
+- [The product discovery loop](/marketplace/product-discovery/): The customer feedback loop, the sibling that turns customer signal into shipped bets.
 
 ## Make churn a decision, not a surprise
-You already have the usage and error data. The question is whether it reaches you as a blinking dashboard or as a prepared bet you can act on in the seconds it takes to read it. Stand the churn & expansion loop up on Maskin, where signals become bets with full context and human taste gates. [Self-host free](https://maskin.io/), or run a hosted trial for a team, and get the next at-risk account alert as a plan, not a ping.
+You already have the usage and error data. The question is whether it reaches you as a blinking dashboard or as a prepared bet you can act on in the seconds it takes to read it. Stand the churn & expansion loop up on Maskin, where signals become bets with full context and human taste gates. [Open source under Apache 2.0](https://github.com/sindre-ai/maskin), or start on a hosted plan for a team, and get the next at-risk account alert as a plan, not a ping.

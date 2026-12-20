@@ -6,11 +6,11 @@ An **AI product management tool** is only worth adopting if it closes the loop b
 This piece is the tier-2 leg of the [three tiers of AI-native work](/docs/three-tiers-ai-native-work/) framework — the tier whose object of work is a ticket and whose terminal event is a status column moving to done.
 > ✓
 > **Key takeaways**
-> **Product teams run on a learning loop** — signal capture, decision, execution, validation. An AI product management tool earns its place by closing that loop, not by narrating it.
-> **Incumbent suites bolt generative-AI summaries onto task trackers; the object model never changes.** Atlassian, Notion, and [Linear](/alternatives/open-source-linear-alternative/) have all pivoted toward agent orchestration, but the tracker-with-narrator pattern still dominates what most tools ship.
-> **Maskin’s unit of work is the bet** — a testable hypothesis with a clear win condition, shaped from raw insight and jointly owned by a human and agents.
-> **The category is a small, fast-forming wedge:** ~60 native-AI-in-product-management companies, ~$500M raised, one unicorn, with 2026 funding up ~170% year-over-year.
-> **Maskin is open source under Apache 2.0**, self-host free, with hosted Pro at $20/seat.
+> - **Product teams run on a learning loop** — signal capture, decision, execution, validation. An AI product management tool earns its place by closing that loop, not by narrating it.
+> - **Incumbent suites bolt generative-AI summaries onto task trackers; the object model never changes.** Atlassian, Notion, and [Linear](/alternatives/open-source-linear-alternative/) have all pivoted toward agent orchestration, but the tracker-with-narrator pattern still dominates what most tools ship.
+> - **Maskin’s unit of work is the bet** — a testable hypothesis with a clear win condition, shaped from raw insight and jointly owned by a human and agents.
+> - **The category is a small, fast-forming wedge:** ~60 native-AI-in-product-management companies, ~$500M raised, one unicorn, with 2026 funding up ~170% year-over-year.
+> - **Maskin is open source under Apache 2.0**, with hosted plans per user from 179 kr a month, excluding VAT.
 
 ## What product teams actually need
 Product management is a learning loop, not a list of tasks. A team captures signal, decides what matters, does the work, and measures whether it worked. That loop has four stages, and an AI product management tool should cover all four:
@@ -33,7 +33,7 @@ This is where the loop closes. Nightly automation and event-driven triggers brin
 ## How an AI product management tool runs the loop
 Here is what closing the loop looks like in practice rather than in a demo. Maskin’s loop is its product core: insight — bet — task — feedback, driven by triggers and closed by validation, with human-promote gates that keep a human in control of the decisions that need judgement.
 - **Triggers bring work in.** Connect sources — Slack, Intercom, PostHog, HubSpot, Reddit, X, LinkedIn, and [competitor changelogs](/loops/competitive-intelligence/) — and the loop reacts when the data changes, instead of waiting for a meeting.
-- **Marketplace loops wire the agents.** Ready-made loops cover [customer feedback](/loops/ai-customer-feedback-loop/), market signals, churn and expansion, lost deals, roadmaps (through the [product discovery loop](/marketplace/product-discovery/)), and [competitive intelligence](/marketplace/competitive-intelligence/), so the agents run the capture and synthesis you would otherwise do manually.
+- **Marketplace loops wire the agents.** Ready-made loops cover [customer feedback](/loops/ai-customer-feedback-loop/), market signals, churn and expansion, lost deals, roadmaps (through the [product discovery loop](/marketplace/product-discovery/)), and [competitive intelligence](/marketplace/competitor-watch/), so the agents run the capture and synthesis you would otherwise do manually.
 - **Validation is built in.** When a bet ships, its outcome is measured against the win condition and the requester is notified. The loop stops when it is done rather than running until someone notices.
 The point is the shape, not the feature list. Every stage of the learning loop — capture, decision, execution, validation — is modelled as a real object and a real relationship, so agents and humans work the same data. That is the difference between an AI product management tool and a task tracker with a narrator.
 
@@ -50,10 +50,10 @@ The incumbents’ pivot is the clearest validation of the thesis. In 2026, Atlas
 | Execution | Humans, with AI co-pilot | Humans and agents on the same object model |
 | Validation | Ticket moved to done | Outcome measured against win condition |
 | Who owns work | A human owner | Jointly owned human + agent, human keeps taste |
-| Open source | Rarely | Apache 2.0, auditable and self-hostable |
+| Open source | Rarely | Apache 2.0, auditable |
 
 ## Why open source matters here
-An AI product management tool is a tool of record for how your team decides and works, so it should not be a black box you cannot inspect or leave. Maskin is open source under the Apache 2.0 license, so the improvement path is auditable and testable rather than a vendor you have to trust on faith. Self-hosting is always free — your data, your infra, your model choice. Hosted Pro starts at $20/seat/month (agent credits included) and Team at $200/workspace/month with unlimited seats. The positioning is straightforward: a small team can run many agents and get pulled in only for the decisions that need a human.
+An AI product management tool is a tool of record for how your team decides and works, so it should not be a black box you cannot inspect or leave. Maskin is open source under the Apache 2.0 license, so the improvement path is auditable and testable rather than a vendor you have to trust on faith. Hosted plans are per user, with a free trial (14 days or 50 kr of usage), then Starter at 179 kr, Standard at 349 kr and Pro at 995 kr per user a month, Ultra at 4,995 kr a month for three users plus 1,295 kr per extra user, excluding VAT. The positioning is straightforward: a small team can run many agents and get pulled in only for the decisions that need a human.
 
 ## FAQ
 
@@ -70,7 +70,7 @@ Structurally. A tracker with AI changes the prose around tasks — it writes sum
 Yes. The bet object is the operational expression of the anti-backlog doctrine popularised by Shape Up — a bounded piece of work with a clear win condition, planned in a loop rather than a queue. Maskin makes that doctrine’s bet a first-class, machine-readable object that agents can work, which is what lets the loop close automatically. See our companion piece, [Bet-based product planning: the anti-backlog doctrine](/docs/bet-based-product-planning/), for the full story.
 
 ### Can I try Maskin without a commitment?
-Yes. Self-hosting is always free, and a hosted trial is available if you do not want to run infrastructure. Hosted Pro is $20/seat/month with agent credits included; Team is $200/workspace/month with unlimited seats. There is no lock-in beyond your own data, because the core is Apache 2.0 and runs on your infrastructure if you want it to.
+Yes. The hosted plan starts with a free trial of 14 days or 50 kr of usage, whichever ends first, with a card at sign-up. Paid plans are per user, in kroner excluding VAT: Starter at 179 kr, Standard at 349 kr and Pro at 995 kr per user a month, Ultra at 4,995 kr a month for three users plus 1,295 kr per extra user, and Enterprise on request. There is no lock-in beyond your own data, because the core is Apache 2.0 and runs on your infrastructure if you want it to.
 
 ### What does Maskin’s AI actually do?
 The AI runs the mechanical parts of the loop so humans do not have to. It captures signal from your connected sources via triggers, synthesises raw insight, drafts shaped bets, executes the work with agents, and gathers evidence for validation. Humans keep the taste decisions — which bets deserve the cycle, which outcomes actually matter, which moves get approved. The split is deliberate: agents do the closing, humans keep the judgement.
@@ -79,6 +79,9 @@ The AI runs the mechanical parts of the loop so humans do not have to. It captur
 This piece is the tier-2 leg of the trilogy hub, [The three tiers of AI-native work — the closure diagnostic](/docs/three-tiers-ai-native-work/), which runs the same diagnostic across all three tiers of AI-native work.
 The two sibling spokes run the closure diagnostic against the other tiers. The tier-1 companion, [AI product workspace vs AI coding agent](/docs/ai-product-workspace-vs-coding-agent/), applies it to the coding-agent control planes crowding tier 1. The tier-3 companion, [agentic workspace vs knowledge space](/docs/agentic-workspace-vs-knowledge-space/), applies it to Obsidian, Mem, and Confluence. For the operational expression of the anti-backlog doctrine that makes the bet a first-class object, see [bet-based product planning](/docs/bet-based-product-planning/).
 Read next
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The closed loop, on shared typed objects.
+- [Bet-based product planning](/docs/bet-based-product-planning/): The anti-backlog doctrine, on the same loop.
+- [What is MCP-native?](/docs/what-is-mcp-native/): The protocol layer behind Maskin’s agents.
 
 ## Getting started is free
-Self-host Maskin today, or take a hosted trial — and read the [bet-based product planning guide](/docs/bet-based-product-planning/) or the [agentic-workspace walkthrough](/docs/what-is-an-agentic-workspace/) while you decide. The loop is the product, and you can run it on your own infrastructure in minutes.
+Self-host Maskin today, or start on a hosted plan — and read the [bet-based product planning guide](/docs/bet-based-product-planning/) or the [agentic-workspace walkthrough](/docs/what-is-an-agentic-workspace/) while you decide. The loop is the product, and you can run it on your own infrastructure in minutes.

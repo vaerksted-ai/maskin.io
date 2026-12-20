@@ -14,14 +14,14 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<meta name="theme-color" content="#111110" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#FAFAF8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0f13" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://maskin.io/alternatives/">
 <meta property="og:title" content="Open source alternatives to Jira, Notion, Codex — Maskin">
-<meta property="og:description" content="Compare Maskin's closed-loop bet model against the incumbents and the open-source clones. Apache 2.0, MCP-native, self-hostable.">
+<meta property="og:description" content="Compare Maskin's closed-loop bet model against the incumbents and the open-source clones. Apache 2.0, MCP-native.">
 <meta property="og:image" content="https://maskin.io/og-image.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -133,6 +133,12 @@
             "position": 11,
             "url": "https://maskin.io/alternatives/productboard/",
             "name": "Productboard alternative: what to use instead depends on the job you are missing"
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "url": "https://maskin.io/alternatives/dovetail/",
+            "name": "Dovetail alternative: pick by the job your interviews have to do"
           }
         ]
       }
@@ -160,11 +166,11 @@
 </head>
 <body>
 
-<nav class="docnav" id="docnav"><div class="wrap docnav__inner"><a class="docnav__logo" href="/"><svg width="26" height="26" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="80" height="80" rx="14" fill="#111110"/><path d="M17 60 L17 20 L40 46 L63 20 L63 60" stroke="#FAFAF8" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter" fill="none"/></svg>Maskin</a><span class="docnav__tag">Alternatives</span><span class="docnav__spacer"></span><ul class="docnav__links"><li class="docnav__hide-sm"><a href="/">Home</a></li><li><a href="/docs/">Docs</a></li><li><a href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener">GitHub</a></li><li class="docnav__hide-sm"><a href="https://meshfirm.com/bookmagnus" target="_blank" rel="noopener">Book a meeting</a></li><li><button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode"><svg class="theme-toggle__sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><svg class="theme-toggle__moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button></li></ul></div></nav>
+<nav class="docnav" id="docnav"><div class="wrap docnav__inner"><a class="docnav__logo" href="/"><svg width="26" height="26" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="80" height="80" rx="14" fill="#10131a"/><path d="M17 60 L17 20 L40 46 L63 20 L63 60" stroke="#ffffff" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter" fill="none"/></svg>Maskin</a><span class="docnav__tag">Alternatives</span><span class="docnav__spacer"></span><ul class="docnav__links"><li class="docnav__hide-sm"><a href="/">Home</a></li><li><a href="/docs/">Docs</a></li><li><a href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener">GitHub</a></li><li class="docnav__hide-sm"><a href="https://meshfirm.com/bookmagnus" target="_blank" rel="noopener">Book a meeting</a></li><li><button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode"><svg class="theme-toggle__sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><svg class="theme-toggle__moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button></li></ul></div></nav>
 
 <noscript><div class="wrap" style="padding:1rem 0"><a href="/">← Maskin home</a> · <a href="https://github.com/sindre-ai/maskin">GitHub</a></div></noscript>
 <div class="wrap doc-layout">
-<aside class="doc-sidebar" id="docsidebar"><nav class="doc-sidebar__group" aria-label="Alternatives"><p class="doc-sidebar__title">Alternatives</p><ul class="doc-sidebar__list"><li><a class="is-active" href="/alternatives/" aria-current="page">All alternatives</a></li><li><a class="" href="/alternatives/open-source-jira-alternative/">Open source Jira alternative</a></li><li><a class="" href="/alternatives/open-source-linear-alternative/">Open source Linear alternative</a></li><li><a class="" href="/alternatives/open-source-notion-alternative/">Open source Notion alternative</a></li><li><a class="" href="/alternatives/open-source-ai-sdr/">Open source AI SDR</a></li><li><a class="" href="/alternatives/open-source-alternative-to-codex/">Open source Codex alternative</a></li><li><a class="" href="/alternatives/claude-cowork/">Claude Cowork alternatives</a></li><li><a class="" href="/alternatives/self-hosted-ai-agents/">Self-hosted AI agents</a></li><li><a class="" href="/alternatives/n8n/">n8n alternative</a></li><li><a class="" href="/alternatives/paperclip/">Paperclip alternative</a></li><li><a class="" href="/alternatives/openclaw/">OpenClaw alternative</a></li><li><a class="" href="/alternatives/productboard/">Productboard alternative</a></li><li><a class="" href="/alternatives/open-source-ai-agents/">Open source AI agents</a></li></ul></nav><nav class="doc-sidebar__group" aria-label="Related"><p class="doc-sidebar__title">Related</p><ul class="doc-sidebar__list"><li><a class="" href="/docs/what-is-an-agentic-workspace/">What is an agentic workspace?</a></li><li><a class="" href="/docs/ai-product-management-tool/">AI product management tool</a></li><li><a class="" href="/docs/ai-product-workspace-vs-coding-agent/">AI product workspace vs AI coding agent</a></li><li><a class="" href="/docs/bet-based-product-planning/">Bet-based product planning</a></li><li><a class="" href="/docs/self-hosted-ai-workspace/">Self-hosted AI workspace</a></li><li><a class="" href="/docs/what-is-mcp-native/">What is MCP-native?</a></li></ul></nav></aside>
+<aside class="doc-sidebar" id="docsidebar"><nav class="doc-sidebar__group" aria-label="Alternatives"><p class="doc-sidebar__title">Alternatives</p><ul class="doc-sidebar__list"><li><a class="is-active" href="/alternatives/" aria-current="page">All alternatives</a></li><li><a class="" href="/alternatives/open-source-jira-alternative/">Open source Jira alternative</a></li><li><a class="" href="/alternatives/open-source-linear-alternative/">Open source Linear alternative</a></li><li><a class="" href="/alternatives/open-source-notion-alternative/">Open source Notion alternative</a></li><li><a class="" href="/alternatives/open-source-ai-sdr/">Open source AI SDR</a></li><li><a class="" href="/alternatives/open-source-alternative-to-codex/">Open source Codex alternative</a></li><li><a class="" href="/alternatives/claude-cowork/">Claude Cowork alternatives</a></li><li><a class="" href="/alternatives/self-hosted-ai-agents/">Self-hosted AI agents</a></li><li><a class="" href="/alternatives/n8n/">n8n alternative</a></li><li><a class="" href="/alternatives/paperclip/">Paperclip alternative</a></li><li><a class="" href="/alternatives/openclaw/">OpenClaw alternative</a></li><li><a class="" href="/alternatives/productboard/">Productboard alternative</a></li><li><a class="" href="/alternatives/dovetail/">Dovetail alternative</a></li><li><a class="" href="/alternatives/open-source-ai-agents/">Open source AI agents</a></li></ul></nav><nav class="doc-sidebar__group" aria-label="Related"><p class="doc-sidebar__title">Related</p><ul class="doc-sidebar__list"><li><a class="" href="/docs/what-is-an-agentic-workspace/">What is an agentic workspace?</a></li><li><a class="" href="/docs/ai-product-management-tool/">AI product management tool</a></li><li><a class="" href="/docs/ai-product-workspace-vs-coding-agent/">AI product workspace vs AI coding agent</a></li><li><a class="" href="/docs/bet-based-product-planning/">Bet-based product planning</a></li><li><a class="" href="/docs/self-hosted-ai-workspace/">Self-hosted AI workspace</a></li><li><a class="" href="/docs/what-is-mcp-native/">What is MCP-native?</a></li></ul></nav></aside>
   <main class="doc-content">
     <p class="doc-breadcrumb"><a href="/">Home</a> / Alternatives</p>
     <p class="eyebrow">Comparisons</p>
@@ -177,7 +183,7 @@
       <ul style="margin:.5rem 0 0 1.1rem;color:var(--ink-2)">
         <li>One page per category we compete in &mdash; ticket trackers, docs/notes, AI SDR, coding-agent workspaces, self-hosted control planes.</li>
         <li>Each comparison names the real open-source repos in the category and the object model they preserve.</li>
-        <li>Every page ends the same way: Apache 2.0, MCP-native, self-host always free.</li>
+        <li>Every page ends the same way: open source under Apache 2.0 and MCP-native.</li>
       </ul>
     </div>
   </div>
@@ -206,7 +212,7 @@
     </a>
     <a class="doc-card" href="/alternatives/open-source-alternative-to-codex/">
       <div class="doc-card__title">Open source Codex alternative</div>
-      <div class="doc-card__desc">Codex&rsquo;s terminal event is a merged PR; Maskin&rsquo;s is a shaped bet&rsquo;s win condition. Model-agnostic at the MCP protocol layer.</div>
+      <div class="doc-card__desc">Codex&rsquo;s terminal event is a merged PR; Maskin&rsquo;s is a shaped bet&rsquo;s win condition. Open source under Apache 2.0 and MCP-native.</div>
       <div class="doc-card__arrow">Read &rarr;</div>
     </a>
     <a class="doc-card" href="/alternatives/claude-cowork/">
@@ -244,6 +250,11 @@
       <div class="doc-card__desc">Canny, Jira Product Discovery, Aha, ProductPlan, Linear, or one connected record. Plus when to stay on Productboard.</div>
       <div class="doc-card__arrow">Read &rarr;</div>
     </a>
+    <a class="doc-card" href="/alternatives/dovetail/">
+      <div class="doc-card__title">Dovetail alternative</div>
+      <div class="doc-card__desc">Pick by the job your interviews have to do: research analysis in Dovetail, or interviews and bets in one record. Plus when to stay on Dovetail.</div>
+      <div class="doc-card__arrow">Read &rarr;</div>
+    </a>
   </div>
 
   <h2>The one line that connects all six</h2>
@@ -253,20 +264,20 @@
   <ul>
     <li><strong>Apache 2.0.</strong> Read the behaviour, modify it, run it commercially &mdash; a permissive licence, not a look-but-don&rsquo;t-touch one.</li>
     <li><strong>MCP-native.</strong> The UI, agents, and any Claude/Codex/local-model client talk to one unified object model over one API. See <a href="/docs/what-is-mcp-native/">what is MCP-native?</a></li>
-    <li><strong>Self-host always free.</strong> Pay only for your own infrastructure and model usage. See <a href="/docs/self-hosted-ai-workspace/">self-hosted AI workspace</a> for the full self-host story.</li>
+    <li><strong>Run it on your own infrastructure.</strong> Technical teams can run the open-source version themselves. See <a href="/docs/self-hosted-ai-workspace/">self-hosted AI workspace</a> for the operational side.</li>
     <li><strong>Human-gated loops.</strong> Agents bring the signal; humans keep the taste points. Bounded by close conditions and promote gates, not open-ended chat.</li>
   </ul>
   <p>Want the short version of what Maskin is and who builds it? Read the Maskin Team&rsquo;s <a href="/deck/">intro deck</a>.</p>
 
   <h2>Not sure which page fits?</h2>
-  <p>Start with the head-to-head that names the tool you&rsquo;re already paying for. If you&rsquo;re on Jira or Linear and the pain is per-seat cost plus a summariser bolted on a ticket, read the <a href="/alternatives/open-source-jira-alternative/">Jira alternative</a>. If you&rsquo;re on Notion and the pain is docs-as-CMS with agents that only annotate pages, read the <a href="/alternatives/open-source-notion-alternative/">Notion alternative</a>. If you&rsquo;re evaluating 11x/Artisan/SalesForge, read the <a href="/alternatives/open-source-ai-sdr/">AI SDR page</a>. If you&rsquo;re shipping past Codex/Claude Code and want the loop past the merged PR, read the <a href="/alternatives/open-source-alternative-to-codex/">Codex alternative</a>. If you&rsquo;re weighing a desktop knowledge-work agent like Claude Cowork and want an open-source option, read the <a href="/alternatives/claude-cowork/">Claude Cowork alternative</a>. If you&rsquo;re shopping the wider OSS agent field and don&rsquo;t know which category fits, start with the <a href="/alternatives/self-hosted-ai-agents/">field survey of self-hosted AI agent repos</a> &mdash; it splits the 2026 landscape into the four categories buyers actually filter on. If you&rsquo;re surveying the twelve 2026 OSS control planes, read the <a href="/alternatives/self-hosted-ai-agents/">self-hosted control plane</a> page. If you&rsquo;re choosing a coding agent to install rather than a control plane to run a fleet of them, <a href="/alternatives/open-source-ai-coding-agent/">the open-source AI coding agent shortlist</a> sorts the runtimes, control planes, and product workspaces into three tiers. If you&rsquo;re already on n8n and wondering what else is out there, the <a href="/alternatives/n8n/">n8n alternative</a> page sorts the options into four shapes and says when to stay put. If you&rsquo;re running Paperclip&rsquo;s org chart of AI employees and wondering whether the shape still fits, the <a href="/alternatives/paperclip/">Paperclip alternative</a> page sorts the options into five shapes and says when Paperclip is the better call. If you&rsquo;re a product team weighing Productboard, the <a href="/alternatives/productboard/">Productboard alternative</a> page sorts the options by the job you&rsquo;re missing and says when to stay put.</p>
+  <p>Start with the head-to-head that names the tool you&rsquo;re already paying for. If you&rsquo;re on Jira or Linear and the pain is per-seat cost plus a summariser bolted on a ticket, read the <a href="/alternatives/open-source-jira-alternative/">Jira alternative</a>. If you&rsquo;re on Notion and the pain is docs-as-CMS with agents that only annotate pages, read the <a href="/alternatives/open-source-notion-alternative/">Notion alternative</a>. If you&rsquo;re evaluating 11x/Artisan/SalesForge, read the <a href="/alternatives/open-source-ai-sdr/">AI SDR page</a>. If you&rsquo;re shipping past Codex/Claude Code and want the loop past the merged PR, read the <a href="/alternatives/open-source-alternative-to-codex/">Codex alternative</a>. If you&rsquo;re weighing a desktop knowledge-work agent like Claude Cowork and want an open-source option, read the <a href="/alternatives/claude-cowork/">Claude Cowork alternative</a>. If you&rsquo;re shopping the wider OSS agent field and don&rsquo;t know which category fits, start with the <a href="/alternatives/self-hosted-ai-agents/">field survey of self-hosted AI agent repos</a> &mdash; it splits the 2026 landscape into the four categories buyers actually filter on. If you&rsquo;re surveying the twelve 2026 OSS control planes, read the <a href="/alternatives/self-hosted-ai-agents/">self-hosted control plane</a> page. If you&rsquo;re choosing a coding agent to install rather than a control plane to run a fleet of them, <a href="/alternatives/open-source-ai-coding-agent/">the open-source AI coding agent shortlist</a> sorts the runtimes, control planes, and product workspaces into three tiers. If you&rsquo;re already on n8n and wondering what else is out there, the <a href="/alternatives/n8n/">n8n alternative</a> page sorts the options into four shapes and says when to stay put. If you&rsquo;re running Paperclip&rsquo;s org chart of AI employees and wondering whether the shape still fits, the <a href="/alternatives/paperclip/">Paperclip alternative</a> page sorts the options into five shapes and says when Paperclip is the better call. If you&rsquo;re a product team weighing Productboard, the <a href="/alternatives/productboard/">Productboard alternative</a> page sorts the options by the job you&rsquo;re missing and says when to stay put. If your interviews live in Dovetail, the <a href="/alternatives/dovetail/">Dovetail alternative</a> page compares research analysis with a connected decision record.</p>
 
     <div class="post-cta">
       <h2>Getting started is free</h2>
-      <p>Self-host today, or take a hosted trial and browse the <a href="/docs/">full docs</a> &mdash; starting with the <a href="/docs/what-is-an-agentic-workspace/">agentic-workspace guide</a> &mdash; while you decide.</p>
+      <p>Self-host today, or start on a hosted plan and browse the <a href="/docs/">full docs</a> &mdash; starting with the <a href="/docs/what-is-an-agentic-workspace/">agentic-workspace guide</a> &mdash; while you decide.</p>
       <div class="post-cta__actions">
         <a class="btn-primary" href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener">Self-host on GitHub</a>
-        <a class="btn-secondary" href="https://meshfirm.com/bookmagnus" target="_blank" rel="noopener">Book a hosted trial</a>
+        <a class="btn-secondary" href="https://meshfirm.com/bookmagnus" target="_blank" rel="noopener">Book a call</a>
       </div>
     </div>
   </main>

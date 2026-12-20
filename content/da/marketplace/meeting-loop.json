@@ -1,0 +1,24 @@
+{
+  "fields": {
+    "out": "da/moedeindsigt/index.html",
+    "lang": "da",
+    "og_locale": "da_DK",
+    "canonical_path": "da/moedeindsigt/",
+    "home_href": "/da/",
+    "hub_href": "/da/marketplace/"
+  },
+  "strings": {
+    "title_tag": "Meeting Insights: gør møder til handling | Maskin",
+    "description": "Kør Meeting Insights i Maskin, så teamet får fulgt op på det, der bliver lovet på møder. Maskin holder styr på aftaler og følger op på dem.",
+    "og_title": "Gør hvert møde til arbejde, der bliver gjort.",
+    "tw_title": "Gør hvert møde til arbejde, der bliver gjort.",
+    "og_image": "og-image.png",
+    "og_image_alt": "Maskin",
+    "date_published": "2026-12-09T00:00:00Z",
+    "date_modified": "2026-12-09T00:00:00Z",
+    "ld.headline": "Gør hvert møde til arbejde, der bliver gjort.",
+    "ld.name": "Gør hvert møde til arbejde, der bliver gjort.",
+    "ld.crumb_flow": "Meeting Insights-flowet",
+    "ld.description": "Kør Meeting Insights i Maskin, så teamet får fulgt op på det, der bliver lovet på møder. Maskin holder styr på aftaler og følger op på dem."
+  }
+}

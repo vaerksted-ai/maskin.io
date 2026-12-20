@@ -29,6 +29,23 @@ const SLUG_RE = /^\/(da|sv)\/([a-z0-9]+(-[a-z0-9]+)*\/)?$/;
 // Spec pattern, with the trailing word boundary made Unicode-aware: a plain \b treats the
 // Danish ae/oe/aa letters as non-word, so "§ 10 kræver" would read as a price in kr.
 const PRICE_RE = /(\$|€|£)\s?\d|\d\s?(kr\.?|SEK|DKK|EUR|USD)(?![\p{L}\p{N}])/u;
+// The approved ladder (closed 14 Dec 2026) may appear in the pricing block and in the FAQ cost
+// answer, which repeats the same numbers in text and in its JSON-LD twin. Scoped to those two
+// sections and to these exact amounts, so prose elsewhere still fails. 29 kr and 59 kr are the
+// product rungs, and 50 kr is the trial and credit minimum. Danish pages may use the Danish
+// thousands separator (4.995 kr) and Swedish pages a non-breaking space (4 995 kr), so all forms are listed.
+const APPROVED_PLAN_PRICES = ['0 kr', '179 kr', '29 kr', '349 kr', '50 kr', '59 kr', '995 kr', '1,295 kr', '1.295 kr', '4,995 kr', '4.995 kr', '11,940 kr', '11.940 kr', '4 995 kr', '1 295 kr', '11 940 kr', '0 DKK', '179 DKK', '349 DKK', '50 DKK', '995 DKK', '4 995 DKK', '1 295 DKK', '11 940 DKK'];
+const PRICE_SECTION_RE = /<section\b[^>]*\bid\s*=\s*["'](?:pricing|faq)["'][^>]*>[\s\S]*?<\/section>/gi;
+// The lookbehind stops an approved amount from matching inside a longer number: without it "1.349 kr"
+// or "1995 kr" would be read as "349 kr" or "995 kr" and slip past the check that they are not on the ladder.
+const APPROVED_PRICE_RE = new RegExp(
+  '(?<![\\d.,])(?:' + APPROVED_PLAN_PRICES
+    .slice()
+    .sort((a, b) => b.length - a.length)
+    .map((s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s?'))
+    .join('|') + ')',
+  'giu',
+);
 // Live pieces needed (besides the hub) before a language may show in header, nav or switcher.
 const NAV_MIN_PAGES = { da: 2, sv: 1 };
 // How llms.txt names each language section (heading must contain one of these words).
@@ -448,10 +465,24 @@ export function lint(opts = {}) {
   // ---- L12 banned strings and prices
   const bannedRes = banned.map((b) => [b, new RegExp(`(?<![\\p{L}\\p{N}])${b.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}\\p{N}])`, 'iu')]);
   for (const p of live) {
-    const text = visibleText(html.get(p.path));
+    const raw = html.get(p.path);
+    const text = visibleText(raw);
     for (const [b, re] of bannedRes) if (re.test(text)) err('L12', p.path, `contains banned string "${b}"`);
-    const price = text.match(PRICE_RE);
+    // The pricing block and the FAQ cost answer may carry the approved ladder; every other price is
+    // still an error. Prices are checked in visible copy only: a JSON-LD block mirrors the visible
+    // answer, and scripts_build_home.test.mjs asserts the two are identical, so the structured twin
+    // is not scanned here.
+    const body = clean(raw).replace(/<script\b[^>]*type\s*=\s*["']application\/ld\+json["'][^>]*>[\s\S]*?<\/script>/gi, ' ');
+    const allowed = [...body.matchAll(PRICE_SECTION_RE)].map((m) => m[0]);
+    let restHtml = body;
+    for (const s of allowed) restHtml = restHtml.replace(s, ' ');
+    const price = decodeEntities(restHtml.replace(/<[^>]+>/g, ' ')).match(PRICE_RE);
     if (price) err('L12', p.path, `contains a price pattern "${price[0]}"`);
+    for (const s of allowed) {
+      const sectionText = decodeEntities(s.replace(/<[^>]+>/g, ' '));
+      const unapproved = sectionText.replace(APPROVED_PRICE_RE, ' ').match(PRICE_RE);
+      if (unapproved) err('L12', p.path, `contains a price pattern "${unapproved[0]}" outside the approved plan ladder`);
+    }
   }
 
   // ---- L13 draft leftovers

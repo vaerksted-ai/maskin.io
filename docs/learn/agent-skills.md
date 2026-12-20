@@ -5,11 +5,11 @@
 This page covers what agent skills are, where the format came from, what lives inside a skill folder, how skills differ from tools and prompts and MCP servers, how to write your first one, and how skills appear inside a Maskin workspace.
 > ✓
 > **Key takeaways**
-> An **agent skill** is a folder containing a `SKILL.md` file. The file opens with YAML frontmatter carrying a `name` and a `description`; everything else in the folder is optional supporting material.
-> Anthropic introduced the format in **October 2025**, and the specification is published openly at `agentskills.io/specification`.
-> Skills load in **three levels**: name and description first, the body of `SKILL.md` when a task matches, and bundled files only when the agent reaches for them. A one-line description can unlock a long playbook without that playbook sitting in context.
-> A skill is not a tool, a prompt, an MCP server, or a workflow. Each of those is a different layer; the skill is the reusable judgment you author and attach.
-> Inside a Maskin workspace, a skill is a **component of a loop**, never a top-level surface. You attach it to an agent working inside a loop, and it can fire when typed workspace state changes.
+> - An **agent skill** is a folder containing a `SKILL.md` file. The file opens with YAML frontmatter carrying a `name` and a `description`; everything else in the folder is optional supporting material.
+> - Anthropic introduced the format in **October 2025**, and the specification is published openly at `agentskills.io/specification`.
+> - Skills load in **three levels**: name and description first, the body of `SKILL.md` when a task matches, and bundled files only when the agent reaches for them. A one-line description can unlock a long playbook without that playbook sitting in context.
+> - A skill is not a tool, a prompt, an MCP server, or a workflow. Each of those is a different layer; the skill is the reusable judgment you author and attach.
+> - Inside a Maskin workspace, a skill is a **component of a loop**, never a top-level surface. You attach it to an agent working inside a loop, and it can fire when typed workspace state changes.
 
 ## What are agent skills?
 An agent skill is a portable, self-contained instruction folder. Point an agent at the folder and it learns a capability without you changing the model, the tool list, or the surrounding application. The agent decides when to use it by reading one sentence: the `description` in the frontmatter.
@@ -68,7 +68,7 @@ Looking for where to find skills? Most results for “agent skills marketplace�
 ## A live example: skills that fire on workspace state
 In Maskin, skills are attached to an agent working inside a loop. They are not a top-level section of their own. The Marketplace lists loops; agents, MCP servers, and skills appear as the “built with” components of a loop listing.
 What makes the skill primitive in a Maskin workspace different from a folder you paste into a chat is the thing it can react to. A workspace-attached skill can fire against typed state in the object graph: an object entering a status, a field changing value, or an @mention landing on an object. The skill is not something an agent happens to have loaded; it is something that runs when the workspace reaches a state it was written for.
-Concretely, a skill attached to a discovery agent might fire when an interview note object moves to `ready`. It reads that object, applies the team’s synthesis template, and writes a drafted insight back to the graph. The next agent to work on the same topic reads from the same typed state, so the skill’s output is not stranded in a chat transcript. Voice works the same way: in the [LinkedIn content loop](/marketplace/linkedin-content/), each account’s voice is a skill the loop applies to every draft, and its owner signs it off before anything posts in that voice.
+Concretely, a skill attached to a discovery agent might fire when an interview note object moves to `ready`. It reads that object, applies the team’s synthesis template, and writes a drafted insight back to the graph. The next agent to work on the same topic reads from the same typed state, so the skill’s output is not stranded in a chat transcript. Craft rules work the same way: in the [content marketing flow](/marketplace/content-marketing/), skills for how a post travels and what a good post is are attached to the agents that write and check every post, and an account with no real voice samples gets no written posts.
 That is the difference between a skill as a document and a skill as a working part. Both use the same folder format. One is loaded by hand; the other is wired into the place the work actually happens. The [stateful orchestration substrate](/docs/what-is-a-stateful-orchestration-substrate/) is what carries that typed state between agents, and the [closed-loop workspace](/docs/closed-loop-workspace/) is the shape the whole arrangement forms. How skills, loops, orchestration frameworks and control planes stack is covered in [the coordination-layer guide](/docs/learn/agent-orchestration/).
 
 ## Are agent skills an open standard?
@@ -110,6 +110,10 @@ They are different layers, and the two are often confused. MCP is the protocol t
 4. **addyosmani/agent-skills** (GitHub). [github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills). A production-grade reference collection of working skills — the top-ranking page on the “agent skills” SERP. [↩](#fnref4)
 5. **Maskin**, *Agent skills vs MCP vs cursor rules vs workflows*. [maskin.io/docs/agent-skills-vs-mcp-vs-cursor-rules-vs-workflows](/docs/agent-skills-vs-mcp-vs-cursor-rules-vs-workflows/). The sister page that walks the layer comparison in full. [↩](#fnref5)
 Read next
+- [Agent skills vs MCP vs cursor rules vs workflows](/docs/agent-skills-vs-mcp-vs-cursor-rules-vs-workflows/): Four layers, not a two-way fight — protocol, packaged capability, behavioural directives, and orchestration.
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone — the object of work is the workspace, not the chat.
+- [The closed-loop workspace](/docs/closed-loop-workspace/): Where agent work stops being a chat and becomes a loop with a trigger, gates, and a close condition.
+- [Stateful orchestration substrate](/docs/what-is-a-stateful-orchestration-substrate/): The shared typed store that carries state between stateless agents — what a workspace-attached skill fires against.
 
 ## Author the skill once, attach it to a loop
-Maskin is the open-source, MCP-native workspace where skills are components of a loop, not a surface of their own — attached to an agent, firing on typed workspace state, with the output landing back on the object graph. Apache 2.0, self-hostable.
+Maskin is the open-source, MCP-native workspace where skills are components of a loop, not a surface of their own — attached to an agent, firing on typed workspace state, with the output landing back on the object graph. Apache 2.0, open source.

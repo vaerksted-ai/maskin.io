@@ -63,7 +63,7 @@ shell.tail: t1
 
     <h2>Agent sessions fail to start</h2>
     <ul>
-      <li><strong>Runtime:</strong> sessions run in microVMs (microsandbox and libkrun) on an agent server, and there is no fallback without that runtime, so confirm the agent server is up and running it. In local development only, sessions start through <code>/var/run/docker.sock</code>, so confirm it's mounted into the app container.</li>
+      <li><strong>Runtime:</strong> sessions run in isolated sandboxes on an agent server, so confirm the agent server is up. If you run Maskin yourself and sessions start through <code>/var/run/docker.sock</code>, confirm it's mounted into the app container.</li>
       <li><strong>Image missing:</strong> the <code>agent-base</code> image must be built/pulled. In production, set <code>AGENT_BASE_IMAGE</code> to a full registry path (e.g. <code>yourorg/agent-base:latest</code>), not the local <code>:latest</code> tag.</li>
       <li><strong>Scaling out:</strong> if you use <code>AGENT_SERVERS</code>, check each server is reachable and its <code>AGENT_SERVER_SECRET</code> matches.</li>
     </ul>

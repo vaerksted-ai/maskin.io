@@ -1,0 +1,24 @@
+{
+  "fields": {
+    "out": "marketplace/customer-voice/index.html",
+    "lang": "en",
+    "og_locale": "en_US",
+    "canonical_path": "marketplace/customer-voice/",
+    "home_href": "/",
+    "hub_href": "/marketplace/"
+  },
+  "strings": {
+    "title_tag": "Customer Voice: hear customers without the inbox &mdash; Maskin",
+    "description": "Run Customer voice in Maskin so your team can make product decisions from customer feedback while Maskin reads and files messages without replying.",
+    "og_title": "Hear your customers without reading every inbox.",
+    "tw_title": "Hear your customers without reading every inbox.",
+    "og_image": "og-image-customer-voice.png",
+    "og_image_alt": "Hear your customers without reading every inbox. The customer voice flow.",
+    "date_published": "2026-11-18T00:00:00Z",
+    "date_modified": "2026-11-18T00:00:00Z",
+    "ld.headline": "Hear your customers without reading every inbox.",
+    "ld.name": "Hear your customers without reading every inbox.",
+    "ld.crumb_flow": "The customer voice flow",
+    "ld.description": "Run Customer voice in Maskin so your team can make product decisions from customer feedback while Maskin reads and files messages without replying."
+  }
+}

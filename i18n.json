@@ -4,7 +4,18 @@
     "sv": { "locale": "sv_SE", "hub": "/sv/", "enabled": true, "nav": false }
   },
   "groups": {
-    "home": { "en": "/", "da": "/da/", "sv": "/sv/" }
+    "home": { "en": "/", "da": "/da/", "sv": "/sv/" },
+    "accounting": { "en": "/marketplace/accounting/", "da": "/da/bogforing/" },
+    "marketplace": { "en": "/marketplace/", "da": "/da/marketplace/" },
+    "supplier-watch": { "en": "/marketplace/supplier-watch/", "da": "/da/leverandoerovervaagning/" },
+    "customer-voice": { "en": "/marketplace/customer-voice/", "da": "/da/kundernes-stemme/" },
+    "meeting-loop": { "en": "/marketplace/meeting-loop/", "da": "/da/moedeindsigt/" },
+    "product-release": { "en": "/marketplace/product-release/", "da": "/da/produktudgivelse/" },
+    "product-usage": { "en": "/marketplace/product-usage/", "da": "/da/produktanalytik/" },
+    "presentation-designer": { "en": "/marketplace/presentation-designer/", "da": "/da/praesentationsdesigner/" },
+    "lead-qualification": { "en": "/marketplace/lead-qualification/", "da": "/da/leadkvalificering/" },
+    "outbound": { "en": "/marketplace/outbound/", "da": "/da/outbound/" },
+    "municipalities": { "en": "/solutions/municipalities/", "da": "/kommuner/" }
   },
   "pages": [
     {
@@ -29,10 +40,122 @@
       "hidden_note": "Hidden from search 30 Oct 2026 (take-down list). Redirect decision on 29 Nov 2026; remove hidden and restore the sitemap line to undo."
     },
     {
+      "path": "/da/saet-stroem/",
+      "lang": "da",
+      "kind": "native",
+      "keyword": "webinar for virksomheder"
+    },
+    {
+      "path": "/da/konkurrentanalyse/",
+      "lang": "da",
+      "kind": "native",
+      "keyword": "konkurrentanalyse"
+    },
+    {
+      "path": "/da/bogforing/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "bilag som udkast",
+      "lang_group": "accounting"
+    },
+    {
       "path": "/da/ai-agenter/",
       "lang": "da",
       "kind": "native",
       "keyword": "ai agenter"
+    },
+    {
+      "path": "/da/marketplace/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "digitale medarbejdere marketplace",
+      "lang_group": "marketplace",
+      "follows": "/marketplace/",
+      "checked_on": "2026-12-08"
+    },
+    {
+      "path": "/da/leverandoerovervaagning/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "leverandørovervågning",
+      "lang_group": "supplier-watch",
+      "follows": "/marketplace/supplier-watch/",
+      "checked_on": "2026-12-08"
+    },
+    {
+      "path": "/da/kundernes-stemme/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "kundernes stemme",
+      "lang_group": "customer-voice",
+      "follows": "/marketplace/customer-voice/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "path": "/da/moedeindsigt/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "mødeindsigt",
+      "lang_group": "meeting-loop",
+      "follows": "/marketplace/meeting-loop/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "path": "/da/produktudgivelse/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "produktudgivelse",
+      "lang_group": "product-release",
+      "follows": "/marketplace/product-release/",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "path": "/da/produktanalytik/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "produktanalytik",
+      "lang_group": "product-usage",
+      "follows": "/marketplace/product-usage/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "path": "/da/praesentationsdesigner/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "præsentationsdesigner",
+      "lang_group": "presentation-designer",
+      "follows": "/marketplace/presentation-designer/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "path": "/da/leadkvalificering/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "leadkvalificering",
+      "lang_group": "lead-qualification",
+      "follows": "/marketplace/lead-qualification/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "path": "/da/outbound/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "outbound",
+      "lang_group": "outbound",
+      "follows": "/marketplace/outbound/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "path": "/da/taerskelvaerdier-udbud/",
+      "lang": "da",
+      "kind": "native",
+      "keyword": "tærskelværdier udbud"
+    },
+    {
+      "path": "/da/ai-storskalaprojekter/",
+      "lang": "da",
+      "kind": "native",
+      "keyword": "ai storskalaprojekter"
     },
     {
       "path": "/da/ai-vaerktoejer/",
@@ -65,6 +188,11 @@
     "small-business",
     "deck",
     "deck/virksomheder",
+    "guide",
+    "guide/virksomheder",
+    "rapport",
+    "rapport/produktionsvirksomhed",
+    "rapport/ai-modenhed",
     "docs/open-source-jira-alternative",
     "marketplace/content-calendar/content-calendar-template.html",
     "404.html",
@@ -85,6 +213,20 @@
   ],
   "external_paths": [
     "/bookseb",
-    "/signup"
+    "/login",
+    "/signup",
+    "/install/accounting-loop",
+    "/install/content-marketing-loop",
+    "/install/customer-voice-loop",
+    "/install/knowledge-wiki-loop",
+    "/install/market-competitor-watch-loop",
+    "/install/meeting-loop",
+    "/install/presentation-designer",
+    "/install/product-delivery-loop",
+    "/install/product-discovery-loop",
+    "/install/product-release-loop",
+    "/install/product-usage-loop",
+    "/install/signal-intake-flow",
+    "/install/supplier-watch-loop"
   ]
 }

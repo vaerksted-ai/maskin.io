@@ -7,6 +7,7 @@
   var NAV = [
     { title: "Getting started", items: [
       { label: "Get started", href: "/docs/get-started/" },
+      { label: "Connect your AI tool", href: "/docs/connect-ai-tools/", nested: true },
       { label: "Self-hosted setup", href: "/docs/get-started/self-hosted/", nested: true },
       { label: "Quickstart tutorial", href: "/docs/quickstart/" }
     ]},
@@ -19,12 +20,14 @@
       { label: "The outbound loop", href: "/marketplace/outbound/", nested: true },
       { label: "The lead qualification loop", href: "/marketplace/lead-qualification/", nested: true },
       { label: "The LLM knowledge wiki loop", href: "/marketplace/knowledge-wiki/", nested: true },
-      { label: "The LinkedIn content loop", href: "/marketplace/linkedin-content/", nested: true },
-      { label: "The content calendar", href: "/marketplace/content-calendar/", nested: true },
+      { label: "The content marketing flow", href: "/marketplace/content-marketing/", nested: true },
+      { label: "Presentation Designer", href: "/marketplace/presentation-designer/", nested: true },
+      { label: "Supplier Watch", href: "/marketplace/supplier-watch/", nested: true },
       { label: "The product delivery loop", href: "/marketplace/product-delivery/", nested: true },
       { label: "Månedens bilag (dansk)", href: "/marketplace/accounting/", nested: true },
       { label: "AI customer feedback loop", href: "/loops/ai-customer-feedback-loop/", nested: true },
-      { label: "The competitive intelligence loop", href: "/marketplace/competitive-intelligence/", nested: true },
+      { label: "Competitor watch", href: "/marketplace/competitor-watch/", nested: true },
+      { label: "Signal Intake", href: "/marketplace/signal-intake/", nested: true },
       { label: "Competitive intelligence loop: how it works", href: "/loops/competitive-intelligence/", nested: true },
       { label: "Loops that graduate: the trust ladder", href: "/loops/loops-that-graduate/", nested: true },
       // TEMP-SWAP (task 9bf88671): /marketplace/product-discovery/ + "The product discovery loop"
@@ -51,6 +54,7 @@
     ]},
     { title: "Articles", items: [
       { label: "What is an agentic workspace?", href: "/docs/what-is-an-agentic-workspace/" },
+      { label: "What is Maskin?", href: "/docs/what-is-maskin/", nested: true },
       { label: "What is MCP-native?", href: "/docs/what-is-mcp-native/" },
       { label: "MCP-native workspace", href: "/docs/mcp-native-workspace/", nested: true },
       { label: "What is a stateful orchestration substrate?", href: "/docs/what-is-a-stateful-orchestration-substrate/" },
@@ -58,6 +62,8 @@
       { label: "Ambient agent workspace", href: "/docs/ambient-agent-workspace/" },
       { label: "Agent Inbox", href: "/docs/agent-inbox/", nested: true },
       { label: "Composable AI agents vs AI employees", href: "/docs/composable-ai-agents-vs-ai-employees/" },
+      { label: "How Maskin runs on digital employees", href: "/docs/learn/digital-employees/", nested: true },
+      { label: "Hire an AI employee", href: "/docs/learn/hire-an-ai-employee/" },
       { label: "Human in the loop", href: "/docs/learn/human-in-the-loop/" },
       { label: "Human in the loop AI", href: "/docs/learn/human-in-the-loop-ai/", nested: true },
       { label: "What are agent skills?", href: "/docs/learn/agent-skills/" },
@@ -111,16 +117,20 @@
       { label: "Paperclip alternative", href: "/alternatives/paperclip/" },
       { label: "OpenClaw alternative", href: "/alternatives/openclaw/" },
       { label: "Productboard alternative", href: "/alternatives/productboard/" },
+      { label: "Dovetail alternative", href: "/alternatives/dovetail/" },
       { label: "Open source AI agents", href: "/alternatives/open-source-ai-agents/" }
     ]},
     { title: "Dansk", items: [
-      { label: "AI-automatisering", href: "/da/ai-automatisering/" }
+      { label: "AI-automatisering", href: "/da/ai-automatisering/" },
+      { label: "Tærskelværdier og udbud", href: "/da/taerskelvaerdier-udbud/" },
+      { label: "Sæt strøm til din forretning", href: "/da/saet-stroem/" },
+      { label: "Få kvitteringer ind som udkast", href: "/da/bogforing/" }
     ]}
   ];
 
   var LOGO = '<svg width="26" height="26" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
-    '<rect width="80" height="80" rx="14" fill="#111110"/>' +
-    '<path d="M17 60 L17 20 L40 46 L63 20 L63 60" stroke="#FAFAF8" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter" fill="none"/>' +
+    '<rect width="80" height="80" rx="14" fill="#10131a"/>' +
+    '<path d="M17 60 L17 20 L40 46 L63 20 L63 60" stroke="#ffffff" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter" fill="none"/>' +
     '</svg>';
 
   var TOGGLE = '<button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode">' +

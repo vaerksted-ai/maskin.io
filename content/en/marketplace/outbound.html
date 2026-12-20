@@ -1,0 +1,98 @@
+  <style>
+      .waitlist { display: flex; gap: .6rem; flex-wrap: wrap; padding: 1.25rem; border: 1px solid var(--rule); border-radius: 12px; background: var(--surface); margin: 0 0 .5rem; }
+      .waitlist__input { flex: 1 1 240px; padding: .7rem .9rem; border: 1px solid var(--rule); border-radius: 8px; font: inherit; background: var(--linen); color: var(--ink); }
+      .waitlist__input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+      .waitlist__submit { padding: .7rem 1.1rem; border-radius: 8px; border: 0; background: var(--ink); color: var(--linen); font-family: var(--ff-display); font-weight: 600; cursor: pointer; }
+      .waitlist__submit:hover { background: var(--ink-2); }
+      .waitlist__status { flex: 1 1 100%; margin: .5rem 0 0; font-family: var(--ff-mono); font-size: .82rem; color: var(--ink-3); min-height: 1.2em; }
+      .waitlist__fallback { font-size: .85rem; color: var(--ink-3); margin: 0 0 2rem; }
+      .waitlist__challenge { flex: 1 1 100%; margin: .25rem 0 0; min-height: 65px; }
+      .waitlist__consent { flex: 1 1 100%; display: flex; gap: .55rem; align-items: flex-start; font-size: .88rem; color: var(--ink-2); margin: .25rem 0 0; line-height: 1.4; }
+      .waitlist__consent input[type=checkbox] { margin-top: .25rem; accent-color: var(--accent); flex: 0 0 auto; }
+      .waitlist__consent a { color: inherit; text-decoration: underline; }
+      .waitlist__status[data-tone=error] { color: var(--accent, #b04747); }
+      .waitlist__status[data-tone=success] { color: var(--ink); }
+      .positioning-line { font-family: var(--ff-serif); font-size: 1.15rem; font-style: italic; color: var(--ink-2); margin: 1.75rem 0 2.5rem; border-left: 3px solid var(--accent); padding: .25rem 0 .25rem 1rem; }
+      .primitives { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin: 1.5rem 0 3rem; }
+      .primitive { padding: 1.25rem; border: 1px solid var(--rule); border-radius: 12px; background: var(--surface); }
+      .primitive__name { font-family: var(--ff-display); font-weight: 600; font-size: 1.05rem; margin: 0 0 .5rem; color: var(--ink); }
+      .primitive__def { font-size: .9rem; color: var(--ink-2); margin: 0; line-height: 1.55; }
+      .visually-hidden { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); border:0; }
+    </style>
+  <nav class="mp-crumb" aria-label="Breadcrumb"><a href="/marketplace/">Marketplace</a><span aria-hidden="true">/</span><a href="/marketplace/#sales">Sales</a><span aria-hidden="true">/</span><span>The outbound flow</span></nav>
+  <header class="mp-hero">
+    <div class="mp-hero__text">
+      <div class="mp-kind"><span class="mp-ico" aria-hidden="true">OU</span><span>Flow &middot; Sales</span></div>
+      <h1>Run outbound that closes on a booked call, not a queue drained.</h1>
+      <p class="mp-lead">A digital employee researches accounts, writes a personal first message, sends it, routes replies, and closes the flow on a booked call or clean disqualify.</p>
+      
+      <p class="mp-note">This flow can't be installed yet. In the meantime, <a href="/signup">try Maskin</a>.</p>
+    </div>
+  </header>
+  <div class="mp-body">
+    <nav class="mp-toc" aria-label="On this page"><span class="mp-toc__title">On this page</span><a href="#what-a-cold-email-flow-gets-you">What a cold email flow gets you</a><a href="#the-seven-step-cold-email-flow">The seven-step cold email flow</a><a href="#what-this-flow-is-built-with">What this flow is built with</a><a href="#cold-email-vs-outbound-sales-when-the-cl">Cold email vs outbound sales: when the closed AI SDR SaaS is still the right answer</a><a href="#next">Read next</a></nav>
+    <div class="mp-main doc-content">
+  <section class="mp-sec mp-intro">
+    <p>The outbound flow closes on the outcome (call booked, or a clean disqualify), not the activity (emails queued). A signal fires it &mdash; an in-ICP hire, a funding round, a jobs post. A digital employee researches the account, drafts the sequence, tracks replies, and either books the call or archives the lead. Every touchpoint stays typed against the same account object, so nothing is retyped between the enrichment tool, the sender, and the CRM.</p>
+    <p class="positioning-line">For product-led teams whose first sales motion is founder-run or PM-run and can&rsquo;t afford a rep-shaped stack yet.</p>
+    <p class="loop-video-note">There is no walkthrough video for this flow yet.</p>
+  </section>
+  <section class="mp-sec">
+    <h2 id="what-a-cold-email-flow-gets-you">What a cold email flow gets you</h2>
+    <p>The outbound flow closes the gap between &ldquo;this account matched our ICP&rdquo; and &ldquo;a warm reply is in the account owner&rsquo;s inbox.&rdquo; A digital employee turns signals into booked calls or clean disqualifies by researching accounts, writing personal first messages, sending them, and routing replies to your sales team. The wedge over closed AI SDR SaaS isn&rsquo;t the model &mdash; it&rsquo;s the flow shape and the audit trail. The same workspace also runs the <a href="/marketplace/content-marketing/">content marketing flow</a>, which runs weekly posts for LinkedIn, Instagram, Facebook and YouTube alongside outreach.</p>
+    <ul>
+      <li><strong>Every prospect, message, and reply is a queryable row.</strong> The state lives on Maskin&rsquo;s typed object graph, not a vendor dashboard. That&rsquo;s the audit trail your GTM leader wants.</li>
+      <li><strong>The flow measures its own quality.</strong> It tracks how often <a href="/docs/learn/human-in-the-loop-ai/">a person</a> changes a draft before it sends. A 0% change rate means nobody is reading; above 20% means the model is off.</li>
+      <li><strong>The sender lane is your own.</strong> LinkedIn via Unipile&rsquo;s MCP, or a warmed email domain via Postmark or Resend &mdash; not a shared pool that gets your primary domain blacklisted when one prompt regression fires.</li>
+    </ul>
+  </section>
+  <section class="mp-sec">
+    <h2 id="the-seven-step-cold-email-flow">The seven-step cold email flow</h2>
+    <ol class="mp-steps">
+      <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body"><strong class="mp-step__title">Signal</strong> A prospect matches the ICP or a triggered event fires &mdash; a job change, a funding round, a competitor&rsquo;s customer showing account activity.</div></li>
+      <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body"><strong class="mp-step__title">Research</strong> An agent enriches the account and contact, pulls the last 90 days of public signal, drafts a hypothesis on why now.</div></li>
+      <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body"><strong class="mp-step__title">Draft</strong> An agent writes a first-touch message calibrated to the researched signal, in the sender&rsquo;s voice.</div></li>
+      <li class="mp-step mp-step--approval"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body"><strong class="mp-step__title">Draft check</strong> A person checks each draft, or a sample when volume calls for it, before it sends. The change rate is tracked over time.</div></li>
+      <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body"><strong class="mp-step__title">Send</strong> The message goes out through the sender lane (LinkedIn via Unipile, or a warmed email domain via Postmark or Resend).</div></li>
+      <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body"><strong class="mp-step__title">Reply routing</strong> Replies are classified as warm (route to the account owner as a booked-conversation candidate), objection (route back to the agent for the follow-up sequence), or unsubscribe (honour and suppress).</div></li>
+      <li class="mp-step mp-step--close"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body"><strong class="mp-step__title">Close</strong> A meeting booked, or the sequence exits without conversion after N touches. The outcome updates the flow&rsquo;s win-rate metrics.</div></li>
+      </ol>
+      <div class="mp-strip" aria-hidden="true"><div class="mp-strip__item"><div class="mp-strip__node"><span class="mp-step__n"></span><span>Signal</span></div></div><div class="mp-strip__item"><div class="mp-strip__node"><span class="mp-step__n"></span><span>Research</span></div></div><div class="mp-strip__item"><div class="mp-strip__node"><span class="mp-step__n"></span><span>Draft</span></div></div><div class="mp-strip__item mp-step--approval"><div class="mp-strip__node"><span class="mp-step__n"></span><span>Draft check</span></div></div><div class="mp-strip__item"><div class="mp-strip__node"><span class="mp-step__n"></span><span>Send</span></div></div><div class="mp-strip__item"><div class="mp-strip__node"><span class="mp-step__n"></span><span>Reply routing</span></div></div><div class="mp-strip__item mp-step--close"><div class="mp-strip__node"><span class="mp-step__n"></span><span>Close</span></div></div></div>
+      <p class="mp-legend">A person confirms the amber steps. The blue step marks the close condition.</p>
+  </section>
+  <section class="mp-sec">
+    <h2 id="what-this-flow-is-built-with">What this flow is built with</h2>
+    <p>Named the same on every flow page so the shape is portable. Below the fold on purpose &mdash; the flow is what closes; the primitives are just the parts. Inside a flow listing, agents / MCPs / skills appear as &ldquo;built with&rdquo; components of the flow, never as top-level marketplace sections of their own.</p>
+    <div class="primitives">
+      <div class="primitive">
+        <p class="primitive__name">Flow</p>
+        <p class="primitive__def">A closed cycle: something fires it (a signal, a schedule, a click), agents do the work, each is accountable for its own job, and it ends on a concrete outcome &mdash; not on <em>done for now</em>. Every listing on the Marketplace is a flow. Maskin flows carry typed outcomes and verdicts that persist across tools, not a scheduled run inside one product.</p>
+      </div>
+      <div class="primitive">
+        <p class="primitive__name">Agent</p>
+        <p class="primitive__def">A named role a model performs &mdash; an SEO analyst, a discovery synthesizer, an outbound writer. Not an <em>AI teammate</em>: a role with a job description, tools it can use, and gates it has to pass before its work leaves the workspace.</p>
+      </div>
+      <div class="primitive">
+        <p class="primitive__name">MCP</p>
+        <p class="primitive__def">The wire an agent uses to reach the tools your team already uses &mdash; the CRM, the docs, the inbox, the analytics. If a human on your team can log in and click, an MCP-native agent can be given the same access under the same gates.</p>
+      </div>
+      <div class="primitive">
+        <p class="primitive__name">Skill</p>
+        <p class="primitive__def">A packaged capability you attach to an agent &mdash; <em>draft a follow-up in our voice</em>, <em>summarize a customer call against our discovery template</em>. Skills are the reusable pieces of judgment your team is already building without realising it.</p>
+      </div>
+    </div>
+    <p>Full concept map: <a href="/docs/agent-skills-vs-mcp-vs-cursor-rules-vs-workflows/">Agent skills vs MCP vs cursor rules vs workflows</a> explains where each layer belongs. Concrete step-by-step build: <a href="/docs/how-to-build-ai-sdr-loop/">How to build an AI SDR flow in Maskin</a>. Honest OSS landscape: <a href="/alternatives/open-source-ai-sdr/">Open source AI SDR</a>.</p>
+  </section>
+  <section class="mp-sec">
+    <h2 id="cold-email-vs-outbound-sales-when-the-cl">Cold email vs outbound sales: when the closed AI SDR SaaS is still the right answer</h2>
+    <p>Your team needs to own deliverability and prompt quality to run an AI SDR well. If it cannot own both, a service contract from a closed AI SDR vendor can cover that work, and 11x, Artisan, Qualified, SalesForge, and AiSDR are all reasonable answers. The flow wins when the team already runs its own outbound stack and would rather own the state than rent it. Both answers are defensible; pretending otherwise is what makes most OSS-alt content read as sales copy. Outbound also assumes someone has already decided which accounts are worth a message; for the inbound side of the same question, the <a href="/marketplace/lead-qualification/">lead qualification flow</a> reads each lead and passes only the ones worth a rep&rsquo;s time.</p>
+  </section>
+  
+  <section class="mp-sec"><h2 id="next">Read next</h2>
+    <ul class="mp-next" style="--mp-read:'Read \2192'">
+      <li><a class="mp-next__name" href="/docs/how-to-build-ai-sdr-loop/">How to build an AI SDR flow</a><span class="mp-next__short">The seven-step concrete build for running an AI SDR flow on Maskin's typed object graph.</span></li>
+      <li><a class="mp-next__name" href="/alternatives/open-source-ai-sdr/">Open source AI SDR</a><span class="mp-next__short">Honest map of the six OSS AI SDR repos and the cost split against closed SaaS.</span></li>
+      <li><a class="mp-next__name" href="/marketplace/seo-publishing/">The SEO publishing flow</a><span class="mp-next__short">Keyword bracket to indexed rank on your own site, without hand-writing HTML.</span></li>
+    </ul></section>
+    </div>
+  </div>

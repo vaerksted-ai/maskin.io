@@ -43,7 +43,7 @@ The honest signal: if your job is "a developer wants to code with an agent," you
 
 ### Tier 3 — Product workspaces: code plus the rest of the loop
 
-This is where **[Maskin](https://maskin.io)** sits, and it is a genuinely different question. A workspace holds the loops non-engineering teams run alongside code — discovery, marketing, sales, support — in the same graph the engineering work lives in. Coding runtimes plug in through MCP; they aren't the workspace, they're a tenant of it. Apache-2.0, self-hostable, MCP-native.
+This is where **[Maskin](https://maskin.io)** sits, and it is a genuinely different question. A workspace holds the loops non-engineering teams run alongside code — discovery, marketing, sales, support — in the same graph the engineering work lives in. Coding runtimes plug in through MCP; they aren't the workspace, they're a tenant of it. Apache-2.0, MCP-native.
 
 The shape of the question this tier answers: "how do the non-engineering agents on my team hand work to — and read work from — the coding agents?" A runtime doesn't answer this. A control plane doesn't either. A product workspace does, and Maskin is the only OSS one this section knows about; if you know another, the PR button on the repo is open.
 

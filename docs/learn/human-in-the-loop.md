@@ -6,11 +6,11 @@
 You are the person who answers when an agent emails the wrong customer, refunds the wrong order or deletes the wrong record. The question that follows is always the same: why did nobody stop it, and who was supposed to? Most pages on this phrase explain it to a learner. This one is for the engineering leader deciding which of your agents’ actions need a person in front of them, who that person is, and how you prove afterwards that the check happened. It covers the four vendor primitives, the contract they share, a worked example of sorting actions into tiers, and a six-question check to run before any agent gets permission to send, spend or delete.
 > ✓
 > **Key takeaways**
-> **The phrase means something new.** In 2026, “human in the loop” means an approval step before a side-effecting tool call, not a person labeling training data. The vocabulary shifted with the agent stack.
-> **Four major vendors converged on the same primitive.** OpenAI’s `needs_approval`, Cloudflare’s `waitForApproval()`, Microsoft’s `RequestPort`, Temporal’s signal-based approval — four SDKs, one contract: pause the agent, surface the pending action, wait for a person, then resume or cancel.
-> **The contract is: stop, surface, wait, resume.** Every agent framework that ships approvals ships some version of these four moves. If yours doesn’t, buyers who have used any of the four will notice.
-> **Approval is not the same as record.** An SDK gate resolves an approval; a workspace-shaped gate records it. The decision, the reason, and the person who made it survive the session that produced them — because the next auditor, the next agent, or the next you will need to reconstruct why.
-> **Design per action class, not per system.** Read a doc, no gate. Send an email, gate. Move money, gate with a second reviewer. Uniform gates on everything collapse into rubber-stamping; ungated on everything shifts risk into your users’ inboxes.
+> - **The phrase means something new.** In 2026, “human in the loop” means an approval step before a side-effecting tool call, not a person labeling training data. The vocabulary shifted with the agent stack.
+> - **Four major vendors converged on the same primitive.** OpenAI’s `needs_approval`, Cloudflare’s `waitForApproval()`, Microsoft’s `RequestPort`, Temporal’s signal-based approval — four SDKs, one contract: pause the agent, surface the pending action, wait for a person, then resume or cancel.
+> - **The contract is: stop, surface, wait, resume.** Every agent framework that ships approvals ships some version of these four moves. If yours doesn’t, buyers who have used any of the four will notice.
+> - **Approval is not the same as record.** An SDK gate resolves an approval; a workspace-shaped gate records it. The decision, the reason, and the person who made it survive the session that produced them — because the next auditor, the next agent, or the next you will need to reconstruct why.
+> - **Design per action class, not per system.** Read a doc, no gate. Send an email, gate. Move money, gate with a second reviewer. Uniform gates on everything collapse into rubber-stamping; ungated on everything shifts risk into your users’ inboxes.
 
 ## What “human in the loop” means in 2026
 Open the docs for any major agent framework and search for “human in the loop.” You will find the same story told four different ways: the agent proposes a tool call that would do something in the real world — send an email, run a shell command, transfer money — and the SDK pauses the run, hands the pending call up to the calling application, and waits for a person to approve or reject before the tool actually fires. The phrase used to point at data labeling. It now points at approval gates.
@@ -81,7 +81,7 @@ Run these against any agent platform, ours included, before you grant a write pe
 Having the primitive isn’t enough. The gate has to be applied to the right actions, in the right shape, or it becomes decoration. Four design moves that separate a real approval gate from a compliance sticker.
 
 ### 1. Gate the material call, not the model call
-The thing that needs approval is the tool call that changes the world — the email being sent, the payment being moved, the record being deleted. Not the LLM inference that decided to propose it. Model reasoning without a side effect is reversible by definition; the side effect is not. Wire the gate on the tool, not on the agent’s reasoning step. The same idea shows up in content work: in [a loop where the owner approves every post before it goes live](/marketplace/linkedin-content/), drafting and the editor check run freely, and the human approval sits in front of the post going public.
+The thing that needs approval is the tool call that changes the world — the email being sent, the payment being moved, the record being deleted. Not the LLM inference that decided to propose it. Model reasoning without a side effect is reversible by definition; the side effect is not. Wire the gate on the tool, not on the agent’s reasoning step. The same idea shows up in content work: in [a flow where a named person can hold any post before it goes out](/marketplace/content-marketing/), drafting and the editor check run freely, and the hold sits in front of the post going public.
 
 ### 2. Give the reviewer enough context to actually decide
 A reviewer clicking approve on a payload they can’t evaluate is worse than no reviewer at all — you get the appearance of oversight and none of the substance. When you surface a pending action, surface with it: the intent (what the agent said it was doing), the payload (what will actually happen), the object the action touches (so the reviewer can see the surrounding work), and the blast radius (who it affects and whether it’s reversible).
@@ -127,6 +127,7 @@ It sits above it. The SDK handles the runtime pause; the workspace records the d
 3. **Microsoft Agent Framework, request-response workflows** — `RequestPort`, `RequestInfoEvent`. [learn.microsoft.com/en-us/agent-framework/workflows/human-in-the-loop](https://learn.microsoft.com/en-us/agent-framework/workflows/human-in-the-loop).
 4. **Temporal, message passing (Signals)** — durable workflow signals. [docs.temporal.io/develop/python/message-passing](https://docs.temporal.io/develop/python/message-passing).
 Read next
+- [AI agent governance for CTOs](/docs/learn/ai-agent-governance/): How approvals compose with typed permissions and the audit trail as workspace properties.
 
 ## See the gate on your own agents
 Book a meeting and bring one agent that can send, spend or delete. We will walk through where you would put the approval gate, who reviews it, and how you would find the decision a month later in Maskin.

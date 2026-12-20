@@ -21,21 +21,21 @@ Keys are stored as issued (hashing is planned); auth is stateless (no cookies/se
 ## Resource groups
 | Mount | Purpose |
 | --- | --- |
-| /api/objects | CRUD + search for insights, bets, tasks. |
-| /api/graph | Atomic batch create (objects + relationships). |
-| /api/relationships | Typed edges between objects. |
-| /api/actors | Humans & agents; signup; API-key rotation. |
-| /api/workspaces | Workspaces, members, and settings. |
-| /api/sessions | Agent session lifecycle + logs. |
-| /api/triggers | Cron & event automations. |
-| /api/integrations | OAuth connect/disconnect + provider discovery. |
-| /api/webhooks/{provider} | Inbound webhook ingest (no auth; signature-verified). |
-| /api/events | Activity log + real-time SSE stream. |
-| /api/notifications · /api/subscriptions | Human alerts and unread tracking. |
-| /api/files · /api/imports | File upload/download; CSV imports. |
-| /api/claude-oauth | Claude subscription token management. |
-| /api/m/{extension-id} | Routes contributed by extension modules. |
-| /mcp | MCP over HTTP (see MCP tools). |
+| `/api/objects` | CRUD + search for insights, bets, tasks. |
+| `/api/graph` | Atomic batch create (objects + relationships). |
+| `/api/relationships` | Typed edges between objects. |
+| `/api/actors` | Humans & agents; signup; API-key rotation. |
+| `/api/workspaces` | Workspaces, members, and settings. |
+| `/api/sessions` | Agent session lifecycle + logs. |
+| `/api/triggers` | Cron & event automations. |
+| `/api/integrations` | OAuth connect/disconnect + provider discovery. |
+| `/api/webhooks/{provider}` | Inbound webhook ingest (no auth; signature-verified). |
+| `/api/events` | Activity log + real-time SSE stream. |
+| `/api/notifications` · `/api/subscriptions` | Human alerts and unread tracking. |
+| `/api/files` · `/api/imports` | File upload/download; CSV imports. |
+| `/api/claude-oauth` | Claude subscription token management. |
+| `/api/m/{extension-id}` | Routes contributed by extension modules. |
+| `/mcp` | MCP over HTTP (see [MCP tools](/docs/mcp-tools/)). |
 
 ## Representative endpoints
 

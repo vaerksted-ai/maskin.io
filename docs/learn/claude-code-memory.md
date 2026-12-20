@@ -6,12 +6,12 @@ So what Claude learns from you stays on your laptop. For a team, the fix is a ha
 *Checked against Anthropic’s Claude Code memory docs on 22 October 2026. The product changes often, so check the docs for the version you run.*
 > ✓
 > **Key takeaways**
-> **There are two memory systems.** CLAUDE.md is instructions you write. Auto memory is notes Claude writes. Both load into every session as context.
-> **Neither is enforced.** Anthropic’s docs say Claude treats both “as context, not enforced configuration.” Use a hook when something must never happen.
-> **Auto memory is private to one machine.** It lives under ~/.claude/projects/ and is shared across worktrees of the same repo, but not with teammates.
-> **Only the start of the index loads.** The first 200 lines or 25KB of MEMORY.md, whichever comes first. Topic files are read on demand.
-> **CLAUDE.md is the shared layer.** Commit it, keep it under about 200 lines, and give it an owner.
-> **Decisions and owners need a third place.** Neither file is built to hold who owns what, what was decided and why, and whether it worked.
+> - **There are two memory systems.** CLAUDE.md is instructions you write. Auto memory is notes Claude writes. Both load into every session as context.
+> - **Neither is enforced.** Anthropic’s docs say Claude treats both “as context, not enforced configuration.” Use a hook when something must never happen.
+> - **Auto memory is private to one machine.** It lives under ~/.claude/projects/ and is shared across worktrees of the same repo, but not with teammates.
+> - **Only the start of the index loads.** The first 200 lines or 25KB of MEMORY.md, whichever comes first. Topic files are read on demand.
+> - **CLAUDE.md is the shared layer.** Commit it, keep it under about 200 lines, and give it an owner.
+> - **Decisions and owners need a third place.** Neither file is built to hold who owns what, what was decided and why, and whether it worked.
 ![Claude Code memory in two layers. CLAUDE.md, written by you and committed to git, is shared with your team. Auto memory, written by Claude under ~/.claude/projects/, stays on one machine. Decisions and owners need a third place: a shared record.](/og-image-claude-code-memory.svg)
 CLAUDE.md travels through git. Auto memory stays on one machine. Decisions and owners need a record you place on purpose.
 
@@ -91,7 +91,7 @@ A CLAUDE.md line saying “never touch the billing migrations” is a request. A
 The last layer is the one Claude Code doesn’t try to be. You need somewhere your team and its agents can read and write that holds a decision, its reason, its owner and its outcome. Options that work:
 - **A decisions folder in the repo.** Reviewable and versioned next to the code. Hard for people who don’t work in git.
 - **Your issue tracker,** with a template for the reason and a check-by date. Without the template, issues say what was done but not why.
-- **A shared workspace built for it.** Maskin is one. It’s an open-source workspace where people and agents work on the same typed objects: an insight, a bet with a stated success condition, the tasks under it, and the knowledge the team has validated. Each has a driver, the person or agent who owns it, and a comment thread. It gives your team and its agents a shared record they read and write, separate from what any one Claude Code session remembers. Its agent sessions run the Claude Code and Codex command-line tools in isolated microVMs. It’s early, so judge the design rather than a track record.
+- **A shared workspace built for it.** Maskin is one. It’s an open-source workspace where people and agents work on the same typed objects: an insight, a bet with a stated success condition, the tasks under it, and the knowledge the team has validated. Each has a driver, the person or agent who owns it, and a comment thread. It gives your team and its agents a shared record they read and write, separate from what any one Claude Code session remembers. Its agent sessions run the Claude Code and Codex command-line tools in isolated sandboxes. It’s early, so judge the design rather than a track record.
 Whichever you pick, add one line to CLAUDE.md saying where decisions live, so every teammate’s Claude knows where to look.
 For how a team shares settings, skills and onboarding in Claude Code, see [Claude Code team](“/docs/learn/claude-code-team/”). For memory across sessions with any agent, not just Claude Code, see [agent memory across sessions](“/docs/learn/agent-memory-across-sessions/”).
 
@@ -118,6 +118,9 @@ No. The memory tool is an API feature for developers building their own agents. 
 ### Why does Claude ignore my CLAUDE.md?
 Usually because the file is long, vague or contradicts itself. Anthropic’s docs recommend under 200 lines, specific instructions such as “run npm test before committing”, and removing conflicting lines, because Claude may pick one arbitrarily. Run /context to confirm the file loaded. For anything that must always hold, use a hook instead.
 Read next
+- [Claude Code team](/docs/learn/claude-code-team/): Sharing setup, context and decisions instead of six private setups.
+- [CLAUDE.md vs AGENTS.md](/docs/claude-md-vs-agents-md/): Which instruction file to use and how they combine.
+- [Agent memory across sessions](/docs/learn/agent-memory-across-sessions/): What has to persist for any agent, not just Claude Code.
 
 ## Want a record your whole team and its agents read and write?
 Self-host Maskin and give decisions and owners a home outside any one laptop. The [self-hosted AI workspace](/docs/self-hosted-ai-workspace/) guide covers the setup, and the [agentic-workspace cornerstone](/docs/what-is-an-agentic-workspace/) explains the model.

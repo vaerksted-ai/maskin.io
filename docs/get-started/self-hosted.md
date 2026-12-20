@@ -34,7 +34,8 @@ curl -s http://localhost:3000/api/actors \
 ```
 MASKIN_ENTERPRISE_ACTOR_IDS=<your-user-id>
 ```
-3. Open **Settings → LLM keys**, paste your Anthropic API key and **Save**.
+3. Listing your id only lets you grant enterprise; it does not make your workspace enterprise. Also grant your workspace (its ID is in Step 3) with `PATCH /api/workspaces/admin/<workspace-id>` and the body `{"enterprise_granted": true}`, using your API key.
+4. Open **Settings → LLM keys**, paste your Anthropic API key and **Save**.
 Without this setting, agent sessions need `MASKIN_FALLBACK_OPENROUTER_KEY` instead and run on the default Maskin-funded model.
 
 ## Step 3 — Get your Maskin API key and workspace ID
@@ -77,12 +78,12 @@ Save and restart Claude Desktop.
 ## Step 5 — Make your first MCP call
 Ask Claude:
 ```
-Use the maskin MCP to call get_started.
+Use the maskin MCP to call list_marketplace.
 ```
-The `get_started` tool previews and applies a workspace template — **development**, **growth**, or **custom** — seeding your workspace with object types, statuses, custom fields, and an initial set of objects. See the full tool set in the [MCP tools reference](/docs/mcp-tools/).
+To see the ready-made flows, call `list_marketplace`. To install one, ask Claude which you want, then it calls `install_loop` with that flow's id. See the full tool set in the [MCP tools reference](/docs/mcp-tools/).
 
 ## What's next
-- Take the tour → [Quickstart tutorial](/docs/quickstart/) — seed a workspace, create your first insight and bet, and put an agent to work end-to-end.
+- Take the tour → [Quickstart tutorial](/docs/quickstart/) — install a flow, create your first insight and bet, and put an agent to work end-to-end.
 - Invite teammates from **Settings → Members**.
 - Wire up integrations (Slack, GitHub, Linear, Gmail, PostHog) — see [Integrations setup](/docs/integrations/).
 - Tune your deployment with the [configuration reference](/docs/configuration/).

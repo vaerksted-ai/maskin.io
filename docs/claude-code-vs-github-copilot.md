@@ -6,11 +6,11 @@ Claude Code vs GitHub Copilot comes down to where you start: Claude Code is Anth
 *Read against Anthropic’s [Claude Code docs](https://code.claude.com/docs/en/overview) and GitHub’s Copilot documentation on 2026-10-26. Both products change often, so check the vendor pages before you rely on a detail. This page prints no prices, usage limits or benchmark scores. Neither vendor gives you a number for your code, and plans change too fast for a table here.*
 > ✓
 > **Key takeaways**
-> **They are not the same kind of product.** Claude Code is one agent that runs on several surfaces. Copilot is a family: editor suggestions, chat, agent mode in the IDE, a cloud agent on GitHub, a CLI and code review. Most “which is better” answers compare one Copilot piece with Claude Code and miss the rest.
-> **Where the work starts differs.** Claude Code starts in a terminal and also runs in VS Code, JetBrains, a desktop app and the web. Copilot starts in your editor and on GitHub, where you can assign work from an issue or a pull request.
-> **The overlap is large.** Both read project instructions, connect to tools over MCP, support skills and hooks, and run non-interactively from a command line.
-> **You do not have to choose one.** GitHub documents Claude as a third-party agent that runs on a paid Copilot subscription, in public preview on the plans page.
-> **Neither is your team’s record.** What was decided, who owned it and whether it worked has to live outside both.
+> - **They are not the same kind of product.** Claude Code is one agent that runs on several surfaces. Copilot is a family: editor suggestions, chat, agent mode in the IDE, a cloud agent on GitHub, a CLI and code review. Most “which is better” answers compare one Copilot piece with Claude Code and miss the rest.
+> - **Where the work starts differs.** Claude Code starts in a terminal and also runs in VS Code, JetBrains, a desktop app and the web. Copilot starts in your editor and on GitHub, where you can assign work from an issue or a pull request.
+> - **The overlap is large.** Both read project instructions, connect to tools over MCP, support skills and hooks, and run non-interactively from a command line.
+> - **You do not have to choose one.** GitHub documents Claude as a third-party agent that runs on a paid Copilot subscription, in public preview on the plans page.
+> - **Neither is your team’s record.** What was decided, who owned it and whether it worked has to live outside both.
 ![Two boxes, Claude Code (terminal first, CLAUDE.md) and GitHub Copilot (editor and GitHub first, AGENTS.md), both feeding one shared record that holds an owner, a decision with its reason, and an outcome condition.](/og-image-claude-code-vs-github-copilot.png)
 A terminal agent and an editor agent can still write to one record.
 
@@ -22,9 +22,9 @@ This table sticks to what each vendor’s own pages state. “Not stated” mean
 | Starting point | Terminal | Your editor, and GitHub itself |
 | Other places it runs | VS Code, JetBrains, desktop app, web and mobile | Visual Studio Code, Visual Studio, JetBrains IDEs, Xcode, Eclipse, Vim and Neovim, Azure Data Studio, plus a CLI and GitHub.com |
 | Sign in | Claude subscription or Anthropic Console account; the terminal CLI, VS Code and JetBrains also support third-party providers | GitHub account on a Copilot plan; GitHub’s plans page lists seven, including Free, Pro, Pro+, Business and Enterprise |
-| Models | Claude models, from Anthropic or a supported cloud provider | Copilot CLI switches models with /model and accepts custom providers, including OpenAI-compatible, Azure OpenAI and Anthropic endpoints |
-| Project instructions | CLAUDE.md; reads AGENTS.md when no CLAUDE.md is present | .github/copilot-instructions.md, path-specific .instructions.md files, AGENTS.md, and CLAUDE.md or GEMINI.md in the repository root |
-| Non-interactive mode | claude -p | copilot -p |
+| Models | Claude models, from Anthropic or a supported cloud provider | Copilot CLI switches models with `/model` and accepts custom providers, including OpenAI-compatible, Azure OpenAI and Anthropic endpoints |
+| Project instructions | CLAUDE.md; reads AGENTS.md when no CLAUDE.md is present | `.github/copilot-instructions.md`, path-specific `.instructions.md` files, AGENTS.md, and CLAUDE.md or GEMINI.md in the repository root |
+| Non-interactive mode | `claude -p` | `copilot -p` |
 | Cloud and unattended runs | Claude Code on the web; cloud scheduled tasks; GitHub Actions | Copilot cloud agent in an ephemeral environment, started from the agents panel, chat, issues or pull requests |
 | Extending it | Skills, hooks, MCP, subagents, Agent SDK | MCP, custom instructions, custom agents, skills and hooks |
 | Code review | GitHub Code Review for pull requests | Copilot code review |
@@ -70,8 +70,8 @@ Take a team of four. Two developers use Copilot in their editors and two use Cla
 With a record that holds the pin as a decision with a reason and an outcome condition (“revisit when the plugin supports the new major”), whichever tool runs the job reads the same entry and skips the upgrade. This scenario is made up to show the gap. It is not a Maskin customer story.
 
 ## How Maskin keeps the record
-Maskin is an open-source (Apache 2.0), MCP-native, self-hostable workspace where people and agents work on shared typed objects. A signal enters as an insight, gets shaped into a bet with a win condition, and breaks into tasks. Each object has a driver (an owner, person or agent) and a comment thread, and a bet closes against its stated condition. The objects are the work, not a log of it.
-Maskin runs its agent sessions on the Claude Code CLI by default, or on the Codex CLI, each inside an isolated microVM. Maskin does not run GitHub Copilot. GitHub’s documentation says the Copilot cloud agent supports MCP servers, so it can in principle connect to any MCP server, but we have not tested Copilot against Maskin and do not make that claim for you. Some honest limits: you bring your own Anthropic or OpenAI access, local models are not a path we have validated, and Maskin is early, so evaluate the architecture rather than a long track record.
+Maskin is an open-source (Apache 2.0), MCP-native workspace where people and agents work on shared typed objects. A signal enters as an insight, gets shaped into a bet with a win condition, and breaks into tasks. Each object has a driver (an owner, person or agent) and a comment thread, and a bet closes against its stated condition. The objects are the work, not a log of it.
+Maskin runs its agent sessions on the Claude Code CLI by default, or on the Codex CLI, each inside an isolated sandbox. Maskin does not run GitHub Copilot. GitHub’s documentation says the Copilot cloud agent supports MCP servers, so it can in principle connect to any MCP server, but we have not tested Copilot against Maskin and do not make that claim for you. Some honest limits: you bring your own Anthropic or OpenAI access, local models are not a path we have validated, and Maskin is early, so evaluate the architecture rather than a long track record.
 If you run a product team on coding agents and want to see the record in practice, [book a meeting](https://calendar.app.google/r4v9xQp9S2p3TVFq5) or read how Maskin works for [product teams](/solutions/product-teams/). To try it yourself, you can [self-host it](/docs/self-hosted-ai-workspace/). For the longer argument, read [the closed-loop workspace](/docs/closed-loop-workspace/).
 Related comparisons: [Claude Code vs Cursor](/docs/claude-code-vs-cursor/) covers the editor-first alternative, and [Claude Code vs Codex](/docs/claude-code-vs-codex/) covers the closest terminal agent. [Agent skills vs MCP vs Cursor rules vs workflows](/docs/agent-skills-vs-mcp-vs-cursor-rules-vs-workflows/) covers where shared instructions live, [agent memory across sessions](/docs/learn/agent-memory-across-sessions/) covers what survives between runs, and [Claude Code for product managers](/docs/learn/claude-code-for-product-managers/) is the start for a PM deciding how much of this to learn. For a wider look at open-source coding agents, see the [open source AI coding agent alternatives](/alternatives/open-source-ai-coding-agent/).
 
@@ -109,6 +109,9 @@ Both are gated by the plan or account you sign in with. We print no usage number
 No. Maskin runs its agent sessions on the Claude Code CLI or the Codex CLI. This page compares Copilot because many teams use it next to Claude Code, and the record argument applies whichever agent does the work.
 [Book a meeting](https://calendar.app.google/r4v9xQp9S2p3TVFq5) to talk through how your team could keep one record across coding agents.
 Read next
+- [Claude Code vs Cursor](/docs/claude-code-vs-cursor/): The same choose-by-job checks for a terminal agent and an editor agent.
+- [Claude Code vs Codex](/docs/claude-code-vs-codex/): The two terminal-first agents, and why a team ends up on both.
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone: the closed loop on shared typed objects.
 
 ## Getting started is free
-Self-host Maskin today, or take a hosted trial. Run Claude Code, Codex or both on the work, and keep one record of what was decided. The [agentic-workspace cornerstone](/docs/what-is-an-agentic-workspace/) and the [self-hosted AI workspace](/docs/self-hosted-ai-workspace/) guide are the two best next reads.
+Self-host Maskin today, or start on a hosted plan. Run Claude Code, Codex or both on the work, and keep one record of what was decided. The [agentic-workspace cornerstone](/docs/what-is-an-agentic-workspace/) and the [self-hosted AI workspace](/docs/self-hosted-ai-workspace/) guide are the two best next reads.

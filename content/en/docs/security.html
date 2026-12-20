@@ -63,7 +63,7 @@ shell.tail: t1
 
     <h2>Authorization &amp; tenant isolation</h2>
     <p>Workspace-scoped requests carry an <code>X-Workspace-Id</code> header. Workspace isolation is enforced in the API, route by route, not by database-level row security, so it depends on each route checking the workspace. Memberships carry a role (<code>owner</code>, <code>admin</code>, <code>member</code>, <code>viewer</code>). Owner and admin roles gate member management, invites, billing and workspace settings. Viewers are read-only in the app by design, and the server refuses writes from viewers except a short list of their own settings and account actions. This is enforced by a route list checked in CI.</p>
-    <p>Agents cannot send LinkedIn messages, invitations, posts, comments or edits, or post or edit Slack messages, until a person approves the exact text. Editing the text withdraws the approval.</p>
+    <p>Agents with read and write access to Slack or LinkedIn send directly by default. Email sent from an agent's own address asks first by default. A person can set any agent to ask first or to be blocked, per agent and per kind of send. Agents with read-only access cannot send.</p>
 
     <h2>Credential encryption at rest</h2>
     <p>Integration credentials, including OAuth tokens, are encrypted with <strong>AES-256-GCM</strong> using <code>INTEGRATION_ENCRYPTION_KEY</code> (a 32-byte hex key). Each value gets a random 12-byte IV and a 16-byte authentication tag, stored as <code>iv:authTag:ciphertext</code>.</p>
@@ -73,8 +73,8 @@ shell.tail: t1
     </div>
 
     <h2>Sandboxed agent execution</h2>
-    <p>Each agent session runs in its own <strong>ephemeral microVM</strong> (libkrun, managed through microsandbox) on a dedicated <a href="/docs/agents/">agent server</a>, started from the <code>agent-base</code> image, one per run and stopped and removed when the session completes. The app hands sessions to the agent server over HTTPS and does not launch them through a Docker socket.</p>
-    <p>Docker is for local development only. There is no fallback that runs agents without the microVM runtime, so a self-host needs an agent server running microsandbox and libkrun. Locally, treat access to the host Docker socket (<code>/var/run/docker.sock</code>) as root-equivalent and restrict it to the app. For the policy layer above the sandbox &mdash; who signs off on agent actions, and how those approvals get recorded &mdash; see the <a href="/docs/learn/ai-agent-governance/">governance framework for AI agents</a>.</p>
+    <p>Each agent session runs in its own <strong>isolated sandbox</strong> on a dedicated <a href="/docs/agents/">agent server</a>, started from the <code>agent-base</code> image, one per run and stopped and removed when the session completes. On Maskin cloud, each session runs in its own microVM, and the app hands sessions to the agent server over HTTPS without launching them through a Docker socket.</p>
+    <p>When you run Maskin yourself, sessions start in Docker containers, so treat access to the host Docker socket (<code>/var/run/docker.sock</code>) as root-equivalent and restrict it to the app. For the policy layer above the sandbox &mdash; who signs off on agent actions, and how those approvals get recorded &mdash; see the <a href="/docs/learn/ai-agent-governance/">governance framework for AI agents</a>.</p>
 
     <h2>Webhook verification</h2>
     <p>Inbound webhooks are signature-verified per provider before processing:</p>

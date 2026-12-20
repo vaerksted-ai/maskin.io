@@ -5,12 +5,12 @@
 If your own code decides every call, a plain API is enough. If an agent decides what to call, MCP saves you the glue. And if that agent works inside a team, what matters most is what the server behind MCP gives it: typed objects, permissions, a history of who changed what, and owners. [Connect your agent to Maskin over MCP](/docs/mcp-tools/) to see that in a working workspace.
 > ✓
 > **Key takeaways**
-> **An API is called by code a developer wrote. MCP is called by a model that chose the call at runtime.** That is the whole difference in who decides.
-> **MCP does not replace your API.** An MCP server is usually a thin, agent-friendly layer over an existing API.
-> **A plain API is enough** when the sequence of calls is known, one script or one integration does the calling, and no model needs to choose between actions.
-> **MCP earns its place** when several agents or AI clients need the same tools, and the model has to pick among them mid-task.
-> **MCP is only the wire.** The spec itself says it cannot enforce permissions or consent at the protocol level. Those come from the host app and the server you connect to.
-> **For an agent in a team, the server matters more than the protocol.** An agent that writes to a shared record needs typed objects it can’t corrupt, permissions, an audit trail and an owner on every piece of work.
+> - **An API is called by code a developer wrote. MCP is called by a model that chose the call at runtime.** That is the whole difference in who decides.
+> - **MCP does not replace your API.** An MCP server is usually a thin, agent-friendly layer over an existing API.
+> - **A plain API is enough** when the sequence of calls is known, one script or one integration does the calling, and no model needs to choose between actions.
+> - **MCP earns its place** when several agents or AI clients need the same tools, and the model has to pick among them mid-task.
+> - **MCP is only the wire.** The spec itself says it cannot enforce permissions or consent at the protocol level. Those come from the host app and the server you connect to.
+> - **For an agent in a team, the server matters more than the protocol.** An agent that writes to a shared record needs typed objects it can’t corrupt, permissions, an audit trail and an owner on every piece of work.
 
 ## MCP vs API at a glance
 |  | Plain API (REST, GraphQL, RPC) | MCP (Model Context Protocol) |
@@ -106,6 +106,10 @@ No. MCP adds a layer, so a single call is never faster than calling the API dire
 ### How do I turn an API into an MCP server?
 Pick the handful of tasks an agent actually needs, not every endpoint. Write one tool per task with a clear name, a description that says when to use it, and a typed input schema. Have each tool call your API, return structured errors the model can act on, and mark read-only and destructive tools so clients can treat them differently.
 Where to go next
+- [Agent skills vs MCP vs cursor rules vs workflows](/docs/agent-skills-vs-mcp-vs-cursor-rules-vs-workflows/): where MCP sits among the other layers an agent uses.
+- [MCP vs RAG](/docs/mcp-vs-rag/): why the wire and the retrieval layer aren’t rivals either.
+- [MCP tools vs resources vs prompts](/docs/mcp-tools-vs-resources/): which primitive to expose once you decide to build a server.
+- [Claude Code team](/docs/learn/claude-code-team/): how a team shares setup, context and decisions instead of six private setups.
 
 ## Want to see an agent work on a shared, typed record?
 The MCP tools reference lists every tool, the object types they act on, and what to call first.

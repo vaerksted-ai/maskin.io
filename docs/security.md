@@ -8,23 +8,23 @@ Every request authenticates with a bearer API key (prefixed `ank_`). Keys are **
 
 ## Authorization & tenant isolation
 Workspace-scoped requests carry an `X-Workspace-Id` header. Workspace isolation is enforced in the API, route by route, not by database-level row security, so it depends on each route checking the workspace. Memberships carry a role (`owner`, `admin`, `member`, `viewer`). Owner and admin roles gate member management, invites, billing and workspace settings. Viewers are read-only in the app by design, and the server refuses writes from viewers except a short list of their own settings and account actions. This is enforced by a route list checked in CI.
-Agents cannot send LinkedIn messages, invitations, posts, comments or edits, or post or edit Slack messages, until a person approves the exact text. Editing the text withdraws the approval.
+Agents with read and write access to Slack or LinkedIn send directly by default. Email sent from an agent's own address asks first by default. A person can set any agent to ask first or to be blocked, per agent and per kind of send. Agents with read-only access cannot send.
 
 ## Credential encryption at rest
 Integration credentials, including OAuth tokens, are encrypted with **AES-256-GCM** using `INTEGRATION_ENCRYPTION_KEY` (a 32-byte hex key). Each value gets a random 12-byte IV and a 16-byte authentication tag, stored as `iv:authTag:ciphertext`.
 > Set `INTEGRATION_ENCRYPTION_KEY` explicitly in production and keep it stable — rotating it makes previously stored credentials undecryptable, so connections must be re-established.
 
 ## Sandboxed agent execution
-Each agent session runs in its own **ephemeral microVM** (libkrun, managed through microsandbox) on a dedicated [agent server](/docs/agents/), started from the `agent-base` image, one per run and stopped and removed when the session completes. The app hands sessions to the agent server over HTTPS and does not launch them through a Docker socket.
-Docker is for local development only. There is no fallback that runs agents without the microVM runtime, so a self-host needs an agent server running microsandbox and libkrun. Locally, treat access to the host Docker socket (`/var/run/docker.sock`) as root-equivalent and restrict it to the app. For the policy layer above the sandbox — who signs off on agent actions, and how those approvals get recorded — see the [governance framework for AI agents](/docs/learn/ai-agent-governance/).
+Each agent session runs in its own **isolated sandbox** on a dedicated [agent server](/docs/agents/), started from the `agent-base` image, one per run and stopped and removed when the session completes. On Maskin cloud, each session runs in its own microVM, and the app hands sessions to the agent server over HTTPS without launching them through a Docker socket.
+When you run Maskin yourself, sessions start in Docker containers, so treat access to the host Docker socket (`/var/run/docker.sock`) as root-equivalent and restrict it to the app. For the policy layer above the sandbox — who signs off on agent actions, and how those approvals get recorded — see the [governance framework for AI agents](/docs/learn/ai-agent-governance/).
 
 ## Webhook verification
 Inbound webhooks are signature-verified per provider before processing:
 | Provider | Verification |
 | --- | --- |
-| Slack | HMAC-SHA256 over the raw body + timestamp (x-slack-signature). |
-| GitHub | x-hub-signature-256 HMAC. |
-| Linear | linear-signature HMAC. |
+| Slack | HMAC-SHA256 over the raw body + timestamp (`x-slack-signature`). |
+| GitHub | `x-hub-signature-256` HMAC. |
+| Linear | `linear-signature` HMAC. |
 | Gmail | Pub/Sub push with OIDC JWT verification. |
 
 ## Audit log

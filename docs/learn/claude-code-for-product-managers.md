@@ -7,24 +7,24 @@ This guide is for heads of product whose PMs each use Claude Code on their own l
 *Read against [Anthropic's Claude Code docs](https://code.claude.com/docs/en/overview), the [product-management plugin README](https://github.com/anthropics/knowledge-work-plugins/blob/main/product-management/README.md) and Anthropic's post on [how its own teams use Claude Code](https://claude.com/blog/how-anthropic-teams-use-claude-code) on 8 October 2026. Anthropic ships changes weekly, so check the docs for the version you run.*
 > ✓
 > **Key takeaways**
-> **Claude Code is a general agent that works on files, not a PM tool.** Anthropic's own write-up lists legal, growth marketing and product design teams using it without being engineers.
-> **A PM's setup is three things:** a folder of your work, a CLAUDE.md file that tells Claude who you build for, and a few repeatable skills. Anthropic's product-management plugin ships seven.
-> **Instructions are context, not rules.** Anthropic says Claude treats CLAUDE.md as context, not enforced configuration. Anything that must never happen needs a hook or a permission rule.
-> **What survives between sessions is thin.** Each session starts with a fresh context window. CLAUDE.md is shared only if you share the folder. Auto memory is machine-local.
-> **Claude Code alone is enough for solo work.** One PM, one product, one laptop: you do not need anything else.
-> **A team record takes over at four points:** a second person needs the work, a decision needs its reason, a bet needs an outcome check, and a signal needs to link to the decision it moved.
+> - **Claude Code is a general agent that works on files, not a PM tool.** Anthropic's own write-up lists legal, growth marketing and product design teams using it without being engineers.
+> - **A PM's setup is three things:** a folder of your work, a CLAUDE.md file that tells Claude who you build for, and a few repeatable skills. Anthropic's product-management plugin ships seven.
+> - **Instructions are context, not rules.** Anthropic says Claude treats CLAUDE.md as context, not enforced configuration. Anything that must never happen needs a hook or a permission rule.
+> - **What survives between sessions is thin.** Each session starts with a fresh context window. CLAUDE.md is shared only if you share the folder. Auto memory is machine-local.
+> - **Claude Code alone is enough for solo work.** One PM, one product, one laptop: you do not need anything else.
+> - **A team record takes over at four points:** a second person needs the work, a decision needs its reason, a bet needs an outcome check, and a signal needs to link to the decision it moved.
 
 ## What can a product manager do with Claude Code?
 The jobs below come from Anthropic's product-management plugin, which its README describes as built primarily for Cowork, Anthropic's desktop agent, and also working in Claude Code. The table maps each PM job to what the plugin does and what you set up first.
 | PM job | What Claude Code does | Set up first |
 | --- | --- | --- |
-| Write a spec or PRD | Asks about users, constraints and success metrics, then drafts problem statement, user stories, requirements and open questions | Your PRD template in a skill, or the plugin's /write-spec |
-| Synthesize research | Turns interview notes, survey data and support tickets into themes, personas and opportunity areas | Transcripts in one folder, or /synthesize-research |
-| Update the roadmap | Creates or reprioritizes it in Now/Next/Later, quarterly or OKR formats, with dependencies | Your current roadmap as a file, or /roadmap-update |
-| Write stakeholder updates | Tailors weekly, monthly or launch updates to executives, engineering or customers | Chat and tracker connectors, or /stakeholder-update |
-| Brief on competitors | Compares features and positioning, with strategic implications | /competitive-brief |
-| Review metrics | Spots trends and compares against targets | An analytics connector, or /metrics-review |
-| Stress-test an idea | Pushes on assumptions and proposes the cheapest experiment for the riskiest one | /brainstorm |
+| Write a spec or PRD | Asks about users, constraints and success metrics, then drafts problem statement, user stories, requirements and open questions | Your PRD template in a skill, or the plugin's `/write-spec` |
+| Synthesize research | Turns interview notes, survey data and support tickets into themes, personas and opportunity areas | Transcripts in one folder, or `/synthesize-research` |
+| Update the roadmap | Creates or reprioritizes it in Now/Next/Later, quarterly or OKR formats, with dependencies | Your current roadmap as a file, or `/roadmap-update` |
+| Write stakeholder updates | Tailors weekly, monthly or launch updates to executives, engineering or customers | Chat and tracker connectors, or `/stakeholder-update` |
+| Brief on competitors | Compares features and positioning, with strategic implications | `/competitive-brief` |
+| Review metrics | Spots trends and compares against targets | An analytics connector, or `/metrics-review` |
+| Stress-test an idea | Pushes on assumptions and proposes the cheapest experiment for the riskiest one | `/brainstorm` |
 Two details from the README worth knowing before you install. The plugin's included connections cover Slack, Linear, Asana, monday.com, ClickUp, Atlassian, Notion, Figma, Amplitude, Pendo, Intercom and Fireflies, so most PM stacks have a path in. And the install is two commands in a terminal: `claude plugin marketplace add anthropics/knowledge-work-plugins`, then `claude plugin install product-management@knowledge-work-plugins`.
 The honest limit is that a command is a starting template. The README's own brainstorm example shows the better use: Claude asks "what problem are your users hitting with search today?" before it generates anything. You still bring the problem, the customers and the judgment.
 
@@ -78,9 +78,9 @@ claude mcp add --transport http maskin \
   --header "Authorization: Bearer <MASKIN_API_KEY>" \
   --header "X-Workspace-Id: <WORKSPACE_ID>"
 ```
-Create the API key (the `ank_` value) under Settings, API keys, and copy the workspace ID from the Workspace settings page. Run `/reload-plugins`, then ask Claude to call `get_started`. This is checked against Anthropic's MCP docs and Maskin's server code, not a connect from a fresh Claude Code install. The [self-hosted setup guide](/docs/get-started/self-hosted/) has the full steps, and the [MCP tools reference](/docs/mcp-tools/) lists what is exposed. Once connected, Claude Code can read and write the same bets and decisions the rest of your team sees, rather than keeping them in a private folder.
+Create the API key (the `ank_` value) under Settings, API keys, and copy the workspace ID from the Workspace settings page. Run `/reload-plugins`, then ask Claude to call `list_marketplace` to see the ready-made flows. This is checked against Anthropic's MCP docs and Maskin's server code, not a connect from a fresh Claude Code install. The [self-hosted setup guide](/docs/get-started/self-hosted/) has the full steps, and the [MCP tools reference](/docs/mcp-tools/) lists what is exposed. Once connected, Claude Code can read and write the same bets and decisions the rest of your team sees, rather than keeping them in a private folder.
 As head of product, you can keep one team record even when your engineers use other tools. The tool each person runs stays their choice; what changes is where the result is kept. The comparisons: [what changes when your team runs both Claude Code and Codex](/docs/claude-code-vs-codex/), [Claude Code vs Cursor](/docs/claude-code-vs-cursor/) and [Claude Code vs GitHub Copilot](/docs/claude-code-vs-github-copilot/).
-The [product discovery loop](/marketplace/product-discovery/) page walks through the PM job described above: interviews, tickets and reviews are recorded as insights, a person reviews and shapes each bet before it is approved, and after it ships the outcome is checked against the signal that started it. For the market-watching part of the job, the [competitive intelligence loop](/marketplace/competitive-intelligence/) reads competitor changelogs and pricing pages and routes each change to sales and to a bet. See [what an agentic workspace is](/docs/what-is-an-agentic-workspace/) for the full lifecycle and [the closed-loop workspace](/docs/closed-loop-workspace/) for the longer argument.
+The [product discovery loop](/marketplace/product-discovery/) page walks through the PM job described above: interviews, tickets and reviews are recorded as insights, a person reviews and shapes each bet before it is approved, and after it ships the outcome is checked against the signal that started it. For the market-watching part of the job, the [competitive intelligence loop](/marketplace/competitor-watch/) reads competitor changelogs and pricing pages and routes each change to sales and to a bet. See [what an agentic workspace is](/docs/what-is-an-agentic-workspace/) for the full lifecycle and [the closed-loop workspace](/docs/closed-loop-workspace/) for the longer argument.
 Where Maskin is the wrong pick:
 - **You work alone.** A folder and a good CLAUDE.md are lighter and cost nothing.
 - **You need a model other than Claude or Codex.** Maskin works with Claude Code and Codex today, and we have not validated local models.
@@ -104,7 +104,7 @@ Install Claude Code, put your research, specs and roadmap in one folder, and wri
 No. Anthropic's write-up of its own teams says legal, growth marketing and product design staff use Claude Code without being engineers: lawyers prototyped a phone tree, and a growth team built a workflow that processes spreadsheets of ads. You do need to be comfortable giving instructions in text and, on some surfaces, opening a terminal. The desktop app's Code tab avoids that.
 
 ### What are the best Claude Code skills for product managers?
-Start with the seven in Anthropic's product-management plugin: feature specs, roadmap management, stakeholder communications, user research synthesis, competitive analysis, metrics tracking and product brainstorming. Then write your own. ProductCompass's beginner guide suggests building a skill from a task you already do twice, which is a good filter: skills for one-off work cost more to maintain than they save. If competitive analysis is a standing job rather than a one-off, the [competitive intelligence loop](/marketplace/competitive-intelligence/) runs it on a schedule against competitor changelogs and pricing pages.
+Start with the seven in Anthropic's product-management plugin: feature specs, roadmap management, stakeholder communications, user research synthesis, competitive analysis, metrics tracking and product brainstorming. Then write your own. ProductCompass's beginner guide suggests building a skill from a task you already do twice, which is a good filter: skills for one-off work cost more to maintain than they save. If competitive analysis is a standing job rather than a one-off, the [competitive intelligence loop](/marketplace/competitor-watch/) runs it on a schedule against competitor changelogs and pricing pages.
 
 ### Can Claude Code connect to Jira, Slack or Linear?
 Yes, through MCP, the open standard for connecting AI tools to outside data. Anthropic's overview lists reading Google Drive docs, updating Jira tickets and pulling Slack data. The product-management plugin's README also names Linear, Asana, monday.com, ClickUp, Notion, Figma, Amplitude, Pendo, Intercom and Fireflies.

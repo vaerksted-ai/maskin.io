@@ -14,8 +14,8 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<meta name="theme-color" content="#111110" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#FAFAF8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0f13" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
@@ -52,7 +52,7 @@
       "description": "The operating system for product teams: one workspace for your wiki, customer signals, shaped bets, and delivery — into Jira/Linear or Maskin agents.",
       "inLanguage": "en",
       "datePublished": "2026-09-23T00:00:00Z",
-      "dateModified": "2026-10-23T00:00:00Z",
+      "dateModified": "2026-11-22T00:00:00Z",
       "image": ["https://maskin.io/og-image-solutions-product-teams.png"],
       "isPartOf": {
         "@type": "WebSite",
@@ -89,6 +89,7 @@
 
 <style>
   /* Solutions page shell: PAS hero, proof strip, why-these-three block, 3-step arc, primitives grid, dual-path implementation block, objections, repeat CTA. */
+  .pas-answer { font-size: 1.05rem; color: var(--ink); margin: 1.25rem 0 .75rem; line-height: 1.6; }
   .pas-problem { font-family: var(--ff-serif); font-size: 1.2rem; line-height: 1.55; color: var(--ink); margin: 1.25rem 0 .75rem; }
   .pas-agitation { font-size: 1.02rem; color: var(--ink-2); margin: 0 0 1.25rem; line-height: 1.6; }
   .pas-solution { font-size: 1.05rem; color: var(--ink); margin: 0 0 1.5rem; line-height: 1.6; }
@@ -136,17 +137,19 @@
 </head>
 <body>
 
-<nav class="docnav" id="docnav"><div class="wrap docnav__inner"><a class="docnav__logo" href="/"><svg width="26" height="26" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="80" height="80" rx="14" fill="#111110"/><path d="M17 60 L17 20 L40 46 L63 20 L63 60" stroke="#FAFAF8" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter" fill="none"/></svg>Maskin</a><span class="docnav__tag">Solutions</span><span class="docnav__spacer"></span><ul class="docnav__links"><li class="docnav__hide-sm"><a href="/">Home</a></li><li><a href="/docs/">Docs</a></li><li><a href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener">GitHub</a></li><li class="docnav__hide-sm"><a href="https://meshfirm.com/bookmagnus" target="_blank" rel="noopener">Book a meeting</a></li><li><button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode"><svg class="theme-toggle__sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><svg class="theme-toggle__moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button></li></ul></div></nav>
+<nav class="docnav" id="docnav"><div class="wrap docnav__inner"><a class="docnav__logo" href="/"><svg width="26" height="26" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="80" height="80" rx="14" fill="#10131a"/><path d="M17 60 L17 20 L40 46 L63 20 L63 60" stroke="#ffffff" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter" fill="none"/></svg>Maskin</a><span class="docnav__tag">Solutions</span><span class="docnav__spacer"></span><ul class="docnav__links"><li class="docnav__hide-sm"><a href="/">Home</a></li><li><a href="/docs/">Docs</a></li><li><a href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener">GitHub</a></li><li class="docnav__hide-sm"><a href="https://meshfirm.com/bookmagnus" target="_blank" rel="noopener">Book a meeting</a></li><li><button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode"><svg class="theme-toggle__sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><svg class="theme-toggle__moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button></li></ul></div></nav>
 
 <noscript><div class="wrap" style="padding:1rem 0"><a href="/">&larr; Maskin home</a> &middot; <a href="https://github.com/sindre-ai/maskin">GitHub</a></div></noscript>
 <div class="wrap doc-layout">
-<aside class="doc-sidebar" id="docsidebar"><nav class="doc-sidebar__group" aria-label="Solutions"><p class="doc-sidebar__title">Solutions</p><ul class="doc-sidebar__list"><li><a class="is-active" href="/solutions/product-teams/" aria-current="page">Product teams</a></li></ul></nav><nav class="doc-sidebar__group" aria-label="Marketplace"><p class="doc-sidebar__title">Marketplace</p><ul class="doc-sidebar__list"><li><a class="" href="/marketplace/">All loops</a></li><li><a class="" href="/marketplace/seo-publishing/">The SEO publishing loop</a></li><li><a class="" href="/marketplace/outbound/">The outbound loop</a></li><li><a class="" href="/marketplace/lead-qualification/">The lead qualification loop</a></li><li><a class="" href="/marketplace/knowledge-wiki/">The LLM knowledge wiki loop</a></li><li><a class="" href="/marketplace/linkedin-content/">The LinkedIn content loop</a></li><li><a class="" href="/marketplace/product-delivery/">The product delivery loop</a></li><li><a class="" href="/marketplace/accounting/">Månedens bilag (dansk)</a></li><li><a class="" href="/loops/ai-customer-feedback-loop/">AI customer feedback loop</a></li><li><a class="" href="/marketplace/product-discovery/">The product discovery loop</a></li></ul></nav><nav class="doc-sidebar__group" aria-label="Related"><p class="doc-sidebar__title">Related</p><ul class="doc-sidebar__list"><li><a class="" href="/docs/what-is-an-agentic-workspace/">What is an agentic workspace?</a></li><li><a class="" href="/docs/bet-based-product-planning/">Bet-based product planning</a></li><li><a class="" href="/docs/ai-product-management-tool/">AI product management tool</a></li><li><a class="" href="/docs/three-tiers-ai-native-work/">Three tiers of AI-native work</a></li></ul></nav></aside>
+<aside class="doc-sidebar" id="docsidebar"><nav class="doc-sidebar__group" aria-label="Solutions"><p class="doc-sidebar__title">Solutions</p><ul class="doc-sidebar__list"><li><a class="is-active" href="/solutions/product-teams/" aria-current="page">Product teams</a></li></ul></nav><nav class="doc-sidebar__group" aria-label="Marketplace"><p class="doc-sidebar__title">Marketplace</p><ul class="doc-sidebar__list"><li><a class="" href="/marketplace/">All loops</a></li><li><a class="" href="/marketplace/seo-publishing/">The SEO publishing loop</a></li><li><a class="" href="/marketplace/outbound/">The outbound loop</a></li><li><a class="" href="/marketplace/lead-qualification/">The lead qualification loop</a></li><li><a class="" href="/marketplace/knowledge-wiki/">The LLM knowledge wiki loop</a></li><li><a class="" href="/marketplace/content-marketing/">The content marketing flow</a></li><li><a class="" href="/marketplace/product-delivery/">The product delivery loop</a></li><li><a class="" href="/marketplace/accounting/">Månedens bilag (dansk)</a></li><li><a class="" href="/loops/ai-customer-feedback-loop/">AI customer feedback loop</a></li><li><a class="" href="/marketplace/product-discovery/">The product discovery loop</a></li></ul></nav><nav class="doc-sidebar__group" aria-label="Related"><p class="doc-sidebar__title">Related</p><ul class="doc-sidebar__list"><li><a class="" href="/docs/what-is-an-agentic-workspace/">What is an agentic workspace?</a></li><li><a class="" href="/docs/bet-based-product-planning/">Bet-based product planning</a></li><li><a class="" href="/docs/ai-product-management-tool/">AI product management tool</a></li><li><a class="" href="/docs/three-tiers-ai-native-work/">Three tiers of AI-native work</a></li></ul></nav></aside>
   <main class="doc-content">
     <p class="doc-breadcrumb"><a href="/">Home</a> / Product teams</p>
     <p class="eyebrow">Solution &middot; Product teams</p>
 
     <!-- HERO: 5-slot PAS upper funnel -->
     <h1 id="page-title">The operating system every high-performing product team should have.</h1>
+
+    <p class="pas-answer"><strong>Yes.</strong> Maskin is the operating system underneath a product team: one workspace where the wiki, customer signals, shaped bets and delivery handoff live together. Teams can ship each bet as an epic in their existing Jira or Linear tracker or through Maskin&rsquo;s own delivery agents.</p>
 
     <p class="pas-problem">Your PM week goes into retyping the same context &mdash; into Notion for the strategy doc, into Jira or Linear for the epic, into the customer-call summary, into the pricing update. The context never sits in one place; every decision starts by re-deriving it.</p>
 
@@ -216,7 +219,7 @@
         <ul>
           <li><strong>Signal Intake loop.</strong> Support tickets, sales-call transcripts, review platforms, canned NPS. The loop listens on the sources you connect, tags every inbound signal against the wiki&rsquo;s product taxonomy, clusters recurring themes into JTBDs, and posts a ranked shortlist for the human gate each week.</li>
           <li><strong>Customer Feedback loop.</strong> Direct customer interviews, feature-request forms, in-app feedback capture. The loop drafts the interview against your discovery template, transcribes the call, extracts the load-bearing quotes, and files them under the JTBDs they belong to &mdash; no more losing the interview to a Notion page nobody reads back.</li>
-          <li><strong>Optional insight loops per ICP.</strong> LinkedIn signal capture (the buyer&rsquo;s public thinking), <a href="/marketplace/competitive-intelligence/">competitive intelligence</a> (release notes and pricing pages), customer-intelligence loops for research shops. Which ones you turn on depends on where the freshest signal lives for your team; the setup checklist walks you through the picks.</li>
+          <li><strong>Optional insight loops per ICP.</strong> LinkedIn signal capture (the buyer&rsquo;s public thinking), <a href="/marketplace/competitor-watch/">Competitor watch</a> (release notes and pricing pages), customer-intelligence loops for research shops. Which ones you turn on depends on where the freshest signal lives for your team; the setup checklist walks you through the picks.</li>
         </ul>
       </div>
       <div class="arc-step__block">
@@ -251,7 +254,7 @@
     <div class="primitives">
       <div class="primitive">
         <p class="primitive__name">Loop</p>
-        <p class="primitive__def">A closed cycle: something fires it (a signal, a schedule, a click), agents do the work, a human gates the taste-sensitive parts, and it ends on a concrete outcome &mdash; not on <em>done for now</em>. Every listing on the Marketplace is a loop. Maskin loops carry typed outcomes and verdicts that persist across tools, not recurring workflow execution inside one product.</p>
+        <p class="primitive__def">A closed cycle: something fires it (a signal, a schedule, a click), agents do the work, each is accountable for its own job, and it ends on a concrete outcome &mdash; not on <em>done for now</em>. Every listing on the Marketplace is a loop. Maskin loops carry typed outcomes and verdicts that persist across tools, not recurring workflow execution inside one product.</p>
       </div>
       <div class="primitive">
         <p class="primitive__name">Agent</p>
@@ -279,7 +282,7 @@
       <div class="path">
         <p class="path__eyebrow">Path B</p>
         <p class="path__title">Run delivery inside Maskin (Product Delivery loop)</p>
-        <p class="path__body">For teams building AI-native workflows or looking to compress delivery cycle time, the <a href="/marketplace/product-delivery/">Product Delivery loop</a> runs the bet end-to-end. AI agents &mdash; a Planner, a Developer, a Code Reviewer, a Release Verifier &mdash; execute the shaped bet against your repo. Humans review at every taste-sensitive step. The loop closes when the change is live and the success signal is confirmed. The wiki gets the result.</p>
+        <p class="path__body">For teams building AI-native workflows or looking to compress delivery cycle time, the <a href="/marketplace/product-delivery/">Product Delivery loop</a> runs the bet end-to-end. AI agents &mdash; a Planner, a Developer, a Code Reviewer, a Release Verifier &mdash; execute the shaped bet against your repo. A person checks judgement-led work before it lands. The loop closes when the change is live and the success signal is confirmed. The wiki gets the result.</p>
         <p class="path__best"><strong>Best for:</strong> teams shipping AI features, product teams with tight engineering constraints who want to expand what a small team can commit to, teams already comfortable reviewing agent-drafted output.</p>
       </div>
     </div>
@@ -300,7 +303,7 @@
 
     <div class="objection">
       <h3>&ldquo;But we already tried an AI PM tool before.&rdquo;</h3>
-      <p>Fair. Most AI-flavoured PM tools of the last cycle were a chatbot grafted onto an existing tracker: talk-to-your-roadmap, summarise-my-tickets. Maskin is a different shape. The workspace isn&rsquo;t chat on top of Jira &mdash; it&rsquo;s the layer where the wiki, the customer signals, and the shaped bets actually live, so the LLM finally has context to reason against. The bet you shape in Maskin is a first-class object, not a prompt on top of one. If you&rsquo;re comparing it with a feedback and roadmap tool, the <a href="/alternatives/productboard/">Productboard alternative</a> page says where Maskin differs and when to stay on Productboard.</p>
+      <p>Fair. Most AI-flavoured PM tools of the last cycle were a chatbot grafted onto an existing tracker: talk-to-your-roadmap, summarise-my-tickets. Maskin is a different shape. The workspace isn&rsquo;t chat on top of Jira &mdash; it&rsquo;s the layer where the wiki, the customer signals, and the shaped bets actually live, so the LLM finally has context to reason against. The bet you shape in Maskin is a first-class object, not a prompt on top of one. If you&rsquo;re comparing it with a feedback and roadmap tool, the <a href="/alternatives/productboard/">Productboard alternative</a> page says where Maskin differs and when to stay on Productboard. If your interviews live in a research tool instead, the <a href="/alternatives/dovetail/">Dovetail alternative</a> page covers when to keep it and when a connected record fits better.</p>
     </div>
 
     <!-- REPEAT CTA -->

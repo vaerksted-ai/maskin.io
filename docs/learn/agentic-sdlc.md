@@ -4,11 +4,11 @@
 **Agentic SDLC is the software development lifecycle run so that AI agents do the work inside each stage (plan, build, review, verify) and people make the decisions between stages. The unit that moves through it is a bet with success criteria written first. Work finishes when someone has checked the result, which can be well after the code merges.**
 > ✓
 > **Key takeaways**
-> **An agentic SDLC has six stages:** plan, build, review, verify, release, learn. Agents run the work in each. People hold the decisions around it.
-> **Only three decisions need a person:** which bets are worth shaping, the merge to main, and the final call on whether the bet worked. Everywhere else, “nobody, on purpose” is a valid answer if you can say why.
-> **Write the success criteria before any work starts,** and check that your data can actually measure them. A criterion you cannot measure is a plan-stage failure, not a release-stage surprise.
-> **The lifecycle ends with a verdict on the bet:** Won, Lost or Inconclusive.
-> **Run this lifecycle on the bets that suit it** and keep the rest in Jira or Linear.
+> - **An agentic SDLC has six stages:** plan, build, review, verify, release, learn. Agents run the work in each. People hold the decisions around it.
+> - **Only three decisions need a person:** which bets are worth shaping, the merge to main, and the final call on whether the bet worked. Everywhere else, “nobody, on purpose” is a valid answer if you can say why.
+> - **Write the success criteria before any work starts,** and check that your data can actually measure them. A criterion you cannot measure is a plan-stage failure, not a release-stage surprise.
+> - **The lifecycle ends with a verdict on the bet:** Won, Lost or Inconclusive.
+> - **Run this lifecycle on the bets that suit it** and keep the rest in Jira or Linear.
 
 ## The six stages, and who approves each one
 ![Six lifecycle stages with the agent’s job in each. A person approves only three: which bets to shape, the merge to main, and the final call on the bet.](/docs/learn/agentic-sdlc/agentic-sdlc-lifecycle-phone-640.png)

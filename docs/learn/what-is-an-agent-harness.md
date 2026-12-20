@@ -5,11 +5,11 @@
 The shorthand “Agent = Model + Harness” comes from LangChain, and Martin Fowler’s site quotes it: “The term harness has emerged as a shorthand to mean everything in an AI agent except the model itself.” The Claude Agent SDK, OpenAI’s Codex CLI and LangChain’s Deep Agents are harnesses too. What a harness doesn’t keep is the team’s record of the work: who asked for it, who owns it, and whether it worked.
 > ✓
 > **Key takeaways**
-> **Agent = model + harness.** LangChain’s shorthand: if it isn’t the model weights, it’s harness: prompts, tools, context handling, permissions, the loop.
-> **The harness decides most of what you experience.** The same model behaves very differently in two harnesses, because the harness controls what it sees and what it can do.
-> **A harness is more opinionated than a framework.** Frameworks give you building blocks. Runtimes give you durable execution. Harnesses come with defaults already wired in.
-> **Good harnesses have guides and sensors.** Guides steer the agent before it acts. Sensors such as tests and linters catch mistakes after.
-> **Harnesses are swappable.** Teams change harnesses as models and tools move. That’s a reason to keep the record of the work somewhere that outlasts any one of them.
+> - **Agent = model + harness.** LangChain’s shorthand: if it isn’t the model weights, it’s harness: prompts, tools, context handling, permissions, the loop.
+> - **The harness decides most of what you experience.** The same model behaves very differently in two harnesses, because the harness controls what it sees and what it can do.
+> - **A harness is more opinionated than a framework.** Frameworks give you building blocks. Runtimes give you durable execution. Harnesses come with defaults already wired in.
+> - **Good harnesses have guides and sensors.** Guides steer the agent before it acts. Sensors such as tests and linters catch mistakes after.
+> - **Harnesses are swappable.** Teams change harnesses as models and tools move. That’s a reason to keep the record of the work somewhere that outlasts any one of them.
 
 ## Where the word “harness” comes from
 In agent work the word took hold in 2025 and 2026. A few definitions that have stuck:
@@ -83,7 +83,7 @@ That’s why it helps to keep the record of the work in a shared place your harn
 
 ## Where the harness’s work lands in Maskin
 Maskin is an open-source workspace built for this. It’s the shared record where the harness’s work lands: bets, tasks, owners and outcomes, which last longer than any one harness.
-Work in Maskin is held as typed objects. A signal comes in as an insight, becomes a bet with a stated success condition, and breaks into tasks. Every object has a driver, the person or agent who owns it, and a comment thread where agents report back and people decide. When a bet ends, its outcome is recorded against the condition it started with. Agents reach all of this over MCP, so any MCP-capable harness can read the context before it starts and write back what it did. Maskin’s own agent sessions run the Claude Code and Codex command-line tools in isolated microVMs.
+Work in Maskin is held as typed objects. A signal comes in as an insight, becomes a bet with a stated success condition, and breaks into tasks. Every object has a driver, the person or agent who owns it, and a comment thread where agents report back and people decide. When a bet ends, its outcome is recorded against the condition it started with. Agents reach all of this over MCP, so any MCP-capable harness can read the context before it starts and write back what it did. Maskin’s own agent sessions run the Claude Code and Codex command-line tools in isolated sandboxes.
 The harness does the work. The record says why it was done, who owns it, and whether it worked. If you swap the harness next quarter, the record stays.
 
 ## FAQ

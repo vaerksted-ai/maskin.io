@@ -5,12 +5,12 @@ An AI-native product operating model is a way to organize product work so empowe
 [Book a meeting](https://meshfirm.com/bookmagnus) Bring one current product bet and we will trace where its signal, evidence and continuity hold up and where they do not.
 > ✓
 > **Key takeaways**
-> Keep the empowered trio as the default, and bring in specialists when the problem requires them.
-> Treat curation of signals and evidence as core product work.
-> Agree decision ownership before a decision is needed to avoid committee drift.
-> Preserve the customer reason from discovery through delivery in linked records.
-> Give recurring agent work a stopping condition and a named owner.
-> Let the problem set the team shape.
+> - Keep the empowered trio as the default, and bring in specialists when the problem requires them.
+> - Treat curation of signals and evidence as core product work.
+> - Agree decision ownership before a decision is needed to avoid committee drift.
+> - Preserve the customer reason from discovery through delivery in linked records.
+> - Give recurring agent work a stopping condition and a named owner.
+> - Let the problem set the team shape.
 
 ## The Cagan model in one paragraph
 Marty Cagan’s product operating model is the base this page builds on. In [SVPG's introduction](https://www.svpg.com/the-product-operating-model-an-introduction/), empowered cross-functional teams, usually a product manager, designer and tech lead, are given problems to solve and are held to outcomes. AI does not make those responsibilities disappear. It changes the flow of information and work around them, while the team continues to own its outcomes.
@@ -31,7 +31,7 @@ A shiny new idea can arrive with a persuasive demo or senior sponsor. Existing r
 ### The CONTINUITY gap: the why disappears at handoffs
 Discovery may establish a customer problem, but the reason for a bet can get reduced to a ticket, then detached from the delivery work and the outcome review. In a larger organization, product, design, engineering and other specialists may each inherit a different slice of the context. The team can complete the requested work without being able to explain which customer evidence prompted it.
 **Test it this week:** Pick the last feature you shipped and try to trace it back to customer evidence in under fifteen minutes. Count how many handoffs lost the reason and how often you had to rely on somebody’s memory.
-These are connected tests of whether the team can gather relevant signals, compare options and retain intent as work changes hands. AI can summarize or move information, while the team curates what is relevant and makes the decision explicit.
+These are connected tests of whether the team can gather relevant signals ([Signal Intake](/marketplace/signal-intake/) is one flow that files sourced notes from public discussions), compare options and retain intent as work changes hands. AI can summarize or move information, while the team curates what is relevant and makes the decision explicit.
 > ✓
 > **Run the three tests on one of your own bets**
 > Bring one current bet to a meeting and we will trace its signal, evidence and continuity with you, and show you where the trail breaks.
@@ -49,7 +49,7 @@ For work that cuts across product boundaries, a mission team can bring together 
 | Experiment design | Product and Design | Data, Engineering |
 | Regulatory interpretation | Legal and Compliance | Product, Engineering |
 | Commercial model | Product and Business | Finance, Sales, Marketing |
-**Discovery:** Curation means selecting and connecting evidence that can inform a decision. Teams assess each signal for its usefulness and evaluate each new idea against priorities. They still need to test whether a problem is worth solving and whether an option addresses it. The three gap tests make that work inspectable: check the signals, compare the evidence and trace the reason into delivery. Two marketplace loops show the shape: the [product discovery loop](/marketplace/product-discovery/) for customer signal and the [competitive intelligence loop](/marketplace/competitive-intelligence/) for market signal.
+**Discovery:** Curation means selecting and connecting evidence that can inform a decision. Teams assess each signal for its usefulness and evaluate each new idea against priorities. They still need to test whether a problem is worth solving and whether an option addresses it. The three gap tests make that work inspectable: check the signals, compare the evidence and trace the reason into delivery. Two marketplace loops show the shape: the [product discovery loop](/marketplace/product-discovery/) for customer signal and the [competitive intelligence loop](/marketplace/competitor-watch/) for market signal.
 **Cadence:** A recurring agent loop is bounded work that repeats. Marily Nika’s July 2026 [loop engineering essay](https://marily.substack.com/p/loop-engineering-is-your-new-job) sets the rule: an agent loop needs a stopping condition before it runs. See [how a loop earns autonomy](/loops/loops-that-graduate/) and [permissions and audit trail](/docs/learn/ai-agent-governance/). The operating model should make the boundary of recurring work clear before the loop begins.
 
 ## Where AI makes the old model worse
@@ -92,6 +92,9 @@ The AI-native product operating model extends Marty Cagan’s model and keeps it
 
 ### Product operating model vs agile: what is the difference?
 Agile, including Scrum and similar approaches, is a way to run delivery work in short cycles. A product operating model is broader: it defines who owns outcomes, how teams choose problems, how discovery connects to delivery, and how leaders fund and steer teams. Teams can use agile ways of working within a product operating model. Agile alone does not determine who decides what to build.
+- [Bet-based product planning](/docs/bet-based-product-planning/): Plan around bets with a close condition instead of a backlog of tickets.
+- [AI agent governance](/docs/learn/ai-agent-governance/): Permissions, attribution and an audit trail for the agents your team runs.
+- [Loops that graduate](/loops/loops-that-graduate/): When a recurring agent may stop being checked, and how it is pulled back.
 
 ## Trace one of your bets end to end
 Book a meeting and bring one product bet you are running now. We will follow it from the customer evidence to the decision to the outcome, and tell you plainly where the reason gets lost.

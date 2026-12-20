@@ -4,11 +4,11 @@
 Maskin's registry holds twelve first-party integrations. Tools for four of them (GitHub, Slack, PostHog and Resend) are available to every agent once the integration is connected. Seven more are added per agent, including Google Search Console, which reads your Search Console data, with sitemap changes only if you grant write. One, Skjald, is provider-only with no agent tools. This page documents the **product registry**: what Maskin supports out of the box, so it stays accurate whether or not a given workspace has each provider connected.
 > ✓
 > **Key takeaways**
-> **12 first-party integrations, split by how agents get them:** 4 available to every agent once connected, 7 added per agent, 1 provider-only.
-> **Available to every agent once connected (4):** GitHub, Slack, PostHog, Resend.
-> **Added per agent (7):** Linear, Gmail, Google Calendar, Google Meet, Ubersuggest, LinkedIn, Google Search Console. Each carries an `mcp.server` the agent must load.
-> **Provider-only (1):** Skjald, Maskin's first-party meeting notetaker. It emits `meeting` events onto the graph but exposes no MCP.
-> **Four auth types across the registry:** `oauth2`, `oauth2_custom`, `api_key`, `manual`. The registry lists what the product supports; a workspace's connected set can be smaller.
+> - **12 first-party integrations, split by how agents get them:** 4 available to every agent once connected, 7 added per agent, 1 provider-only.
+> - **Available to every agent once connected (4):** GitHub, Slack, PostHog, Resend.
+> - **Added per agent (7):** Linear, Gmail, Google Calendar, Google Meet, Ubersuggest, LinkedIn, Google Search Console. Each carries an `mcp.server` the agent must load.
+> - **Provider-only (1):** Skjald, Maskin's first-party meeting notetaker. It emits `meeting` events onto the graph but exposes no MCP.
+> - **Four auth types across the registry:** `oauth2`, `oauth2_custom`, `api_key`, `manual`. The registry lists what the product supports; a workspace's connected set can be smaller.
 
 ## Available to every agent once connected
 
@@ -73,7 +73,7 @@ Maskin's registry holds twelve first-party integrations. Tools for four of them 
 - **Auth:** `oauth2_custom`.
 - **MCP:** added per agent. Load the LinkedIn MCP for identity and messaging.
 - **What agents can do:** read profiles, read messages, send DMs, follow connection activity.
-- **Common use:** AI-SDR loops where an agent shapes an outbound draft on a signal and a human approves before the send. Content loops are a second use: [a LinkedIn content loop that plans and drafts a fortnight of posts](/marketplace/linkedin-content/) for the account owner to approve. On some accounts the loop posts for you; on others the owner pastes the approved text into LinkedIn.
+- **Common use:** AI-SDR loops where an agent shapes an outbound draft on a signal and a human approves before the send. Content flows are a second use: [a content marketing flow that plans, writes and publishes a week of posts](/marketplace/content-marketing/) for LinkedIn, Instagram, Facebook and YouTube. LinkedIn and YouTube post through their connections, Instagram and Facebook through a saved login, and a channel you have not connected is handed to the account owner to post by hand.
 
 ### Google Search Console
 - **Auth:** `oauth2` (Google sign-in), read-only Search Console scope.
@@ -92,16 +92,16 @@ Maskin's registry holds twelve first-party integrations. Tools for four of them 
 ## Auth types at a glance
 | Auth type | Providers |
 | --- | --- |
-| oauth2 | Linear, Slack, Gmail, Google Calendar, Google Meet, Google Search Console |
-| oauth2_custom | GitHub, Ubersuggest, LinkedIn |
-| api_key | PostHog |
-| manual | Skjald, Resend |
+| `oauth2` | Linear, Slack, Gmail, Google Calendar, Google Meet, Google Search Console |
+| `oauth2_custom` | GitHub, Ubersuggest, LinkedIn |
+| `api_key` | PostHog |
+| `manual` | Skjald, Resend |
 
 ## How agents get each provider at a glance
 | How agents get it | Providers | Count |
 | --- | --- | --- |
 | Available to every agent once connected | GitHub, Slack, PostHog, Resend | 4 |
-| Added per agent (agent must load mcp.server) | Linear, Gmail, Google Calendar, Google Meet, Ubersuggest, LinkedIn, Google Search Console | 7 |
+| Added per agent (agent must load `mcp.server`) | Linear, Gmail, Google Calendar, Google Meet, Ubersuggest, LinkedIn, Google Search Console | 7 |
 | Provider-only (no MCP surface) | Skjald | 1 |
 Once a provider is connected, agents work through the same verbs on every object type. The [verbs agents call once a provider is connected](/docs/mcp-tools/) are listed in the MCP tools reference.
 
@@ -129,4 +129,4 @@ Yes. Reads your Search Console data, with sitemap changes only if you grant writ
 You bring your own Resend account and API key. Tools for Resend are available to every agent once Resend is connected, and when an email arrives, Maskin emits an email-received event that can trigger an automation.
 
 ## Twelve first-party providers, no middleware
-Maskin wires auth, MCP servers, and object-graph emissions directly — agents call provider tools with no Zapier in between. Open source under Apache 2.0. Self-host free, bring your own model.
+Maskin wires auth, MCP servers, and object-graph emissions directly — agents call provider tools with no Zapier in between. Open source under Apache 2.0. Technical teams can run it on their own infrastructure.

@@ -7,12 +7,12 @@ You do not need to rebuild your planning process first. Bring one real backlog i
 [Book a meeting](https://meshfirm.com/bookmagnus) Bring one backlog item to shape into a bet with an owner, appetite and win condition; nothing needs installing.
 > ✓
 > **Key takeaways**
-> **Bet-based product planning means planning in shaped bets — bounded work with a clear win condition — instead of a running backlog:** the loop is insight → bet → execution → validation → repeat.
-> **The doctrine comes from Shape Up (Basecamp, 2019).** It is influential but contested, with critics calling it company-specific and rigid and reporting teams that switch back.
-> **You can run it in four steps:** shape a bet, set a win condition, run a fixed cycle, validate the outcome. A five-minute check tells you whether your next item is a bet or still a ticket.
-> **In Maskin, a bet is not a label on a ticket.** It is a first-class, machine-readable object shaped from raw insight, carrying a win condition, and jointly owned by a human and by agents.
-> **Bet-based planning pairs naturally with AI agents.** Agents can own continuous signal capture and mechanical closure while humans keep the taste decisions.
-> **The niche is live and growing.** Tracxn counts ~60 native-AI-in-product-management companies, ~$500M raised, one unicorn, with 2026 funding up ~170% year-over-year (Tracxn, 2026).
+> - **Bet-based product planning means planning in shaped bets — bounded work with a clear win condition — instead of a running backlog:** the loop is insight → bet → execution → validation → repeat.
+> - **The doctrine comes from Shape Up (Basecamp, 2019).** It is influential but contested, with critics calling it company-specific and rigid and reporting teams that switch back.
+> - **You can run it in four steps:** shape a bet, set a win condition, run a fixed cycle, validate the outcome. A five-minute check tells you whether your next item is a bet or still a ticket.
+> - **In Maskin, a bet is not a label on a ticket.** It is a first-class, machine-readable object shaped from raw insight, carrying a win condition, and jointly owned by a human and by agents.
+> - **Bet-based planning pairs naturally with AI agents.** Agents can own continuous signal capture and mechanical closure while humans keep the taste decisions.
+> - **The niche is live and growing.** Tracxn counts ~60 native-AI-in-product-management companies, ~$500M raised, one unicorn, with 2026 funding up ~170% year-over-year (Tracxn, 2026).
 
 ## What is bet-based product planning?
 Bet-based product planning is a method for deciding what to build that treats work as a repeated, measurable loop rather than a queue. Instead of maintaining a backlog sorted by priority, a team commits to a small number of bets — each a bounded chunk of work with a stated outcome — and runs them inside a fixed time-box, which Shape Up calls a cycle. When a bet ships, its outcome is measured against its win condition, and what was learned feeds the next cycle’s bets.
@@ -72,7 +72,7 @@ Replace the open-ended queue with a small set of bounded bets, then check what e
 This example is illustrative: the team, person and numbers are invented, not a customer result.
 | Backlog ticket | Same item as a bet |
 | --- | --- |
-| Title: Improve onboardingDescription: Users drop off during setup, make it betterPriority: P2Owner: noneEnd date: none | Title: Cut setup drop-off by getting new teams to a first shared projectProblem: 38% of new workspaces never create a first shared project in week oneOut of scope: pricing page, SSO, redesigning the whole dashboardOwner: Priya, product leadAppetite: one 3-week cycle, two engineers and one designer. Hard stop: if it does not fit, cut it, do not extend itWin condition: by day 21 after release, at least 55% of new workspaces create a first shared project within 7 days, read from the product analytics dashboard, and week-one support tickets tagged “setup” do not riseWho judges: the owner records the result and a person confirms it |
+| **Title:** Improve onboarding **Description:** Users drop off during setup, make it better **Priority:** P2 **Owner:** none **End date:** none | **Title:** Cut setup drop-off by getting new teams to a first shared project **Problem:** 38% of new workspaces never create a first shared project in week one **Out of scope:** pricing page, SSO, redesigning the whole dashboard **Owner:** Priya, product lead **Appetite:** one 3-week cycle, two engineers and one designer. Hard stop: if it does not fit, cut it, do not extend it **Win condition:** by day 21 after release, at least 55% of new workspaces create a first shared project within 7 days, read from the product analytics dashboard, and week-one support tickets tagged “setup” do not rise **Who judges:** the owner records the result and a person confirms it |
 The ticket gives a person nothing to hold the team to and a machine nothing to check. The bet names one driver, a fixed budget and a condition that can be read from a dashboard, so an agent can report “met” or “not met” on day 21 without anyone arguing about what “better” meant.
 
 ### A five-minute check for your next bet
@@ -119,6 +119,9 @@ Not necessarily. Bet-based planning defines what the team commits to, the appeti
 ### What happens to ideas that are not chosen?
 They can wait to be shaped for a future cycle, or be discarded on purpose. An unchosen idea is not treated as a commitment or left in a queue that keeps growing. Retain the insight behind it, but schedule work only once it has been shaped into a bet. New evidence can give the idea a reason to be considered again.
 Read next
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The category — the closed loop, on shared typed objects.
+- [AI product management tool](/docs/ai-product-management-tool/): The loop, not a tracker — raw insight becomes a testable bet.
+- [Core concepts](/docs/concepts/): The Insights → Bets → Tasks object graph in detail.
 
 ## Turn one backlog item into a bet
 Book a meeting and bring one backlog item. We will shape it into a bet together, and nothing needs installing for the meeting. The [agentic-workspace guide](/docs/what-is-an-agentic-workspace/) is the best next read.
