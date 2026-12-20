@@ -1,11 +1,11 @@
 @@ meta
 title: What is MCP-native? The Model Context Protocol — Maskin
 canonical: https://maskin.io/docs/what-is-mcp-native/
-description: MCP-native means the Model Context Protocol is the foundation of an agent workspace, not an integration bolted on. Here's what it means architecturally for Maskin, why it makes bring-your-own-model real, and how composable infrastructure delivers determinism, safety, and scale.
+description: MCP-native means the Model Context Protocol is how an agent workspace connects tools and data, not an integration added later. What that means architecturally for Maskin, what an open protocol buys, and how composable infrastructure delivers determinism, safety and scale.
 og:type: article
 og:url: https://maskin.io/docs/what-is-mcp-native/
 og:title: What is MCP-native? Why Maskin is built on the Model Context Protocol
-og:description: MCP-native means the Model Context Protocol is the foundation of how an agent workspace connects models, tools, and data — with bring-your-own-model built in.
+og:description: MCP-native means the Model Context Protocol is the foundation of how an agent workspace connects tools, data and agents, not an integration added later.
 og:image: https://maskin.io/og-image.png?v=2
 twitter:description: MCP-native means the Model Context Protocol is the foundation of how an agent workspace connects models, tools, and data.
 active: /docs/what-is-mcp-native/
@@ -22,13 +22,13 @@ shell.tail: t1
       "@id": "https://maskin.io/docs/what-is-mcp-native/#post",
       "headline": "What is MCP-native? Why Maskin is built on the Model Context Protocol",
       "name": "What is MCP-native?",
-      "description": "MCP-native means the Model Context Protocol is the foundation of how an agent workspace connects models, tools, and data. Here's why Maskin is built around MCP — not bolted on — and what bring-your-own-model makes possible.",
+      "description": "MCP-native means the Model Context Protocol is how an agent workspace connects tools and data, not an integration added later. What that means architecturally for Maskin, what an open protocol buys, and how composable infrastructure delivers determinism, safety and scale.",
       "inLanguage": "en",
       "url": "https://maskin.io/docs/what-is-mcp-native/",
       "mainEntityOfPage": "https://maskin.io/docs/what-is-mcp-native/",
       "image": "https://maskin.io/og-image.png",
       "datePublished": "2026-08-21T00:00:00Z",
-      "dateModified": "2026-11-27T00:00:00Z",
+      "dateModified": "2026-12-20T00:00:00Z",
       "author": {
         "@type": "Organization",
         "name": "Maskin",
@@ -52,7 +52,7 @@ shell.tail: t1
         { "@type": "Thing", "name": "Model Context Protocol" },
         { "@type": "Thing", "name": "MCP-native" },
         { "@type": "Thing", "name": "Agentic workspace" },
-        { "@type": "Thing", "name": "Bring your own model" }
+        { "@type": "Thing", "name": "Composable infrastructure" }
       ]
     },
     {
@@ -94,7 +94,7 @@ shell.tail: t1
           "name": "Which models work with Maskin?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Claude Code or Codex, on your own Anthropic or OpenAI access. The MCP protocol layer is model-agnostic, but the agent runtime is not: agent sessions run the Claude Code CLI by default, or the Codex CLI. Local and fine-tuned models are not a path we have validated."
+            "text": "On hosted plans we pick and run the model. Enterprise teams can bring their own Claude subscription, key or model endpoint."
           }
         },
         {
@@ -102,7 +102,7 @@ shell.tail: t1
           "name": "Is MCP tied to one vendor?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. MCP is an open protocol, not a proprietary API. That independence is precisely what makes bring-your-own-model possible — if the protocol were owned by a vendor, model choice would collapse into that vendor's terms. Building the workspace around an open, portable contract is the difference between a product that offers model choice as a convenience and one that structurally depends on it."
+            "text": "No. MCP is an open protocol, not a proprietary API. Any MCP-capable client can connect to a Maskin workspace, and any MCP server can be added to it. That is the difference between a product built on a public contract and one built on proprietary plumbing."
           }
         },
         {
@@ -110,7 +110,7 @@ shell.tail: t1
           "name": "What is the difference between MCP-native and just using MCP?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "MCP-native means the product is built around the protocol from the start, while a product that merely uses MCP adds it afterwards. A product can use MCP and still treat it as a bolt-on — one integration among several, with the core built on proprietary plumbing. An MCP-native product is constructed around the protocol from the start: agents, tools, triggers, and the typed object backend all assume MCP as the integration surface. For Maskin that is a load-bearing architectural decision, not a feature flag, and it is what keeps self-hosting, model choice, and tool portability coherent in one system."
+            "text": "MCP-native means the product is built around the protocol from the start, while a product that merely uses MCP adds it afterwards. A product can use MCP and still treat it as a bolt-on — one integration among several, with the core built on proprietary plumbing. An MCP-native product is constructed around the protocol from the start: agents, tools, triggers, and the typed object backend all assume MCP as the integration surface. For Maskin that is a load-bearing architectural decision, not a feature flag, and it is what keeps a self-run instance and tool portability coherent in one system."
           }
         },
         {
@@ -143,16 +143,16 @@ shell.tail: t1
         <ul>
           <li><strong>MCP is the open wire protocol for AI tool calling</strong> &mdash; the standard way a model learns what tools and data it can use, instead of a bespoke pipe per integration.</li>
           <li><strong>MCP-native means the protocol is the foundation of the stack</strong>, not an add-on: Maskin&rsquo;s MCP server connects agents to models and tools at the base layer.</li>
-          <li><strong>It keeps the model swappable</strong> &mdash; Claude Code or Codex, on your own Anthropic or OpenAI access, all on the same objects.</li>
+          <li><strong>It gives you one integration surface</strong> &mdash; one MCP server, any MCP client, and tools added once instead of a connector per pair.</li>
           <li><strong>The architecture is composable infrastructure</strong> &mdash; typed objects, event-driven triggers, bounded human-gated loops &mdash; not a full-company simulation.</li>
-          <li><strong>It&rsquo;s the anti-lock-in move</strong> &mdash; an open protocol stays independent of any single vendor&rsquo;s API or model.</li>
+          <li><strong>It&rsquo;s the anti-lock-in move</strong> &mdash; an open protocol keeps your tools and data independent of any one vendor&rsquo;s API.</li>
         </ul>
       </div>
     </div>
 
     <h2>What is MCP (the Model Context Protocol)?</h2>
     <p>MCP is an open protocol that standardizes how an AI model discovers and calls tools, and how tools feed context back. Before MCP, every AI integration was a bespoke pipe: a custom connector per tool, per vendor, per model. With MCP, an agent can be handed a list of typed tools and data sources and reason over them on a single contract. The model asks &ldquo;what can I use?&rdquo; and the protocol answers with a machine-readable description of the available tools &mdash; then the agent calls them the same way, regardless of which model or which tool is on the other end. Tools are one of three things a server can expose; the other two are <a href="/docs/mcp-tools-vs-resources/">resources and prompts</a>, which a person or the application triggers instead of the model.</p>
-    <p>The practical effect is that integration work collapses. Instead of N tools &times; M models connectors, you build one MCP server and any MCP-capable client can use it. MCP sits on top of ordinary APIs rather than replacing them, and <a href="/docs/mcp-vs-api/">MCP vs API</a> sets out when a plain API is enough. That is why being &ldquo;MCP-native&rdquo; is not a cosmetic claim: when the protocol is the substrate rather than a wrapper, the whole stack inherits its portability, which is exactly what makes bring-your-own-model possible in the first place.</p>
+    <p>The practical effect is that integration work collapses. Instead of N tools &times; M models connectors, you build one MCP server and any MCP-capable client can use it. MCP sits on top of ordinary APIs rather than replacing them, and <a href="/docs/mcp-vs-api/">MCP vs API</a> sets out when a plain API is enough. That is why being &ldquo;MCP-native&rdquo; is not a cosmetic claim: when the protocol is the substrate rather than a wrapper, the whole stack inherits its portability, which is exactly what makes the tool layer portable in the first place.</p>
 
     <h2>What does &ldquo;MCP-native&rdquo; mean architecturally for Maskin?</h2>
     <p>For an agent workspace, MCP-native is a property of the whole stack, not a single module. In Maskin&rsquo;s case the architecture (verified against the <a href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener"><code>github.com/sindre-ai/maskin</code></a> repo, last true 2026-08-21) is built around it in four concrete ways:</p>
@@ -160,19 +160,19 @@ shell.tail: t1
       <li><strong>Agents connect to tools over MCP.</strong> The MCP server (<code>packages/mcp</code>, built on the <code>@modelcontextprotocol/sdk</code>) speaks stdio and HTTP, and it is how agents reach the tools a product team already has in play &mdash; Slack, Linear, GitHub, Intercom, PostHog, HubSpot, Gmail, and Google Calendar among the connected actors and events. Your stack stays wired in; Maskin doesn&rsquo;t ask you to move your work into a silo for the agents to see it.</li>
       <li><strong>The object model is typed and machine-readable.</strong> Insights, bets, and tasks are all <code>objects</code> in one schema, connected by typed relationships and served to the UI and to agents through the same API &mdash; &ldquo;everything is an API.&rdquo; Agents don&rsquo;t parse free-form notes; they read, create, and transition first-class typed objects. See <a href="/docs/concepts/">core concepts</a> for the object model.</li>
       <li><strong>Triggers are event-driven.</strong> A <code>trigger-runner</code> fires agents on cron schedules or on data changes. Work enters when a signal changes, not only when a human happens to ask.</li>
-      <li><strong>Agents run in sandboxed sessions.</strong> The runtime spawns ephemeral isolated sandboxes running the Claude Code CLI (the default) or the Codex CLI, plus a browser-sidecar image for web tasks. Isolation is a design decision, not a hardening afterthought &mdash; see <a href="/docs/agents/">agents &amp; sessions</a>.</li>
+      <li><strong>Agents run in sandboxed sessions.</strong> The runtime spawns ephemeral isolated sandboxes running a coding agent, plus a browser sidecar for web tasks. Isolation is a design decision, not a hardening afterthought &mdash; see <a href="/docs/agents/">agents &amp; sessions</a>.</li>
     </ul>
     <p>That last point is worth stressing: MCP is the protocol, and the session model is where the safety lives. The protocol decides <em>what an agent can reach</em>; the sandboxed session decides <em>how much it can touch while working</em>. Both are first-class parts of an MCP-native design.</p>
     <p>There is a related boundary worth naming here, because it is the one teams trip over. MCP is the protocol layer &mdash; it governs <em>what an agent can call</em>, the typed tools and objects it reaches over the wire. What an agent <em>loads and executes</em> is a different kind of primitive: <a href="/docs/learn/agent-skills/">agent skills</a> are reusable capability packages you author once, stored as a folder the agent reads into its own context when a task matches &mdash; no protocol call required, and no tie to a single model or integration. A tool is called over MCP; a skill is loaded into the agent. Both matter to an MCP-native design, and they are not the same thing.</p>
     <p>For the workspace-scale version of these four markers &mdash; what &ldquo;MCP-native&rdquo; looks like when it&rsquo;s a property of the whole product surface, plus the marketplace-vs-category and AI21 &ldquo;workspace-as-sandbox&rdquo; disambiguations &mdash; see the definitional companion: <a href="/docs/mcp-native-workspace/">MCP-native workspace: a category, not a checkbox</a>.</p>
 
-    <h2>Why does an open protocol make bring-your-own-model real?</h2>
-    <p>Because the workspace is model-agnostic at the protocol layer, the model is decoupled from the platform. You choose whether an agent runs on Claude Code or Codex, using your own Anthropic or OpenAI access &mdash; all inside the same workspace, all operating on the same typed objects. See <a href="/docs/llm/">how model providers and keys work</a>.</p>
-    <p>This is the clearest way to see what an open protocol buys. A closed, vendor-hosted workspace couples the product to a particular model family because the integration is bespoke. MCP-native inverts that: the contract is public, so swapping the model under an agent is a configuration change, not a re-platforming project. For teams that run a preferred model stack or need a <a href="/docs/self-hosted-ai-workspace/">self-hosted model for compliance reasons</a>, this is the difference between a workspace and a ceiling.</p>
+    <h2>What does an open protocol buy you?</h2>
+    <p>One server, any MCP client, tools added once. You write the tools into a single MCP server, and every MCP-capable client can call them: the workspace UI, an agent session, an editor, a chat app. Add a tool and it appears to every client at the same time; add a client and it inherits the whole tool surface without a new connector. The <a href="/docs/mcp-tools/">MCP tools reference</a> lists the verbs agents call on each object type.</p>
+    <p>That is the clearest way to see what the protocol buys. A closed, vendor-hosted workspace couples the product to a bespoke integration per client. MCP-native inverts that: the contract is public, so adding or replacing a client is a configuration change rather than a re-platforming project. For a team that wants its own tools reachable from several clients without a connector project, that is the difference between a workspace and another silo.</p>
 
     <h2>What is composable infrastructure, and why is Maskin built in that camp?</h2>
     <p>In early 2026 the agent-workspace market <a href="/docs/composable-ai-agents-vs-ai-employees/">split into two visible camps</a>. One is <strong>full-company simulation</strong> &mdash; products that orchestrate an org chart of AI employees, each with a title and a budget, such as the open-source <a href="/alternatives/paperclip/">Paperclip</a> (about 95K GitHub stars as of 1 October 2026; we have not run it in production, so we make no claim about its reliability). The other is <strong>composable infrastructure</strong> &mdash; typed objects, event-driven triggers, and small agents that fire when data changes and are safe to run in production. Maskin is built in the latter camp.</p>
-    <p>At Maskin we treat work as a loop, not a one-shot prompt. A prompt produces text; a loop produces a shipped, validated outcome. Under the composable model, each agent does a narrow, well-defined job on typed objects; the loop is bounded by a close condition and human promote gates. Read more in <a href="/docs/what-is-an-agentic-workspace/">what is an agentic workspace</a> and <a href="/docs/bet-based-product-planning/">bet-based product planning</a>.</p>
+    <p>Maskin treats work as a loop, not a one-shot prompt. A prompt produces text; a loop produces a shipped, validated outcome. Under the composable model, each agent does a narrow, well-defined job on typed objects; the loop is bounded by a close condition and human promote gates. Read more in <a href="/docs/what-is-an-agentic-workspace/">what is an agentic workspace</a> and <a href="/docs/bet-based-product-planning/">bet-based product planning</a>.</p>
     <p>The market context reinforces the timing. Tracxn counts roughly 60 companies in native-AI product management with about $500M raised over a decade and a single unicorn &mdash; early and fast-forming. Incumbents are staking the same ground: Atlassian opened its Teamwork Graph as an agent layer via Rovo, reporting use by 90%+ of its enterprise cloud customers and a 7&times; rise in agentic automations over six months (Atlassian Team &rsquo;26, May 2026). Notion shipped Custom Agents and a Developer Platform in early 2026, and Linear released its agent grounded in roadmap, code, and issues (TechCrunch, May 13 2026; Linear changelog, Mar 2026). The debate is no longer whether agents belong in the workspace; it is which architecture makes them trustworthy &mdash; and composable infrastructure is the answer that survives contact with production.</p>
 
     <h2>How does the MCP server connect agents to your stack?</h2>
@@ -195,17 +195,17 @@ shell.tail: t1
     </ul>
 
     <h2>Getting started</h2>
-    <p>Self-host the open-source repo (Apache 2.0), connect your model provider, and pick a marketplace loop &mdash; customer feedback, market signals, churn, lost deals, or <a href="/marketplace/competitor-watch/">competitive intelligence</a>. Because the integration layer is a public protocol, adding your own tools means writing an MCP server once rather than building bespoke connectors for every model. The core loop, the typed object model, and the sandboxed agent runtime all work the same way whether you run it self-hosted or on a managed plan (a free trial, then Starter at 179 kr, Standard at 349 kr and Pro at 995 kr per user a month, Ultra at 4,995 kr a month for three users plus 1,295 kr per extra user, in kroner excluding VAT; Enterprise with your own Anthropic or OpenAI access). The <a href="/docs/get-started/self-hosted/">self-hosted setup guide</a> walks through it end to end.</p>
+    <p>Pick a flow from the <a href="/marketplace/">Marketplace</a> &mdash; customer feedback, market signals, churn, lost deals, or <a href="/marketplace/competitor-watch/">competitive intelligence</a> &mdash; and connect your own tools once. Because the integration layer is a public protocol, adding your own tool means writing an MCP server once rather than building a bespoke connector for every client. The core flow, the typed object model and the sandboxed agent runtime work the same way on a hosted plan or a self-run instance. Developers who want to run it themselves can follow the <a href="/docs/get-started/self-hosted/">developer setup guide</a>; everyone else can start on a hosted plan and add flows from the marketplace.</p>
 
     <h2>FAQ</h2>
     <h3>Do I need to be an MCP expert to use Maskin?</h3>
     <p>No. MCP is how the workspace connects under the hood, not something you have to operate day to day. Your administrator connects the tools the team already uses and picks a model, and agents work through the unified typed backend from there. The MCP layer is what makes that integration clean &mdash; it is the opposite of a product that demands protocol knowledge from every user. If you do want to add a custom tool later, that&rsquo;s where a working knowledge of MCP pays off, because one server exposes the tool to every model.</p>
     <h3>Which models work with Maskin?</h3>
-    <p>Claude Code or Codex, on your own Anthropic or OpenAI access. The MCP protocol layer is model-agnostic, but the agent runtime is not: agent sessions run the Claude Code CLI by default, or the Codex CLI. Local and fine-tuned models are not a path we have validated.</p>
+    <p>On hosted plans we pick and run the model. Enterprise teams can bring their own Claude subscription, key or model endpoint.</p>
     <h3>Is MCP tied to one vendor?</h3>
-    <p>No. MCP is an open protocol, not a proprietary API. That independence is precisely what makes bring-your-own-model possible &mdash; if the protocol were owned by a vendor, model choice would collapse into that vendor&rsquo;s terms. Building the workspace around an open, portable contract is the difference between a product that offers model choice as a convenience and one that structurally depends on it.</p>
+    <p>No. MCP is an open protocol, not a proprietary API. Any MCP-capable client can connect to a Maskin workspace, and any MCP server can be added to it. That is the difference between a product built on a public contract and one built on proprietary plumbing.</p>
     <h3>What is the difference between MCP-native and just using MCP?</h3>
-    <p>MCP-native means the product is built around the protocol from the start, while a product that merely uses MCP adds it afterwards. A product can use MCP and still treat it as a bolt-on &mdash; one integration among several, with the core built on proprietary plumbing. An MCP-native product is constructed around the protocol from the start: agents, tools, triggers, and the typed object backend all assume MCP as the integration surface. For Maskin that is a load-bearing architectural decision, not a feature flag, and it is what keeps self-hosting, model choice, and tool portability coherent in one system.</p>
+    <p>MCP-native means the product is built around the protocol from the start, while a product that merely uses MCP adds it afterwards. A product can use MCP and still treat it as a bolt-on &mdash; one integration among several, with the core built on proprietary plumbing. An MCP-native product is constructed around the protocol from the start: agents, tools, triggers, and the typed object backend all assume MCP as the integration surface. For Maskin that is a load-bearing architectural decision, not a feature flag, and it is what keeps a self-run instance and tool portability coherent in one system.</p>
     <h3>Is the composable-infrastructure approach safe to run in production?</h3>
     <p>More so, by design, than a full-company simulation. Composability maps directly to inspectability: every action is a typed object transition in an event-sourced audit trail, agents run in isolated sandbox sessions, and human promote gates bound the loop. That does not mean there is no risk &mdash; LLM cost and latency at volume, and the operational complexity of sandboxed session orchestration, are real open concerns named in the architecture notes. But the failure surface is small, narrow, and auditable, which is the property teams need before putting agents on real work.</p>
 
@@ -219,7 +219,7 @@ shell.tail: t1
         </a>
         <a class="doc-card" href="/docs/self-hosted-ai-workspace/">
           <div class="doc-card__title">Self-hosted AI workspace</div>
-          <div class="doc-card__desc">Run the full loop on your own infrastructure with bring-your-own-model.</div>
+          <div class="doc-card__desc">What you can run yourself today, and where the setup stops.</div>
           <div class="doc-card__arrow">Read &rarr;</div>
         </a>
         <a class="doc-card" href="/docs/ai-product-management-tool/">
@@ -240,10 +240,10 @@ shell.tail: t1
       </div>
     </div>
     <div class="post-cta">
-      <h2>Run it on your own infrastructure</h2>
-      <p>Open source under Apache 2.0. Technical teams can run it on their own infrastructure, or start on a hosted plan. Agents run on Claude by default.</p>
+      <h2>Connect your tools over one protocol</h2>
+      <p>Maskin is open source under Apache 2.0 with a developer setup guide, or start on a hosted plan. Pick a flow from the Marketplace and connect your stack once.</p>
       <div class="post-cta__actions">
-        <a class="btn-primary" href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener">Self-host on GitHub</a>
+        <a class="btn-primary" href="/docs/get-started/self-hosted/">Read the developer setup guide</a>
         <a class="btn-secondary" href="https://meshfirm.com/bookmagnus" target="_blank" rel="noopener">Book a call</a>
       </div>
     </div>
