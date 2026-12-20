@@ -32,7 +32,7 @@ const PRICE_RE = /(\$|€|£)\s?\d|\d\s?(kr\.?|SEK|DKK|EUR|USD)(?![\p{L}\p{N}])/
 // The approved ladder (closed 14 Dec 2026) may appear in the pricing block and in the FAQ cost
 // answer, which repeats the same numbers in text and in its JSON-LD twin. Scoped to those two
 // sections and to these exact amounts, so prose elsewhere still fails. 29 kr and 59 kr are the
-// product rungs, and 50 kr is the trial and credit minimum. Danish pages may use the Danish
+// product rungs, and 50 kr is the trial and credit minimum (the top-up callout names it). Danish pages may use the Danish
 // thousands separator (4.995 kr) and Swedish pages a non-breaking space (4 995 kr), so all forms are listed.
 const APPROVED_PLAN_PRICES = ['0 kr', '179 kr', '29 kr', '349 kr', '50 kr', '59 kr', '995 kr', '1,295 kr', '1.295 kr', '4,995 kr', '4.995 kr', '11,940 kr', '11.940 kr', '4 995 kr', '1 295 kr', '11 940 kr', '0 DKK', '179 DKK', '349 DKK', '50 DKK', '995 DKK', '4 995 DKK', '1 295 DKK', '11 940 DKK'];
 const PRICE_SECTION_RE = /<section\b[^>]*\bid\s*=\s*["'](?:pricing|faq)["'][^>]*>[\s\S]*?<\/section>/gi;

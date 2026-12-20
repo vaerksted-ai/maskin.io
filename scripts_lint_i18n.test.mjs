@@ -159,6 +159,26 @@ test('L12 price exception: the JSON-LD twin is not scanned for prices', () => {
   try { assert.deepEqual(run(dir).errors, []); } finally { fs.rmSync(dir, { recursive: true, force: true }); }
 });
 
+// The top-up callout names the 50 kr credit minimum, which is on the ladder. The allowance is the
+// amount, not the sentence: a different amount in the same callout still fails L12.
+const TOPUP = '<section id="pricing"><p class="pricing-topup">Tilføj kreditter når som helst på alle planer. '
+  + 'Indtast et valgfrit beløb fra 50 kr eller vælg en forudindstilling.</p></section>';
+
+test('L12 price exception: the top-up callout with the 50 kr minimum inside the pricing section passes', () => {
+  const dir = pricingSite(TOPUP);
+  try { assert.deepEqual(run(dir).errors, []); } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('L12 price exception: the top-up callout with an amount off the ladder still fails L12', () => {
+  const dir = pricingSite(TOPUP.replace('fra 50 kr', 'fra 40 kr'));
+  try { assert.deepEqual(ids(run(dir)), ['L12']); } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('L12 price exception: the top-up callout outside the pricing section fails L12', () => {
+  const dir = pricingSite(TOPUP.replace('<section id="pricing">', '<div>').replace('</section>', '</div>'));
+  try { assert.deepEqual(ids(run(dir)), ['L12']); } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+});
+
 // A typo that carries an approved amount as its ending must not read as approved: 1.349 kr is not 349 kr.
 for (const amount of ['1.349 kr', '1349 kr', '1995 kr', '14.995 kr']) {
   test(`L12 price exception: ${amount} inside the pricing section fails L12`, () => {
