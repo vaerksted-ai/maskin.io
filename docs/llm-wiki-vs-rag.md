@@ -115,10 +115,10 @@ Choose ten real questions your agents get asked, then split them into single-fac
 ### Who should own an LLM wiki on an engineering team?
 Name one person who is responsible for the wiki after its first author changes roles. Before building, also decide what material feeds it, who reviews compiled pages before agents read them, and how stale pages are retired. If nobody can own those tasks, the wiki is likely to rot. Use RAG for now rather than create an artifact the team will not maintain.
 Read next
-- [The LLM knowledge wiki loop](/marketplace/knowledge-wiki/): The loop this comparison belongs to — a wiki your agents read before they answer.
+- [The LLM knowledge wiki Flow](/marketplace/knowledge-wiki/): The Flow this comparison belongs to — a wiki your agents read before they answer.
 - [Agentic workspace vs knowledge space](/docs/agentic-workspace-vs-knowledge-space/): The tier above the wiki — why knowledge spaces stop before the bet, and what closes a loop.
 - [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The cornerstone — one typed object graph humans and agents read and write together.
-- [The product discovery loop](/marketplace/product-discovery/): The sibling loop that feeds a wiki its verdicts — customer signal to shipped bet.
+- [The product discovery Flow](/marketplace/product-discovery/): The sibling Flow that feeds a wiki its verdicts — customer signal to shipped bet.
 
 ## CTOs: test your agent knowledge setup
 Book a meeting and bring ten real questions your agents get asked. We’ll score them together and read the result.
