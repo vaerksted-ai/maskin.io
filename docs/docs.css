@@ -406,6 +406,7 @@ html[lang="da"] .docnav__cta,html[lang="sv"] .docnav__cta{white-space:nowrap}
 .site-footer{border-top:1px solid var(--rule);background:var(--linen);margin-top:var(--gap);padding-block:2.5rem 1.75rem;font-size:var(--step-0)}
 .site-footer__cols{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1.5rem 2rem}
 .site-footer__h{font-family:var(--ff-mono);font-size:.72rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin-bottom:.75rem}
+.site-footer__cols--4{grid-template-columns:repeat(4,minmax(0,1fr))}
 .site-footer ul{list-style:none}
 .site-footer li{margin:.35rem 0}
 .site-footer a{color:var(--ink)}
