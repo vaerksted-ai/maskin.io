@@ -3,6 +3,7 @@ name: i18n lint
 # Language-safety rails for the Danish and Swedish pages. Not a required check on main
 # (bots push straight to main; a path-filtered required check would leave other PRs pending).
 # The SEO Publisher waits for this check to be green before merging a da/sv PR.
+# Also fails when a generated docs file is stale or hand-edited (step "Generated docs files are current").
 on:
   pull_request:
     paths:
@@ -11,6 +12,7 @@ on:
       - "index.html"
       - "sitemap.xml"
       - "llms.txt"
+      - "llms-full.txt"
       - "build.sh"
       - "i18n.json"
       - "scripts_*"
@@ -19,6 +21,9 @@ on:
       - "docs/docs.css"
       - "docs/docs.js"
       - "docs/**/index.html"
+      - "docs/**/*.md"
+      - "marketplace/**/index.html"
+      - "marketplace/**/*.md"
       - "templates/**"
       - "content/**"
       - "home.css"
@@ -31,6 +36,7 @@ on:
       - "index.html"
       - "sitemap.xml"
       - "llms.txt"
+      - "llms-full.txt"
       - "build.sh"
       - "i18n.json"
       - "scripts_*"
@@ -39,6 +45,9 @@ on:
       - "docs/docs.css"
       - "docs/docs.js"
       - "docs/**/index.html"
+      - "docs/**/*.md"
+      - "marketplace/**/index.html"
+      - "marketplace/**/*.md"
       - "templates/**"
       - "content/**"
       - "home.css"
@@ -57,6 +66,27 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # Runs first, while the tree is exactly what was checked out. Same order as regen-docs.yml:
+      # pages first, because scripts_gen_md.py reads them.
+      - name: Generated docs files are current
+        run: |
+          node scripts_build_pages.mjs --write
+          python3 scripts_gen_md.py
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "::error::Generated docs files are out of date, or a generated file was edited by hand."
+            echo "Files that differ from what the generators produce:"
+            git status --porcelain
+            echo
+            echo "Fix: edit the source (content/ and templates/ for docs pages, the HTML under marketplace/ and da/ for their pages), then run"
+            echo "  node scripts_build_pages.mjs --write && python3 scripts_gen_md.py"
+            echo "and commit the changed files. Or run the 'Regenerate docs mirrors' workflow on this branch."
+            echo
+            git diff --stat
+            exit 1
+          fi
       - name: Lint and injector unit tests
         run: node --test scripts_lint_i18n.test.mjs scripts_lint_i18n_dist.test.mjs scripts_inject_switcher.test.mjs scripts_public_pages.test.mjs scripts_build_pages.test.mjs scripts_build_home.test.mjs scripts_build_marketplace_pages.test.mjs
       - name: Source lint
