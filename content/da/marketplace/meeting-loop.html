@@ -34,10 +34,10 @@
   <section class="mp-sec">
     <h2 id="how-the-flow-runs">Sådan kører flowet</h2>
     <ol class="mp-steps">
-      <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body">På hverdage tjekker Maskin hver anden time, hvilke møde- og referatværktøjer du har tilsluttet, og henter referater fra dem, den finder. Hvis du bruger Google Meet, behandler Maskin også mødet, så snart referatet er klar.</div></li>
-      <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body">Maskin opretter én mødepost for hvert møde, også hvis der er flere kilder til referatet. Deltagere knyttes til eksisterende kontakter og virksomheder. Kontakter oprettes kun for eksterne deltagere.</div></li>
+      <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body">På hverdage tjekker Maskin hver anden time, hvilke møde- og notetaker-værktøjer du har tilsluttet, og henter transskriptioner fra dem, den finder. Hvis du bruger Google Meet, behandler Maskin også mødet, så snart transskriptionen er klar.</div></li>
+      <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body">Maskin opretter én mødepost for hvert møde, også hvis der er flere kilder til transskriptionen. Deltagere knyttes til eksisterende kontakter og virksomheder. Kontakter oprettes kun for eksterne deltagere.</div></li>
       <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body">Kørslen på hverdage kører hver anden time fra 07:15 til 19:15 UTC. Den dækker alle tilsluttede værktøjer og fortæller, hvilke værktøjer den har brugt hver gang.</div></li>
-      <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body">På hverdage kl. 07:17 UTC indhenter Maskin møder, der er markeret som “happened”, og som har en skriftlig refleksion eller en vedhæftet referatfil.</div></li>
+      <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body">På hverdage kl. 07:17 UTC indhenter Maskin møder, der er markeret som “happened”, og som har en skriftlig refleksion eller en vedhæftet transskriptionsfil.</div></li>
       <li class="mp-step mp-step--close"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body">Hver hverdag kl. 14:00 UTC og ved en kørsel om mandagen følger Maskin op på løfter fra de seneste 14 dage. Den tjekker også aftalte næste skridt med eksterne parter i forhold til det, der er sket. Inden et møde med den samme virksomhed eller de samme personer viser Maskin åbne aftaler, indvendinger og beslutninger fra det tidligere møde.</div></li>
       <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body">Et dagligt tjek sikrer, at kørslen er sket, finder møder, der ikke er blevet fulgt op på, og retter fund, der ikke er knyttet til deres møde.</div></li>
       <li class="mp-step"><span class="mp-step__n" aria-hidden="true"></span><div class="mp-step__body">Inden planlagte interne møder udarbejder Maskin en dagsorden ud fra skabelonen og tilføjer åbne opgaver fra det seneste møde om samme emne.</div></li>
@@ -49,10 +49,10 @@
     <h2 id="what-you-need-to-run-it">Det skal du bruge</h2>
     <ul>
       <li>Installér flowet. Ingen værktøjer tilsluttes, når du installerer det.</li>
-      <li>Tilslut det mødeværktøj, du bruger. Google Meet og Microsoft Teams giver Maskin referatet direkte: Google Meet-referater hentes, så snart de er klar, og Teams-møder i din kalender, hvor transskribering var slået til, bliver fundet ved kørslen. Det kræver en arbejds- eller skolekonto, og din it-administrator skal give adgang til referater. Zoom og andre værktøjer kræver et referatværktøj imellem eller en værktøjsserver, som du selv tilføjer.</li>
+      <li>Tilslut det mødeværktøj, du bruger. Google Meet og Microsoft Teams giver Maskin transskriptionen direkte: Google Meet-transskriptioner hentes, så snart de er klar, og Teams-møder i din kalender, hvor transskribering var slået til, bliver fundet ved kørslen. Det kræver en arbejds- eller skolekonto, men nogle virksomheder kræver, at en it-administrator giver adgang til transskriptioner. Zoom og andre værktøjer kræver et notetaker-værktøj imellem eller en værktøjsserver, som du selv tilføjer.</li>
       <li>Google Calendar er valgfrit. Tilslut det for at få dagsordener baseret på planlagte interne møder.</li>
-      <li>Et referatværktøj er valgfrit. Tilslut det, hvis dit mødeværktøj ikke leverer referater, for eksempel Zoom.</li>
-      <li>Tilslut de værktøjer, du bruger. Ingen af dem er nødvendige. Hvis du ikke tilslutter nogen, kan du føje en skriftlig refleksion til et møde. Uden et referat, en optagelse eller en refleksion står mødet som “happened”, og det fremgår, at der ikke er nogen optagelse.</li>
+      <li>Et notetaker-værktøj er valgfrit. Tilslut det, hvis dit mødeværktøj ikke leverer transskriptioner, for eksempel Zoom.</li>
+      <li>Tilslut de værktøjer, du bruger. Ingen af dem er nødvendige. Hvis du ikke tilslutter nogen, kan du føje en skriftlig refleksion til et møde. Uden en transskription, en optagelse eller en refleksion står mødet som “happened”, og det fremgår, at der ikke er nogen optagelse.</li>
       <li>Først ser du en mødepost med analysen, deltagerne, opgaverne, beslutningerne, de fund, opfølgningsdatoen og afsnittet om, hvor sikker Maskin er.</li>
     </ul>
   </section>
@@ -61,7 +61,7 @@
     <ul>
       <li><strong>Mennesker håndterer eksterne svar:</strong> Teamet tager sig af svar til personer uden for virksomheden. Maskin sender eller udarbejder ikke noget til nogen uden for virksomheden.</li>
       <li><strong>Dine data forbliver dine:</strong> Du tilslutter dine egne værktøjer efter installationen. Ingen værktøjer er tilsluttet på forhånd.</li>
-      <li><strong>Maskin håndterer mangler forsigtigt:</strong> Maskin markerer ikke et møde som behandlet uden et referat, en optagelse eller en skriftlig refleksion. Den noterer manglende oplysninger i stedet for at finde på navne, og overskriver aldrig en dagsorden, der er skrevet manuelt.</li>
+      <li><strong>Maskin håndterer mangler forsigtigt:</strong> Maskin markerer ikke et møde som behandlet uden en transskription, en optagelse eller en skriftlig refleksion. Den noterer manglende oplysninger i stedet for at finde på navne, og overskriver aldrig en dagsorden, der er skrevet manuelt.</li>
     </ul>
   </section>
   <section class="mp-sec">

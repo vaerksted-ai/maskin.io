@@ -88,8 +88,8 @@ In marketing, lead qualification is the MQL-to-SQL handoff — but reframed as a
 ### What is the BANT lead qualification framework?
 BANT — Budget, Authority, Need, Timeline — is a four-axis rubric for qualifying a lead. It’s still the dominant practitioner vocabulary in sales. In the flow framing, BANT (or MEDDIC, CHAMP, or a custom rubric) isn’t the constraint. It fits inside the flow as typed fields on the contact object — the flow, not the checklist, is what does the work.
 
-## AI lead follow up for small business
-A new enquiry comes in through a form or an email, and the reply arrives hours later, or never. For a small business, that gap is where the sale goes. In this flow Maskin reads each new enquiry the moment it lands, looks the lead up in your CRM or inbox history, drafts a reply that answers what they asked, and proposes the next step, such as a time to talk. You keep every enquiry moving without writing every reply yourself.
+## AI lead follow up
+A new enquiry comes in through a form or an email, and the reply arrives hours later, or never. For a business, that gap is where the sale goes. In this flow Maskin reads each new enquiry the moment it lands, looks the lead up in your CRM or inbox history, drafts a reply that answers what they asked, and proposes the next step, such as a time to talk. You keep every enquiry moving without writing every reply yourself.
 This is for people who came to you. Reaching out to people who have not is the [outbound flow](/marketplace/outbound/).
 It works with the CRM or inbox you already use, so nobody switches systems.
 
