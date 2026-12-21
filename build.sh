@@ -223,9 +223,31 @@ if [ ! -f partials/footer.html ]; then
   exit 1
 fi
 if grep -qi 'workflow' partials/footer.html; then
-  echo "Error: partials/footer.html contains 'workflow' (vocabulary lock)" >&2
+  echo "Error: partials/footer.html contains 'workflow' (vocabulary lock; also covers /workflows/)" >&2
   exit 1
 fi
+if grep -q 'Sindre Ventures' partials/footer.html; then
+  echo "Error: partials/footer.html contains 'Sindre Ventures' (byline is '© 2026 Maskin.' only)" >&2
+  exit 1
+fi
+# Snapshot check: every canonical footer URL must be present. A removed or renamed link fails the build.
+FOOTER_REQUIRED_URLS=(
+  /marketplace/ /marketplace/seo-publishing/ /marketplace/outbound/ /marketplace/knowledge-wiki/
+  /marketplace/product-discovery/ /marketplace/competitor-watch/ /marketplace/lead-qualification/
+  /docs/ /docs/get-started/ /docs/quickstart/ /docs/integrations/ /docs/mcp-tools/ /docs/api/
+  /solutions/product-teams/ /solutions/municipalities/
+  /alternatives/ /alternatives/open-source-jira-alternative/ /alternatives/open-source-notion-alternative/
+  /alternatives/open-source-alternative-to-codex/ /alternatives/open-source-ai-sdr/ /alternatives/self-hosted-ai-agents/
+  / /onboarding/ /deck/ /changelog/ /privacy/
+  /sitemap.xml /llms.txt /llms-full.txt
+  https://github.com/vaerksted-ai/maskin.io https://www.linkedin.com/company/maskinio/ https://www.youtube.com/@Maskin_io
+)
+for u in "${FOOTER_REQUIRED_URLS[@]}"; do
+  if ! grep -qF "href=\"$u\"" partials/footer.html; then
+    echo "Error: partials/footer.html is missing canonical footer link $u" >&2
+    exit 1
+  fi
+done
 find dist -type f -name '*.html' | while IFS= read -r html; do
   if grep -q '<footer' "$html" \
      || ! grep -q 'href="/docs/docs.css"' "$html" \
