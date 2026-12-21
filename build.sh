@@ -213,6 +213,41 @@ if [ -f "$GET_STARTED_HTML" ]; then
   fi
 fi
 
+# Auto-inject the site-wide footer (partials/footer.html) into every English docs-shell page in
+# dist/ that has no footer of its own. Docs-shell = loads /docs/docs.css (docs, alternatives,
+# solutions, loops), which carries the .site-footer styles. Pages that already contain any
+# <footer> (home, marketplace, sprint, deck, changelog, privacy) are skipped, so nothing is
+# doubled; da/ and sv/ pages are skipped by the lang="en" test. Inserted before </body>.
+if [ ! -f partials/footer.html ]; then
+  echo "Error: partials/footer.html missing — cannot inject site footer" >&2
+  exit 1
+fi
+if grep -qi 'workflow' partials/footer.html; then
+  echo "Error: partials/footer.html contains 'workflow' (vocabulary lock)" >&2
+  exit 1
+fi
+find dist -type f -name '*.html' | while IFS= read -r html; do
+  if grep -q '<footer' "$html" \
+     || ! grep -q 'href="/docs/docs.css"' "$html" \
+     || ! grep -q '<html[^>]*lang="en"' "$html" \
+     || ! grep -q '</body>' "$html"; then
+    continue
+  fi
+  awk -v snippet_file=partials/footer.html '
+    BEGIN {
+      while ((getline line < snippet_file) > 0) {
+        snippet = (snippet == "" ? line : snippet ORS line)
+      }
+      close(snippet_file)
+    }
+    /<\/body>/ && !injected {
+      print snippet
+      injected = 1
+    }
+    { print }
+  ' "$html" > "$html.tmp" && mv "$html.tmp" "$html"
+done
+
 # Language switcher: injected over all of dist (docs shell, homepage, da/), after the steps
 # above so the CTA li is already in place. Fails the build if a page lacks its anchor and is not
 # in switcher_skip (i18n.json). Then the dist lint checks the rendered output (D1 to D5).
@@ -221,4 +256,4 @@ if [ "${I18N_LINT:-}" != "off" ]; then
   node scripts_lint_i18n.mjs --dist dist
 fi
 
-echo "Build complete. PostHog + Turnstile keys + docs-shell CTAs + language switcher injected."
+echo "Build complete. PostHog + Turnstile keys + docs-shell CTAs + site footer + language switcher injected."
