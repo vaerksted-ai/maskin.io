@@ -51,13 +51,13 @@ Day 2: The team reviews the task and sets its follow-up date.
 Before the next meeting with that customer, Maskin posts the open commitment and objection.
 The team sends the room schedule and marks the commitment done.
 
-## Install this flow in your workspace
-Sign in or sign up, then confirm the flow in the Maskin app.
-[Install this flow](/install/meeting-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+## Install this Flow in your workspace
+Sign in or sign up, then confirm the Flow in the Maskin app.
+[Install this Flow](/install/meeting-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
 
 ## Read next
-- [Customer voice flow](/marketplace/customer-voice/)Customer messages filed as written findings, never replied to.
-- [Product discovery flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.
-- [Knowledge wiki flow](/marketplace/knowledge-wiki/)Knowledge pages kept current, merged or retired.
-- [Product release flow](/marketplace/product-release/)Merged work bundled into a release with notes confirmed live.
-- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these flows run in.
+- [Customer voice Flow](/marketplace/customer-voice/)Customer messages filed as written findings, never replied to.
+- [Product discovery Flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.
+- [Knowledge wiki Flow](/marketplace/knowledge-wiki/)Knowledge pages kept current, merged or retired.
+- [Product release Flow](/marketplace/product-release/)Merged work bundled into a release with notes confirmed live.
+- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these Flows run in.

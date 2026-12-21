@@ -12,7 +12,7 @@ If you would rather talk it through, here is how [Maskin sets up the first job f
 > - Use the first month to test the job, not to promise a result by a date.
 
 ## What does it mean to hire an AI employee?
-For Maskin, a [digital employee](/docs/learn/digital-employees/) holds one defined job, answers for an outcome, and works inside a flow, the workflow of your business.
+For Maskin, a [digital employee](/docs/learn/digital-employees/) holds one defined job, answers for an outcome, and works inside a Flow, the workflow of your business.
 That is different from a chatbot. A chatbot answers questions; a digital employee holds a job and owns its outcome. A chatbot can tell you what a polite payment reminder looks like; a digital employee finds the overdue invoices and drafts the reminder for each one.
 The distinction matters because using AI does not automatically mean handing over a job. Intuit's [2026 AI Impact Report](https://digitalasset.intuit.com/render/content/dam/intuit/sbseg/en_us/Blog/Downloadable-assset/2026-ai-impact-report.pdf), based on payment records from 5.3M businesses plus 34,000 survey responses, found that about 7 in 10 businesses use AI regularly, yet only 12% of US and 7% of UK businesses paid for a standalone AI subscription between 2021 and 2025 (the figures cover the US and UK only). Using AI means asking it to help with an occasional task; handing over a job means defining repeat work, its outcome, and who owns it.
 
@@ -27,10 +27,10 @@ Do not hire yet if the work is still changing every time, no one can describe a 
 ## Five jobs that pass the tests
 
 ### Quotes drafted from customer enquiries
-The digital employee reads the enquiry, looks up the right prices, and drafts the quote in your sales flow. For the one-minute check, read the enquiry beside the draft and check that each listed price is right.
+The digital employee reads the enquiry, looks up the right prices, and drafts the quote in your sales Flow. For the one-minute check, read the enquiry beside the draft and check that each listed price is right.
 
 ### Late invoices chased
-The digital employee spots what is overdue and drafts a polite reminder for each one in your accounting flow. Open the overdue list, confirm each listed invoice has a reminder, and check the amount and recipient in each draft.
+The digital employee spots what is overdue and drafts a polite reminder for each one in your accounting Flow. Open the overdue list, confirm each listed invoice has a reminder, and check the amount and recipient in each draft.
 
 ### First reply to every customer enquiry
 A first reply is drafted within minutes, and the tricky ones go to the right person. Open the enquiry next to the draft, and check that anything tricky has been passed to the right person instead of answered.
@@ -59,7 +59,7 @@ Before you hand anything over, make a small job card. Keep each field specific. 
 **Example: Late invoices chased**
 - **Job:** Find overdue invoices and draft a reminder for each one.
 - **Outcome:** A draft reminder for every overdue invoice.
-- **Owner:** The person responsible for the accounting flow.
+- **Owner:** The person responsible for the accounting Flow.
 - **Flow:** Accounting.
 - **One-minute check:** Compare the overdue items with the reminders and check that each reminder matches its invoice.
 If the owner cannot tell what counts as done, make the outcome more concrete. The job card is your starting point: it states what the work is, where it belongs, and how the named owner checks the result.
@@ -70,8 +70,8 @@ Treat the first month as your plan for testing one job. It is not a promise abou
 **Week 1: Pick the job and write the job card.** Choose one task that passes all three tests. Name its owner and describe the outcome.
 **Week 2: Run it with the owner reading every output.** The owner checks the work against the job card and notes where the task or its expected result is unclear.
 **Week 3: Count what the one-minute check caught.** Look at the issues the owner noticed while checking. Were they caused by a vague job description, missing information, or an output that did not match the expected result? Use what you saw to decide what needs changing.
-**Week 4: Decide what to do next.** Widen what the job handles, fix the job card, or stop. If the job is still too broad or hard to check, narrow it. If the result is clear, look for a neighbouring job in the same flow.
-With Maskin, the Maskin Team sets up the first job with you, including its flow and the outcome it works towards. You widen the work as it delivers. Nothing here promises a result by a date; the point of the plan is to make the job and its check clear enough to learn from.
+**Week 4: Decide what to do next.** Widen what the job handles, fix the job card, or stop. If the job is still too broad or hard to check, narrow it. If the result is clear, look for a neighbouring job in the same Flow.
+With Maskin, the Maskin Team sets up the first job with you, including its Flow and the outcome it works towards. You widen the work as it delivers. Nothing here promises a result by a date; the point of the plan is to make the job and its check clear enough to learn from.
 
 ## Questions owners ask before hiring an AI employee
 

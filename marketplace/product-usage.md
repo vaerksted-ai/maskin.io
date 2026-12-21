@@ -27,7 +27,7 @@ Your team gets a written finding when product usage changes what it believes, an
 6. Every day at 06:30 UTC, Maskin compares yesterday with the same weekday over the last four weeks and files an anomaly once, only when a count of 10 or more stands behind it.
 7. After each Monday read, Maskin refreshes two tabs: Dashboard, with a row for each outside workspace and a verdict for each feature, and Health, with where people get stuck and which areas of the tracking plan it can read. It also writes a weekly briefing and asks the deck builder you name in Setup to turn it into a short deck.
 8. Tuesday to Friday at 07:56 UTC, an owner check checks the feed, updates the Flow’s three targets with real counts, keeps both tabs fresh, and runs the Monday read if it did not run. A read with nothing new stays silent.
-![Product Analytics flow in eight steps: Monday check that the feed is healthy, say so and stop if it is not, read 7 days of real usage, check activation and drop-off, file findings with a recommended action, a daily 06:30 UTC anomaly check, up to three briefs to decide on, then a Tuesday to Friday owner check before it runs again.](/marketplace/product-usage/flow.png)
+![Product Analytics Flow in eight steps: Monday check that the feed is healthy, say so and stop if it is not, read 7 days of real usage, check activation and drop-off, file findings with a recommended action, a daily 06:30 UTC anomaly check, up to three briefs to decide on, then a Tuesday to Friday owner check before it runs again.](/marketplace/product-usage/flow.png)
 
 ## What you need to run it
 - Install the Flow.
@@ -53,12 +53,12 @@ Wednesday: The owner check runs and finds nothing new.
 Thursday: The read stays silent.
 Friday: Brightlane’s team decides whether to add mobile tracking.
 
-## Install this flow in your workspace
-Sign in or sign up, then confirm the flow in the Maskin app.
-[Install this flow](/install/product-usage-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+## Install this Flow in your workspace
+Sign in or sign up, then confirm the Flow in the Maskin app.
+[Install this Flow](/install/product-usage-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
 
 ## Read next
-- [Product discovery flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.
-- [Customer voice flow](/marketplace/customer-voice/)Customer messages filed as written findings, never replied to.
-- [Product release flow](/marketplace/product-release/)Merged work bundled into a release with notes confirmed live.
-- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these flows run in.
+- [Product discovery Flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.
+- [Customer voice Flow](/marketplace/customer-voice/)Customer messages filed as written findings, never replied to.
+- [Product release Flow](/marketplace/product-release/)Merged work bundled into a release with notes confirmed live.
+- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these Flows run in.

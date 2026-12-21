@@ -9,16 +9,16 @@ You need a running Maskin instance with Claude connected to it over MCP. Which s
 - **Self-hosted:** run your own instance with your Anthropic key saved and Claude connected. A fresh instance only accepts your own key once your user id is listed in `MASKIN_ENTERPRISE_ACTOR_IDS`; without it, set `MASKIN_FALLBACK_OPENROUTER_KEY` instead. Both are covered in [Self-hosted setup](/docs/get-started/self-hosted/) (see Step 2). Finish that first, then come back here.
 Quick check: ask Claude *"List the maskin MCP tools"* and confirm you get a list back.
 
-## Step 1 — Install a flow
+## Step 1 — Install a Flow
 Ask Claude:
 ```
 Use the maskin MCP to call list_marketplace and show me the flows I can install.
 ```
-`list_marketplace` only reads. It returns the ready-made flows with their ids, descriptions and use cases. To install one, tell Claude which you want:
+`list_marketplace` only reads. It returns the ready-made Flows with their ids, descriptions and use cases. To install one, tell Claude which you want:
 ```
 Install the flow I picked with install_loop.
 ```
-Calling `install_loop` is the confirmation, so name the flow before you ask. It creates the flow's agents, triggers and skills and the running flow itself.
+Calling `install_loop` is the confirmation, so name the Flow before you ask. It creates the Flow's agents, triggers and skills and the running Flow itself.
 
 ## Step 2 — Capture an insight and a bet
 Create two linked objects in one go:
