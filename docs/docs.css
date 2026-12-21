@@ -401,3 +401,18 @@ html[lang="da"] .docnav__cta,html[lang="sv"] .docnav__cta{white-space:nowrap}
 @media (prefers-reduced-motion:reduce){
   *{transition:none!important;scroll-behavior:auto!important}
 }
+
+/* ─── SITE FOOTER (partials/footer.html, injected by build.sh) ─── */
+.site-footer{border-top:1px solid var(--rule);background:var(--linen);margin-top:var(--gap);padding-block:2.5rem 1.75rem;font-size:var(--step-0)}
+.site-footer__cols{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1.5rem 2rem}
+.site-footer__h{font-family:var(--ff-mono);font-size:.72rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin-bottom:.75rem}
+.site-footer ul{list-style:none}
+.site-footer li{margin:.35rem 0}
+.site-footer a{color:var(--ink)}
+.site-footer a:hover{color:var(--accent-hover);text-decoration:underline}
+.site-footer__bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem 1.5rem;margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--rule);color:var(--ink-2);font-size:.8125rem}
+.site-footer__bar ul{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem}
+.site-footer__bar li{margin:0}
+.site-footer__bar a{color:var(--ink-2)}
+@media (max-width:959px){.site-footer__cols{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:560px){.site-footer__cols{grid-template-columns:repeat(2,minmax(0,1fr))}}

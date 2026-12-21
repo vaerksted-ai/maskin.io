@@ -213,6 +213,63 @@ if [ -f "$GET_STARTED_HTML" ]; then
   fi
 fi
 
+# Auto-inject the site-wide footer (partials/footer.html) into every English docs-shell page in
+# dist/ that has no footer of its own. Docs-shell = loads /docs/docs.css (docs, alternatives,
+# solutions, loops), which carries the .site-footer styles. Pages that already contain any
+# <footer> (home, marketplace, sprint, deck, changelog, privacy) are skipped, so nothing is
+# doubled; da/ and sv/ pages are skipped by the lang="en" test. Inserted before </body>.
+if [ ! -f partials/footer.html ]; then
+  echo "Error: partials/footer.html missing — cannot inject site footer" >&2
+  exit 1
+fi
+if grep -qi 'workflow' partials/footer.html; then
+  echo "Error: partials/footer.html contains 'workflow' (vocabulary lock; also covers /workflows/)" >&2
+  exit 1
+fi
+if grep -q 'Sindre Ventures' partials/footer.html; then
+  echo "Error: partials/footer.html contains 'Sindre Ventures' (byline is '© 2026 Maskin.' only)" >&2
+  exit 1
+fi
+# Snapshot check: every canonical footer URL must be present. A removed or renamed link fails the build.
+FOOTER_REQUIRED_URLS=(
+  /marketplace/ /marketplace/seo-publishing/ /marketplace/outbound/ /marketplace/knowledge-wiki/
+  /marketplace/product-discovery/ /marketplace/competitor-watch/ /marketplace/lead-qualification/
+  /docs/ /docs/get-started/ /docs/quickstart/ /docs/integrations/ /docs/mcp-tools/ /docs/api/
+  /solutions/product-teams/ /solutions/municipalities/
+  /alternatives/ /alternatives/open-source-jira-alternative/ /alternatives/open-source-notion-alternative/
+  /alternatives/open-source-alternative-to-codex/ /alternatives/open-source-ai-sdr/ /alternatives/self-hosted-ai-agents/
+  / /onboarding/ /deck/ /changelog/ /privacy/
+  /sitemap.xml /llms.txt /llms-full.txt
+  https://github.com/vaerksted-ai/maskin.io https://www.linkedin.com/company/maskinio/ https://www.youtube.com/@Maskin_io
+)
+for u in "${FOOTER_REQUIRED_URLS[@]}"; do
+  if ! grep -qF "href=\"$u\"" partials/footer.html; then
+    echo "Error: partials/footer.html is missing canonical footer link $u" >&2
+    exit 1
+  fi
+done
+find dist -type f -name '*.html' | while IFS= read -r html; do
+  if grep -q '<footer' "$html" \
+     || ! grep -q 'href="/docs/docs.css"' "$html" \
+     || ! grep -q '<html[^>]*lang="en"' "$html" \
+     || ! grep -q '</body>' "$html"; then
+    continue
+  fi
+  awk -v snippet_file=partials/footer.html '
+    BEGIN {
+      while ((getline line < snippet_file) > 0) {
+        snippet = (snippet == "" ? line : snippet ORS line)
+      }
+      close(snippet_file)
+    }
+    /<\/body>/ && !injected {
+      print snippet
+      injected = 1
+    }
+    { print }
+  ' "$html" > "$html.tmp" && mv "$html.tmp" "$html"
+done
+
 # Language switcher: injected over all of dist (docs shell, homepage, da/), after the steps
 # above so the CTA li is already in place. Fails the build if a page lacks its anchor and is not
 # in switcher_skip (i18n.json). Then the dist lint checks the rendered output (D1 to D5).
@@ -221,4 +278,4 @@ if [ "${I18N_LINT:-}" != "off" ]; then
   node scripts_lint_i18n.mjs --dist dist
 fi
 
-echo "Build complete. PostHog + Turnstile keys + docs-shell CTAs + language switcher injected."
+echo "Build complete. PostHog + Turnstile keys + docs-shell CTAs + site footer + language switcher injected."
