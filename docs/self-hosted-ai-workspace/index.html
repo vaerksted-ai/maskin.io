@@ -150,7 +150,7 @@
           "name": "Is a self-hosted workspace the same as running a desktop coding agent myself?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not the same layer. Desktop coding agents automate a coding session in your editor; a self-hosted workspace runs the product-management flow — signal in, bet shaped, tasks executed, outcome validated — with agents as the hands and a human judging the outcome. If your job is shipping code interactively, the coding tools are the right tool; if your job is running a governed product flow your team owns, that's the workspace layer."
+            "text": "Not the same layer. Desktop coding agents automate a coding session in your editor; a self-hosted workspace runs the product-management Flow — signal in, bet shaped, tasks executed, outcome validated — with agents as the hands and a human judging the outcome. If your job is shipping code interactively, the coding tools are the right tool; if your job is running a governed product Flow your team owns, that's the workspace layer."
           }
         }
       ]
@@ -198,14 +198,14 @@
     <p>The reasons are narrower than the category suggests, and they are worth stating plainly:</p>
     <ul>
       <li><strong>Data custody.</strong> The workspace, its database and its records &mdash; customer feedback, churn signals, roadmap material &mdash; sit on infrastructure you control, so no hosted vendor&rsquo;s retention policy applies to them. Agent work still leaves for the model provider, so self-running does not remove that transfer.</li>
-      <li><strong>Auditability.</strong> The code is open and inspectable. For a tool that decides which agent sees what and how a flow is bounded, reading the code becomes a governance feature, not a nicety.</li>
+      <li><strong>Auditability.</strong> The code is open and inspectable. For a tool that decides which agent sees what and how a Flow is bounded, reading the code becomes a governance feature, not a nicety.</li>
       <li><strong>Your own walls.</strong> Some teams are not allowed to put product records in a vendor&rsquo;s workspace at all, and want the instance on their own network. That is a real reason, and it comes with the developer cost described below.</li>
     </ul>
     <p>For a one-page summary of the product, see <a href="/docs/what-is-maskin/">what is Maskin</a>. For the wider field of tooling you could run yourself, the <a href="/alternatives/self-hosted-ai-agents/">2026 landscape of self-hosted AI agents</a> sorts the open-source options into four categories.</p>
 
     <h2>What you can run yourself today</h2>
     <p>The repository is public and the setup is documented as a developer setup. Clone it, install with pnpm and run <strong>pnpm dev</strong>, with Node 20+ and Docker available for the agent sandboxes. The app opens on port 5173 and the API on port 3000, and the first run bootstraps a dev actor, a workspace and an API key. You then connect Claude to the instance over MCP and drive the workspace from there. The <a href="/docs/get-started/self-hosted/">self-hosted setup guide</a> walks through each step.</p>
-    <p>What that gets you is a working workspace on your own machine or server: the same typed objects, flows and sandboxed sessions the hosted product runs. Maskin is <a href="/docs/what-is-mcp-native/">MCP-native</a>, so any MCP client connects to that instance through one open protocol instead of a private connector. What the setup does not get you is an operated service: there is no production guide, no support contract and no published install time for a team deployment.</p>
+    <p>What that gets you is a working workspace on your own machine or server: the same typed objects, Flows and sandboxed sessions the hosted product runs. Maskin is <a href="/docs/what-is-mcp-native/">MCP-native</a>, so any MCP client connects to that instance through one open protocol instead of a private connector. What the setup does not get you is an operated service: there is no production guide, no support contract and no published install time for a team deployment.</p>
 
     <h2>A developer setup, not a production deployment</h2>
     <p>Two things stop a self-run instance being a drop-in replacement for a hosted workspace, and both are worth knowing before you plan around it.</p>
@@ -214,10 +214,10 @@
     <p>If you need the instance inside your own walls and want the operational side covered, talk to the Maskin Team rather than planning from this page alone.</p>
 
     <h2>Open source is also a governance stance</h2>
-    <p>Running the tool you plan to hand your roadmap to, under a permissive license, means the flow&rsquo;s boundaries are a property you can verify rather than a promise from a vendor. The code that decides which agent sees what, how a flow is bounded and what data moves is open and readable, and you can change it without asking anyone. That is the governance argument, and it holds while you read the code as much as when you run it.</p>
+    <p>Running the tool you plan to hand your roadmap to, under a permissive license, means the Flow&rsquo;s boundaries are a property you can verify rather than a promise from a vendor. The code that decides which agent sees what, how a Flow is bounded and what data moves is open and readable, and you can change it without asking anyone. That is the governance argument, and it holds while you read the code as much as when you run it.</p>
 
     <h2>Apache 2.0: what the license actually buys you</h2>
-    <p>Apache 2.0 is a permissive open-source license. You may use the software, modify it, run it commercially, and keep your own modifications private &mdash; with an explicit patent grant and no copyleft obligation to open your changes. For an AI workspace, the license matters more than it does for a normal tool, because the software decides how agents are wired in, how flows are bounded, and what data flows where. Being able to read that &mdash; and change it without relicensing your own work &mdash; is the difference between hosting someone&rsquo;s black box and running your own system. Because the modifications you make to a self-run copy stay your own, Apache 2.0 is the license a security- or compliance-minded team can adopt without asking legal to unpick a copyleft dependency later.</p>
+    <p>Apache 2.0 is a permissive open-source license. You may use the software, modify it, run it commercially, and keep your own modifications private &mdash; with an explicit patent grant and no copyleft obligation to open your changes. For an AI workspace, the license matters more than it does for a normal tool, because the software decides how agents are wired in, how Flows are bounded, and what data flows where. Being able to read that &mdash; and change it without relicensing your own work &mdash; is the difference between hosting someone&rsquo;s black box and running your own system. Because the modifications you make to a self-run copy stay your own, Apache 2.0 is the license a security- or compliance-minded team can adopt without asking legal to unpick a copyleft dependency later.</p>
 
     <h2>Models: what you can and cannot choose</h2>
     <p>On hosted plans we pick and run the model. Enterprise teams can bring their own Claude subscription, key or model endpoint.</p>
@@ -242,7 +242,7 @@
     <h2>What setup involves</h2>
     <p>No install time is published for a team deployment. The documented setup is:</p>
     <ol><li>Clone the repository from github.com/sindre-ai/maskin.</li><li>Install with pnpm and run <strong>pnpm dev</strong>, with Node 20+ and Docker available.</li><li>Open the instance and create a workspace.</li><li>Connect Claude to the instance over MCP and make a first call.</li></ol>
-    <p>From there, install a flow from the <a href="/marketplace/">Marketplace</a> and connect the tools your team already uses. The same typed object model, flows and sandboxed sessions run whether the workspace is hosted or self-run.</p>
+    <p>From there, install a Flow from the <a href="/marketplace/">Marketplace</a> and connect the tools your team already uses. The same typed object model, Flows and sandboxed sessions run whether the workspace is hosted or self-run.</p>
 
     <h2>Why this matters for agent adoption</h2>
     <p>If you&rsquo;re watching the market, the incumbents are also making data portability a live debate. Atlassian reports agentic automations up 7x in six months on its Teamwork Graph &mdash; evidence that agentic work is real demand, not demo. For a security- or sovereignty-constrained team, the question isn&rsquo;t whether to adopt agents; it&rsquo;s whether the platform it adopts lets the team keep custody of the data. That is the self-hosted AI workspace&rsquo;s whole reason to exist. For the category itself, start with <a href="/docs/what-is-an-agentic-workspace/">what is an agentic workspace</a> and <a href="/docs/ai-product-management-tool/">the AI product management tool overview</a>.</p>
@@ -261,7 +261,7 @@
     <h3>Is Maskin open source?</h3>
     <p>Yes. Maskin is open source under Apache 2.0. A developer setup guide exists. There is no production guide or support. You pay for your own infrastructure.</p>
     <h3>Is a self-hosted workspace the same as running a desktop coding agent myself?</h3>
-    <p>Not the same layer. Desktop coding agents automate a coding session in your editor; a self-hosted workspace runs the product-management flow &mdash; signal in, bet shaped, tasks executed, outcome validated &mdash; with agents as the hands and a human judging the outcome. If your job is shipping code interactively, the coding tools are the right tool; if your job is running a governed product flow your team owns, that&rsquo;s the workspace layer.</p>
+    <p>Not the same layer. Desktop coding agents automate a coding session in your editor; a self-hosted workspace runs the product-management Flow &mdash; signal in, bet shaped, tasks executed, outcome validated &mdash; with agents as the hands and a human judging the outcome. If your job is shipping code interactively, the coding tools are the right tool; if your job is running a governed product Flow your team owns, that&rsquo;s the workspace layer.</p>
     <div class="related">
       <p class="related__title">Read next</p>
       <div class="doc-cards">

@@ -80,10 +80,10 @@ Ask Claude:
 ```
 Use the maskin MCP to call list_marketplace.
 ```
-To see the ready-made flows, call `list_marketplace`. To install one, ask Claude which you want, then it calls `install_loop` with that flow's id. See the full tool set in the [MCP tools reference](/docs/mcp-tools/).
+To see the ready-made Flows, call `list_marketplace`. To install one, ask Claude which you want, then it calls `install_loop` with that Flow's id. See the full tool set in the [MCP tools reference](/docs/mcp-tools/).
 
 ## What's next
-- Take the tour → [Quickstart tutorial](/docs/quickstart/) — install a flow, create your first insight and bet, and put an agent to work end-to-end.
+- Take the tour → [Quickstart tutorial](/docs/quickstart/) — install a Flow, create your first insight and bet, and put an agent to work end-to-end.
 - Invite teammates from **Settings → Members**.
 - Wire up integrations (Slack, GitHub, Linear, Gmail, PostHog) — see [Integrations setup](/docs/integrations/).
 - Tune your deployment with the [configuration reference](/docs/configuration/).

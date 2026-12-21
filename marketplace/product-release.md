@@ -27,7 +27,7 @@ Your release is live on every surface it covers, its change log is written, and 
 6. If you connect a store, an optional weekday check at 08:00 UTC reports each app version's state and who takes the next step. It comments only when the state changes and retries a temporary store error once. A second failure becomes a fix task for whoever owns the code. It asks a person only for a store rejection or a store question only a person can answer.
 7. When a release moves to "in review" (meaning live), Maskin reads back the notes, records the live date and note date, and adds a customer date to each listed item. It marks the release done or names what is missing and who owns it.
 Amber steps are human approvals. The blue step is the close condition.
-![Product release flow in seven steps, from reading newly merged work to reading back the notes and marking the release done, then it runs again.](/marketplace/product-release/flow.png)
+![Product release Flow in seven steps, from reading newly merged work to reading back the notes and marking the release done, then it runs again.](/marketplace/product-release/flow.png)
 
 ## What you need to run it
 - Install the Flow. It ships both roles, the release manager and the optional store release manager, so no agent is missing.
@@ -53,13 +53,13 @@ Example for fictional Brightlane, project software for architects.
 - Day 4: The release moves to "in review," meaning live.
 - Day 4: Maskin reads back the notes, records the dates, adds a customer date to the item, and marks the release done.
 
-## Install this flow in your workspace
-Sign in or sign up, then confirm the flow in the Maskin app.
-[Install this flow](/install/product-release-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+## Install this Flow in your workspace
+Sign in or sign up, then confirm the Flow in the Maskin app.
+[Install this Flow](/install/product-release-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
 
 ## Read next
-- [Product delivery flow](/marketplace/product-delivery/)Bets in, verified code out.
-- [Customer voice flow](/marketplace/customer-voice/)Customer messages filed as written findings, never replied to.
-- [Product discovery flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.
-- [Product Analytics flow](/marketplace/product-usage/)A weekly read and a daily check of real usage, filing what changes what your team believes.
-- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these flows run in.
+- [Product delivery Flow](/marketplace/product-delivery/)Bets in, verified code out.
+- [Customer voice Flow](/marketplace/customer-voice/)Customer messages filed as written findings, never replied to.
+- [Product discovery Flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.
+- [Product Analytics Flow](/marketplace/product-usage/)A weekly read and a daily check of real usage, filing what changes what your team believes.
+- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these Flows run in.

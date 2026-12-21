@@ -52,7 +52,7 @@ Composability isn’t a philosophy; it maps to three concrete production propert
 - **Scale.** A small team can run many agents because each one owns a narrow, well-defined role on typed objects. Load is delegated to many bounded loops rather than a few monolithic agents, sidestepping the wall where a handful of agents each carry too many responsibilities to be trusted.
 
 ## Getting started
-Pick a flow from the [Marketplace](/marketplace/) — customer feedback, market signals, churn, lost deals, or [competitive intelligence](/marketplace/competitor-watch/) — and connect your own tools once. Because the integration layer is a public protocol, adding your own tool means writing an MCP server once rather than building a bespoke connector for every client. The core flow, the typed object model and the sandboxed agent runtime work the same way on a hosted plan or a self-run instance. Developers who want to run it themselves can follow the [developer setup guide](/docs/get-started/self-hosted/); everyone else can start on a hosted plan and add flows from the marketplace.
+Pick a Flow from the [Marketplace](/marketplace/) — customer feedback, market signals, churn, lost deals, or [competitive intelligence](/marketplace/competitor-watch/) — and connect your own tools once. Because the integration layer is a public protocol, adding your own tool means writing an MCP server once rather than building a bespoke connector for every client. The core flow, the typed object model and the sandboxed agent runtime work the same way on a hosted plan or a self-run instance. Developers who want to run it themselves can follow the [developer setup guide](/docs/get-started/self-hosted/); everyone else can start on a hosted plan and add Flows from the marketplace.
 
 ## FAQ
 
@@ -78,4 +78,4 @@ Read next
 - [What is a stateful orchestration substrate?](/docs/what-is-a-stateful-orchestration-substrate/): Why stateless agents need a shared store to hand work off.
 
 ## Connect your tools over one protocol
-Maskin is open source under Apache 2.0 with a developer setup guide, or start on a hosted plan. Pick a flow from the Marketplace and connect your stack once.
+Maskin is open source under Apache 2.0 with a developer setup guide, or start on a hosted plan. Pick a Flow from the Marketplace and connect your stack once.

@@ -26,7 +26,7 @@ After a week, distinct customer requests, complaints, objections, and praise are
 6. On weekdays, Maskin checks the sweep against its targets and runs the sweep itself if it missed the last 26 hours. If sources go quiet for a week, it says so once and names a source you could add.
 7. Each Monday, the Results tab shows up to three briefs with what was found, why it matters, how many independent voices, what is unknown, and a suggested next step. A brief appears only if Maskin has read its linked evidence. Otherwise, the tab says which sources were read and when.
 The blue step is the close condition.
-![Customer voice flow in seven steps, from reading recent customer messages to the Monday briefs for your team, then it runs again.](/marketplace/customer-voice/flow.png)
+![Customer voice Flow in seven steps, from reading recent customer messages to the Monday briefs for your team, then it runs again.](/marketplace/customer-voice/flow.png)
 
 ## What you need to run it
 - Install the Flow.
@@ -50,13 +50,13 @@ Thursday: A duplicate request is not filed again.
 Friday: A customer reports a bug. Maskin marks it for a separate customer feedback Flow.
 Monday: The Results tab shows a brief based on linked evidence, with what is unknown and a suggested next step.
 
-## Install this flow in your workspace
-Sign in or sign up, then confirm the flow in the Maskin app.
-[Install this flow](/install/customer-voice-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+## Install this Flow in your workspace
+Sign in or sign up, then confirm the Flow in the Maskin app.
+[Install this Flow](/install/customer-voice-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
 
 ## Read next
-- [Product discovery flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.
-- [Meeting insights flow](/marketplace/meeting-loop/)Every meeting turned into filed tasks, decisions and findings.
-- [Product Analytics flow](/marketplace/product-usage/)A weekly read and a daily check of real usage, filing what changes what your team believes.
-- [Competitor watch flow](/marketplace/competitor-watch/)A weekly sourced briefing on what changed in your market.
-- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these flows run in.
+- [Product discovery Flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.
+- [Meeting insights Flow](/marketplace/meeting-loop/)Every meeting turned into filed tasks, decisions and findings.
+- [Product Analytics Flow](/marketplace/product-usage/)A weekly read and a daily check of real usage, filing what changes what your team believes.
+- [Competitor watch Flow](/marketplace/competitor-watch/)A weekly sourced briefing on what changed in your market.
+- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these Flows run in.

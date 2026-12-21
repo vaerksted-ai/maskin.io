@@ -9,17 +9,17 @@
   },
   "strings": {
     "title_tag": "Cold email that closes on a booked call &mdash; Maskin",
-    "description": "A digital employee researches accounts, writes a personal first message, sends it, routes replies, and closes the flow on a booked call or clean disqualify.",
+    "description": "A digital employee researches accounts, writes a personal first message, sends it, routes replies, and closes the Flow on a booked call or clean disqualify.",
     "og_title": "Run outbound that closes on a booked call, not a queue drained.",
     "tw_title": "Run outbound that closes on a booked call, not a queue drained.",
     "og_image": "og-image-outbound.png",
-    "og_image_alt": "Headline Run outbound that closes on a booked call, not a queue drained, beside a seven-step ring diagram. The outbound flow.",
+    "og_image_alt": "Headline Run outbound that closes on a booked call, not a queue drained, beside a seven-step ring diagram. The outbound Flow.",
     "date_published": "2026-09-12T00:00:00Z",
     "date_modified": "2026-09-12T00:00:00Z",
     "ld.headline": "Run outbound that closes on a booked call, not a queue drained.",
     "ld.name": "Run outbound that closes on a booked call, not a queue drained.",
-    "ld.crumb_flow": "The outbound flow",
-    "ld.description": "A digital employee researches accounts, writes a personal first message, sends it, routes replies, and closes the flow on a booked call or clean disqualify.",
+    "ld.crumb_flow": "The outbound Flow",
+    "ld.description": "A digital employee researches accounts, writes a personal first message, sends it, routes replies, and closes the Flow on a booked call or clean disqualify.",
     "webpage_extra": ",\n      \"keywords\": \"sales loop, ai sdr loop, outbound sales loop, open source ai sdr, hitl sales\""
   }
 }

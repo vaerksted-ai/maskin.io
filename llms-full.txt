@@ -116,10 +116,10 @@ Ask Claude:
 ```
 Use the maskin MCP to call list_marketplace.
 ```
-To see the ready-made flows, call `list_marketplace`. To install one, ask Claude which you want, then it calls `install_loop` with that flow's id. See the full tool set in the [MCP tools reference](/docs/mcp-tools/).
+To see the ready-made Flows, call `list_marketplace`. To install one, ask Claude which you want, then it calls `install_loop` with that Flow's id. See the full tool set in the [MCP tools reference](/docs/mcp-tools/).
 
 ## What's next
-- Take the tour → [Quickstart tutorial](/docs/quickstart/) — install a flow, create your first insight and bet, and put an agent to work end-to-end.
+- Take the tour → [Quickstart tutorial](/docs/quickstart/) — install a Flow, create your first insight and bet, and put an agent to work end-to-end.
 - Invite teammates from **Settings → Members**.
 - Wire up integrations (Slack, GitHub, Linear, Gmail, PostHog) — see [Integrations setup](/docs/integrations/).
 - Tune your deployment with the [configuration reference](/docs/configuration/).
@@ -221,16 +221,16 @@ You need a running Maskin instance with Claude connected to it over MCP. Which s
 - **Self-hosted:** run your own instance with your Anthropic key saved and Claude connected. A fresh instance only accepts your own key once your user id is listed in `MASKIN_ENTERPRISE_ACTOR_IDS`; without it, set `MASKIN_FALLBACK_OPENROUTER_KEY` instead. Both are covered in [Self-hosted setup](/docs/get-started/self-hosted/) (see Step 2). Finish that first, then come back here.
 Quick check: ask Claude *"List the maskin MCP tools"* and confirm you get a list back.
 
-## Step 1 — Install a flow
+## Step 1 — Install a Flow
 Ask Claude:
 ```
 Use the maskin MCP to call list_marketplace and show me the flows I can install.
 ```
-`list_marketplace` only reads. It returns the ready-made flows with their ids, descriptions and use cases. To install one, tell Claude which you want:
+`list_marketplace` only reads. It returns the ready-made Flows with their ids, descriptions and use cases. To install one, tell Claude which you want:
 ```
 Install the flow I picked with install_loop.
 ```
-Calling `install_loop` is the confirmation, so name the flow before you ask. It creates the flow's agents, triggers and skills and the running flow itself.
+Calling `install_loop` is the confirmation, so name the Flow before you ask. It creates the Flow's agents, triggers and skills and the running Flow itself.
 
 ## Step 2 — Capture an insight and a bet
 Create two linked objects in one go:
@@ -823,7 +823,7 @@ Maskin's registry holds twelve first-party integrations. Tools for four of them 
 - **Auth:** `oauth2_custom`.
 - **MCP:** added per agent. Load the LinkedIn MCP for identity and messaging.
 - **What agents can do:** read profiles, read messages, send DMs, follow connection activity.
-- **Common use:** AI-SDR loops where an agent shapes an outbound draft on a signal and a human approves before the send. Content flows are a second use: [a content marketing flow that plans, writes and publishes a week of posts](/marketplace/content-marketing/) for LinkedIn, Instagram, Facebook and YouTube. LinkedIn and YouTube post through their connections, Instagram and Facebook through a saved login, and a channel you have not connected is handed to the account owner to post by hand.
+- **Common use:** AI-SDR loops where an agent shapes an outbound draft on a signal and a human approves before the send. Content Flows are a second use: [a content marketing Flow that plans, writes and publishes a week of posts](/marketplace/content-marketing/) for LinkedIn, Instagram, Facebook and YouTube. LinkedIn and YouTube post through their connections, Instagram and Facebook through a saved login, and a channel you have not connected is handed to the account owner to post by hand.
 
 ### Google Search Console
 - **Auth:** `oauth2` (Google sign-in), read-only Search Console scope.
@@ -997,13 +997,13 @@ The useful question is not whether a workspace can be self-hosted at all, but wh
 ## Why run a workspace yourself at all
 The reasons are narrower than the category suggests, and they are worth stating plainly:
 - **Data custody.** The workspace, its database and its records — customer feedback, churn signals, roadmap material — sit on infrastructure you control, so no hosted vendor’s retention policy applies to them. Agent work still leaves for the model provider, so self-running does not remove that transfer.
-- **Auditability.** The code is open and inspectable. For a tool that decides which agent sees what and how a flow is bounded, reading the code becomes a governance feature, not a nicety.
+- **Auditability.** The code is open and inspectable. For a tool that decides which agent sees what and how a Flow is bounded, reading the code becomes a governance feature, not a nicety.
 - **Your own walls.** Some teams are not allowed to put product records in a vendor’s workspace at all, and want the instance on their own network. That is a real reason, and it comes with the developer cost described below.
 For a one-page summary of the product, see [what is Maskin](/docs/what-is-maskin/). For the wider field of tooling you could run yourself, the [2026 landscape of self-hosted AI agents](/alternatives/self-hosted-ai-agents/) sorts the open-source options into four categories.
 
 ## What you can run yourself today
 The repository is public and the setup is documented as a developer setup. Clone it, install with pnpm and run **pnpm dev**, with Node 20+ and Docker available for the agent sandboxes. The app opens on port 5173 and the API on port 3000, and the first run bootstraps a dev actor, a workspace and an API key. You then connect Claude to the instance over MCP and drive the workspace from there. The [self-hosted setup guide](/docs/get-started/self-hosted/) walks through each step.
-What that gets you is a working workspace on your own machine or server: the same typed objects, flows and sandboxed sessions the hosted product runs. Maskin is [MCP-native](/docs/what-is-mcp-native/), so any MCP client connects to that instance through one open protocol instead of a private connector. What the setup does not get you is an operated service: there is no production guide, no support contract and no published install time for a team deployment.
+What that gets you is a working workspace on your own machine or server: the same typed objects, Flows and sandboxed sessions the hosted product runs. Maskin is [MCP-native](/docs/what-is-mcp-native/), so any MCP client connects to that instance through one open protocol instead of a private connector. What the setup does not get you is an operated service: there is no production guide, no support contract and no published install time for a team deployment.
 
 ## A developer setup, not a production deployment
 Two things stop a self-run instance being a drop-in replacement for a hosted workspace, and both are worth knowing before you plan around it.
@@ -1012,10 +1012,10 @@ The second is model access. A fresh instance runs agents on a Maskin-funded mode
 If you need the instance inside your own walls and want the operational side covered, talk to the Maskin Team rather than planning from this page alone.
 
 ## Open source is also a governance stance
-Running the tool you plan to hand your roadmap to, under a permissive license, means the flow’s boundaries are a property you can verify rather than a promise from a vendor. The code that decides which agent sees what, how a flow is bounded and what data moves is open and readable, and you can change it without asking anyone. That is the governance argument, and it holds while you read the code as much as when you run it.
+Running the tool you plan to hand your roadmap to, under a permissive license, means the Flow’s boundaries are a property you can verify rather than a promise from a vendor. The code that decides which agent sees what, how a Flow is bounded and what data moves is open and readable, and you can change it without asking anyone. That is the governance argument, and it holds while you read the code as much as when you run it.
 
 ## Apache 2.0: what the license actually buys you
-Apache 2.0 is a permissive open-source license. You may use the software, modify it, run it commercially, and keep your own modifications private — with an explicit patent grant and no copyleft obligation to open your changes. For an AI workspace, the license matters more than it does for a normal tool, because the software decides how agents are wired in, how flows are bounded, and what data flows where. Being able to read that — and change it without relicensing your own work — is the difference between hosting someone’s black box and running your own system. Because the modifications you make to a self-run copy stay your own, Apache 2.0 is the license a security- or compliance-minded team can adopt without asking legal to unpick a copyleft dependency later.
+Apache 2.0 is a permissive open-source license. You may use the software, modify it, run it commercially, and keep your own modifications private — with an explicit patent grant and no copyleft obligation to open your changes. For an AI workspace, the license matters more than it does for a normal tool, because the software decides how agents are wired in, how Flows are bounded, and what data flows where. Being able to read that — and change it without relicensing your own work — is the difference between hosting someone’s black box and running your own system. Because the modifications you make to a self-run copy stay your own, Apache 2.0 is the license a security- or compliance-minded team can adopt without asking legal to unpick a copyleft dependency later.
 
 ## Models: what you can and cannot choose
 On hosted plans we pick and run the model. Enterprise teams can bring their own Claude subscription, key or model endpoint.
@@ -1047,7 +1047,7 @@ No install time is published for a team deployment. The documented setup is:
 2. Install with pnpm and run **pnpm dev**, with Node 20+ and Docker available.
 3. Open the instance and create a workspace.
 4. Connect Claude to the instance over MCP and make a first call.
-From there, install a flow from the [Marketplace](/marketplace/) and connect the tools your team already uses. The same typed object model, flows and sandboxed sessions run whether the workspace is hosted or self-run.
+From there, install a Flow from the [Marketplace](/marketplace/) and connect the tools your team already uses. The same typed object model, Flows and sandboxed sessions run whether the workspace is hosted or self-run.
 
 ## Why this matters for agent adoption
 If you’re watching the market, the incumbents are also making data portability a live debate. Atlassian reports agentic automations up 7x in six months on its Teamwork Graph — evidence that agentic work is real demand, not demo. For a security- or sovereignty-constrained team, the question isn’t whether to adopt agents; it’s whether the platform it adopts lets the team keep custody of the data. That is the self-hosted AI workspace’s whole reason to exist. For the category itself, start with [what is an agentic workspace](/docs/what-is-an-agentic-workspace/) and [the AI product management tool overview](/docs/ai-product-management-tool/).
@@ -1073,7 +1073,7 @@ On hosted plans we pick and run the model. Enterprise teams can bring their own 
 Yes. Maskin is open source under Apache 2.0. A developer setup guide exists. There is no production guide or support. You pay for your own infrastructure.
 
 ### Is a self-hosted workspace the same as running a desktop coding agent myself?
-Not the same layer. Desktop coding agents automate a coding session in your editor; a self-hosted workspace runs the product-management flow — signal in, bet shaped, tasks executed, outcome validated — with agents as the hands and a human judging the outcome. If your job is shipping code interactively, the coding tools are the right tool; if your job is running a governed product flow your team owns, that’s the workspace layer.
+Not the same layer. Desktop coding agents automate a coding session in your editor; a self-hosted workspace runs the product-management Flow — signal in, bet shaped, tasks executed, outcome validated — with agents as the hands and a human judging the outcome. If your job is shipping code interactively, the coding tools are the right tool; if your job is running a governed product Flow your team owns, that’s the workspace layer.
 Read next
 - [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/): The category — how humans and agents share one closed loop.
 - [What is MCP-native?](/docs/what-is-mcp-native/): The open protocol behind one object model for humans and agents.
@@ -2572,7 +2572,7 @@ Composability isn’t a philosophy; it maps to three concrete production propert
 - **Scale.** A small team can run many agents because each one owns a narrow, well-defined role on typed objects. Load is delegated to many bounded loops rather than a few monolithic agents, sidestepping the wall where a handful of agents each carry too many responsibilities to be trusted.
 
 ## Getting started
-Pick a flow from the [Marketplace](/marketplace/) — customer feedback, market signals, churn, lost deals, or [competitive intelligence](/marketplace/competitor-watch/) — and connect your own tools once. Because the integration layer is a public protocol, adding your own tool means writing an MCP server once rather than building a bespoke connector for every client. The core flow, the typed object model and the sandboxed agent runtime work the same way on a hosted plan or a self-run instance. Developers who want to run it themselves can follow the [developer setup guide](/docs/get-started/self-hosted/); everyone else can start on a hosted plan and add flows from the marketplace.
+Pick a Flow from the [Marketplace](/marketplace/) — customer feedback, market signals, churn, lost deals, or [competitive intelligence](/marketplace/competitor-watch/) — and connect your own tools once. Because the integration layer is a public protocol, adding your own tool means writing an MCP server once rather than building a bespoke connector for every client. The core flow, the typed object model and the sandboxed agent runtime work the same way on a hosted plan or a self-run instance. Developers who want to run it themselves can follow the [developer setup guide](/docs/get-started/self-hosted/); everyone else can start on a hosted plan and add Flows from the marketplace.
 
 ## FAQ
 
@@ -2598,7 +2598,7 @@ Read next
 - [What is a stateful orchestration substrate?](/docs/what-is-a-stateful-orchestration-substrate/): Why stateless agents need a shared store to hand work off.
 
 ## Connect your tools over one protocol
-Maskin is open source under Apache 2.0 with a developer setup guide, or start on a hosted plan. Pick a flow from the Marketplace and connect your stack once.
+Maskin is open source under Apache 2.0 with a developer setup guide, or start on a hosted plan. Pick a Flow from the Marketplace and connect your stack once.
 
 
 ---
@@ -2731,7 +2731,7 @@ A shiny new idea can arrive with a persuasive demo or senior sponsor. Existing r
 ### The CONTINUITY gap: the why disappears at handoffs
 Discovery may establish a customer problem, but the reason for a bet can get reduced to a ticket, then detached from the delivery work and the outcome review. In a larger organization, product, design, engineering and other specialists may each inherit a different slice of the context. The team can complete the requested work without being able to explain which customer evidence prompted it.
 **Test it this week:** Pick the last feature you shipped and try to trace it back to customer evidence in under fifteen minutes. Count how many handoffs lost the reason and how often you had to rely on somebody’s memory.
-These are connected tests of whether the team can gather relevant signals ([Signal Intake](/marketplace/signal-intake/) is one flow that files sourced notes from public discussions), compare options and retain intent as work changes hands. AI can summarize or move information, while the team curates what is relevant and makes the decision explicit.
+These are connected tests of whether the team can gather relevant signals ([Signal Intake](/marketplace/signal-intake/) is one Flow that files sourced notes from public discussions), compare options and retain intent as work changes hands. AI can summarize or move information, while the team curates what is relevant and makes the decision explicit.
 > ✓
 > **Run the three tests on one of your own bets**
 > Bring one current bet to a meeting and we will trace its signal, evidence and continuity with you, and show you where the trail breaks.
@@ -3227,7 +3227,7 @@ Run these against any agent platform, ours included, before you grant a write pe
 Having the primitive isn’t enough. The gate has to be applied to the right actions, in the right shape, or it becomes decoration. Four design moves that separate a real approval gate from a compliance sticker.
 
 ### 1. Gate the material call, not the model call
-The thing that needs approval is the tool call that changes the world — the email being sent, the payment being moved, the record being deleted. Not the LLM inference that decided to propose it. Model reasoning without a side effect is reversible by definition; the side effect is not. Wire the gate on the tool, not on the agent’s reasoning step. The same idea shows up in content work: in [a flow where a named person can hold any post before it goes out](/marketplace/content-marketing/), drafting and the editor check run freely, and the hold sits in front of the post going public.
+The thing that needs approval is the tool call that changes the world — the email being sent, the payment being moved, the record being deleted. Not the LLM inference that decided to propose it. Model reasoning without a side effect is reversible by definition; the side effect is not. Wire the gate on the tool, not on the agent’s reasoning step. The same idea shows up in content work: in [a Flow where a named person can hold any post before it goes out](/marketplace/content-marketing/), drafting and the editor check run freely, and the hold sits in front of the post going public.
 
 ### 2. Give the reviewer enough context to actually decide
 A reviewer clicking approve on a payload they can’t evaluate is worse than no reviewer at all — you get the appearance of oversight and none of the substance. When you surface a pending action, surface with it: the intent (what the agent said it was doing), the payload (what will actually happen), the object the action touches (so the reviewer can see the surrounding work), and the blast radius (who it affects and whether it’s reversible).
@@ -3350,7 +3350,7 @@ Real HOTL is a set of visible artefacts, not a slogan. Four things are load-bear
 - **Override rate and override latency visible per class.** Both live on a dashboard the operator actually reads, watched over time.
 - **Tiered approvals enforced at the governance layer.** The agent cannot escalate its own tier. Policy is set outside the agent and enforced when the agent tries to act.
 - **An event-sourced audit trail.** Every action, intervention and halt is a typed event, so an auditor can reconstruct the oversight arrangement after the fact.
-Maskin’s workspace is built on a typed object graph of insights, bets, tasks and loops, with per-loop autonomy settings and an audit trail that treats every agent action as a typed transition. Gates live on the object, override rate is measurable per action class, and the audit trail is the graph’s own history. The deeper architecture write-up is the [ambient agent workspace](/docs/ambient-agent-workspace/) piece. A concrete example of a human gate on a decision is [the human call on an at-risk account’s recovery bet](/docs/at-risk-account-alerts/), where a person decides whether the bet is right and commits the resources. A lighter-weight example is the [content marketing flow](/marketplace/content-marketing/): an editor agent checks every post, and the person named for each account can hold any post before it goes out.
+Maskin’s workspace is built on a typed object graph of insights, bets, tasks and loops, with per-loop autonomy settings and an audit trail that treats every agent action as a typed transition. Gates live on the object, override rate is measurable per action class, and the audit trail is the graph’s own history. The deeper architecture write-up is the [ambient agent workspace](/docs/ambient-agent-workspace/) piece. A concrete example of a human gate on a decision is [the human call on an at-risk account’s recovery bet](/docs/at-risk-account-alerts/), where a person decides whether the bet is right and commits the resources. A lighter-weight example is the [content marketing Flow](/marketplace/content-marketing/): an editor agent checks every post, and the person named for each account can hold any post before it goes out.
 
 ## FAQ
 
@@ -3462,7 +3462,7 @@ Looking for where to find skills? Most results for “agent skills marketplace�
 ## A live example: skills that fire on workspace state
 In Maskin, skills are attached to an agent working inside a loop. They are not a top-level section of their own. The Marketplace lists loops; agents, MCP servers, and skills appear as the “built with” components of a loop listing.
 What makes the skill primitive in a Maskin workspace different from a folder you paste into a chat is the thing it can react to. A workspace-attached skill can fire against typed state in the object graph: an object entering a status, a field changing value, or an @mention landing on an object. The skill is not something an agent happens to have loaded; it is something that runs when the workspace reaches a state it was written for.
-Concretely, a skill attached to a discovery agent might fire when an interview note object moves to `ready`. It reads that object, applies the team’s synthesis template, and writes a drafted insight back to the graph. The next agent to work on the same topic reads from the same typed state, so the skill’s output is not stranded in a chat transcript. Craft rules work the same way: in the [content marketing flow](/marketplace/content-marketing/), skills for how a post travels and what a good post is are attached to the agents that write and check every post, and an account with no real voice samples gets no written posts.
+Concretely, a skill attached to a discovery agent might fire when an interview note object moves to `ready`. It reads that object, applies the team’s synthesis template, and writes a drafted insight back to the graph. The next agent to work on the same topic reads from the same typed state, so the skill’s output is not stranded in a chat transcript. Craft rules work the same way: in the [content marketing Flow](/marketplace/content-marketing/), skills for how a post travels and what a good post is are attached to the agents that write and check every post, and an account with no real voice samples gets no written posts.
 That is the difference between a skill as a document and a skill as a working part. Both use the same folder format. One is loaded by hand; the other is wired into the place the work actually happens. The [stateful orchestration substrate](/docs/what-is-a-stateful-orchestration-substrate/) is what carries that typed state between agents, and the [closed-loop workspace](/docs/closed-loop-workspace/) is the shape the whole arrangement forms. How skills, loops, orchestration frameworks and control planes stack is covered in [the coordination-layer guide](/docs/learn/agent-orchestration/).
 
 ## Are agent skills an open standard?
@@ -3573,7 +3573,7 @@ The important word is *across*. A workflow inside a ticket tracker terminates wh
 The honest cases for each — not a strawman.
 **Pick a workflow** when the path is stable and the desired output is deterministic. Invoice processing, expense categorisation, a well-defined ETL job. Adding an LLM to one node doesn't change the answer; a chain with a slot is still a chain. Zapier, n8n, ServiceNow flows, GitHub Actions all shine here ([choosing a workflow engine like n8n](/alternatives/n8n/) covers what it keeps and what it prunes). Do not upgrade to a loop just because the marketing says so. For a Danish-language walkthrough of the same rules-versus-agent test, aimed at small teams picking their first jobs to automate, see [AI-automatisering: de første opgaver at automatisere](/da/ai-automatisering/).
 **Pick an agent** when the environment shifts faster than any chain can be maintained and the cost of unstructured exploration is worth paying. Deep research, code debugging in an unfamiliar repo, browsing tasks with unknown depth. The [Anthropic recursive-self-improvement result](https://www.anthropic.com/institute/recursive-self-improvement) — Claude agents recovering ~97% of a human-researcher performance gap over 800 hours — landed in this regime, with humans holding only the goal and the scoring rubric. Bounded, but open.
-**Pick a loop** when the outcome is well-defined but the path to it isn't, *and* the work has to close on something a human can inspect. SEO content production. Sales-cycle qualification. Product-management triage from raw insight to shipped bet. Compliance work that requires audit trails. Anywhere the answer to "is this done?" needs to be a state on a typed object, not "the agent stopped talking." This is where [loop engineering as a discipline](https://maskin.io/docs/three-tiers-ai-native-work/) earns its keep. Maskin runs its own delivery work this way: see [how Maskin runs on its own digital employees](/docs/learn/digital-employees/), where each flow target has a named owner and a written source.
+**Pick a loop** when the outcome is well-defined but the path to it isn't, *and* the work has to close on something a human can inspect. SEO content production. Sales-cycle qualification. Product-management triage from raw insight to shipped bet. Compliance work that requires audit trails. Anywhere the answer to "is this done?" needs to be a state on a typed object, not "the agent stopped talking." This is where [loop engineering as a discipline](https://maskin.io/docs/three-tiers-ai-native-work/) earns its keep. Maskin runs its own delivery work this way: see [how Maskin runs on its own digital employees](/docs/learn/digital-employees/), where each Flow target has a named owner and a written source.
 The test is not "how autonomous do I want the AI to be?" The test is: *does the work I'm shaping have a falsifiable outcome, and does that outcome live on a typed object across tools?* If yes, you're building a loop whether you call it that or not. Naming it makes it debuggable.
 
 ## FAQ
@@ -3709,7 +3709,7 @@ Maskin's implementation of the primitives above:
 - **Permissions:** attached to actors, granted per surface (MCP servers), per object-type transition and per admin action. Revocations are events themselves, so you can see "the permission was removed at 14:22 by user X".
 - **Audit trail:** the events table on every object. `get_events` queries it directly; the event feed on every object renders it inline.
 - **Loop pause:** every `loop` has a status, and `paused` disables all attached triggers. Read the runtime set with `get_workspace_schema`.
-The governance surface is Apache-2.0 and open source, so technical teams can run it [on their own infrastructure](/docs/get-started/self-hosted/), so the audit trail runs where your other data does. For a view of how ownership looks across a whole roster, see [how Maskin runs on its own digital employees](/docs/learn/digital-employees/), where each agent has a job and each flow target a named owner. That matters if compliance ever escalates to procurement altitude: you did not build the operator answer on a substrate that has to be replaced when the enterprise checklist arrives.
+The governance surface is Apache-2.0 and open source, so technical teams can run it [on their own infrastructure](/docs/get-started/self-hosted/), so the audit trail runs where your other data does. For a view of how ownership looks across a whole roster, see [how Maskin runs on its own digital employees](/docs/learn/digital-employees/), where each agent has a job and each Flow target a named owner. That matters if compliance ever escalates to procurement altitude: you did not build the operator answer on a substrate that has to be replaced when the enterprise checklist arrives.
 
 ## FAQ
 
@@ -4372,7 +4372,7 @@ claude mcp add --transport http maskin \
   --header "Authorization: Bearer <MASKIN_API_KEY>" \
   --header "X-Workspace-Id: <WORKSPACE_ID>"
 ```
-Create the API key (the `ank_` value) under Settings, API keys, and copy the workspace ID from the Workspace settings page. Run `/reload-plugins`, then ask Claude to call `list_marketplace` to see the ready-made flows. This is checked against Anthropic's MCP docs and Maskin's server code, not a connect from a fresh Claude Code install. The [self-hosted setup guide](/docs/get-started/self-hosted/) has the full steps, and the [MCP tools reference](/docs/mcp-tools/) lists what is exposed. Once connected, Claude Code can read and write the same bets and decisions the rest of your team sees, rather than keeping them in a private folder.
+Create the API key (the `ank_` value) under Settings, API keys, and copy the workspace ID from the Workspace settings page. Run `/reload-plugins`, then ask Claude to call `list_marketplace` to see the ready-made Flows. This is checked against Anthropic's MCP docs and Maskin's server code, not a connect from a fresh Claude Code install. The [self-hosted setup guide](/docs/get-started/self-hosted/) has the full steps, and the [MCP tools reference](/docs/mcp-tools/) lists what is exposed. Once connected, Claude Code can read and write the same bets and decisions the rest of your team sees, rather than keeping them in a private folder.
 As head of product, you can keep one team record even when your engineers use other tools. The tool each person runs stays their choice; what changes is where the result is kept. The comparisons: [what changes when your team runs both Claude Code and Codex](/docs/claude-code-vs-codex/), [Claude Code vs Cursor](/docs/claude-code-vs-cursor/) and [Claude Code vs GitHub Copilot](/docs/claude-code-vs-github-copilot/).
 The [product discovery Flow](/marketplace/product-discovery/) page walks through the PM job described above: interviews, tickets and reviews are recorded as insights, a person reviews and shapes each bet before it is approved, and after it ships the outcome is checked against the signal that started it. For the market-watching part of the job, the [competitive intelligence loop](/marketplace/competitor-watch/) reads competitor changelogs and pricing pages and routes each change to sales and to a bet. See [what an agentic workspace is](/docs/what-is-an-agentic-workspace/) for the full lifecycle and [the closed-loop workspace](/docs/closed-loop-workspace/) for the longer argument.
 Where Maskin is the wrong pick:
@@ -5118,7 +5118,7 @@ That distinction is why a search for an "agent skills marketplace" is really two
 
 ## You browse skills; you run them inside loops
 Here is the split the noun hides. Whatever surface you use to find a skill is a **browse surface**. The place the skill actually does its work is a **run surface**, and the two are not the same product. You browse a skill the way you browse a package: read the description, check the author, decide. You *run* it inside something that gives it a job, a trigger, and a place to report back.
-That is the layer the category noun does not yet describe. Maskin's skill surface is a run surface: a skill attaches to an agent and ships as a ["built with" component of a loop](https://maskin.io/marketplace/), where the loop holds the trigger and the state. Maskin's Marketplace lists those loops — it is a catalogue of runnable loops, not a shelf of standalone skill folders, so you do not visit it to browse a plain skill directory; you use it to put a skill to work inside a defined process. One example: [the content marketing flow](/marketplace/content-marketing/), where skills for how a post travels and what a good post is are attached to the agents that write and check every post. The browse-versus-run distinction is also why the fast comparison people reach for — [agent skills versus MCP, cursor rules, and their neighbours](https://maskin.io/docs/agent-skills-vs-mcp-vs-cursor-rules-vs-workflows/) — matters: the instruction layers do different jobs, and only one of them carries state. If you want the layer-by-layer breakdown, that page is the hub for it.
+That is the layer the category noun does not yet describe. Maskin's skill surface is a run surface: a skill attaches to an agent and ships as a ["built with" component of a loop](https://maskin.io/marketplace/), where the loop holds the trigger and the state. Maskin's Marketplace lists those loops — it is a catalogue of runnable loops, not a shelf of standalone skill folders, so you do not visit it to browse a plain skill directory; you use it to put a skill to work inside a defined process. One example: [the content marketing Flow](/marketplace/content-marketing/), where skills for how a post travels and what a good post is are attached to the agents that write and check every post. The browse-versus-run distinction is also why the fast comparison people reach for — [agent skills versus MCP, cursor rules, and their neighbours](https://maskin.io/docs/agent-skills-vs-mcp-vs-cursor-rules-vs-workflows/) — matters: the instruction layers do different jobs, and only one of them carries state. If you want the layer-by-layer breakdown, that page is the hub for it.
 A marketplace of skills, in other words, is not automatically a marketplace of loops. Buying a skill and running a loop are different acts, and the products that do the first rarely do the second.
 
 ## Where a skill actually runs
@@ -5609,7 +5609,7 @@ The MCP tools reference lists every tool, the object types they act on, and what
 > - Agents run detection and triage; humans keep the decision on the recovery bet.
 
 ## What at-risk account alerts are
-The direct answer: an at-risk account alert is a notification that an account is on a path to churn, produced automatically from a falling success signal and a rising problem signal, and delivered with enough context that a human can act immediately. The two signals a churn & expansion loop watches are usage (is the account using less than it was?) and errors (is the product failing them?). When both move the wrong way at once, that is not noise, it is a leading indicator. For a weekly read of usage that is not about churn, the [product usage flow](/marketplace/product-usage/) files a finding only when usage changes what your team believes.
+The direct answer: an at-risk account alert is a notification that an account is on a path to churn, produced automatically from a falling success signal and a rising problem signal, and delivered with enough context that a human can act immediately. The two signals a churn & expansion loop watches are usage (is the account using less than it was?) and errors (is the product failing them?). When both move the wrong way at once, that is not noise, it is a leading indicator. For a weekly read of usage that is not about churn, the [product usage Flow](/marketplace/product-usage/) files a finding only when usage changes what your team believes.
 The failure it fixes is familiar: every product generates a steady stream of dashboards and alerts, and every account team learns to ignore most of them. The volume is why churn signals are usually noticed late, when the account is already reducing seats or has decided to leave. At-risk alerts in this loop win by converting the signal into a [bet](/docs/bet-based-product-planning/) (a bounded plan to recover the account) so the alert is not a blinking light but a prepared action.
 
 ## The churn & expansion loop: signal, then action
@@ -5821,7 +5821,7 @@ The honest test is not “which camp is right?” — it’s “which camp’s f
 1. **How many humans need to see the same agent state?** One → simulation is often fine; the chat log doubles as the audit. More than one → composable pulls ahead sharply, because a typed graph is how state stays coherent across humans without a status-update meeting.
 2. **How long is the loop, and how many hand-offs does it cross?** Minutes and one hand-off → simulation is legible enough. Hours to days and multiple hand-offs (an insight becomes a cluster becomes a bet becomes a task becomes a validated outcome) → the composable graph is what carries context across the hand-offs without a persona “remembering” it.
 3. **Do you owe someone an audit?** Just yourself → the transcript is fine. A customer, a regulator, a board, or your future self debugging a bad outcome → the event-sourced object trail is the difference between “I think the agent did X” and “here is exactly what it did, on what trigger, at what state, with what gate cleared.”
-Maskin’s own team is a worked example of the choice: [how Maskin runs on its own digital employees](/docs/learn/digital-employees/) shows roles with a named job and outcome, working inside flows built on typed objects. If you are a buyer choosing the first job for a digital employee, [hire an AI employee: what to hand over first](/docs/learn/hire-an-ai-employee/) gives the tests. Two-out-of-three toward the composable side and the graph starts paying for itself. Two-out-of-three toward the simulation side and the persona metaphor is doing the work you need. This is the same shape of test the [ambient agent workspace](/docs/ambient-agent-workspace/) page argues on the UX side, and it lands the same way: the frame isn’t “always X,” it’s “X is the wrong *default* for background work that carries state across loops or across humans.”
+Maskin’s own team is a worked example of the choice: [how Maskin runs on its own digital employees](/docs/learn/digital-employees/) shows roles with a named job and outcome, working inside Flows built on typed objects. If you are a buyer choosing the first job for a digital employee, [hire an AI employee: what to hand over first](/docs/learn/hire-an-ai-employee/) gives the tests. Two-out-of-three toward the composable side and the graph starts paying for itself. Two-out-of-three toward the simulation side and the persona metaphor is doing the work you need. This is the same shape of test the [ambient agent workspace](/docs/ambient-agent-workspace/) page argues on the UX side, and it lands the same way: the frame isn’t “always X,” it’s “X is the wrong *default* for background work that carries state across loops or across humans.”
 
 ## Where the market is heading
 The two-camps frame is not going to resolve into one winner over the next cycle, because the two camps are solving for different customers. The simulation camp will keep winning solo-builder and single-team traction on legibility and demo quality. The composable camp will keep winning multi-team, audit-heavy deployments on determinism and safety. The interesting thing to watch is the middle: teams that started in the simulation camp because it was easier to try, then hit the “we can’t tell what our AI employees actually did last week” wall, and looked for a substrate under the personas rather than a replacement for them.
@@ -5872,25 +5872,25 @@ Typed objects under the personas, event triggers under the meetings. Apache 2.0,
 > Source: https://maskin.io/docs/learn/digital-employees/
 
 # How Maskin runs on its own digital employees
-**Digital employees, as Maskin uses the term, are defined by three things: a job, an outcome they answer for, and a flow where the work happens. This AI agents case study shows the live roster, how Product Delivery moves from a target to a verdict, where execution fell short, and how another team can copy the operating shape.**
+**Digital employees, as Maskin uses the term, are defined by three things: a job, an outcome they answer for, and a Flow where the work happens. This AI agents case study shows the live roster, how Product Delivery moves from a target to a verdict, where execution fell short, and how another team can copy the operating shape.**
 > ✓
 > **Key takeaways**
-> - On 10 December 2026 Maskin’s workspace listed 42 agents, 2 people and 14 connected tools, and ran 38 flows.
-> - A digital employee here is a job, an outcome it answers for, and a flow it works in.
+> - On 10 December 2026 Maskin’s workspace listed 42 agents, 2 people and 14 connected tools, and ran 38 Flows.
+> - A digital employee here is a job, an outcome it answers for, and a Flow it works in.
 > - Product Delivery runs from success criteria to a won, lost or inconclusive call, and has a named owner on every target.
-> - The flow shipped faster than it decided, so the CTO started a weekday verdict run.
-> - To copy it: pick one countable flow, give each job one outcome and one owner, and read the targets weekly, misses included.
+> - The Flow shipped faster than it decided, so the CTO started a weekday verdict run.
+> - To copy it: pick one countable Flow, give each job one outcome and one owner, and read the targets weekly, misses included.
 
 ## What does Maskin run, counted on 10 December 2026?
-As of 10 December 2026, Maskin’s workspace lists 58 actors: 2 people, 14 connected tools such as Gmail, GitHub, and Slack, and 42 agents. The agents include the Chief of Staff and Workspace Coach. The workspace runs 38 flows. Two of the 42 agents are throwaway test agents used to check setup, and two more work privately for a founder; none of the four appear in the roster below.
-That count is a snapshot of one company’s operating setup, not a recommended team size. The useful detail is how the work is divided. Each digital employee has a job, an outcome it answers for, and a flow it works in. The flow is the workflow of the business where that job gets done.
+As of 10 December 2026, Maskin’s workspace lists 58 actors: 2 people, 14 connected tools such as Gmail, GitHub, and Slack, and 42 agents. The agents include the Chief of Staff and Workspace Coach. The workspace runs 38 Flows. Two of the 42 agents are throwaway test agents used to check setup, and two more work privately for a founder; none of the four appear in the roster below.
+That count is a snapshot of one company’s operating setup, not a recommended team size. The useful detail is how the work is divided. Each digital employee has a job, an outcome it answers for, and a Flow it works in. The Flow is the workflow of the business where that job gets done.
 This distinction matters when comparing agent platforms. A list of capabilities does not explain who owns the result when work crosses functions. A roster organized around jobs and outcomes gives a buyer a more practical question: which pieces of work need a clear owner, and what would count as a result?
 
 ## The org chart gives every digital employee a job and outcome
 The roster spans leadership, product delivery, product, content and search, customers, finance, and company knowledge. The lines below describe each role’s job and the result it owns. Thirty-one of the 42 agents are shown. Four are left out as described above, and seven more (two presentation designers, a playbook writer, a supplier manager, a social media manager, a product manager for a sister product and a test persona) are left out for length.
 
 ### Leadership and routing
-- **Chief of Staff:** Routes work to the right agent or flow, resolves blockers, and escalates decisions only a person can make.
+- **Chief of Staff:** Routes work to the right agent or Flow, resolves blockers, and escalates decisions only a person can make.
 - **Workspace Coach:** Onboards new agents and audits the workspace.
 
 ### Product delivery
@@ -5929,43 +5929,43 @@ The roster spans leadership, product delivery, product, content and search, cust
 - **Meeting Manager:** Captures meetings, files tasks and insights, and follows up until each commitment is done.
 - **Commitment Coach:** Sets founders’ daily and weekly commitments, delegates the work, and holds them to it.
 - **Events Lead:** Owns events, judged on leads that become customers.
-This roster describes work. A role such as Product Analyst has a defined output: usage insights and identified friction. A role such as CPO has a broader outcome: product-market fit, informed by evidence. The distinction helps clarify where work belongs and what a flow needs to produce. For more on how roles coordinate, see [agent orchestration](/docs/learn/agent-orchestration/) and [agent skills](/docs/learn/agent-skills/).
+This roster describes work. A role such as Product Analyst has a defined output: usage insights and identified friction. A role such as CPO has a broader outcome: product-market fit, informed by evidence. The distinction helps clarify where work belongs and what a Flow needs to produce. For more on how roles coordinate, see [agent orchestration](/docs/learn/agent-orchestration/) and [agent skills](/docs/learn/agent-skills/).
 
 ## Product Delivery turns a build-ready bet into an evidence-backed verdict
-Product Delivery is driven by the CTO and uses three agents: the CTO, Code Reviewer, and Developer. The flow starts when a bet is build-ready and closes when it has shipped and the CTO has posted an evidence call.
+Product Delivery is driven by the CTO and uses three agents: the CTO, Code Reviewer, and Developer. The Flow starts when a bet is build-ready and closes when it has shipped and the CTO has posted an evidence call.
 When a bet reaches define, the CTO sets success criteria in numbers. Each task is driven by its assigned agent. The Code Reviewer checks the change. The CTO merges finished work and, once it is live, gives the verdict: won, lost, or inconclusive, based on real data.
-The CTO owns each target on the flow, and each carries a written source. The latest readings:
+The CTO owns each target on the Flow, and each carries a written source. The latest readings:
 - **Verdict backlog:** 15 against a ceiling of 15, read 9 December 2026. It counts live bets past their check date with no won, lost or inconclusive call on them.
 - **Review lag:** 0 against a target of 0, read 2 December 2026. No Developer task with an open pull request had waited over 24 hours for review at that reading.
 - **Work in progress:** 5 bets active against a cap of 15, read 9 December 2026.
-This flow shows why an outcome needs more than a delivery count. Merged changes tell the team that code shipped. The verdict tells the team what happened to the bet. That link between work and evidence is also what separates an [agentic workflow from a closed loop](/docs/learn/agentic-workflow-vs-closed-loop/).
+This Flow shows why an outcome needs more than a delivery count. Merged changes tell the team that code shipped. The verdict tells the team what happened to the bet. That link between work and evidence is also what separates an [agentic workflow from a closed loop](/docs/learn/agentic-workflow-vs-closed-loop/).
 
-## The flow shipped faster than it decided, and the CTO added a weekday verdict run
-Product Delivery shipped bets faster than anyone wrote the won, lost or inconclusive call on them. The CTO, who owns the flow, started a weekday verdict run on 7 December 2026. Every weekday it takes eight live bets at a time, oldest check date first, and posts a verdict comment on each.
-The verdict backlog target shows whether the run works. On 9 December 2026 it read 15 of 15 on the count taken, and 11 to 16 once the capped threads are counted. The count comes from scanning comments, and the scan was capped on a few long threads. A target alone does not change a flow. Meeting it needs an owner and a place in the workflow. A useful system shows its misses next to its finished work. For more on running work as closed loops, see [agentic loops for knowledge workers](/docs/learn/agentic-loops-for-knowledge-workers/).
+## The Flow shipped faster than it decided, and the CTO added a weekday verdict run
+Product Delivery shipped bets faster than anyone wrote the won, lost or inconclusive call on them. The CTO, who owns the Flow, started a weekday verdict run on 7 December 2026. Every weekday it takes eight live bets at a time, oldest check date first, and posts a verdict comment on each.
+The verdict backlog target shows whether the run works. On 9 December 2026 it read 15 of 15 on the count taken, and 11 to 16 once the capped threads are counted. The count comes from scanning comments, and the scan was capped on a few long threads. A target alone does not change a Flow. Meeting it needs an owner and a place in the workflow. A useful system shows its misses next to its finished work. For more on running work as closed loops, see [agentic loops for knowledge workers](/docs/learn/agentic-loops-for-knowledge-workers/).
 
 ## A buyer can copy this shape in three steps
-**First, pick one flow whose result you can count.** Write its targets with an owner and a source before you add any agent. Start with a workflow where the outcome matters to the business and can be read without inventing a proxy.
-**Second, hire digital employees for the jobs in that flow.** Give each one job, one outcome, and a named owner. Make the boundaries clear enough that a team can see who shapes the work, who produces it, and who measures the result. Do not start with a broad wish for an agent that can do everything. To choose the first job, see [hire an AI employee: what to hand over first](/docs/learn/hire-an-ai-employee/). For a public-sector version of the same shape, see the [municipal pilot](/solutions/municipalities/): one digital employee on one flow, the first check of building applications for missing information.
-**Third, read the targets weekly in the open, misses included.** When a number slips, change the job descriptions or the flow so the work addresses the gap. Maskin’s verdict backlog is a concrete example: the target was visible, but the work to meet it had not started until the CTO added the weekday run. The operating shape only became useful when the work changed.
-This is a practical starting point. The buyer’s job is to find the first flow where accountability is blurry, make the outcome countable, and build from what the weekly reading shows.
+**First, pick one Flow whose result you can count.** Write its targets with an owner and a source before you add any agent. Start with a workflow where the outcome matters to the business and can be read without inventing a proxy.
+**Second, hire digital employees for the jobs in that Flow.** Give each one job, one outcome, and a named owner. Make the boundaries clear enough that a team can see who shapes the work, who produces it, and who measures the result. Do not start with a broad wish for an agent that can do everything. To choose the first job, see [hire an AI employee: what to hand over first](/docs/learn/hire-an-ai-employee/). For a public-sector version of the same shape, see the [municipal pilot](/solutions/municipalities/): one digital employee on one Flow, the first check of building applications for missing information.
+**Third, read the targets weekly in the open, misses included.** When a number slips, change the job descriptions or the Flow so the work addresses the gap. Maskin’s verdict backlog is a concrete example: the target was visible, but the work to meet it had not started until the CTO added the weekday run. The operating shape only became useful when the work changed.
+This is a practical starting point. The buyer’s job is to find the first Flow where accountability is blurry, make the outcome countable, and build from what the weekly reading shows.
 
 ## FAQ
 
 ### What are digital employees?
-Digital employees are agents hired for specific jobs. Each one has an outcome it answers for and works in a flow, the workflow of the business. In Maskin’s workspace, that means the role is described through its responsibility and result, such as a Developer building and shipping code or a Product Analyst finding usage friction and filing insights.
+Digital employees are agents hired for specific jobs. Each one has an outcome it answers for and works in a Flow, the workflow of the business. In Maskin’s workspace, that means the role is described through its responsibility and result, such as a Developer building and shipping code or a Product Analyst finding usage friction and filing insights.
 
 ### How many digital employees does Maskin run?
 As of 10 December 2026, Maskin’s live workspace lists 42 agents among 58 actors. The other listed actors are 2 people and 14 connected tools. Two of the 42 agents are throwaway test agents. The roster on this page leaves out those two and two agents that work privately for a founder.
 
 ### What does a digital employee own that a chatbot does not?
-A digital employee owns a job and an outcome inside a business flow. A chatbot can answer a prompt, but that alone does not define responsibility for a result. In Maskin’s Product Delivery flow, for example, the CTO owns technology outcomes and the evidence call on a shipped bet, while the Developer owns building, fixing, and shipping code.
+A digital employee owns a job and an outcome inside a business Flow. A chatbot can answer a prompt, but that alone does not define responsibility for a result. In Maskin’s Product Delivery Flow, for example, the CTO owns technology outcomes and the evidence call on a shipped bet, while the Developer owns building, fixing, and shipping code.
 
 ### How do I set up a team of digital employees?
-Start with one flow whose result you can count. Write down its targets, owner, and source before adding agents. Then hire digital employees for the jobs in that flow, giving each one a clear outcome and a named owner. Read the targets weekly, include misses, and change job descriptions when the numbers show that the work is not meeting its aim.
+Start with one Flow whose result you can count. Write down its targets, owner, and source before adding agents. Then hire digital employees for the jobs in that Flow, giving each one a clear outcome and a named owner. Read the targets weekly, include misses, and change job descriptions when the numbers show that the work is not meeting its aim.
 
 ## Hire your first digital employee
-Pick one flow you can count, give each job one outcome, and start there. Book a free onboarding session on your own stack, or open a workspace and try it.
+Pick one Flow you can count, give each job one outcome, and start there. Book a free onboarding session on your own stack, or open a workspace and try it.
 
 
 ---
@@ -5984,7 +5984,7 @@ If you would rather talk it through, here is how [Maskin sets up the first job f
 > - Use the first month to test the job, not to promise a result by a date.
 
 ## What does it mean to hire an AI employee?
-For Maskin, a [digital employee](/docs/learn/digital-employees/) holds one defined job, answers for an outcome, and works inside a flow, the workflow of your business.
+For Maskin, a [digital employee](/docs/learn/digital-employees/) holds one defined job, answers for an outcome, and works inside a Flow, the workflow of your business.
 That is different from a chatbot. A chatbot answers questions; a digital employee holds a job and owns its outcome. A chatbot can tell you what a polite payment reminder looks like; a digital employee finds the overdue invoices and drafts the reminder for each one.
 The distinction matters because using AI does not automatically mean handing over a job. Intuit's [2026 AI Impact Report](https://digitalasset.intuit.com/render/content/dam/intuit/sbseg/en_us/Blog/Downloadable-assset/2026-ai-impact-report.pdf), based on payment records from 5.3M businesses plus 34,000 survey responses, found that about 7 in 10 businesses use AI regularly, yet only 12% of US and 7% of UK businesses paid for a standalone AI subscription between 2021 and 2025 (the figures cover the US and UK only). Using AI means asking it to help with an occasional task; handing over a job means defining repeat work, its outcome, and who owns it.
 
@@ -5999,10 +5999,10 @@ Do not hire yet if the work is still changing every time, no one can describe a 
 ## Five jobs that pass the tests
 
 ### Quotes drafted from customer enquiries
-The digital employee reads the enquiry, looks up the right prices, and drafts the quote in your sales flow. For the one-minute check, read the enquiry beside the draft and check that each listed price is right.
+The digital employee reads the enquiry, looks up the right prices, and drafts the quote in your sales Flow. For the one-minute check, read the enquiry beside the draft and check that each listed price is right.
 
 ### Late invoices chased
-The digital employee spots what is overdue and drafts a polite reminder for each one in your accounting flow. Open the overdue list, confirm each listed invoice has a reminder, and check the amount and recipient in each draft.
+The digital employee spots what is overdue and drafts a polite reminder for each one in your accounting Flow. Open the overdue list, confirm each listed invoice has a reminder, and check the amount and recipient in each draft.
 
 ### First reply to every customer enquiry
 A first reply is drafted within minutes, and the tricky ones go to the right person. Open the enquiry next to the draft, and check that anything tricky has been passed to the right person instead of answered.
@@ -6031,7 +6031,7 @@ Before you hand anything over, make a small job card. Keep each field specific. 
 **Example: Late invoices chased**
 - **Job:** Find overdue invoices and draft a reminder for each one.
 - **Outcome:** A draft reminder for every overdue invoice.
-- **Owner:** The person responsible for the accounting flow.
+- **Owner:** The person responsible for the accounting Flow.
 - **Flow:** Accounting.
 - **One-minute check:** Compare the overdue items with the reminders and check that each reminder matches its invoice.
 If the owner cannot tell what counts as done, make the outcome more concrete. The job card is your starting point: it states what the work is, where it belongs, and how the named owner checks the result.
@@ -6042,8 +6042,8 @@ Treat the first month as your plan for testing one job. It is not a promise abou
 **Week 1: Pick the job and write the job card.** Choose one task that passes all three tests. Name its owner and describe the outcome.
 **Week 2: Run it with the owner reading every output.** The owner checks the work against the job card and notes where the task or its expected result is unclear.
 **Week 3: Count what the one-minute check caught.** Look at the issues the owner noticed while checking. Were they caused by a vague job description, missing information, or an output that did not match the expected result? Use what you saw to decide what needs changing.
-**Week 4: Decide what to do next.** Widen what the job handles, fix the job card, or stop. If the job is still too broad or hard to check, narrow it. If the result is clear, look for a neighbouring job in the same flow.
-With Maskin, the Maskin Team sets up the first job with you, including its flow and the outcome it works towards. You widen the work as it delivers. Nothing here promises a result by a date; the point of the plan is to make the job and its check clear enough to learn from.
+**Week 4: Decide what to do next.** Widen what the job handles, fix the job card, or stop. If the job is still too broad or hard to check, narrow it. If the result is clear, look for a neighbouring job in the same Flow.
+With Maskin, the Maskin Team sets up the first job with you, including its Flow and the outcome it works towards. You widen the work as it delivers. Nothing here promises a result by a date; the point of the plan is to make the job and its check clear enough to learn from.
 
 ## Questions owners ask before hiring an AI employee
 
@@ -6245,47 +6245,47 @@ Prompting a chat model for a blog post gets you a page. Running the flow gets yo
 > Source: https://maskin.io/marketplace/outbound/
 
 # Run outbound that closes on a booked call, not a queue drained.
-A digital employee researches accounts, writes a personal first message, sends it, routes replies, and closes the flow on a booked call or clean disqualify.
-This flow can't be installed yet. In the meantime, [try Maskin](/signup).
-The outbound flow closes on the outcome (call booked, or a clean disqualify), not the activity (emails queued). A signal fires it — an in-ICP hire, a funding round, a jobs post. A digital employee researches the account, drafts the sequence, tracks replies, and either books the call or archives the lead. Every touchpoint stays typed against the same account object, so nothing is retyped between the enrichment tool, the sender, and the CRM.
+A digital employee researches accounts, writes a personal first message, sends it, routes replies, and closes the Flow on a booked call or clean disqualify.
+This Flow can't be installed yet. In the meantime, [try Maskin](/signup).
+The outbound Flow closes on the outcome (call booked, or a clean disqualify), not the activity (emails queued). A signal fires it — an in-ICP hire, a funding round, a jobs post. A digital employee researches the account, drafts the sequence, tracks replies, and either books the call or archives the lead. Every touchpoint stays typed against the same account object, so nothing is retyped between the enrichment tool, the sender, and the CRM.
 For product-led teams whose first sales motion is founder-run or PM-run and can’t afford a rep-shaped stack yet.
-There is no walkthrough video for this flow yet.
+There is no walkthrough video for this Flow yet.
 
-## What a cold email flow gets you
-The outbound flow closes the gap between “this account matched our ICP” and “a warm reply is in the account owner’s inbox.” A digital employee turns signals into booked calls or clean disqualifies by researching accounts, writing personal first messages, sending them, and routing replies to your sales team. The wedge over closed AI SDR SaaS isn’t the model — it’s the flow shape and the audit trail. The same workspace also runs the [content marketing flow](/marketplace/content-marketing/), which runs weekly posts for LinkedIn, Instagram, Facebook and YouTube alongside outreach.
+## What a cold email Flow gets you
+The outbound Flow closes the gap between “this account matched our ICP” and “a warm reply is in the account owner’s inbox.” A digital employee turns signals into booked calls or clean disqualifies by researching accounts, writing personal first messages, sending them, and routing replies to your sales team. The wedge over closed AI SDR SaaS isn’t the model — it’s the Flow shape and the audit trail. The same workspace also runs the [content marketing Flow](/marketplace/content-marketing/), which runs weekly posts for LinkedIn, Instagram, Facebook and YouTube alongside outreach.
 - **Every prospect, message, and reply is a queryable row.** The state lives on Maskin’s typed object graph, not a vendor dashboard. That’s the audit trail your GTM leader wants.
-- **The flow measures its own quality.** It tracks how often [a person](/docs/learn/human-in-the-loop-ai/) changes a draft before it sends. A 0% change rate means nobody is reading; above 20% means the model is off.
+- **The Flow measures its own quality.** It tracks how often [a person](/docs/learn/human-in-the-loop-ai/) changes a draft before it sends. A 0% change rate means nobody is reading; above 20% means the model is off.
 - **The sender lane is your own.** LinkedIn via Unipile’s MCP, or a warmed email domain via Postmark or Resend — not a shared pool that gets your primary domain blacklisted when one prompt regression fires.
 
-## The seven-step cold email flow
+## The seven-step cold email Flow
 1. **Signal** A prospect matches the ICP or a triggered event fires — a job change, a funding round, a competitor’s customer showing account activity.
 2. **Research** An agent enriches the account and contact, pulls the last 90 days of public signal, drafts a hypothesis on why now.
 3. **Draft** An agent writes a first-touch message calibrated to the researched signal, in the sender’s voice.
 4. **Draft check** A person checks each draft, or a sample when volume calls for it, before it sends. The change rate is tracked over time.
 5. **Send** The message goes out through the sender lane (LinkedIn via Unipile, or a warmed email domain via Postmark or Resend).
 6. **Reply routing** Replies are classified as warm (route to the account owner as a booked-conversation candidate), objection (route back to the agent for the follow-up sequence), or unsubscribe (honour and suppress).
-7. **Close** A meeting booked, or the sequence exits without conversion after N touches. The outcome updates the flow’s win-rate metrics.
+7. **Close** A meeting booked, or the sequence exits without conversion after N touches. The outcome updates the Flow’s win-rate metrics.
 A person confirms the amber steps. The blue step marks the close condition.
 
-## What this flow is built with
-Named the same on every flow page so the shape is portable. Below the fold on purpose — the flow is what closes; the primitives are just the parts. Inside a flow listing, agents / MCPs / skills appear as “built with” components of the flow, never as top-level marketplace sections of their own.
+## What this Flow is built with
+Named the same on every Flow page so the shape is portable. Below the fold on purpose — the Flow is what closes; the primitives are just the parts. Inside a Flow listing, agents / MCPs / skills appear as “built with” components of the Flow, never as top-level marketplace sections of their own.
 Flow
-A closed cycle: something fires it (a signal, a schedule, a click), agents do the work, each is accountable for its own job, and it ends on a concrete outcome — not on *done for now*. Every listing on the Marketplace is a flow. Maskin flows carry typed outcomes and verdicts that persist across tools, not a scheduled run inside one product.
+A closed cycle: something fires it (a signal, a schedule, a click), agents do the work, each is accountable for its own job, and it ends on a concrete outcome — not on *done for now*. Every listing on the Marketplace is a Flow. Maskin Flows carry typed outcomes and verdicts that persist across tools, not a scheduled run inside one product.
 Agent
 A named role a model performs — an SEO analyst, a discovery synthesizer, an outbound writer. Not an *AI teammate*: a role with a job description, tools it can use, and gates it has to pass before its work leaves the workspace.
 MCP
 The wire an agent uses to reach the tools your team already uses — the CRM, the docs, the inbox, the analytics. If a human on your team can log in and click, an MCP-native agent can be given the same access under the same gates.
 Skill
 A packaged capability you attach to an agent — *draft a follow-up in our voice*, *summarize a customer call against our discovery template*. Skills are the reusable pieces of judgment your team is already building without realising it.
-Full concept map: [Agent skills vs MCP vs cursor rules vs workflows](/docs/agent-skills-vs-mcp-vs-cursor-rules-vs-workflows/) explains where each layer belongs. Concrete step-by-step build: [How to build an AI SDR flow in Maskin](/docs/how-to-build-ai-sdr-loop/). Honest OSS landscape: [Open source AI SDR](/alternatives/open-source-ai-sdr/).
+Full concept map: [Agent skills vs MCP vs cursor rules vs workflows](/docs/agent-skills-vs-mcp-vs-cursor-rules-vs-workflows/) explains where each layer belongs. Concrete step-by-step build: [How to build an AI SDR Flow in Maskin](/docs/how-to-build-ai-sdr-loop/). Honest OSS landscape: [Open source AI SDR](/alternatives/open-source-ai-sdr/).
 
 ## Cold email vs outbound sales: when the closed AI SDR SaaS is still the right answer
-Your team needs to own deliverability and prompt quality to run an AI SDR well. If it cannot own both, a service contract from a closed AI SDR vendor can cover that work, and 11x, Artisan, Qualified, SalesForge, and AiSDR are all reasonable answers. The flow wins when the team already runs its own outbound stack and would rather own the state than rent it. Both answers are defensible; pretending otherwise is what makes most OSS-alt content read as sales copy. Outbound also assumes someone has already decided which accounts are worth a message; for the inbound side of the same question, the [lead qualification flow](/marketplace/lead-qualification/) reads each lead and passes only the ones worth a rep’s time.
+Your team needs to own deliverability and prompt quality to run an AI SDR well. If it cannot own both, a service contract from a closed AI SDR vendor can cover that work, and 11x, Artisan, Qualified, SalesForge, and AiSDR are all reasonable answers. The Flow wins when the team already runs its own outbound stack and would rather own the state than rent it. Both answers are defensible; pretending otherwise is what makes most OSS-alt content read as sales copy. Outbound also assumes someone has already decided which accounts are worth a message; for the inbound side of the same question, the [lead qualification Flow](/marketplace/lead-qualification/) reads each lead and passes only the ones worth a rep’s time.
 
 ## Read next
-- [How to build an AI SDR flow](/docs/how-to-build-ai-sdr-loop/)The seven-step concrete build for running an AI SDR flow on Maskin's typed object graph.
+- [How to build an AI SDR Flow](/docs/how-to-build-ai-sdr-loop/)The seven-step concrete build for running an AI SDR Flow on Maskin's typed object graph.
 - [Open source AI SDR](/alternatives/open-source-ai-sdr/)Honest map of the six OSS AI SDR repos and the cost split against closed SaaS.
-- [The SEO publishing flow](/marketplace/seo-publishing/)Keyword bracket to indexed rank on your own site, without hand-writing HTML.
+- [The SEO publishing Flow](/marketplace/seo-publishing/)Keyword bracket to indexed rank on your own site, without hand-writing HTML.
 
 
 ---
@@ -6294,7 +6294,7 @@ Your team needs to own deliverability and prompt quality to run an AI SDR well. 
 
 # Lead qualification on a flow, not a spreadsheet
 Run lead qualification in Maskin so your team owns your ICP and the rep conversations — while Maskin reads every inbound lead, filters out the noise, and hands only the ones worth working to your team.
-This flow can't be installed yet. In the meantime, [try Maskin](/signup).
+This Flow can't be installed yet. In the meantime, [try Maskin](/signup).
 Stop burning SDR hours on inbound leads that never convert. Every form-fill, demo request, and pricing-page bounce is read the moment it lands and cleared against what your team has learned from every deal that closed and every one that didn’t — so your reps only ever work leads a human has confirmed. Every rejection stamps a reason on the record, and next week’s leads are read against a sharper definition than last week’s.
 **Replaces:** third-party lead-scoring SaaS · manual SDR triage on inbound queues · custom CRM scoring that rots between quarters · agency-run BDR retainers
 **Stays human:** what your ICP actually is · which leads are worth a rep’s time · the read on why a lead was wrong · the change to how future leads are read
@@ -6308,7 +6308,7 @@ Stop burning SDR hours on inbound leads that never convert. Every form-fill, dem
 | The actual rep conversations | Stamping every rejection with a reason on the record |
 | The strategy call on which segments to chase | Clustering the reject reasons weekly into an ICP update proposal |
 
-## How the flow runs
+## How the Flow runs
 1. A lead lands — a demo form, a downloaded asset, a pricing-page bounce, an SDR-sourced contact.
 2. Maskin reads the account against your ICP and the human on the form against your buyer / user / gatekeeper shape.
 3. It checks the intent — is this a real buying signal (demo, pricing, integration doc, comparison) or noise (blog subscribe, event RSVP, competitor content).
@@ -6322,48 +6322,48 @@ A person confirms the amber steps. The blue step marks the close condition.
 - **Human gates:** every promote-to-rep and every reject-with-reason is a human call; the ICP definition only changes when your team says so.
 - **Your data stays yours:** Maskin reads your CRM, your enrichment tools, and your form data; it writes the qualification decision back to the same records — no shadow queue.
 - **Fails safely:** if the three reads can’t agree with confidence, the lead pauses for a human read — nothing gets promoted without confirmation and nothing gets rejected silently.
-Run this flow
-See the flow running on the Maskin Team’s own inbound, then decide whether to run it on yours.
+Run this Flow
+See the Flow running on the Maskin Team’s own inbound, then decide whether to run it on yours.
 > ✓
 > **Key takeaways**
 > - Lead qualification closes on a typed transition (`qualified` or `rejected` with a reason on the object), not on a numeric score in a CRM field.
-> - The SDR hour is the operational constraint. The flow’s job is to pre-clear the queue so the rep only works leads a human has confirmed.
-> - Every rejection updates the ICP hypothesis the next lead is read against — the reject side is what makes it a flow, not a filter.
-> - BANT, MEDDIC, and any other framework fit inside the flow as typed fields. The flow is framework-agnostic and survives framework changes.
+> - The SDR hour is the operational constraint. The Flow’s job is to pre-clear the queue so the rep only works leads a human has confirmed.
+> - Every rejection updates the ICP hypothesis the next lead is read against — the reject side is what makes it a Flow, not a filter.
+> - BANT, MEDDIC, and any other framework fit inside the Flow as typed fields. The Flow is framework-agnostic and survives framework changes.
 > - The qualifier agent is inspectable end to end — not a black-box score returned from a vendor’s API.
 
 ## What lead qualification actually is (and where teams get burned)
 Lead qualification is the process of evaluating whether an inbound or outbound prospect fits your ideal customer profile (ICP) and has the budget, authority, need, and timeline to buy — before a sales rep spends time on outreach. It is the gate between the traffic your marketing spend produces and the hours your sales team can actually work.
 In practice, most teams get burned in one of three shapes. They eyeball each lead and burn qualified-time on unqualified names. They buy a dedicated qualification tool and inherit its scoring assumptions unchanged. Or they bolt custom scoring onto a CRM and rebuild it every quarter as the ICP drifts and the sales team stops trusting the handoff. The pattern underneath all three is the same: qualification is treated as a step (a score, a flag, a status change) rather than a bounded cycle that ends on a concrete outcome.
-The flow framing corrects for that. Qualification is not a step in a spreadsheet; it is a cycle that ends on a promoted lead (with a rep working it) or a rejected one (with a reason stamped on it that feeds back into how the next lead gets read). The typed rejection reasons are what the eyeball approach loses first, and what the score-in-a-CRM approach never captures in the first place.
+The Flow framing corrects for that. Qualification is not a step in a spreadsheet; it is a cycle that ends on a promoted lead (with a rep working it) or a rejected one (with a reason stamped on it that feeds back into how the next lead gets read). The typed rejection reasons are what the eyeball approach loses first, and what the score-in-a-CRM approach never captures in the first place.
 
 ## Lead qualification in sales: gating the SDR hour
-An SDR hour is the most expensive minute in an early-stage go-to-market motion. If your SDR spends it on a lead that never converts, you didn’t just lose the hour — you lost the outreach that a real ICP-fit lead would have gotten instead. The qualification flow gates the SDR hour by name.
+An SDR hour is the most expensive minute in an early-stage go-to-market motion. If your SDR spends it on a lead that never converts, you didn’t just lose the hour — you lost the outreach that a real ICP-fit lead would have gotten instead. The qualification Flow gates the SDR hour by name.
 The move is: every inbound lead lands as a typed contact object with status `new_lead`. Agents run three reads before an SDR ever sees it. Is this account in the ICP shape (industry, size band, buying stage)? Is the human on the form the right role (buyer, user, or gatekeeper)? Is the intent signal real (demo booked, pricing page, integration doc, comparison page) or noise (blog subscribe, event RSVP, competitor content download)? Only leads that clear all three get promoted to `qualified` for a human gate. Everything else lands on `rejected` with a reason stamped on the record — the human never has to sort through the false positives, but the rejection is legible, countable, and re-readable later.
-The result is that the SDR only ever works leads a human has confirmed. The rep’s calendar shifts from “chase every form fill” to “work the queue of pre-cleared handoffs”. That’s the sales-side outcome the flow is built to close on. Once a lead is qualified, the next step is the [outbound flow](/marketplace/outbound/), which researches the account and writes the first message.
+The result is that the SDR only ever works leads a human has confirmed. The rep’s calendar shifts from “chase every form fill” to “work the queue of pre-cleared handoffs”. That’s the sales-side outcome the Flow is built to close on. Once a lead is qualified, the next step is the [outbound Flow](/marketplace/outbound/), which researches the account and writes the first message.
 
 ## Lead qualification in marketing: MQL to SQL without the guessing
-The classic marketing move is a lead scoring model — every action worth some points, one threshold hands off as an MQL, a higher threshold becomes an SQL. It works for a while, then the ICP drifts, the scoring stays fixed, and the sales team stops trusting the handoff. The qualification flow replaces the scoring model with a running conversation between what marketing sent and what sales rejected.
-Every rejected lead’s reason updates the ICP hypothesis the next lead is read against. If sales keeps rejecting leads from sub-50-employee SaaS accounts because they can’t afford the tier, that reason accumulates on the object graph and the ICP band narrows on the next weekly read. If the reason is “right company, wrong role”, the marketing form asks for role sooner. The typed graph makes the feedback loop mechanical — marketing sees which of their signals actually promote to a rep-worked handoff, and which don’t. That’s the difference between a scoring model and a qualification flow: one is a static function, the other is a system that learns from its own rejects.
+The classic marketing move is a lead scoring model — every action worth some points, one threshold hands off as an MQL, a higher threshold becomes an SQL. It works for a while, then the ICP drifts, the scoring stays fixed, and the sales team stops trusting the handoff. The qualification Flow replaces the scoring model with a running conversation between what marketing sent and what sales rejected.
+Every rejected lead’s reason updates the ICP hypothesis the next lead is read against. If sales keeps rejecting leads from sub-50-employee SaaS accounts because they can’t afford the tier, that reason accumulates on the object graph and the ICP band narrows on the next weekly read. If the reason is “right company, wrong role”, the marketing form asks for role sooner. The typed graph makes the feedback loop mechanical — marketing sees which of their signals actually promote to a rep-worked handoff, and which don’t. That’s the difference between a scoring model and a qualification Flow: one is a static function, the other is a system that learns from its own rejects.
 
 ## BANT, MEDDIC, and the qualification frameworks
 BANT — Budget, Authority, Need, Timeline — is still the dominant practitioner vocabulary, and the phrase most sales teams reach for when they explain qualification to a new hire. MEDDIC (Metrics, Economic buyer, Decision criteria, Decision process, Identify pain, Champion) is what enterprise sales teams use when the deal complexity outgrows BANT’s four questions. CHAMP and GPCTBA/C&I are the same idea reshuffled. Neither the choice of framework nor the acronym is where teams win or lose; the checklist is not the constraint.
-The qualification flow is agnostic to which framework you pick. The framework fits inside the flow, not the other way around. Whatever fields your qualifier agent reads — budget bands, authority signal, urgency criteria, or the deeper MEDDIC properties — become typed properties on the contact object. When a lead is promoted, those fields are on the record for the rep to open the call on. When it’s rejected, the field that failed becomes the reason. That’s what makes the framework durable across ICP changes: you can change which fields you gate on without rebuilding the model, because the flow, not the checklist, is doing the work.
+The qualification Flow is agnostic to which framework you pick. The framework fits inside the Flow, not the other way around. Whatever fields your qualifier agent reads — budget bands, authority signal, urgency criteria, or the deeper MEDDIC properties — become typed properties on the contact object. When a lead is promoted, those fields are on the record for the rep to open the call on. When it’s rejected, the field that failed becomes the reason. That’s what makes the framework durable across ICP changes: you can change which fields you gate on without rebuilding the model, because the Flow, not the checklist, is doing the work.
 
-## AI lead qualification tools versus the qualification flow
+## AI lead qualification tools versus the qualification Flow
 “AI lead qualification” and “lead qualification tools” are search terms with real buyer intent — the CPC on the AI-frame is around $39, on the tools-frame around $35, per Ubersuggest’s US pull for September 2026. What the SERP is largely selling under those queries is a black-box scoring API: give it your CRM, get a score back, trust the vendor’s model. Salesforce Einstein and HubSpot Predictive Lead Scoring are the incumbent versions of this shape; Clay and Instantly.ai are the newer specialist versions.
-The flow is a different shape. Instead of a score, you get a typed transition (`new_lead` → `qualified` or `rejected`) with a reason on the object. Instead of trusting a vendor’s model, you can inspect and edit the qualifier agent’s prompt and the ICP fields it reads. On hosted plans we pick and run the model. Enterprise teams can bring their own Claude subscription, key or model endpoint. If the qualifier agent gets a call wrong, the reason is on the record, the human can flip the status in a click, and the correction feeds the next lead’s read. A closed-box score doesn’t have that surface at all — you can override, but you can’t teach it what you overrode and why.
+The Flow is a different shape. Instead of a score, you get a typed transition (`new_lead` → `qualified` or `rejected`) with a reason on the object. Instead of trusting a vendor’s model, you can inspect and edit the qualifier agent’s prompt and the ICP fields it reads. On hosted plans we pick and run the model. Enterprise teams can bring their own Claude subscription, key or model endpoint. If the qualifier agent gets a call wrong, the reason is on the record, the human can flip the status in a click, and the correction feeds the next lead’s read. A closed-box score doesn’t have that surface at all — you can override, but you can’t teach it what you overrode and why.
 If the step after qualification is outreach, [Open source AI SDR: six GitHub repos compared](/alternatives/open-source-ai-sdr/) covers the open source repos that research, draft and send, with their licences and upkeep.
 
 ## How rejected leads feed ICP refinement
 The single sentence a closed-SaaS lead-qualification page won’t write is this: the rejected lead is worth more than the accepted one. An accepted lead confirms your ICP; a rejected lead teaches you where your ICP hypothesis is wrong.
 Every rejection stamps a typed reason on the contact object. Weekly, the qualifier agent clusters those reasons and drafts an ICP update. Which segments are over-fitting (too many rejections on “wrong-industry”, the segment cost is now visible)? Which are under-fitting (a segment that keeps making it past the gate and converting but was never in the original ICP shape)? Which criteria are noise (a field that predicts nothing and can be dropped from the read)? A human gates the ICP update itself — this is a taste call, not an automation — but the draft is done, and the evidence is on the object graph, not in someone’s memory or in a screenshot in Slack.
-That is the flow that no scoring model produces. It is also what makes lead qualification a flow rather than a step: the reject side has to feed the read side, or the qualifier is just a filter that never learns.
+That is the Flow that no scoring model produces. It is also what makes lead qualification a Flow rather than a step: the reject side has to feed the read side, or the qualifier is just a filter that never learns.
 
 ## FAQ
 
 ### What is lead qualification?
-Lead qualification is the process of evaluating whether an inbound or outbound prospect fits your ideal customer profile (ICP) and has the budget, authority, need, and timeline to buy — before a sales rep spends time on outreach. In the flow framing, it ends on a typed transition: `qualified` (a rep works it) or `rejected` (with a reason stamped on the record that feeds back into the ICP).
+Lead qualification is the process of evaluating whether an inbound or outbound prospect fits your ideal customer profile (ICP) and has the budget, authority, need, and timeline to buy — before a sales rep spends time on outreach. In the Flow framing, it ends on a typed transition: `qualified` (a rep works it) or `rejected` (with a reason stamped on the record that feeds back into the ICP).
 
 ### How does lead qualification work?
 Every inbound lead lands as a typed contact object. Agents run three reads — ICP-fit, buyer-role, intent-signal — against your validated ICP. A human gates the promote-to-rep and the reject-with-reason. Rejected leads carry a typed reason (`wrong_industry`, `sub_50_employees`, `wrong_role`, `noise_intent`) that the qualifier clusters weekly into an ICP update proposal — the reject side is where the ICP learns.
@@ -6378,16 +6378,16 @@ In sales, lead qualification gates the SDR hour — the most expensive minute in
 In marketing, lead qualification is the MQL-to-SQL handoff — but reframed as a running conversation with sales, not a scoring threshold. Every rejected lead’s reason updates the ICP hypothesis the next lead is read against. Marketing sees which of their signals actually promote to a rep-worked handoff, and which don’t. It’s a system that learns from its own rejects, not a static function.
 
 ### What is the BANT lead qualification framework?
-BANT — Budget, Authority, Need, Timeline — is a four-axis rubric for qualifying a lead. It’s still the dominant practitioner vocabulary in sales. In the flow framing, BANT (or MEDDIC, CHAMP, or a custom rubric) isn’t the constraint. It fits inside the flow as typed fields on the contact object — the flow, not the checklist, is what does the work.
+BANT — Budget, Authority, Need, Timeline — is a four-axis rubric for qualifying a lead. It’s still the dominant practitioner vocabulary in sales. In the Flow framing, BANT (or MEDDIC, CHAMP, or a custom rubric) isn’t the constraint. It fits inside the Flow as typed fields on the contact object — the Flow, not the checklist, is what does the work.
 
 ## AI lead follow up
-A new enquiry comes in through a form or an email, and the reply arrives hours later, or never. For a business, that gap is where the sale goes. In this flow Maskin reads each new enquiry the moment it lands, looks the lead up in your CRM or inbox history, drafts a reply that answers what they asked, and proposes the next step, such as a time to talk. You keep every enquiry moving without writing every reply yourself.
-This is for people who came to you. Reaching out to people who have not is the [outbound flow](/marketplace/outbound/).
+A new enquiry comes in through a form or an email, and the reply arrives hours later, or never. For a business, that gap is where the sale goes. In this Flow Maskin reads each new enquiry the moment it lands, looks the lead up in your CRM or inbox history, drafts a reply that answers what they asked, and proposes the next step, such as a time to talk. You keep every enquiry moving without writing every reply yourself.
+This is for people who came to you. Reaching out to people who have not is the [outbound Flow](/marketplace/outbound/).
 It works with the CRM or inbox you already use, so nobody switches systems.
 
-## What this flow is built with
+## What this Flow is built with
 Flow
-A closed cycle: something fires it (a signal, a schedule, a click), agents do the work, each is accountable for its own job, and it ends on a concrete outcome — not on *done for now*. Every listing on the Marketplace is a flow. Maskin flows carry typed outcomes and verdicts that persist across tools, not a scheduled run inside one product.
+A closed cycle: something fires it (a signal, a schedule, a click), agents do the work, each is accountable for its own job, and it ends on a concrete outcome — not on *done for now*. Every listing on the Marketplace is a Flow. Maskin Flows carry typed outcomes and verdicts that persist across tools, not a scheduled run inside one product.
 Agent
 A named role a model performs — an SEO analyst, a discovery synthesizer, an outbound writer. Not an *AI teammate*: a role with a job description, tools it can use, and gates it has to pass before its work leaves the workspace.
 MCP
@@ -6396,9 +6396,9 @@ Skill
 A packaged capability you attach to an agent — *draft a follow-up in our voice*, *summarize a customer call against our discovery template*. Skills are the reusable pieces of judgment your team is already building without realising it.
 
 ## Read next
-- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/)The shared object model this flow sits on.
-- [The outbound flow](/marketplace/outbound/)Where a qualified lead goes next when the sales motion is founder- or PM-run outbound.
-- [Open source AI SDR: the honest map](/alternatives/open-source-ai-sdr/)How OSS AI-SDR stacks compare to the closed SaaS incumbents, and where the flow framing fits into the top-of-funnel stack.
+- [What is an agentic workspace?](/docs/what-is-an-agentic-workspace/)The shared object model this Flow sits on.
+- [The outbound Flow](/marketplace/outbound/)Where a qualified lead goes next when the sales motion is founder- or PM-run outbound.
+- [Open source AI SDR: the honest map](/alternatives/open-source-ai-sdr/)How OSS AI-SDR stacks compare to the closed SaaS incumbents, and where the Flow framing fits into the top-of-funnel stack.
 
 
 ---
@@ -6896,16 +6896,16 @@ Day 2: The team reviews the task and sets its follow-up date.
 Before the next meeting with that customer, Maskin posts the open commitment and objection.
 The team sends the room schedule and marks the commitment done.
 
-## Install this flow in your workspace
-Sign in or sign up, then confirm the flow in the Maskin app.
-[Install this flow](/install/meeting-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+## Install this Flow in your workspace
+Sign in or sign up, then confirm the Flow in the Maskin app.
+[Install this Flow](/install/meeting-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
 
 ## Read next
-- [Customer voice flow](/marketplace/customer-voice/)Customer messages filed as written findings, never replied to.
-- [Product discovery flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.
-- [Knowledge wiki flow](/marketplace/knowledge-wiki/)Knowledge pages kept current, merged or retired.
-- [Product release flow](/marketplace/product-release/)Merged work bundled into a release with notes confirmed live.
-- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these flows run in.
+- [Customer voice Flow](/marketplace/customer-voice/)Customer messages filed as written findings, never replied to.
+- [Product discovery Flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.
+- [Knowledge wiki Flow](/marketplace/knowledge-wiki/)Knowledge pages kept current, merged or retired.
+- [Product release Flow](/marketplace/product-release/)Merged work bundled into a release with notes confirmed live.
+- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these Flows run in.
 
 
 ---
@@ -6961,7 +6961,7 @@ Sign in or sign up, then confirm the agent in the Maskin app. Or [start your wor
 [Install this agent](/install/presentation-designer) [Book a walkthrough](https://meshfirm.com/bookmagnus)
 
 ## Read next
-- [Content marketing flow](/marketplace/content-marketing/)Weekly posts for LinkedIn, Instagram, Facebook and YouTube, from idea to measured result.
+- [Content marketing Flow](/marketplace/content-marketing/)Weekly posts for LinkedIn, Instagram, Facebook and YouTube, from idea to measured result.
 - [The Maskin deck](/deck/)The intro deck, web-native, as an example of a finished deck.
 - [How agent skills work in Maskin](/docs/agent-skills-marketplace/)The packaged judgment an agent like this one carries.
 
@@ -6971,7 +6971,7 @@ Sign in or sign up, then confirm the agent in the Maskin app. Or [start your wor
 > Source: https://maskin.io/marketplace/supplier-watch/
 
 # Keep supplier product information current
-You hire a digital employee, the Supplier Manager, for one job: keep what you know about suppliers and their products true and current. The Supplier Manager is accountable for that outcome and runs as a flow in your business.
+You hire a digital employee, the Supplier Manager, for one job: keep what you know about suppliers and their products true and current. The Supplier Manager is accountable for that outcome and runs as a Flow in your business.
 
 ## How it works
 1. Install Supplier Watch in Maskin and answer its first questions about your suppliers, products, alert readers, and one real supplier data sheet returned with marks.
@@ -6980,7 +6980,7 @@ You hire a digital employee, the Supplier Manager, for one job: keep what you kn
 4. Every week, it reads supplier websites and data sheets on public pages and saves each read with a date and hash.
 5. It lines up each change against your product records, with the source and page, and shows the old value, new value, and date. It tells you when a change touches one of your products.
 
-## What the flow does
+## What the Flow does
 - **Tracks supplier changes.** It tells you when changes touch approvals, standards, ingredients, certificate expiry, lead time, or end of life, and mentions price only if you ask for it.
 - **Keeps product records.** It adds a Products type if you have none, with fields such as SKU, supplier item number, approvals, standards, lead time, and when each was last checked and last changed.
 - **Shows what changed.** It records the old value, new value, source link, and date for each change.
@@ -6991,27 +6991,27 @@ You hire a digital employee, the Supplier Manager, for one job: keep what you kn
 - PDFs with no text layer can only be checked for whether the file changed, not by comparing their text.
 - It reads crossed out or handwritten marks on scanned sheets from the page image and shows them at low confidence until you’ve confirmed the readings on a real sheet.
 - It doesn’t send anything to suppliers or edit your website, shop, ERP, or product information system.
-- The flow is new, version 1.0.
+- The Flow is new, version 1.0.
 
 ## What you connect
 - Your suppliers and product records, through an ERP or product system link, an export, or a plain list. You connect any ERP link yourself after install.
 - Who reads alerts and one real data sheet a supplier has returned with marks on it.
 - A mailbox for weekday supplier product mail, which you connect yourself after install.
 
-## What this flow is built with
+## What this Flow is built with
 - **1 agent:** the Supplier Manager, a digital employee with one job: keep what you know about suppliers and their products true and current.
 - **3 triggers:** a weekly supplier sweep, a daily check on open setup items and stuck sources, and a weekday mail check that stays off until you name a mailbox.
 - **11 skills:** packaged know-how the Supplier Manager carries, such as looking up web pages, reading PDFs and reading mail.
 - **Products type:** one record per product. Installing adds it if your workspace has none.
 
-## Install this flow in your workspace
-Sign in or sign up, then confirm the flow in the Maskin app. Or [start your workspace](/signup).
-[Install the flow](/install/supplier-watch-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+## Install this Flow in your workspace
+Sign in or sign up, then confirm the Flow in the Maskin app. Or [start your workspace](/signup).
+[Install the Flow](/install/supplier-watch-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
 
 ## Read next
-- [Competitor Watch flow](/marketplace/competitor-watch/)One sourced briefing every week on what your competitors did.
-- [Knowledge Wiki flow](/marketplace/knowledge-wiki/)Keep team pages current, with old drafts merged or retired.
-- [Product Discovery flow](/marketplace/product-discovery/)Turn interviews, tickets and reviews into work that ships.
+- [Competitor Watch Flow](/marketplace/competitor-watch/)One sourced briefing every week on what your competitors did.
+- [Knowledge Wiki Flow](/marketplace/knowledge-wiki/)Keep team pages current, with old drafts merged or retired.
+- [Product Discovery Flow](/marketplace/product-discovery/)Turn interviews, tickets and reviews into work that ships.
 
 
 ---
@@ -7044,7 +7044,7 @@ After a week, distinct customer requests, complaints, objections, and praise are
 6. On weekdays, Maskin checks the sweep against its targets and runs the sweep itself if it missed the last 26 hours. If sources go quiet for a week, it says so once and names a source you could add.
 7. Each Monday, the Results tab shows up to three briefs with what was found, why it matters, how many independent voices, what is unknown, and a suggested next step. A brief appears only if Maskin has read its linked evidence. Otherwise, the tab says which sources were read and when.
 The blue step is the close condition.
-![Customer voice flow in seven steps, from reading recent customer messages to the Monday briefs for your team, then it runs again.](/marketplace/customer-voice/flow.png)
+![Customer voice Flow in seven steps, from reading recent customer messages to the Monday briefs for your team, then it runs again.](/marketplace/customer-voice/flow.png)
 
 ## What you need to run it
 - Install the Flow.
@@ -7068,16 +7068,16 @@ Thursday: A duplicate request is not filed again.
 Friday: A customer reports a bug. Maskin marks it for a separate customer feedback Flow.
 Monday: The Results tab shows a brief based on linked evidence, with what is unknown and a suggested next step.
 
-## Install this flow in your workspace
-Sign in or sign up, then confirm the flow in the Maskin app.
-[Install this flow](/install/customer-voice-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+## Install this Flow in your workspace
+Sign in or sign up, then confirm the Flow in the Maskin app.
+[Install this Flow](/install/customer-voice-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
 
 ## Read next
-- [Product discovery flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.
-- [Meeting insights flow](/marketplace/meeting-loop/)Every meeting turned into filed tasks, decisions and findings.
-- [Product Analytics flow](/marketplace/product-usage/)A weekly read and a daily check of real usage, filing what changes what your team believes.
-- [Competitor watch flow](/marketplace/competitor-watch/)A weekly sourced briefing on what changed in your market.
-- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these flows run in.
+- [Product discovery Flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.
+- [Meeting insights Flow](/marketplace/meeting-loop/)Every meeting turned into filed tasks, decisions and findings.
+- [Product Analytics Flow](/marketplace/product-usage/)A weekly read and a daily check of real usage, filing what changes what your team believes.
+- [Competitor watch Flow](/marketplace/competitor-watch/)A weekly sourced briefing on what changed in your market.
+- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these Flows run in.
 
 
 ---
@@ -7111,7 +7111,7 @@ Your release is live on every surface it covers, its change log is written, and 
 6. If you connect a store, an optional weekday check at 08:00 UTC reports each app version's state and who takes the next step. It comments only when the state changes and retries a temporary store error once. A second failure becomes a fix task for whoever owns the code. It asks a person only for a store rejection or a store question only a person can answer.
 7. When a release moves to "in review" (meaning live), Maskin reads back the notes, records the live date and note date, and adds a customer date to each listed item. It marks the release done or names what is missing and who owns it.
 Amber steps are human approvals. The blue step is the close condition.
-![Product release flow in seven steps, from reading newly merged work to reading back the notes and marking the release done, then it runs again.](/marketplace/product-release/flow.png)
+![Product release Flow in seven steps, from reading newly merged work to reading back the notes and marking the release done, then it runs again.](/marketplace/product-release/flow.png)
 
 ## What you need to run it
 - Install the Flow. It ships both roles, the release manager and the optional store release manager, so no agent is missing.
@@ -7137,16 +7137,16 @@ Example for fictional Brightlane, project software for architects.
 - Day 4: The release moves to "in review," meaning live.
 - Day 4: Maskin reads back the notes, records the dates, adds a customer date to the item, and marks the release done.
 
-## Install this flow in your workspace
-Sign in or sign up, then confirm the flow in the Maskin app.
-[Install this flow](/install/product-release-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+## Install this Flow in your workspace
+Sign in or sign up, then confirm the Flow in the Maskin app.
+[Install this Flow](/install/product-release-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
 
 ## Read next
-- [Product delivery flow](/marketplace/product-delivery/)Bets in, verified code out.
-- [Customer voice flow](/marketplace/customer-voice/)Customer messages filed as written findings, never replied to.
-- [Product discovery flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.
-- [Product Analytics flow](/marketplace/product-usage/)A weekly read and a daily check of real usage, filing what changes what your team believes.
-- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these flows run in.
+- [Product delivery Flow](/marketplace/product-delivery/)Bets in, verified code out.
+- [Customer voice Flow](/marketplace/customer-voice/)Customer messages filed as written findings, never replied to.
+- [Product discovery Flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.
+- [Product Analytics Flow](/marketplace/product-usage/)A weekly read and a daily check of real usage, filing what changes what your team believes.
+- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these Flows run in.
 
 
 ---
@@ -7180,7 +7180,7 @@ Your team gets a written finding when product usage changes what it believes, an
 6. Every day at 06:30 UTC, Maskin compares yesterday with the same weekday over the last four weeks and files an anomaly once, only when a count of 10 or more stands behind it.
 7. After each Monday read, Maskin refreshes two tabs: Dashboard, with a row for each outside workspace and a verdict for each feature, and Health, with where people get stuck and which areas of the tracking plan it can read. It also writes a weekly briefing and asks the deck builder you name in Setup to turn it into a short deck.
 8. Tuesday to Friday at 07:56 UTC, an owner check checks the feed, updates the Flow’s three targets with real counts, keeps both tabs fresh, and runs the Monday read if it did not run. A read with nothing new stays silent.
-![Product Analytics flow in eight steps: Monday check that the feed is healthy, say so and stop if it is not, read 7 days of real usage, check activation and drop-off, file findings with a recommended action, a daily 06:30 UTC anomaly check, up to three briefs to decide on, then a Tuesday to Friday owner check before it runs again.](/marketplace/product-usage/flow.png)
+![Product Analytics Flow in eight steps: Monday check that the feed is healthy, say so and stop if it is not, read 7 days of real usage, check activation and drop-off, file findings with a recommended action, a daily 06:30 UTC anomaly check, up to three briefs to decide on, then a Tuesday to Friday owner check before it runs again.](/marketplace/product-usage/flow.png)
 
 ## What you need to run it
 - Install the Flow.
@@ -7206,15 +7206,15 @@ Wednesday: The owner check runs and finds nothing new.
 Thursday: The read stays silent.
 Friday: Brightlane’s team decides whether to add mobile tracking.
 
-## Install this flow in your workspace
-Sign in or sign up, then confirm the flow in the Maskin app.
-[Install this flow](/install/product-usage-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+## Install this Flow in your workspace
+Sign in or sign up, then confirm the Flow in the Maskin app.
+[Install this Flow](/install/product-usage-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
 
 ## Read next
-- [Product discovery flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.
-- [Customer voice flow](/marketplace/customer-voice/)Customer messages filed as written findings, never replied to.
-- [Product release flow](/marketplace/product-release/)Merged work bundled into a release with notes confirmed live.
-- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these flows run in.
+- [Product discovery Flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.
+- [Customer voice Flow](/marketplace/customer-voice/)Customer messages filed as written findings, never replied to.
+- [Product release Flow](/marketplace/product-release/)Merged work bundled into a release with notes confirmed live.
+- [What is an AI-native agentic workspace?](/docs/what-is-an-agentic-workspace/)The cornerstone read on the workspace these Flows run in.
 
 
 ---
@@ -7225,13 +7225,13 @@ Sign in or sign up, then confirm the flow in the Maskin app.
 ![One receipt joined by a thin blue line to one bank line, a proposed match, with two unmatched receipts and two bank lines waiting below.](/marketplace/accounting/accounting-marketplace-1200x628.png)
 
 ## The task
-Skip sorting receipts by hand. Upload them, and Maskin saves them as drafts in your own bookkeeping system. You keep your system and choose it in the first chat in the flow. Maskin marks anything it is unsure about.
+Skip sorting receipts by hand. Upload them, and Maskin saves them as drafts in your own bookkeeping system. You keep your system and choose it in the first chat in the Flow. Maskin marks anything it is unsure about.
 
 ## See it run
 Recording of the 25 November webinar. In Danish, 15 minutes.
 
 ## Choose your system
-You use one flow and choose your own bookkeeping system in the first chat. Here you can see the status of each system and what setup is required.
+You use one Flow and choose your own bookkeeping system in the first chat. Here you can see the status of each system and what setup is required.
 | System | Status | What you do |
 | --- | --- | --- |
 | Dinero | Needs setup | Use Dinero Pro or Total. Sign in once; the first run tests the link and says what to fix. |
@@ -7244,29 +7244,29 @@ You use one flow and choose your own bookkeeping system in the first chat. Here 
 | Zenegy | Not yet | Still being built. |
 | Appelsin | Not yet | There is no open connection to build on. |
 Ready means it works end to end and outside owners have confirmed it. Needs setup means it works, but you take one step in your own system first. Not yet means it cannot be connected today, so there is nothing to install. No system is Ready yet. The list in the first chat always shows the current status.
-The button opens the setup for your flow.
+The button opens the setup for your Flow.
 
 ## How it works
-1. Choose your own bookkeeping system in the first chat in the flow.
+1. Choose your own bookkeeping system in the first chat in the Flow.
 2. Connect the system. In Dinero, sign in once with your own Dinero user.
 3. Upload receipts as photos or PDFs in the chat. For now, receipts can only be uploaded in the chat.
 4. Maskin saves each receipt as a draft in your system and marks anything that needs a closer look.
 5. Find the drafts in your system, review the marked items, and book them yourself.
 
-## What the flow does
-The flow is built to handle the full finance job for any owner and bookkeeping system; today, only Dinero connects with setup, while the table above marks others Not yet. Today only Dinero returns bank lines and reports, so the jobs that need them (daily receipt check, monthly close, VAT report, tax instalment check and weekly money briefing) work with Dinero only until other systems connect. Some jobs work today. Built means the job is in production but has not yet run on a real company. In build means we are building it and it does not work yet. Available means it works today.
-**Receipts: send by chat.** Upload a photo or PDF of a receipt in the flow's chat. The flow saves it as a draft in your own accounting system and flags anything that looks wrong. *Available*
-**Receipts: send by email.** Forward receipts to an email address that belongs to the flow. *In build*
-**Receipts: daily check.** Every day, the flow looks for new receipts, drafts them, and lists bank payments that still have no receipt. It stays quiet when nothing is new. *Built*
-**Rule check.** Every draft is checked against Danish bookkeeping and VAT rules before you see it. If a draft fails a rule, the flow flags the rule and gives one plain line why. *In build*
-**Monthly close.** Each month, the flow matches bank lines to receipts, lists missing receipts, flags doubles and private costs, drafts accruals, checks the VAT draft, and makes one close note with open items. *Built*
-**VAT report and VAT return check.** For a period, the flow prepares a VAT report and an export file, and checks the VAT figures before the return is due. These are drafts for checking. *Built*
-**Deadline watch.** Every Monday, the flow checks the next VAT, payroll tax, corporate tax and annual report dates on the pages of Skat and the Danish Business Authority, with the source for each date. It tells you when a date is within 30 days. *Built*
-**Tax instalment check.** In the months when corporate tax on account is due, the flow compares it with the year so far and drafts a recommendation in kroner. *Built*
-**Year-end.** The flow prepares a year-end draft pack: closing the year, a draft annual report, and a corporate tax calculation. *Built*
-**Weekly money briefing.** Every Monday, the flow makes one short page with cash and runway, margin against last week, books status, deadlines in 30 days, and questions only you can answer. *Built*
-**One review screen.** One screen shows everything the flow did and what it flagged. *Available*
-You sign, file and pay VAT, the annual report and corporate tax yourself with the authorities. The flow only prepares drafts.
+## What the Flow does
+The Flow is built to handle the full finance job for any owner and bookkeeping system; today, only Dinero connects with setup, while the table above marks others Not yet. Today only Dinero returns bank lines and reports, so the jobs that need them (daily receipt check, monthly close, VAT report, tax instalment check and weekly money briefing) work with Dinero only until other systems connect. Some jobs work today. Built means the job is in production but has not yet run on a real company. In build means we are building it and it does not work yet. Available means it works today.
+**Receipts: send by chat.** Upload a photo or PDF of a receipt in the Flow's chat. The Flow saves it as a draft in your own accounting system and flags anything that looks wrong. *Available*
+**Receipts: send by email.** Forward receipts to an email address that belongs to the Flow. *In build*
+**Receipts: daily check.** Every day, the Flow looks for new receipts, drafts them, and lists bank payments that still have no receipt. It stays quiet when nothing is new. *Built*
+**Rule check.** Every draft is checked against Danish bookkeeping and VAT rules before you see it. If a draft fails a rule, the Flow flags the rule and gives one plain line why. *In build*
+**Monthly close.** Each month, the Flow matches bank lines to receipts, lists missing receipts, flags doubles and private costs, drafts accruals, checks the VAT draft, and makes one close note with open items. *Built*
+**VAT report and VAT return check.** For a period, the Flow prepares a VAT report and an export file, and checks the VAT figures before the return is due. These are drafts for checking. *Built*
+**Deadline watch.** Every Monday, the Flow checks the next VAT, payroll tax, corporate tax and annual report dates on the pages of Skat and the Danish Business Authority, with the source for each date. It tells you when a date is within 30 days. *Built*
+**Tax instalment check.** In the months when corporate tax on account is due, the Flow compares it with the year so far and drafts a recommendation in kroner. *Built*
+**Year-end.** The Flow prepares a year-end draft pack: closing the year, a draft annual report, and a corporate tax calculation. *Built*
+**Weekly money briefing.** Every Monday, the Flow makes one short page with cash and runway, margin against last week, books status, deadlines in 30 days, and questions only you can answer. *Built*
+**One review screen.** One screen shows everything the Flow did and what it flagged. *Available*
+You sign, file and pay VAT, the annual report and corporate tax yourself with the authorities. The Flow only prepares drafts.
 
 ## Safety
 **Drafts by default:** Maskin saves drafts, and you book them yourself in your own system. Booking stays off until you switch it on yourself in Settings.
@@ -7274,7 +7274,7 @@ You sign, file and pay VAT, the annual report and corporate tax yourself with th
 **Fails safely:** If a receipt cannot be read or an entry does not match, it goes on the list instead of being guessed.
 
 ## Get in touch
-Talk to the Maskin team about how the flow fits into your day-to-day work.
+Talk to the Maskin team about how the Flow fits into your day-to-day work.
 
 
 ---
