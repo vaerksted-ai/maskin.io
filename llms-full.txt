@@ -6380,8 +6380,8 @@ In marketing, lead qualification is the MQL-to-SQL handoff — but reframed as a
 ### What is the BANT lead qualification framework?
 BANT — Budget, Authority, Need, Timeline — is a four-axis rubric for qualifying a lead. It’s still the dominant practitioner vocabulary in sales. In the flow framing, BANT (or MEDDIC, CHAMP, or a custom rubric) isn’t the constraint. It fits inside the flow as typed fields on the contact object — the flow, not the checklist, is what does the work.
 
-## AI lead follow up for small business
-A new enquiry comes in through a form or an email, and the reply arrives hours later, or never. For a small business, that gap is where the sale goes. In this flow Maskin reads each new enquiry the moment it lands, looks the lead up in your CRM or inbox history, drafts a reply that answers what they asked, and proposes the next step, such as a time to talk. You keep every enquiry moving without writing every reply yourself.
+## AI lead follow up
+A new enquiry comes in through a form or an email, and the reply arrives hours later, or never. For a business, that gap is where the sale goes. In this flow Maskin reads each new enquiry the moment it lands, looks the lead up in your CRM or inbox history, drafts a reply that answers what they asked, and proposes the next step, such as a time to talk. You keep every enquiry moving without writing every reply yourself.
 This is for people who came to you. Reaching out to people who have not is the [outbound flow](/marketplace/outbound/).
 It works with the CRM or inbox you already use, so nobody switches systems.
 
@@ -7348,16 +7348,16 @@ Vil du vide mere om, hvad en AI-agent er, før du vælger? Læs [AI-automatiseri
 ![Én kvittering forbundet med en tynd blå linje til én banklinje, et foreslået match, mens to kvitteringer og to banklinjer venter nedenunder.](/marketplace/accounting/accounting-marketplace-1200x628.png)
 
 ## Opgaven
-Drop sorteringen af kvitteringer i hånden. Upload dem, og Maskin gemmer dem som udkast i dit eget bogføringssystem. Du beholder dit system og vælger det i den første chat med forløbet. Det, Maskin er usikker på, bliver markeret til dig.
+Drop sorteringen af kvitteringer i hånden. Upload dem, og Maskin gemmer dem som udkast i dit eget bogføringssystem. Du beholder dit system og vælger det i den første chat med flowet. Det, Maskin er usikker på, bliver markeret til dig.
 
 ## Se det køre
 Optagelse af webinaret 25. november. På dansk, 15 minutter.
 
 ## Vælg dit system
-Du bruger ét forløb og vælger dit eget bogføringssystem i den første chat. Her kan du se status for hvert system og den opsætning, der kræves.
+Du bruger ét flow og vælger dit eget bogføringssystem i den første chat. Her kan du se status for hvert system og den opsætning, der kræves.
 | System | Status | Hvad du gør |
 | --- | --- | --- |
-| Dinero | Kræver opsætning | Du skal have Pro eller Total og logge ind i Dinero én gang med din egen Dinero-bruger. Det tager få minutter. Første kørsel tester forbindelsen og fortæller, hvad du skal rette. |
+| Dinero | Kræver opsætning | Du skal have Pro eller Total og logge ind i Dinero én gang med din egen Dinero-bruger. Første kørsel tester forbindelsen og fortæller, hvad du skal rette. |
 | Numina | Ikke endnu | Forbindelse er ikke mulig endnu. |
 | Uniconta | Ikke endnu | Forbindelse er ikke mulig endnu. |
 | Odoo 20 | Ikke endnu | Forbindelse er ikke mulig endnu. |
@@ -7367,29 +7367,29 @@ Du bruger ét forløb og vælger dit eget bogføringssystem i den første chat. 
 | Zenegy | Ikke endnu | Forbindelse er ikke mulig endnu. |
 | Appelsin | Ikke endnu | Ingen åben forbindelse at bygge på. |
 Kræver opsætning betyder, at du skal tage det viste trin i dit eget system. Ikke endnu betyder, at intet kan forbindes endnu. Listen i den første chat viser altid den aktuelle status.
-Knappen åbner opsætningen af dit forløb.
+Knappen åbner opsætningen af dit flow.
 
 ## Sådan kører det
-1. Vælg dit eget bogføringssystem i den første chat med forløbet.
+1. Vælg dit eget bogføringssystem i den første chat med flowet.
 2. Forbind systemet. I Dinero logger du ind én gang med din egen Dinero-bruger.
 3. Upload kvitteringer som foto eller PDF i chatten. Kvitteringer uploades i chatten for nu.
 4. Maskin gemmer hver kvittering som et udkast i dit system og markerer det, der kræver et ekstra blik.
 5. Du finder udkastene i dit system, ser på de markerede punkter og bogfører selv.
 
-## Det gør forløbet
-Forløbet er lavet til hele økonomiopgaven for enhver ejer og ethvert bogføringssystem; lige nu kan kun Dinero forbindes med opsætning, mens de øvrige står som Ikke endnu i tabellen ovenfor. I dag er det kun Dinero, der leverer banklinjer og rapporter, så de opgaver, der skal bruge dem (dagligt kvitteringstjek, månedlig afslutning, momsrapport, tjek af acontoskat og ugentlig pengeoversigt), virker kun med Dinero, indtil andre systemer bliver tilsluttet. Nogle opgaver virker i dag. Bygget betyder, at opgaven er i produktion, men endnu ikke har kørt på et rigtigt selskab. Under bygning betyder, at vi bygger den, og at den ikke virker endnu. Tilgængelig betyder, at den virker i dag.
-**Kvitteringer: send i chatten.** Upload et billede eller en PDF af en kvittering i forløbets chat. Forløbet gemmer den som et udkast i dit eget bogføringssystem og markerer det, der ser forkert ud. *Tilgængelig*
-**Kvitteringer: send på mail.** Videresend kvitteringer til en mailadresse, der hører til forløbet. *Under bygning*
-**Kvitteringer: dagligt tjek.** Hver dag leder forløbet efter nye kvitteringer, laver udkast og viser bankbetalinger, der stadig mangler en kvittering. Du hører ikke noget, når der ikke er nyt. *Bygget*
-**Tjek af regler.** Hvert udkast bliver tjekket mod danske bogførings- og momsregler, før du ser det. Følger et udkast ikke en regel, markerer forløbet reglen og forklarer kort hvorfor. *Under bygning*
-**Månedlig afslutning.** Hver måned matcher forløbet banklinjer med kvitteringer, viser manglende kvitteringer, markerer dubletter og private udgifter, laver udkast til periodiseringer, tjekker momsudkastet og skriver én note med åbne punkter. *Bygget*
-**Momsrapport og tjek af momsangivelse.** For en periode laver forløbet en momsrapport og en eksportfil og tjekker momstallene, før momsangivelsen skal indsendes. Det hele er udkast til gennemgang. *Bygget*
-**Hold øje med frister.** Hver mandag tjekker forløbet de næste frister for moms, A-skat og AM-bidrag, selskabsskat og årets afsluttende dokumenter på Skats og Erhvervsstyrelsens sider med kilde for hver dato. Det siger til, når en frist er inden for 30 dage. *Bygget*
-**Tjek af acontoskat.** I de måneder, hvor acontoskat for selskaber skal betales, sammenligner forløbet beløbet med året indtil nu og laver et udkast til en anbefaling i kroner. *Bygget*
-**Årets afslutning.** Forløbet laver en pakke med udkast til årets afslutning: lukning af året, et udkast til de dokumenter, der skal indberettes for året, og en beregning af selskabsskat. *Bygget*
-**Ugentlig pengeoversigt.** Hver mandag laver forløbet én kort side med kontanter og hvor længe de rækker, avance sammenlignet med sidste uge, status på bogføringen, frister inden for 30 dage og spørgsmål, som kun du kan svare på. *Bygget*
-**Én oversigtsskærm.** Én skærm viser alt, hvad forløbet har gjort, og hvad det har markeret. *Tilgængelig*
-Du underskriver, indberetter og betaler selv moms, årets afsluttende dokumenter og selskabsskat til myndighederne. Forløbet forbereder kun udkast.
+## Det gør flowet
+Flowet er lavet til hele økonomiopgaven for enhver ejer og ethvert bogføringssystem; lige nu kan kun Dinero forbindes med opsætning, mens de øvrige står som Ikke endnu i tabellen ovenfor. I dag er det kun Dinero, der leverer banklinjer og rapporter, så de opgaver, der skal bruge dem (dagligt kvitteringstjek, månedlig afslutning, momsrapport, tjek af acontoskat og ugentlig pengeoversigt), virker kun med Dinero, indtil andre systemer bliver tilsluttet. Nogle opgaver virker i dag. Bygget betyder, at opgaven er i produktion, men endnu ikke har kørt på et rigtigt selskab. Under bygning betyder, at vi bygger den, og at den ikke virker endnu. Tilgængelig betyder, at den virker i dag.
+**Kvitteringer: send i chatten.** Upload et billede eller en PDF af en kvittering i flowets chat. Flowet gemmer den som et udkast i dit eget bogføringssystem og markerer det, der ser forkert ud. *Tilgængelig*
+**Kvitteringer: send på mail.** Videresend kvitteringer til en mailadresse, der hører til flowet. *Under bygning*
+**Kvitteringer: dagligt tjek.** Hver dag leder flowet efter nye kvitteringer, laver udkast og viser bankbetalinger, der stadig mangler en kvittering. Du hører ikke noget, når der ikke er nyt. *Bygget*
+**Tjek af regler.** Hvert udkast bliver tjekket mod danske bogførings- og momsregler, før du ser det. Følger et udkast ikke en regel, markerer flowet reglen og forklarer kort hvorfor. *Under bygning*
+**Månedlig afslutning.** Hver måned matcher flowet banklinjer med kvitteringer, viser manglende kvitteringer, markerer dubletter og private udgifter, laver udkast til periodiseringer, tjekker momsudkastet og skriver én note med åbne punkter. *Bygget*
+**Momsrapport og tjek af momsangivelse.** For en periode laver flowet en momsrapport og en eksportfil og tjekker momstallene, før momsangivelsen skal indsendes. Det hele er udkast til gennemgang. *Bygget*
+**Hold øje med frister.** Hver mandag tjekker flowet de næste frister for moms, A-skat og AM-bidrag, selskabsskat og årets afsluttende dokumenter på Skats og Erhvervsstyrelsens sider med kilde for hver dato. Det siger til, når en frist er inden for 30 dage. *Bygget*
+**Tjek af acontoskat.** I de måneder, hvor acontoskat for selskaber skal betales, sammenligner flowet beløbet med året indtil nu og laver et udkast til en anbefaling i kroner. *Bygget*
+**Årets afslutning.** Flowet laver en pakke med udkast til årets afslutning: lukning af året, et udkast til de dokumenter, der skal indberettes for året, og en beregning af selskabsskat. *Bygget*
+**Ugentlig pengeoversigt.** Hver mandag laver flowet én kort side med kontanter og hvor længe de rækker, avance sammenlignet med sidste uge, status på bogføringen, frister inden for 30 dage og spørgsmål, som kun du kan svare på. *Bygget*
+**Én oversigtsskærm.** Én skærm viser alt, hvad flowet har gjort, og hvad det har markeret. *Tilgængelig*
+Du underskriver, indberetter og betaler selv moms, årets afsluttende dokumenter og selskabsskat til myndighederne. Flowet forbereder kun udkast.
 
 ## Tryghed
 **Udkast som standard:** Maskin gemmer udkast, og du bogfører selv i dit eget system. Bogføring er slået fra, til du selv slår den til i Settings.
@@ -7397,4 +7397,4 @@ Du underskriver, indberetter og betaler selv moms, årets afsluttende dokumenter
 **Fejler sikkert:** Kan en kvittering ikke læses, eller passer en postering ikke, kommer den på listen i stedet for at blive gættet.
 
 ## Tag fat
-Tal med Maskin-teamet om, hvordan forløbet passer til din hverdag.
+Tal med Maskin-teamet om, hvordan flowet passer til din hverdag.
