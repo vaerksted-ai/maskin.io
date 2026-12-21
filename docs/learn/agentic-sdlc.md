@@ -52,7 +52,7 @@ The Product delivery loop compresses to six lines:
 4. A reviewer agent checks each pull request against its task and merges it into the bet’s branch. When the last task passes, one review runs across the whole bet.
 5. A release check scores the risk. A person approves the merge to main.
 6. After release, Maskin posts the product-data verdict, then the feedback verdict. You make the final call, and anything out of scope goes back into discovery as a new signal.
-The input side of this, how a bet gets shaped in the first place, is the [Product discovery loop](/marketplace/product-discovery/). Pair the two and you have the full path from customer signal to checked result. If you want to see it run on one of your own bets, [book a meeting on the Product delivery listing](/marketplace/product-delivery/).
+The input side of this, how a bet gets shaped in the first place, is the [Product discovery Flow](/marketplace/product-discovery/). Pair the two and you have the full path from customer signal to checked result. If you want to see it run on one of your own bets, [book a meeting on the Product delivery listing](/marketplace/product-delivery/).
 
 ## Keep Jira or Linear where they fit
 You do not have to move a whole team. Pick per bet. Run the loop on the bets that suit it, such as AI-heavy work or small teams with tight engineering time, and keep the rest in Jira or Linear. Both paths read from the same shaped bet and write the result back to the same place, so the verdict does not depend on which path a bet took.

@@ -54,7 +54,7 @@ Read next
 - [Bet-based product planning](/docs/bet-based-product-planning/): Why a signal has to become a shaped, time-boxed bet before it is actionable.
 - [Bet vs backlog](/docs/bet-vs-backlog/): The difference between a bet with a win condition and a row nobody owns.
 - [The closed-loop workspace](/docs/closed-loop-workspace/): Trigger, agents, human gate, measured outcome: the shape every Maskin loop shares.
-- [The product discovery loop](/marketplace/product-discovery/): The customer feedback loop, the sibling that turns customer signal into shipped bets.
+- [The product discovery Flow](/marketplace/product-discovery/): The customer feedback loop, the sibling that turns customer signal into shipped bets.
 
 ## Make churn a decision, not a surprise
 You already have the usage and error data. The question is whether it reaches you as a blinking dashboard or as a prepared bet you can act on in the seconds it takes to read it. Stand the churn & expansion loop up on Maskin, where signals become bets with full context and human taste gates. [Open source under Apache 2.0](https://github.com/sindre-ai/maskin), or start on a hosted plan for a team, and get the next at-risk account alert as a plan, not a ping.
