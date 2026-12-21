@@ -213,23 +213,27 @@ if [ -f "$GET_STARTED_HTML" ]; then
   fi
 fi
 
-# Auto-inject the site-wide footer (partials/footer.html) into every English docs-shell page in
-# dist/ that has no footer of its own. Docs-shell = loads /docs/docs.css (docs, alternatives,
-# solutions, loops), which carries the .site-footer styles. Pages that already contain any
-# <footer> (home, marketplace, sprint, deck, changelog, privacy) are skipped, so nothing is
-# doubled; da/ and sv/ pages are skipped by the lang="en" test. Inserted before </body>.
-if [ ! -f partials/footer.html ]; then
-  echo "Error: partials/footer.html missing — cannot inject site footer" >&2
-  exit 1
-fi
-if grep -qi 'workflow' partials/footer.html; then
-  echo "Error: partials/footer.html contains 'workflow' (vocabulary lock; also covers /workflows/)" >&2
-  exit 1
-fi
-if grep -q 'Sindre Ventures' partials/footer.html; then
-  echo "Error: partials/footer.html contains 'Sindre Ventures' (byline is '© 2026 Maskin.' only)" >&2
-  exit 1
-fi
+# Auto-inject the site-wide footer into every docs-shell page in dist/ that has no footer of its
+# own. Docs-shell = loads /docs/docs.css (docs, alternatives, solutions, loops, da/, kommuner),
+# which carries the .site-footer styles. One template per language: partials/footer.html for
+# lang="en", partials/footer.da.html for lang="da" (Danish labels, Danish pages only, plus Privacy).
+# Pages that already contain any <footer> (home, marketplace, sprint, deck, changelog, privacy and
+# the Danish pages with their own) are skipped, so nothing is doubled; sv/ pages are skipped
+# because no Swedish footer exists. Inserted before </body>.
+for f in partials/footer.html partials/footer.da.html; do
+  if [ ! -f "$f" ]; then
+    echo "Error: $f missing — cannot inject site footer" >&2
+    exit 1
+  fi
+  if grep -qi 'workflow' "$f"; then
+    echo "Error: $f contains 'workflow' (vocabulary lock; also covers /workflows/)" >&2
+    exit 1
+  fi
+  if grep -q 'Sindre Ventures' "$f"; then
+    echo "Error: $f contains 'Sindre Ventures' (byline is '© 2026 Maskin.' only)" >&2
+    exit 1
+  fi
+done
 # Snapshot check: every canonical footer URL must be present. A removed or renamed link fails the build.
 FOOTER_REQUIRED_URLS=(
   /marketplace/ /marketplace/seo-publishing/ /marketplace/outbound/ /marketplace/knowledge-wiki/
@@ -248,27 +252,53 @@ for u in "${FOOTER_REQUIRED_URLS[@]}"; do
     exit 1
   fi
 done
-find dist -type f -name '*.html' | while IFS= read -r html; do
-  if grep -q '<footer' "$html" \
-     || ! grep -q 'href="/docs/docs.css"' "$html" \
-     || ! grep -q '<html[^>]*lang="en"' "$html" \
-     || ! grep -q '</body>' "$html"; then
-    continue
+# Danish footer: every Danish page it points at, plus Privacy and the utility bar.
+FOOTER_DA_REQUIRED_URLS=(
+  /da/ /da/marketplace/ /da/bogforing/ /da/leverandoerovervaagning/ /da/kundernes-stemme/ /da/moedeindsigt/
+  /da/leadkvalificering/ /da/outbound/ /da/produktudgivelse/ /da/produktanalytik/ /da/praesentationsdesigner/
+  /da/ai-automatisering/ /da/ai-agenter/ /da/konkurrentanalyse/ /da/taerskelvaerdier-udbud/ /da/ai-storskalaprojekter/
+  /da/saet-stroem/ /kommuner/ /privacy/ /sitemap.xml
+  https://github.com/vaerksted-ai/maskin.io https://www.linkedin.com/company/maskinio/ https://www.youtube.com/@Maskin_io
+)
+for u in "${FOOTER_DA_REQUIRED_URLS[@]}"; do
+  if ! grep -qF "href=\"$u\"" partials/footer.da.html; then
+    echo "Error: partials/footer.da.html is missing canonical footer link $u" >&2
+    exit 1
   fi
-  awk -v snippet_file=partials/footer.html '
-    BEGIN {
-      while ((getline line < snippet_file) > 0) {
-        snippet = (snippet == "" ? line : snippet ORS line)
-      }
-      close(snippet_file)
-    }
-    /<\/body>/ && !injected {
-      print snippet
-      injected = 1
-    }
-    { print }
-  ' "$html" > "$html.tmp" && mv "$html.tmp" "$html"
 done
+# A Danish page links to no English page: the only internal links allowed are /da/..., /kommuner/,
+# /privacy/ and /sitemap.xml.
+bad_da=$(grep -o 'href="/[^"]*"' partials/footer.da.html | sed 's/^href="//; s/"$//' | grep -v -e '^/da/' -e '^/kommuner/$' -e '^/privacy/$' -e '^/sitemap.xml$' || true)
+if [ -n "$bad_da" ]; then
+  echo "Error: partials/footer.da.html links to non-Danish pages: $bad_da" >&2
+  exit 1
+fi
+inject_footer() {
+  # $1 = html language code, $2 = partial
+  find dist -type f -name '*.html' | while IFS= read -r html; do
+    if grep -q '<footer' "$html" \
+       || ! grep -q 'href="/docs/docs.css"' "$html" \
+       || ! grep -q "<html[^>]*lang=\"$1\"" "$html" \
+       || ! grep -q '</body>' "$html"; then
+      continue
+    fi
+    awk -v snippet_file="$2" '
+      BEGIN {
+        while ((getline line < snippet_file) > 0) {
+          snippet = (snippet == "" ? line : snippet ORS line)
+        }
+        close(snippet_file)
+      }
+      /<\/body>/ && !injected {
+        print snippet
+        injected = 1
+      }
+      { print }
+    ' "$html" > "$html.tmp" && mv "$html.tmp" "$html"
+  done
+}
+inject_footer en partials/footer.html
+inject_footer da partials/footer.da.html
 
 # Language switcher: injected over all of dist (docs shell, homepage, da/), after the steps
 # above so the CTA li is already in place. Fails the build if a page lacks its anchor and is not
