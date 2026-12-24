@@ -45,3 +45,15 @@ test('hreflang comes from the twin groups in i18n.json, and a page in no group g
   );
   assert.equal(hreflangFor('marketplace/other/', manifest), '');
 });
+
+test('every English listing describes its share image for X, with the same text as og:image:alt', () => {
+  const dirs = fs.readdirSync('marketplace', { withFileTypes: true }).filter((e) => e.isDirectory() && fs.existsSync(`marketplace/${e.name}/index.html`));
+  assert.equal(dirs.length, 16);
+  for (const { name } of dirs) {
+    const html = fs.readFileSync(`marketplace/${name}/index.html`, 'utf8');
+    const og = /<meta property="og:image:alt" content="([^"]+)">/.exec(html);
+    const tw = /<meta name="twitter:image:alt" content="([^"]+)">/.exec(html);
+    assert.ok(og && tw, `${name} is missing og:image:alt or twitter:image:alt`);
+    assert.equal(tw[1], og[1], `${name}: twitter:image:alt differs from og:image:alt`);
+  }
+});
