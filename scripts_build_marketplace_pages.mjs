@@ -51,6 +51,7 @@ export function renderPage(doc, body, template = fs.readFileSync(doc.fields?.tem
   const values = { ...doc.fields, main: body, hreflang: hreflangFor(doc.fields.canonical_path),
     og_image_width: '1200', og_image_height: '630',
     og_image_alt_line: strings.og_image_alt ? `\n<meta property="og:image:alt" content="${strings.og_image_alt}">` : '',
+    twitter_image_alt_line: strings.og_image_alt ? `\n<meta name="twitter:image:alt" content="${strings.og_image_alt}">` : '',
     head_extra_early: '', head_extra: '', body_extra: '', webpage_extra: '', graph_extra: '' };
   for (const [k, v] of Object.entries(strings)) values[k] = k.startsWith('ld.') ? JSON.stringify(v).slice(1, -1) : v;
   const used = new Set();
