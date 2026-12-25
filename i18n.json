@@ -182,6 +182,7 @@
   "switcher_skip": [
     "changelog",
     "privacy",
+    "privacy/data-requests",
     "terms",
     "support",
     "onboarding",

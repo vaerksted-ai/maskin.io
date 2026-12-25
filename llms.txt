@@ -192,6 +192,7 @@ Setup in one line — connect Claude to a Maskin instance over MCP, then ask Cla
 
 - [GitHub repository](https://github.com/sindre-ai/maskin): Source code, data model, and self-hosting details.
 - [llms-full.txt](https://maskin.io/llms-full.txt): All documentation concatenated into a single file for full-context ingestion.
+- [How we handle a data request](https://maskin.io/privacy/data-requests/): Who answers a request to find, export, correct or delete a person's data in a Maskin workspace, how fast (confirmed within 2 working days, answered within 10), what we do by hand today and what we cannot yet do.
 
 ## Contact
 
