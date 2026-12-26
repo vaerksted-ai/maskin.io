@@ -767,24 +767,28 @@ Maskin's registry holds twelve first-party integrations. Tools for four of them 
 - **MCP:** the GitHub tool set is available to every agent once GitHub is connected.
 - **What agents can do:** read/write issues and PRs, create branches, push files, search code and PRs, open reviews, list commits. The full surface of the GitHub MCP tool set.
 - **Common use:** engineering loops (code review, issue triage), and cross-role loops that reference commits or PRs as `signal` objects.
+[Connect GitHub in Maskin](/signup?utm_source=docs&utm_medium=integrations-page&utm_campaign=integrations-github)
 
 ### Slack
 - **Auth:** `oauth2`.
 - **MCP:** the Slack tool set is available to every agent once Slack is connected. Agents can post to channels, DM users, read history, list channels, add reactions.
 - **What agents can do:** send messages, read thread replies, open DM conversations, get channel history, add reactions to messages.
 - **Common use:** notifying humans of state changes on objects (the `driver_id` on a status transition triggers a Slack DM), running scheduled digests, capturing threads back onto objects as comments.
+[Connect Slack in Maskin](/signup?utm_source=docs&utm_medium=integrations-page&utm_campaign=integrations-slack)
 
 ### PostHog
 - **Auth:** `api_key`.
 - **MCP:** the PostHog tool set is available to every agent once PostHog is connected. Agents can query events, insights, feature flags, dashboards, and the full PostHog analytics surface.
 - **What agents can do:** execute product analytics queries (SQL and event-based), read insights and dashboards, resolve errors, inspect feature flags and experiments.
 - **Common use:** product-analytics loops. An agent surfaces regressions on cohort trends, or drafts a hypothesis from an event-shape change and posts it as an `insight`.
+[Connect PostHog in Maskin](/signup?utm_source=docs&utm_medium=integrations-page&utm_campaign=integrations-posthog)
 
 ### Resend
 - **Auth:** `manual`. You bring your own Resend account and paste your own API key.
 - **MCP:** tools for Resend are available to every agent once Resend is connected.
 - **Events:** emits a `resend.email` event when an email is received, so loops can react to inbound mail the way they react to any other object change.
 - **Common use:** loops that react to inbound mail or send email from your own Resend account. We suggest a human approves anything that goes out under your name.
+[Connect Resend in Maskin](/signup?utm_source=docs&utm_medium=integrations-page&utm_campaign=integrations-resend)
 
 ## Added per agent (the agent must load the MCP server)
 
@@ -793,30 +797,35 @@ Maskin's registry holds twelve first-party integrations. Tools for four of them 
 - **MCP:** added per agent. Load `linear.mcp` in the agent's tool config.
 - **What agents can do:** read/write issues, projects, and teams; comment; transition status; list cycles.
 - **Common use:** engineering-team loops that mirror Linear issues into Maskin objects, or agents that write back to Linear from a Maskin bet.
+[Connect Linear in Maskin](/signup?utm_source=docs&utm_medium=integrations-page&utm_campaign=integrations-linear)
 
 ### Gmail
 - **Auth:** `oauth2`.
 - **MCP:** added per agent. Load `gmail.mcp` for read/send/search.
 - **What agents can do:** read messages, send messages, search threads, manage drafts and labels.
 - **Common use:** support-inbox loops, SDR follow-up sequences (with a human approving each send), meeting-scheduling loops paired with Calendar.
+[Connect Gmail in Maskin](/signup?utm_source=docs&utm_medium=integrations-page&utm_campaign=integrations-gmail)
 
 ### Google Calendar
 - **Auth:** `oauth2`.
 - **MCP:** added per agent. Load `google-calendar.mcp` for read/write on events.
 - **What agents can do:** read events, create events, invite attendees, propose times.
 - **Common use:** meeting-scheduling loops, capacity-planning agents that read the calendar to guard against double-booking.
+[Connect Google Calendar in Maskin](/signup?utm_source=docs&utm_medium=integrations-page&utm_campaign=integrations-google-calendar)
 
 ### Google Meet
 - **Auth:** `oauth2`.
 - **MCP:** added per agent. Load `google-meet.mcp` for meeting-lifecycle access.
 - **What agents can do:** read meeting metadata, join links, participant lists.
 - **Common use:** paired with the Skjald notetaker or Calendar to close a meeting-scheduled → meeting-held → notes-captured loop. Registered but not connected in every workspace; workspace-verified examples are not printed for this provider here.
+[Connect Google Meet in Maskin](/signup?utm_source=docs&utm_medium=integrations-page&utm_campaign=integrations-google-meet)
 
 ### Ubersuggest
 - **Auth:** `oauth2_custom`.
 - **MCP:** added per agent. Load `ubersuggest.mcp` for SEO keyword, SERP, and backlink data.
 - **What agents can do:** run keyword research, pull SERP analyses, read backlinks and competitors, run site audits, look up traffic value.
 - **Common use:** SEO loops. An agent scans a keyword cluster weekly, files new `insight` objects on demand surges, drafts briefs.
+[Connect Ubersuggest in Maskin](/signup?utm_source=docs&utm_medium=integrations-page&utm_campaign=integrations-ubersuggest)
 
 ### LinkedIn
 - **Registry name:** LinkedIn (provider id: `linkedin-unipile`).
@@ -824,12 +833,14 @@ Maskin's registry holds twelve first-party integrations. Tools for four of them 
 - **MCP:** added per agent. Load the LinkedIn MCP for identity and messaging.
 - **What agents can do:** read profiles, read messages, send DMs, follow connection activity.
 - **Common use:** AI-SDR loops where an agent shapes an outbound draft on a signal and a human approves before the send. Content Flows are a second use: [a content marketing Flow that plans, writes and publishes a week of posts](/marketplace/content-marketing/) for LinkedIn, Instagram, Facebook and YouTube. LinkedIn and YouTube post through their connections, Instagram and Facebook through a saved login, and a channel you have not connected is handed to the account owner to post by hand.
+[Connect LinkedIn in Maskin](/signup?utm_source=docs&utm_medium=integrations-page&utm_campaign=integrations-linkedin)
 
 ### Google Search Console
 - **Auth:** `oauth2` (Google sign-in), read-only Search Console scope.
 - **MCP:** added per agent. Load the Google Search Console MCP server in the agent's tool config.
 - **What agents can do:** Reads your Search Console data, with sitemap changes only if you grant write.
 - **Common use:** SEO loops that check whether a live page is indexed next to its search demand.
+[Connect Google Search Console in Maskin](/signup?utm_source=docs&utm_medium=integrations-page&utm_campaign=integrations-google-search-console)
 
 ## Provider-only (no MCP surface)
 
@@ -838,6 +849,7 @@ Maskin's registry holds twelve first-party integrations. Tools for four of them 
 - **MCP:** **no MCP surface.** Skjald does not expose an attachable MCP server. It emits `meeting` created/updated events onto the graph; agents subscribe to those events like they subscribe to any other object state change.
 - **What it does:** first-party meeting notetaker. It attaches to meetings and produces transcripts and notes as `meeting` objects (not files). Registered but not connected in every workspace.
 - **Common use:** meeting → knowledge loops. A meeting object's `status → notes_ready` transition triggers a distiller agent that writes a `knowledge` page from the transcript and validates it under a human gate. The [LLM wiki loop](/marketplace/knowledge-wiki/) applies that pattern to closed bets.
+[Connect Skjald in Maskin](/signup?utm_source=docs&utm_medium=integrations-page&utm_campaign=integrations-skjald)
 
 ## Auth types at a glance
 | Auth type | Providers |

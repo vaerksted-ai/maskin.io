@@ -1,7 +1,10 @@
 // seo_cta_clicked: one named PostHog event for clicks on calls to action.
 // Loaded on every built page by build.sh, after the PostHog snippet. Uses the
 // existing posthog client: no second client, no autocapture, no recording, no
-// visitor identifier. Properties are page_path, cta_type, cta_label and position.
+// visitor identifier. Properties are page_path, cta_type, cta_label and position,
+// plus utm_campaign when the link carries one. A link can set its own cta_label
+// with data-cta-label (the integrations page uses the tool name); otherwise the
+// label is the link text.
 //
 // position says where on the page the link sits: the link's own data-position
 // if it has one (top, bottom), else nav, footer or body. It lets a click on the
@@ -46,11 +49,16 @@
     if (!a || !window.posthog) return;
     var type = ctaType(a);
     if (!type) return;
-    window.posthog.capture("seo_cta_clicked", {
+    var props = {
       page_path: location.pathname,
       cta_type: type,
-      cta_label: (a.textContent || "").replace(/\s+/g, " ").trim().slice(0, 80),
+      cta_label: (a.getAttribute("data-cta-label") || a.textContent || "").replace(/\s+/g, " ").trim().slice(0, 80),
       position: ctaPosition(a),
-    }, { transport: "sendBeacon" });
+    };
+    try {
+      var campaign = new URL(a.getAttribute("href"), location.href).searchParams.get("utm_campaign");
+      if (campaign) props.utm_campaign = campaign.slice(0, 80);
+    } catch (e) {}
+    window.posthog.capture("seo_cta_clicked", props, { transport: "sendBeacon" });
   }, true);
 })();
