@@ -7294,18 +7294,11 @@ Talk to the Maskin team about how the Flow fits into your day-to-day work.
 > Source: https://maskin.io/da/saet-stroem/
 
 # Webinar: Sæt strøm til din forretning
-To webinarer tilbage. To måder at få mere ud af arbejdsdagen.
+Et webinar tilbage. En måde at få mere ud af arbejdsdagen.
 Fra bogføring og kundeservice til markedsføring og salg. Vi viser dig, hvordan du kan gøre hverdagen lettere, få mere fra hånden og skabe mere værdi i din virksomhed.
-**Næste webinar: onsdag 16. december 2026, 15.00.** [Tilmeld dig serien](#tilmeld-serien)
+**Næste webinar: onsdag 20. januar 2027, 15.00.** [Tilmeld dig serien](#tilmeld-serien)
 
-## De to kommende webinarer
-Onsdag 16. december 2026, 15.00 til 16.00
-
-### Sæt strøm til kundeservicen
-Giv kunderne hurtigere svar, uden at sidde i indbakken hele dagen.
-Kundeservice med AI: delt indbakke eller Slack?
-Få hjælp til at håndtere kundehenvendelser, besvare de typiske spørgsmål og holde styr på dialogen. Så kan du give kunderne en god oplevelse, samtidig med at du får mere ro til andre opgaver.
-Se to måder at bruge en AI-agent til kundeservice på, i en delt indbakke og i Slack, vist side om side.
+## Det næste webinar
 Onsdag 20. januar 2027, 15.00 til 16.00
 
 ### Sæt strøm til salget
@@ -7315,6 +7308,12 @@ Se, hvordan du kan finde relevante virksomheder og blive klogere på dem. Agente
 Den digitale medarbejder har salgsopgaven: at finde kunder og forberede kontakten. Den har ansvaret for, at beskeden til kunden er skrevet og klar.
 
 ## Afholdt
+Afholdt onsdag 16. december 2026
+
+### Sæt strøm til kundeservicen
+Giv kunderne hurtigere svar, uden at sidde i indbakken hele dagen.
+Få hjælp til at håndtere kundehenvendelser, besvare de typiske spørgsmål og holde styr på dialogen. Så kan du give kunderne en god oplevelse, samtidig med at du får mere ro til andre opgaver.
+Webinaret viste to måder at bruge en AI-agent til kundeservice på, i en delt indbakke og i Slack, side om side.
 Afholdt onsdag 2. december 2026
 
 ### Ugentligt indhold med AI-agenter i din virksomhed
