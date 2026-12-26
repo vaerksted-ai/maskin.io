@@ -1,0 +1,25 @@
+{
+  "fields": {
+    "out": "marketplace/content-creation/index.html",
+    "lang": "en",
+    "og_locale": "en_US",
+    "canonical_path": "marketplace/content-creation/",
+    "home_href": "/",
+    "hub_href": "/marketplace/"
+  },
+  "strings": {
+    "title_tag": "Content creation process | Maskin",
+    "description": "Use Maskin to build a content creation process where every piece has a plan, source, owner, and path to publication and learning",
+    "og_title": "Content creation process for a small team",
+    "tw_title": "Content creation process for a small team",
+    "og_image": "og-image.png",
+    "og_image_alt": "Maskin: content creation process for a small team, from idea to learning.",
+    "date_published": "2026-12-26T00:00:00Z",
+    "date_modified": "2026-12-26T00:00:00Z",
+    "ld.headline": "Content creation process for a small team",
+    "ld.name": "Content creation process for a small team",
+    "ld.crumb_flow": "Content creation process",
+    "ld.description": "Use Maskin to build a content creation process where every piece has a plan, source, owner, and path to publication and learning",
+    "head_extra": "<meta name=\"robots\" content=\"noindex, follow\">\n<!-- UNPUBLISHED BUILD (26 Dec 2026): page is built but not in the hub, sitemap or llms.txt. Remove this tag and register the page when the Content Lead says go live. -->\n"
+  }
+}

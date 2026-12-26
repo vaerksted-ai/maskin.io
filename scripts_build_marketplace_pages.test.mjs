@@ -48,7 +48,7 @@ test('hreflang comes from the twin groups in i18n.json, and a page in no group g
 
 test('every English listing describes its share image for X, with the same text as og:image:alt', () => {
   const dirs = fs.readdirSync('marketplace', { withFileTypes: true }).filter((e) => e.isDirectory() && fs.existsSync(`marketplace/${e.name}/index.html`));
-  assert.equal(dirs.length, 16);
+  assert.equal(dirs.length, 17);
   for (const { name } of dirs) {
     const html = fs.readFileSync(`marketplace/${name}/index.html`, 'utf8');
     const og = /<meta property="og:image:alt" content="([^"]+)">/.exec(html);
