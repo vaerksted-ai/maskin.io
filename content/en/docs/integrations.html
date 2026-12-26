@@ -161,6 +161,7 @@ shell.tail: t1
       <li><strong>What agents can do:</strong> read/write issues and PRs, create branches, push files, search code and PRs, open reviews, list commits. The full surface of the GitHub MCP tool set.</li>
       <li><strong>Common use:</strong> engineering loops (code review, issue triage), and cross-role loops that reference commits or PRs as <code>signal</code> objects.</li>
     </ul>
+    <p><a href="/signup?utm_source=docs&amp;utm_medium=integrations-page&amp;utm_campaign=integrations-github" data-cta-label="GitHub">Connect GitHub in Maskin</a></p>
     <h3>Slack</h3>
     <ul>
       <li><strong>Auth:</strong> <code>oauth2</code>.</li>
@@ -168,6 +169,7 @@ shell.tail: t1
       <li><strong>What agents can do:</strong> send messages, read thread replies, open DM conversations, get channel history, add reactions to messages.</li>
       <li><strong>Common use:</strong> notifying humans of state changes on objects (the <code>driver_id</code> on a status transition triggers a Slack DM), running scheduled digests, capturing threads back onto objects as comments.</li>
     </ul>
+    <p><a href="/signup?utm_source=docs&amp;utm_medium=integrations-page&amp;utm_campaign=integrations-slack" data-cta-label="Slack">Connect Slack in Maskin</a></p>
     <h3>PostHog</h3>
     <ul>
       <li><strong>Auth:</strong> <code>api_key</code>.</li>
@@ -175,6 +177,7 @@ shell.tail: t1
       <li><strong>What agents can do:</strong> execute product analytics queries (SQL and event-based), read insights and dashboards, resolve errors, inspect feature flags and experiments.</li>
       <li><strong>Common use:</strong> product-analytics loops. An agent surfaces regressions on cohort trends, or drafts a hypothesis from an event-shape change and posts it as an <code>insight</code>.</li>
     </ul>
+    <p><a href="/signup?utm_source=docs&amp;utm_medium=integrations-page&amp;utm_campaign=integrations-posthog" data-cta-label="PostHog">Connect PostHog in Maskin</a></p>
     <h3>Resend</h3>
     <ul>
       <li><strong>Auth:</strong> <code>manual</code>. You bring your own Resend account and paste your own API key.</li>
@@ -182,6 +185,7 @@ shell.tail: t1
       <li><strong>Events:</strong> emits a <code>resend.email</code> event when an email is received, so loops can react to inbound mail the way they react to any other object change.</li>
       <li><strong>Common use:</strong> loops that react to inbound mail or send email from your own Resend account. We suggest a human approves anything that goes out under your name.</li>
     </ul>
+    <p><a href="/signup?utm_source=docs&amp;utm_medium=integrations-page&amp;utm_campaign=integrations-resend" data-cta-label="Resend">Connect Resend in Maskin</a></p>
     <h2>Added per agent (the agent must load the MCP server)</h2>
     <h3>Linear</h3>
     <ul>
@@ -190,6 +194,7 @@ shell.tail: t1
       <li><strong>What agents can do:</strong> read/write issues, projects, and teams; comment; transition status; list cycles.</li>
       <li><strong>Common use:</strong> engineering-team loops that mirror Linear issues into Maskin objects, or agents that write back to Linear from a Maskin bet.</li>
     </ul>
+    <p><a href="/signup?utm_source=docs&amp;utm_medium=integrations-page&amp;utm_campaign=integrations-linear" data-cta-label="Linear">Connect Linear in Maskin</a></p>
     <h3>Gmail</h3>
     <ul>
       <li><strong>Auth:</strong> <code>oauth2</code>.</li>
@@ -197,6 +202,7 @@ shell.tail: t1
       <li><strong>What agents can do:</strong> read messages, send messages, search threads, manage drafts and labels.</li>
       <li><strong>Common use:</strong> support-inbox loops, SDR follow-up sequences (with a human approving each send), meeting-scheduling loops paired with Calendar.</li>
     </ul>
+    <p><a href="/signup?utm_source=docs&amp;utm_medium=integrations-page&amp;utm_campaign=integrations-gmail" data-cta-label="Gmail">Connect Gmail in Maskin</a></p>
     <h3>Google Calendar</h3>
     <ul>
       <li><strong>Auth:</strong> <code>oauth2</code>.</li>
@@ -204,6 +210,7 @@ shell.tail: t1
       <li><strong>What agents can do:</strong> read events, create events, invite attendees, propose times.</li>
       <li><strong>Common use:</strong> meeting-scheduling loops, capacity-planning agents that read the calendar to guard against double-booking.</li>
     </ul>
+    <p><a href="/signup?utm_source=docs&amp;utm_medium=integrations-page&amp;utm_campaign=integrations-google-calendar" data-cta-label="Google Calendar">Connect Google Calendar in Maskin</a></p>
     <h3>Google Meet</h3>
     <ul>
       <li><strong>Auth:</strong> <code>oauth2</code>.</li>
@@ -211,6 +218,7 @@ shell.tail: t1
       <li><strong>What agents can do:</strong> read meeting metadata, join links, participant lists.</li>
       <li><strong>Common use:</strong> paired with the Skjald notetaker or Calendar to close a meeting-scheduled &rarr; meeting-held &rarr; notes-captured loop. Registered but not connected in every workspace; workspace-verified examples are not printed for this provider here.</li>
     </ul>
+    <p><a href="/signup?utm_source=docs&amp;utm_medium=integrations-page&amp;utm_campaign=integrations-google-meet" data-cta-label="Google Meet">Connect Google Meet in Maskin</a></p>
     <h3>Ubersuggest</h3>
     <ul>
       <li><strong>Auth:</strong> <code>oauth2_custom</code>.</li>
@@ -218,6 +226,7 @@ shell.tail: t1
       <li><strong>What agents can do:</strong> run keyword research, pull SERP analyses, read backlinks and competitors, run site audits, look up traffic value.</li>
       <li><strong>Common use:</strong> SEO loops. An agent scans a keyword cluster weekly, files new <code>insight</code> objects on demand surges, drafts briefs.</li>
     </ul>
+    <p><a href="/signup?utm_source=docs&amp;utm_medium=integrations-page&amp;utm_campaign=integrations-ubersuggest" data-cta-label="Ubersuggest">Connect Ubersuggest in Maskin</a></p>
     <h3>LinkedIn</h3>
     <ul>
       <li><strong>Registry name:</strong> LinkedIn (provider id: <code>linkedin-unipile</code>).</li>
@@ -226,6 +235,7 @@ shell.tail: t1
       <li><strong>What agents can do:</strong> read profiles, read messages, send DMs, follow connection activity.</li>
       <li><strong>Common use:</strong> AI-SDR loops where an agent shapes an outbound draft on a signal and a human approves before the send. Content Flows are a second use: <a href="/marketplace/content-marketing/">a content marketing Flow that plans, writes and publishes a week of posts</a> for LinkedIn, Instagram, Facebook and YouTube. LinkedIn and YouTube post through their connections, Instagram and Facebook through a saved login, and a channel you have not connected is handed to the account owner to post by hand.</li>
     </ul>
+    <p><a href="/signup?utm_source=docs&amp;utm_medium=integrations-page&amp;utm_campaign=integrations-linkedin" data-cta-label="LinkedIn">Connect LinkedIn in Maskin</a></p>
     <h3>Google Search Console</h3>
     <ul>
       <li><strong>Auth:</strong> <code>oauth2</code> (Google sign-in), read-only Search Console scope.</li>
@@ -233,6 +243,7 @@ shell.tail: t1
       <li><strong>What agents can do:</strong> Reads your Search Console data, with sitemap changes only if you grant write.</li>
       <li><strong>Common use:</strong> SEO loops that check whether a live page is indexed next to its search demand.</li>
     </ul>
+    <p><a href="/signup?utm_source=docs&amp;utm_medium=integrations-page&amp;utm_campaign=integrations-google-search-console" data-cta-label="Google Search Console">Connect Google Search Console in Maskin</a></p>
     <h2>Provider-only (no MCP surface)</h2>
     <h3>Skjald</h3>
     <ul>
@@ -241,6 +252,7 @@ shell.tail: t1
       <li><strong>What it does:</strong> first-party meeting notetaker. It attaches to meetings and produces transcripts and notes as <code>meeting</code> objects (not files). Registered but not connected in every workspace.</li>
       <li><strong>Common use:</strong> meeting &rarr; knowledge loops. A meeting object's <code>status &rarr; notes_ready</code> transition triggers a distiller agent that writes a <code>knowledge</code> page from the transcript and validates it under a human gate. The <a href="/marketplace/knowledge-wiki/">LLM wiki loop</a> applies that pattern to closed bets.</li>
     </ul>
+    <p><a href="/signup?utm_source=docs&amp;utm_medium=integrations-page&amp;utm_campaign=integrations-skjald" data-cta-label="Skjald">Connect Skjald in Maskin</a></p>
     <h2>Auth types at a glance</h2>
     <table>
       <thead><tr><th>Auth type</th><th>Providers</th></tr></thead>
