@@ -1,13 +1,13 @@
 // Cloudflare Pages Function: /capture/series-signup
 // Sæt strøm til din forretning: series sign-up on /da/saet-stroem/.
-// Flow: validate -> consent check -> Turnstile verify -> Resend contact in the series segment.
-// Does one thing: adds a contact to the saet-stroem-series segment. Reuses the RESEND_API_KEY the email capture already uses.
+// Flow: validate -> consent check -> Turnstile verify -> Resend contact (no segment).
+// Does one thing: creates a Resend contact. Reuses the RESEND_API_KEY the email capture already uses.
+// The contact is not added to a segment: the Resend plan has 3 segments, all in use. Count sign-ups by filtering on consent_wording_version.
 // Fails closed: with no RESEND_API_KEY or TURNSTILE_SECRET it returns 503 and stores nothing, and without consent=true it stores nothing.
 // Consent is an unticked box ticked by the person, covers this series and the free call offer, and the wording version is stored with the consent time.
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const SEATS = new Set(["accounting-25nov", "content-2dec", "sales-9dec", "service-16dec"]);
-const SERIES_SEGMENT_ID = "dbeb1ee8-2392-490e-8a21-16a64e9d26f4";
 const CONSENT_VERSIONS = new Set(["consent-v3-2026-11-16"]);
 const STAFF_BANDS = new Set(["1 til 10", "11 til 50", "51 til 250", "Over 250"]);
 
@@ -65,7 +65,6 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
       email,
       first_name: firstName,
       unsubscribed: false,
-      segments: [{ id: SERIES_SEGMENT_ID }],
       properties: { company, staff_band: staffBand, series_seats: seats.join(","), consent_source: source, consent_time: new Date().toISOString(), consent_wording_version: consentVersion },
     }),
   });
