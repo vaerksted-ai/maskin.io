@@ -33,6 +33,10 @@ button:hover{background:var(--accent-hover)}
 button[disabled]{opacity:.6;cursor:default}
 .small{font-size:.9rem;color:var(--ink-2)}
 #pb-msg{margin-top:1rem;font-weight:600}
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem;margin:1rem 0}
+.tiers .note{margin:0}
+.tiers h3{margin:0 0 .25rem;font-size:1.1rem}
+.tiers .price{font-weight:700;font-size:1.15rem}
 a{color:var(--accent)}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 </style>
@@ -53,6 +57,26 @@ a{color:var(--accent)}
 
     <h2>Postbud findes ikke endnu</h2>
     <p>Vi undersøger, om små virksomheder vil have det her. Derfor er det kun en tilmelding. Det koster ikke noget at skrive sig op, og du forpligter dig ikke til noget. Du betaler ikke, og vi beder ikke om kortoplysninger.</p>
+
+    <h2>Hvad Postbud koster</h2>
+    <p>Postbud er en digital medarbejder med ét job: at læse virksomhedens Digital Post fra Skat og Erhvervsstyrelsen og sige, hvad der skal gøres inden fristen. Du betaler for de breve, den læser.</p>
+    <div class="tiers">
+      <div class="note">
+        <h3>Start</h3>
+        <p class="price">39 kr om måneden ekskl. moms</p>
+        <p>10 breve om måneden er med</p>
+        <p class="small">Til den lille virksomhed, der får få breve.</p>
+      </div>
+      <div class="note">
+        <h3>Plus</h3>
+        <p class="price">99 kr om måneden ekskl. moms</p>
+        <p>50 breve om måneden er med</p>
+        <p class="small">Til virksomheden, der får flere breve.</p>
+      </div>
+    </div>
+    <p>Ekstra breve koster 2,50 kr pr. brev ekskl. moms. Du kan også købe dem på forhånd i pakker à 20 breve for 50 kr.</p>
+    <p>Postbud er med i Maskin Ultra.</p>
+    <p>Du kan ikke købe Postbud endnu. Priserne er forslag og kan ændres, før noget kan købes.</p>
 
     <h2>Skriv dig op</h2>
     <form id="postbud-signup" method="post" action="/capture/postbud-signup" novalidate>
