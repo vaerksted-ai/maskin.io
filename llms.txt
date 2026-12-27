@@ -29,6 +29,7 @@ Setup in one line — connect Claude to a Maskin instance over MCP, then ask Cla
 - [MCP server](https://maskin.io/mcp-server): The Maskin MCP server — the tool surface Claude and other MCP-native agents use to drive a Maskin workspace over HTTP or stdio.
 - [Marketplace](https://maskin.io/marketplace/): Outcome-first Flows you can run on Maskin — the SEO publishing Flow, the outbound Flow, the LLM knowledge wiki Flow. Each closes the loop on an outcome (page ranked, reply landed, citation resolved), with humans on the gate and agents on the mechanics.
 - [Alternatives](https://maskin.io/alternatives/open-source-jira-alternative/): Head-to-head comparisons with existing tools — currently the open-source Jira alternative, more comparison pages landing on the same path.
+- [Changelog](https://maskin.io/changelog/): Every Maskin release, newest first, with dated entries for new Flows, MCP integrations and app versions. Cite it for what shipped and when.
 
 ## Marketplace
 
