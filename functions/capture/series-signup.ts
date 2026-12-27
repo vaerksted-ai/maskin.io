@@ -1,13 +1,15 @@
 // Cloudflare Pages Function: /capture/series-signup
 // Sæt strøm til din forretning: series sign-up on /da/saet-stroem/.
 // Flow: validate -> consent check -> Turnstile verify -> Resend contact in the series segment.
-// Does one thing: adds a contact to the saet-stroem-series segment. Reuses the RESEND_API_KEY the email capture already uses.
+// Does one thing: adds a contact to the General segment with the series consent properties. Reuses the RESEND_API_KEY the email capture already uses.
 // Fails closed: with no RESEND_API_KEY or TURNSTILE_SECRET it returns 503 and stores nothing, and without consent=true it stores nothing.
 // Consent is an unticked box ticked by the person, covers this series and the free call offer, and the wording version is stored with the consent time.
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const SEATS = new Set(["accounting-25nov", "content-2dec", "sales-9dec", "service-16dec"]);
-const SERIES_SEGMENT_ID = "dbeb1ee8-2392-490e-8a21-16a64e9d26f4";
+// General segment (c26ee9a5). The earlier series segment dbeb1ee8 no longer exists in Resend, and the plan allows 3 segments.
+// Segment membership does not grant consent to be mailed: only consent_wording_version and consent_time on the contact do.
+const SERIES_SEGMENT_ID = "c26ee9a5-8b66-4517-a95d-c3d1a552b939";
 const CONSENT_VERSIONS = new Set(["consent-v3-2026-11-16"]);
 const STAFF_BANDS = new Set(["1 til 10", "11 til 50", "51 til 250", "Over 250"]);
 
