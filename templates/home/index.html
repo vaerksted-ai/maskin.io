@@ -68,7 +68,7 @@
 
 <!-- ─── STRUCTURED DATA (JSON-LD) ───────────────────────────
      Machine-readable description for search engines and LLMs.
-     Keep values in sync with the meta tags above and the pricing/FAQ sections. -->
+     Keep values in sync with the meta tags above and the FAQ section. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -113,7 +113,6 @@
       "downloadUrl": "https://github.com/sindre-ai/maskin",
       "softwareHelp": "https://maskin.io/docs/",
       "license": "https://www.apache.org/licenses/LICENSE-2.0",
-      "isAccessibleForFree": true,
       "description": "%%ld.description%%",
       "featureList": [
         "%%ld.feature1%%",
@@ -158,14 +157,6 @@
         },
         {
           "@type": "Question",
-          "name": "%%ld.faq4.q%%",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "%%ld.faq4.a%%"
-          }
-        },
-        {
-          "@type": "Question",
           "name": "%%ld.faq5.q%%",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -202,7 +193,6 @@
       <li><a href="#use-cases">%%nav.use_cases%%</a></li>
       <li><a href="/marketplace/">%%nav.marketplace%%</a></li>
       <li><a href="#method">%%nav.how%%</a></li>
-      <li><a href="#pricing">%%nav.pricing%%</a></li>
       <li><a href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener">GitHub</a></li>
       <li><a class="nav__login" href="/login">%%nav.login%%</a></li>
       <li><a class="nav__signup" href="/signup">%%nav.signup%%</a></li>
@@ -221,7 +211,6 @@
     <li><a href="#use-cases">%%nav.use_cases%%</a></li>
     <li><a href="/marketplace/">%%nav.marketplace%%</a></li>
     <li><a href="#method">%%nav.how%%</a></li>
-    <li><a href="#pricing">%%nav.pricing%%</a></li>
     <li><a href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener">GitHub</a></li>
     <li><a href="/login">%%nav.login%%</a></li>
   </ul>
@@ -375,96 +364,6 @@
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════ PRICING
-     PRICES LIVE HERE AND IN THE COST FAQ ANSWER. Pricing is in flux: change the amounts, the setup line and the currency note
-     in this block, and keep the cost FAQ answer (visible text and JSON-LD) saying the same. -->
-<section class="section" id="pricing">
-  <div class="wrap">
-    <div class="reveal" style="text-align:center">
-      <div class="section-tag">%%pricing.tag%%</div>
-      <h2 class="section-title">%%pricing.title%%</h2>
-      <p class="section-sub" style="margin:.875rem auto 0">%%pricing.sub%%</p>
-    </div>
-
-    <div class="pricing-grid pricing-grid--5 reveal" style="margin-top:3rem">
-      <div class="pricing-card">
-        <div class="pricing-card__header">
-          <div class="pricing-card__name">%%pricing.free.name%%</div>
-          <div class="pricing-card__price"><span class="pricing-card__amount">%%pricing.free.amount%%</span><span class="pricing-card__per">%%pricing.free.per%%</span></div>
-        </div>
-        <p class="pricing-card__tagline">%%pricing.free.tagline%%</p>
-        <a class="pricing-card__cta btn-primary" href="/signup">%%pricing.free.cta%%</a>
-      </div>
-      <div class="pricing-card">
-        <div class="pricing-card__header">
-          <div class="pricing-card__name">%%pricing.starter.name%%</div>
-          <div class="pricing-card__price"><span class="pricing-card__amount">%%pricing.starter.amount%%</span><span class="pricing-card__per">%%pricing.starter.per%%</span></div>
-        </div>
-        <p class="pricing-card__tagline">%%pricing.starter.tagline%%</p>
-        <a class="pricing-card__cta btn-secondary" href="https://maskin.io/bookseb">%%cta.book%%</a>
-      </div>
-      <div class="pricing-card">
-        <div class="pricing-card__header">
-          <div class="pricing-card__name">%%pricing.standard.name%%</div>
-          <div class="pricing-card__price"><span class="pricing-card__amount">%%pricing.standard.amount%%</span><span class="pricing-card__per">%%pricing.standard.per%%</span></div>
-        </div>
-        <p class="pricing-card__tagline">%%pricing.standard.tagline%%</p>
-        <a class="pricing-card__cta btn-secondary" href="https://maskin.io/bookseb">%%cta.book%%</a>
-      </div>
-      <div class="pricing-card pricing-card--featured">
-        <div class="pricing-card__badge">%%pricing.pro.badge%%</div>
-        <div class="pricing-card__header">
-          <div class="pricing-card__name">%%pricing.pro.name%%</div>
-          <div class="pricing-card__price"><span class="pricing-card__amount">%%pricing.pro.amount%%</span><span class="pricing-card__per">%%pricing.pro.per%%</span></div>
-        </div>
-        <p class="pricing-card__tagline">%%pricing.pro.tagline%%</p>
-        <a class="pricing-card__cta btn-secondary" href="https://maskin.io/bookseb">%%cta.book%%</a>
-      </div>
-      <div class="pricing-card">
-        <div class="pricing-card__header">
-          <div class="pricing-card__name">%%pricing.ultra.name%%</div>
-          <div class="pricing-card__price"><span class="pricing-card__amount">%%pricing.ultra.amount%%</span><span class="pricing-card__per">%%pricing.ultra.per%%</span></div>
-        </div>
-        <p class="pricing-card__tagline">%%pricing.ultra.tagline%%</p>
-        <a class="pricing-card__cta btn-secondary" href="https://maskin.io/bookseb">%%cta.book%%</a>
-      </div>
-    </div>
-
-    <div class="pricing-band reveal">
-      <div class="pricing-card pricing-card--enterprise">
-        <div class="pricing-card__header">
-          <div class="pricing-card__name">%%pricing.enterprise.name%%</div>
-          <div class="pricing-card__price"><span class="pricing-card__amount">%%pricing.enterprise.amount%%</span><span class="pricing-card__per">%%pricing.enterprise.per%%</span></div>
-        </div>
-        <p class="pricing-card__tagline">%%pricing.enterprise.tagline%%</p>
-        <a class="pricing-card__cta btn-secondary" href="https://maskin.io/bookseb">%%cta.book%%</a>
-      </div>
-    </div>
-
-    <div class="pricing-notes reveal">
-      <p class="pricing-note">%%pricing.pro.note%%</p>
-      <p class="pricing-note">%%pricing.trial.note%%</p>
-      <p class="pricing-note">%%pricing.usage.note%%</p>
-    </div>
-
-    <div class="pricing-table-wrap reveal">
-      <table class="pricing-table">
-        <caption class="sr-only">%%pt.caption%%</caption>
-        <thead><tr><th scope="col"><span class="sr-only">%%pt.feature%%</span></th><th scope="col">%%pricing.free.name%%</th><th scope="col">%%pricing.starter.name%%</th><th scope="col">%%pricing.standard.name%%</th><th scope="col">%%pricing.pro.name%%</th><th scope="col">%%pricing.ultra.name%%</th><th scope="col">%%pricing.enterprise.name%%</th></tr></thead>
-        <tbody>
-        <tr><th scope="row">%%pt.row.price%%</th><td>%%pt.price.free%%</td><td>%%pt.price.starter%%</td><td>%%pt.price.standard%%</td><td>%%pt.price.pro%%</td><td>%%pt.price.ultra%%</td><td>%%pt.price.enterprise%%</td></tr>
-        <tr><th scope="row">%%pt.row.users%%</th><td>%%pt.users.free%%</td><td>%%pt.users.starter%%</td><td>%%pt.users.standard%%</td><td>%%pt.users.pro%%</td><td>%%pt.users.ultra%%</td><td>%%pt.users.enterprise%%</td></tr>
-        <tr><th scope="row">%%pt.row.shared%%</th><td>%%pt.shared.free%%</td><td>%%pt.shared.starter%%</td><td>%%pt.shared.standard%%</td><td>%%pt.shared.pro%%</td><td>%%pt.shared.ultra%%</td><td>%%pt.shared.enterprise%%</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <p class="pricing-footnotes reveal">%%pt.footnotes%%</p>
-
-    <p class="pricing-note reveal">%%pricing.note%%</p>
-  </div>
-</section>
-
 <section class="section section--linen" id="technical">
   <div class="wrap">
     <div class="reveal" style="max-width:720px">
@@ -477,7 +376,6 @@
       <li>%%tech.3%%</li>
       <li>%%tech.4%%</li>
       <li>%%tech.5%%</li>
-      <li>%%tech.6%%</li>
     </ul>
   </div>
 </section>
@@ -513,12 +411,6 @@
         <div class="faq-item__a">%%faq.3.a%%</div>
       </div>
 
-      <div class="faq-item">
-        <div class="faq-item__q">%%faq.4.q%%
-          <svg class="faq-item__q-icon" viewBox="0 0 16 16" fill="none"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg>
-        </div>
-        <div class="faq-item__a">%%faq.4.a%%</div>
-      </div>
 
       <div class="faq-item">
         <div class="faq-item__q">%%faq.5.q%%

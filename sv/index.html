@@ -7,7 +7,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <script>try{if(localStorage.getItem('maskin-api-key'))window.location.replace('/workspaces')}catch(e){}</script>
 <title>Maskin: anställ digitala medarbetare och få jobbet gjort</title>
-<meta name="description" content="Anställ digitala medarbetare för konkreta jobb i Flows. Från 179 DKK per användare och månad. Pro 995 DKK. 14 dagars provperiod. Priser i danska kronor, exkl. moms.">
+<meta name="description" content="Anställ digitala medarbetare för konkreta jobb i Flows.">
 
 <!-- Canonical -->
 <link rel="canonical" href="https://maskin.io/sv/">
@@ -28,7 +28,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://maskin.io/sv/">
 <meta property="og:title" content="Anställ digitala medarbetare. Få jobbet gjort.">
-<meta property="og:description" content="Anställ digitala medarbetare för konkreta jobb i Flows. Från 179 DKK per användare och månad. Pro 995 DKK. 14 dagars provperiod. Priser i danska kronor, exkl. moms.">
+<meta property="og:description" content="Anställ digitala medarbetare för konkreta jobb i Flows.">
 <meta property="og:image" content="https://maskin.io/og-image-home.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -39,7 +39,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@maskin_io">
 <meta name="twitter:title" content="Anställ digitala medarbetare. Få jobbet gjort.">
-<meta name="twitter:description" content="Anställ digitala medarbetare för konkreta jobb i Flows. Från 179 DKK per användare och månad. Pro 995 DKK. 14 dagars provperiod. Priser i danska kronor, exkl. moms.">
+<meta name="twitter:description" content="Anställ digitala medarbetare för konkreta jobb i Flows.">
 <meta name="twitter:image" content="https://maskin.io/og-image-home.png">
 
 <!-- LinkedIn (uses OG tags — no extra tags needed) -->
@@ -68,7 +68,7 @@
 
 <!-- ─── STRUCTURED DATA (JSON-LD) ───────────────────────────
      Machine-readable description for search engines and LLMs.
-     Keep values in sync with the meta tags above and the pricing/FAQ sections. -->
+     Keep values in sync with the meta tags above and the FAQ section. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -113,7 +113,6 @@
       "downloadUrl": "https://github.com/sindre-ai/maskin",
       "softwareHelp": "https://maskin.io/docs/",
       "license": "https://www.apache.org/licenses/LICENSE-2.0",
-      "isAccessibleForFree": true,
       "description": "Maskin gör det möjligt för företag att anställa digitala medarbetare för konkreta uppgifter som säljuppföljning, kundsvar och förfallna fakturor. Varje medarbetare ansvarar för resultatet i ett Flow och utför arbetet i de verktyg företaget redan använder. Plattformen är open source under Apache 2.0.",
       "featureList": [
         "Byggt för MCP, styr arbetsytan från Claude Code eller Claude Desktop",
@@ -158,14 +157,6 @@
         },
         {
           "@type": "Question",
-          "name": "Vad kostar det?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Priserna är i danska kronor och exkl. moms och faktureras månadsvis. Gratis är en provperiod på 14 dagar eller tills du har förbrukat 50 DKK, beroende på vilket som kommer först. Du behöver ange ett kort när du skapar kontot. Därefter kostar Starter 179 DKK, Standard 349 DKK och Pro 995 DKK per användare och månad. Ultra kostar 4 995 DKK per månad för tre användare, plus 1 295 DKK per extra användare. Enterprise får du på förfrågan. Varje ny kund får dessutom en kostnadsfri introduktion och inställning på 60 minuter."
-          }
-        },
-        {
-          "@type": "Question",
           "name": "Hur skiljer det sig från Productboard eller roadmapverktyg?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -202,7 +193,6 @@
       <li><a href="#use-cases">Användningsområden</a></li>
       <li><a href="/marketplace/">Marketplace</a></li>
       <li><a href="#method">Så fungerar det</a></li>
-      <li><a href="#pricing">Priser</a></li>
       <li><a href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener">GitHub</a></li>
       <li><a class="nav__login" href="/login">Logga in</a></li>
       <li><a class="nav__signup" href="/signup">Skapa konto</a></li>
@@ -221,11 +211,10 @@
     <li><a href="#use-cases">Användningsområden</a></li>
     <li><a href="/marketplace/">Marketplace</a></li>
     <li><a href="#method">Så fungerar det</a></li>
-    <li><a href="#pricing">Priser</a></li>
     <li><a href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener">GitHub</a></li>
     <li><a href="/login">Logga in</a></li>
   </ul>
-  <a class="nav__drawer-cta" href="/signup">Skapa ett gratis konto →</a>
+  <a class="nav__drawer-cta" href="/signup">Skapa konto →</a>
 </nav>
 
 <!-- ═══════════════════════════════════════════════════ HERO -->
@@ -375,96 +364,6 @@
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════ PRICING
-     PRICES LIVE HERE AND IN THE COST FAQ ANSWER. Pricing is in flux: change the amounts, the setup line and the currency note
-     in this block, and keep the cost FAQ answer (visible text and JSON-LD) saying the same. -->
-<section class="section" id="pricing">
-  <div class="wrap">
-    <div class="reveal" style="text-align:center">
-      <div class="section-tag">Priser</div>
-      <h2 class="section-title">Enkla priser.</h2>
-      <p class="section-sub" style="margin:.875rem auto 0">Priserna är i danska kronor och exkl. moms och faktureras månadsvis. Starter, Standard och Pro gäller per användare. Gratis är en provperiod på 14 dagar eller tills du har förbrukat 50 DKK, beroende på vilket som kommer först. Du behöver ange ett kort när du skapar kontot.</p>
-    </div>
-
-    <div class="pricing-grid pricing-grid--5 reveal" style="margin-top:3rem">
-      <div class="pricing-card">
-        <div class="pricing-card__header">
-          <div class="pricing-card__name">Gratis</div>
-          <div class="pricing-card__price"><span class="pricing-card__amount">0 DKK</span><span class="pricing-card__per">de första 14 dagarna</span></div>
-        </div>
-        <p class="pricing-card__tagline">En provperiod: 14 dagar eller tills du har förbrukat 50 DKK, beroende på vilket som kommer först. Kort krävs.</p>
-        <a class="pricing-card__cta btn-primary" href="/signup">Starta provperioden</a>
-      </div>
-      <div class="pricing-card">
-        <div class="pricing-card__header">
-          <div class="pricing-card__name">Starter</div>
-          <div class="pricing-card__price"><span class="pricing-card__amount">179 DKK</span><span class="pricing-card__per">per användare och månad</span></div>
-        </div>
-        <p class="pricing-card__tagline">För en person som arbetar själv. Extra krediter när den inkluderade förbrukningen tar slut.</p>
-        <a class="pricing-card__cta btn-secondary" href="https://maskin.io/bookseb">Boka ett samtal</a>
-      </div>
-      <div class="pricing-card">
-        <div class="pricing-card__header">
-          <div class="pricing-card__name">Standard</div>
-          <div class="pricing-card__price"><span class="pricing-card__amount">349 DKK</span><span class="pricing-card__per">per användare och månad</span></div>
-        </div>
-        <p class="pricing-card__tagline">Två eller tre personer i samma arbetsyta. Delad arbetsyta, webhooks och automatiseringar.</p>
-        <a class="pricing-card__cta btn-secondary" href="https://maskin.io/bookseb">Boka ett samtal</a>
-      </div>
-      <div class="pricing-card pricing-card--featured">
-        <div class="pricing-card__badge">Rekommenderat</div>
-        <div class="pricing-card__header">
-          <div class="pricing-card__name">Pro</div>
-          <div class="pricing-card__price"><span class="pricing-card__amount">995 DKK</span><span class="pricing-card__per">per användare och månad</span></div>
-        </div>
-        <p class="pricing-card__tagline">Det rekommenderade abonnemanget. En vanlig månad utan påfyllning.</p>
-        <a class="pricing-card__cta btn-secondary" href="https://maskin.io/bookseb">Boka ett samtal</a>
-      </div>
-      <div class="pricing-card">
-        <div class="pricing-card__header">
-          <div class="pricing-card__name">Ultra</div>
-          <div class="pricing-card__price"><span class="pricing-card__amount">4 995 DKK</span><span class="pricing-card__per">per månad för tre användare, plus 1 295 DKK per extra användare</span></div>
-        </div>
-        <p class="pricing-card__tagline">När en del av verksamheten körs i Maskin.</p>
-        <a class="pricing-card__cta btn-secondary" href="https://maskin.io/bookseb">Boka ett samtal</a>
-      </div>
-    </div>
-
-    <div class="pricing-band reveal">
-      <div class="pricing-card pricing-card--enterprise">
-        <div class="pricing-card__header">
-          <div class="pricing-card__name">Enterprise</div>
-          <div class="pricing-card__price"><span class="pricing-card__amount">På förfrågan</span><span class="pricing-card__per">egen modellnyckel och eget moln</span></div>
-        </div>
-        <p class="pricing-card__tagline">För företag som behöver en egen modellnyckel och ett eget moln, med support.</p>
-        <a class="pricing-card__cta btn-secondary" href="https://maskin.io/bookseb">Boka ett samtal</a>
-      </div>
-    </div>
-
-    <div class="pricing-notes reveal">
-      <p class="pricing-note">Pro är det rekommenderade abonnemanget. En användare på Pro kostar 11 940 DKK per år, och den inkluderade förbrukningen räcker till en normal arbetsmånad utan påfyllning.</p>
-      <p class="pricing-note">Gratis gäller i 14 dagar eller tills du har förbrukat 50 DKK, beroende på vilket som kommer först. Du behöver ange ett kort när du skapar kontot. Det är en provperiod, inte ett abonnemang som är gratis för alltid.</p>
-      <p class="pricing-note">Förbrukningen hör till arbetsytan, inte till en enskild person. Fler personer ger alltså inte mer förbrukning. När den inkluderade förbrukningen eller provperioden tar slut stannar arbetsytan tills du uppgraderar eller lägger till krediter. Krediter börjar på 50 DKK och samlas i en pott som alla produkter i arbetsytan kan använda.</p>
-    </div>
-
-    <div class="pricing-table-wrap reveal">
-      <table class="pricing-table">
-        <caption class="sr-only">Jämförelse av abonnemang</caption>
-        <thead><tr><th scope="col"><span class="sr-only">Funktion</span></th><th scope="col">Gratis</th><th scope="col">Starter</th><th scope="col">Standard</th><th scope="col">Pro</th><th scope="col">Ultra</th><th scope="col">Enterprise</th></tr></thead>
-        <tbody>
-        <tr><th scope="row">Pris</th><td>0 DKK i 14 dagar</td><td>179 DKK per användare och månad</td><td>349 DKK per användare och månad</td><td>995 DKK per användare och månad</td><td>4 995 DKK per månad för tre användare, plus 1 295 DKK per extra användare</td><td>På förfrågan</td></tr>
-        <tr><th scope="row">Användare</th><td>1</td><td>1</td><td>2 eller 3</td><td>Per användare</td><td>3 ingår, därefter 1 295 DKK per användare</td><td>Enligt överenskommelse</td></tr>
-        <tr><th scope="row">Delad arbetsyta, webhooks och automatiseringar</th><td>Nej</td><td>Nej</td><td>Ja</td><td>Ja</td><td>Ja</td><td>Ja</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <p class="pricing-footnotes reveal">Priserna är i danska kronor, faktureras månadsvis och är exkl. moms. Starter, Standard och Pro gäller per användare. Provperiodens arbetsyta kan köra högst 3 Flows. Förbrukning utöver det som ingår köps som krediter från 50 DKK.</p>
-
-    <p class="pricing-note reveal">Varje ny kund får en kostnadsfri introduktion och inställning på 60 minuter med Maskin-teamet. <a href="https://maskin.io/bookseb">Boka den här</a>.</p>
-  </div>
-</section>
-
 <section class="section section--linen" id="technical">
   <div class="wrap">
     <div class="reveal" style="max-width:720px">
@@ -476,7 +375,6 @@
       <li><strong>Datalagring.</strong> Maskin-appen och filerna hostas i Tyskland och databasen i Irland. Agentarbete körs via modellleverantörer vars region inte är bekräftad.</li>
       <li><strong>Flows och Marketplace.</strong> Bygg egna Flows eller börja med en lösning från <a href="/marketplace/">Marketplace</a>, till exempel <a href="/marketplace/product-discovery/">Product Discovery-lösningen</a>, som omvandlar kundfeedback till bets som levereras. Är begreppen nya för dig? Läs om <a href="/docs/concepts/">begreppen</a>.</li>
       <li><strong>Läsbart för agenter.</strong> Agenter hanterar varje Item med <a href="/docs/mcp-tools/">MCP-verktygen</a>, läser in <a href="/docs/learn/agent-skills/">agentfärdigheter</a> och läser en <a href="/marketplace/knowledge-wiki/">LLM-wiki</a> innan de svarar.</li>
-      <li><strong>Kostnadsfri introduktion.</strong> Maskin-teamet hjälper dig att ställa in ditt första Flow. <a href="/onboarding/">Boka en kostnadsfri introduktion på 60 minuter</a>.</li>
     </ul>
   </div>
 </section>
@@ -512,12 +410,6 @@
         <div class="faq-item__a">Nej. En chatbot besvarar frågor. En digital medarbetare sköter en uppgift, ansvarar för resultatet och utför arbetet i ett Flow.</div>
       </div>
 
-      <div class="faq-item">
-        <div class="faq-item__q">Vad kostar det?
-          <svg class="faq-item__q-icon" viewBox="0 0 16 16" fill="none"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg>
-        </div>
-        <div class="faq-item__a">Priserna är i danska kronor och exkl. moms och faktureras månadsvis. Gratis är en provperiod på 14 dagar eller tills du har förbrukat 50 DKK, beroende på vilket som kommer först. Du behöver ange ett kort när du skapar kontot. Därefter kostar Starter 179 DKK, Standard 349 DKK och Pro 995 DKK per användare och månad. Ultra kostar 4 995 DKK per månad för tre användare, plus 1 295 DKK per extra användare. Enterprise får du på förfrågan. Varje ny kund får dessutom en kostnadsfri introduktion och inställning på 60 minuter.</div>
-      </div>
 
       <div class="faq-item">
         <div class="faq-item__q">Hur skiljer det sig från Productboard eller roadmapverktyg?

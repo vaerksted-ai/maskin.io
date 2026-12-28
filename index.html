@@ -68,7 +68,7 @@
 
 <!-- ─── STRUCTURED DATA (JSON-LD) ───────────────────────────
      Machine-readable description for search engines and LLMs.
-     Keep values in sync with the meta tags above and the pricing/FAQ sections. -->
+     Keep values in sync with the meta tags above and the FAQ section. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -113,7 +113,6 @@
       "downloadUrl": "https://github.com/sindre-ai/maskin",
       "softwareHelp": "https://maskin.io/docs/",
       "license": "https://www.apache.org/licenses/LICENSE-2.0",
-      "isAccessibleForFree": true,
       "description": "Maskin lets a business hire digital employees for specific jobs, such as sales follow-up, customer replies and late invoices, each accountable for the outcome in a Flow and doing the work in the tools the business already uses, on a platform that is open source under Apache 2.0 and can run on a team's own infrastructure or as a managed service.",
       "featureList": [
         "MCP-native — drive the workspace from Claude Code or Claude Desktop",
@@ -154,14 +153,6 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "No. A chatbot answers questions. A digital employee holds a job, owns its outcome and runs it inside a Flow."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What does it cost?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Prices are in kroner, excluding VAT, billed monthly. Free is a 14 day trial or 50 kr of usage, whichever ends first, with a card at sign-up. Then Starter is 179 kr, Standard 349 kr and Pro 995 kr, each per user and month. Ultra is 4,995 kr a month for three users, plus 1,295 kr per extra user. Enterprise is on request. Every new customer also gets a free 60 minute onboarding and setup session."
           }
         },
         {
@@ -210,7 +201,6 @@
       <li><a href="#use-cases">Use cases</a></li>
       <li><a href="/marketplace/">Marketplace</a></li>
       <li><a href="#method">How it works</a></li>
-      <li><a href="#pricing">Pricing</a></li>
       <li><a href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener">GitHub</a></li>
       <li><a class="nav__login" href="/login">Log in</a></li>
       <li><a class="nav__signup" href="/signup">Sign up</a></li>
@@ -229,11 +219,10 @@
     <li><a href="#use-cases">Use cases</a></li>
     <li><a href="/marketplace/">Marketplace</a></li>
     <li><a href="#method">How it works</a></li>
-    <li><a href="#pricing">Pricing</a></li>
     <li><a href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener">GitHub</a></li>
     <li><a href="/login">Log in</a></li>
   </ul>
-  <a class="nav__drawer-cta" href="/signup">Sign up free →</a>
+  <a class="nav__drawer-cta" href="/signup">Sign up →</a>
 </nav>
 
 <!-- ═══════════════════════════════════════════════════ HERO -->
@@ -385,96 +374,6 @@
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════ PRICING
-     PRICES LIVE HERE AND IN THE COST FAQ ANSWER. Pricing is in flux: change the amounts, the setup line and the currency note
-     in this block, and keep the cost FAQ answer (visible text and JSON-LD) saying the same. -->
-<section class="section" id="pricing">
-  <div class="wrap">
-    <div class="reveal" style="text-align:center">
-      <div class="section-tag">Pricing</div>
-      <h2 class="section-title">Simple pricing.</h2>
-      <p class="section-sub" style="margin:.875rem auto 0">Prices are in kroner, excluding VAT, billed monthly. Starter, Standard and Pro are per user and month. Ultra is 4,995 kr a month for three users, plus 1,295 kr per extra user. Free is a 14 day trial or 50 kr of usage, whichever ends first, and needs a card at sign-up.</p>
-    </div>
-
-    <div class="pricing-grid pricing-grid--5 reveal" style="margin-top:3rem">
-      <div class="pricing-card">
-        <div class="pricing-card__header">
-          <div class="pricing-card__name">Free</div>
-          <div class="pricing-card__price"><span class="pricing-card__amount">0 kr</span><span class="pricing-card__per">for the first 14 days</span></div>
-        </div>
-        <p class="pricing-card__tagline">A trial: 14 days, or 50 kr of usage, whichever ends first. A card is required.</p>
-        <a class="pricing-card__cta btn-primary" href="/signup">Start the 14 day trial</a>
-      </div>
-      <div class="pricing-card">
-        <div class="pricing-card__header">
-          <div class="pricing-card__name">Starter</div>
-          <div class="pricing-card__price"><span class="pricing-card__amount">179 kr</span><span class="pricing-card__per">per user a month</span></div>
-        </div>
-        <p class="pricing-card__tagline">One person, working alone. A light month, with credits on top when it runs out.</p>
-        <a class="pricing-card__cta btn-secondary" href="https://maskin.io/bookseb">Book a call</a>
-      </div>
-      <div class="pricing-card">
-        <div class="pricing-card__header">
-          <div class="pricing-card__name">Standard</div>
-          <div class="pricing-card__price"><span class="pricing-card__amount">349 kr</span><span class="pricing-card__per">per user a month</span></div>
-        </div>
-        <p class="pricing-card__tagline">Two or three people in one workspace. Shared workspace, webhooks and automations.</p>
-        <a class="pricing-card__cta btn-secondary" href="https://maskin.io/bookseb">Book a call</a>
-      </div>
-      <div class="pricing-card pricing-card--featured">
-        <div class="pricing-card__badge">Recommended</div>
-        <div class="pricing-card__header">
-          <div class="pricing-card__name">Pro</div>
-          <div class="pricing-card__price"><span class="pricing-card__amount">995 kr</span><span class="pricing-card__per">per user a month</span></div>
-        </div>
-        <p class="pricing-card__tagline">The recommended plan. A steady month with no top-up.</p>
-        <a class="pricing-card__cta btn-secondary" href="https://maskin.io/bookseb">Book a call</a>
-      </div>
-      <div class="pricing-card">
-        <div class="pricing-card__header">
-          <div class="pricing-card__name">Ultra</div>
-          <div class="pricing-card__price"><span class="pricing-card__amount">4,995 kr</span><span class="pricing-card__per">a month for three users, plus 1,295 kr per extra user</span></div>
-        </div>
-        <p class="pricing-card__tagline">Running part of your operation on it.</p>
-        <a class="pricing-card__cta btn-secondary" href="https://maskin.io/bookseb">Book a call</a>
-      </div>
-    </div>
-
-    <div class="pricing-band reveal">
-      <div class="pricing-card pricing-card--enterprise">
-        <div class="pricing-card__header">
-          <div class="pricing-card__name">Enterprise</div>
-          <div class="pricing-card__price"><span class="pricing-card__amount">On request</span><span class="pricing-card__per">own key, own cloud</span></div>
-        </div>
-        <p class="pricing-card__tagline">For a business that needs its own model key and its own cloud, with support.</p>
-        <a class="pricing-card__cta btn-secondary" href="https://maskin.io/bookseb">Book a call</a>
-      </div>
-    </div>
-
-    <div class="pricing-notes reveal">
-      <p class="pricing-note">Pro is the recommended plan. One user on Pro is 11,940 kr a year, and the included usage covers a steady working month with no top-up.</p>
-      <p class="pricing-note">Free lasts 14 days or until 50 kr of usage, whichever comes first. A card is required at sign-up. It is a trial, not a permanent free plan.</p>
-      <p class="pricing-note">Usage belongs to the workspace, not to each person, so adding people does not add usage. When the included usage or the trial runs out, the workspace stops until you upgrade or add credits. A top-up starts at 50 kr and adds credits to one pool that every product in the workspace can draw on.</p>
-    </div>
-
-    <div class="pricing-table-wrap reveal">
-      <table class="pricing-table">
-        <caption class="sr-only">Plan comparison</caption>
-        <thead><tr><th scope="col"><span class="sr-only">Feature</span></th><th scope="col">Free</th><th scope="col">Starter</th><th scope="col">Standard</th><th scope="col">Pro</th><th scope="col">Ultra</th><th scope="col">Enterprise</th></tr></thead>
-        <tbody>
-        <tr><th scope="row">Price</th><td>0 kr for 14 days</td><td>179 kr per user a month</td><td>349 kr per user a month</td><td>995 kr per user a month</td><td>4,995 kr a month for three users, plus 1,295 kr per extra user</td><td>On request</td></tr>
-        <tr><th scope="row">Users</th><td>1</td><td>1</td><td>2 or 3</td><td>Per user</td><td>3 included, then 1,295 kr each</td><td>Custom</td></tr>
-        <tr><th scope="row">Shared workspace, webhooks, automations</th><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <p class="pricing-footnotes reveal">Prices are in kroner, billed monthly, and exclude VAT. Starter, Standard and Pro are per user and month. Ultra is 4,995 kr a month for three users, plus 1,295 kr per extra user. The trial workspace runs at most 3 Flows. Usage beyond the included amount is bought as credits, from 50 kr.</p>
-
-    <p class="pricing-note reveal">Every new customer gets a free 60 minute onboarding and setup session with the Maskin Team. <a href="https://maskin.io/bookseb">Book it here</a>.</p>
-  </div>
-</section>
-
 <section class="section section--linen" id="technical">
   <div class="wrap">
     <div class="reveal" style="max-width:720px">
@@ -487,7 +386,6 @@
       <li><strong>Data storage.</strong> The Maskin app and files are hosted in Germany and the database in Ireland. Agent work runs through model providers whose region is not confirmed.</li>
       <li><strong>Flows and the marketplace.</strong> Build your own Flows, or start from a listing in the <a href="/marketplace/">marketplace</a>, such as the <a href="/marketplace/product-discovery/">product discovery listing</a> that turns customer signal into shipped bets. New to the vocabulary? Read the <a href="/docs/concepts/">concepts</a>.</li>
       <li><strong>Agent-readable.</strong> Agents drive every Item through the <a href="/docs/mcp-tools/">MCP tools</a>, load <a href="/docs/learn/agent-skills/">agent skills</a>, and read an <a href="/marketplace/knowledge-wiki/">LLM wiki</a> before they answer.</li>
-      <li><strong>Free onboarding.</strong> The Maskin Team sets up your first Flow with you, live. <a href="/onboarding/">Book a free 60 minute onboarding</a>.</li>
     </ul>
   </div>
 </section>
@@ -523,12 +421,6 @@
         <div class="faq-item__a">No. A chatbot answers questions. A digital employee holds a job, owns its outcome and runs it inside a Flow.</div>
       </div>
 
-      <div class="faq-item">
-        <div class="faq-item__q">What does it cost?
-          <svg class="faq-item__q-icon" viewBox="0 0 16 16" fill="none"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg>
-        </div>
-        <div class="faq-item__a">Prices are in kroner, excluding VAT, billed monthly. Free is a 14 day trial or 50 kr of usage, whichever ends first, with a card at sign-up. Then Starter is 179 kr, Standard 349 kr and Pro 995 kr, each per user and month. Ultra is 4,995 kr a month for three users, plus 1,295 kr per extra user. Enterprise is on request. Every new customer also gets a free 60 minute onboarding and setup session.</div>
-      </div>
 
       <div class="faq-item">
         <div class="faq-item__q">How does this compare to Productboard or roadmap tools?
