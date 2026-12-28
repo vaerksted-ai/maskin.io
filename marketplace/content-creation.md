@@ -3,6 +3,7 @@
 # Content creation process for a small team
 Your team makes the editorial calls while Maskin keeps each piece moving from idea to learning.
 The weekly process runs in the [Content Marketing flow](/marketplace/content-marketing/?utm_source=internal&utm_medium=content-creation-listing&utm_campaign=marketplace).
+![Seven steps climbing toward two gates.](/marketplace/content-creation/content-creation-hero-1200x628.png)
 
 ## The job
 Give every piece a clear place in the plan, a source, an owner and a path to publication and learning. Your team can see what is planned, what needs a decision and what the weekly read shows.
@@ -29,6 +30,7 @@ One calendar lists every piece across channels; the weekly read shows reach and 
 5. Review gate: an editor checks the piece first.
 6. Human gate: the owner gives the go. Nothing goes out in a person’s name without it. Then the piece is published.
 7. Read reach and visits by channel each week, including what could not be attributed. Use what you learn to shape the next idea.
+![Seven steps from idea to weekly read. Step 5 is the review gate, step 6 is the owner’s go, and what you learn shapes the next idea.](/marketplace/content-creation/flow.png)
 
 ## A made-up example
 Made-up example: A small coffee roaster gets a customer question about grind size and turns it into a post. Calendar row: Date: May 6 (made up); Channel: Instagram; Account: Roaster account; Owner: Sam. The editor checks the post before it goes out in Sam’s name.
