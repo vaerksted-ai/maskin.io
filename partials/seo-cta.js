@@ -15,6 +15,7 @@
 //   book_call  /bookseb, meshfirm.com/bookmagnus, calendar.app.google
 //   contact    mailto: links
 //   demo       a /demo path
+// Booking links that carry data-segment (native, makers, enterprise) also fire cta_book_call.
 // The conversion for the SEO loop target is cta_type trial or book_call.
 (function () {
   "use strict";
@@ -60,5 +61,11 @@
       if (campaign) props.utm_campaign = campaign.slice(0, 80);
     } catch (e) {}
     window.posthog.capture("seo_cta_clicked", props, { transport: "sendBeacon" });
+    // cta_book_call: the segment landing pages (native, makers, enterprise) tag their booking
+    // links with data-segment. One event, one property to split by. seo_cta_clicked above is unchanged.
+    var segment = a.getAttribute("data-segment");
+    if (segment && type === "book_call") {
+      window.posthog.capture("cta_book_call", { segment: segment, page_path: location.pathname, position: props.position }, { transport: "sendBeacon" });
+    }
   }, true);
 })();
