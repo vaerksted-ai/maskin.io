@@ -100,75 +100,6 @@
           "item": "https://maskin.io/marketplace/knowledge-wiki/"
         }
       ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is an LLM wiki?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "An LLM wiki is a knowledge base an LLM compiles from your own sources into interlinked pages that agents read before they answer. Andrej Karpathy named the pattern in April 2026 as an alternative to per-agent memory and query-time RAG. The point is a compiled, human-auditable artifact: the agent reads a stable page instead of retrieving a fresh set of fragments for every question."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is an LLM wiki a RAG?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No — a RAG system embeds raw sources and retrieves fragments at query time, while an LLM wiki compiles those sources into interlinked pages ahead of time; LLM wiki vs RAG (https://maskin.io/docs/llm-wiki-vs-rag/) covers the full comparison."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is an LLM wiki better than RAG?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "They solve different problems, so most teams end up running both; here is how to choose between them (https://maskin.io/docs/llm-wiki-vs-rag/)."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How does an LLM wiki work?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "An LLM reads your sources, extracts the durable claims, and writes them into interlinked pages with links back to the object each claim came from. Agents then read those pages before they answer, instead of searching raw documents. The compile runs on a schedule or when a source changes, so the wiki stays a maintained artifact rather than a one-time export."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do you run an LLM wiki for a team?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Running one for a team is an upkeep problem more than a build problem. The build is straightforward: point an LLM at your sources, compile interlinked pages, let agents read them. The hard part is keeping pages current once the person who wrote them changes roles. The fix is to make writing a byproduct of work that already closes, and reading a byproduct of work that already starts."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do you scale an LLM wiki?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Scaling is a linking and ownership problem, not a storage problem. Past a few hundred pages the failure is orphaned and stale entries, not volume. Give every page a type, an owner, and a link to the object it describes, and re-check the ones whose source object changed. That is what keeps a large wiki trustworthy where a flat folder of markdown stops being."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is an LLM wiki open source?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Karpathy published the pattern as a public gist, so the approach itself is open, and implementations range from a personal Obsidian vault to a cross-platform desktop app to a shared substrate inside a workspace. What differs is who reads it. A personal vault serves one person; a team wiki has to serve every agent the team spawns, which changes how it is indexed and linked."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How does an LLM wiki connect to MCP?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "MCP is the wire. The wiki lives in one place and agents reach it through an MCP server, the same way they reach the CRM or the repo. That matters because it keeps the wiki out of any single tool. A coding agent, a research agent, and a support agent can all read the same pages under the same gates, without anyone copying the content between products."
-          }
-        }
-      ]
     }
   ]
 }
@@ -253,8 +184,8 @@
   </section>
   <section class="mp-sec">
     <h2 id="what-an-llm-wiki-is-and-what-it-is-not">What an LLM wiki is, and what it is not</h2>
-    <p>An LLM wiki is a knowledge base an LLM compiles from your own material into interlinked pages that other agents read before they answer. Andrej Karpathy published the pattern in April 2026 as a public gist, framing it as the alternative to two things teams were already doing: stuffing per-agent memory files, and bolting a retrieval layer onto raw documents. The wiki is compiled ahead of time, so the agent reads a stable artifact a human can audit, rather than a fresh pile of retrieved fragments.</p>
-    <p>It is worth separating the wiki from its neighbours. A RAG index embeds your sources and retrieves pieces at query time; an LLM wiki compiles the sources into pages once and links them, so the same question tends to return the same answer. A Notion or Confluence space is written for humans and searched by humans; an LLM wiki is written to be read by an agent, and it cites the object each claim came from. Both are a durable, interlinked record, but the reader is different, and that changes how the record has to be maintained &mdash; and for the storage-engine side of the same distinction, <a href="/docs/knowledge-wiki-vs-vector-database/">wiki-style knowledge vs an embedding store</a> walks through why one is content and the other is infrastructure.</p>
+    <p>An LLM wiki is a knowledge base an LLM compiles from your own material into interlinked pages that other agents read before they answer. Andrej Karpathy published the pattern as a public gist, framing it as the alternative to two things teams were already doing: stuffing per-agent memory files, and bolting a retrieval layer onto raw documents. The wiki is compiled ahead of time, so the agent reads a stable artifact a human can audit, rather than a fresh pile of retrieved fragments.</p>
+    <p>It is worth separating the wiki from its neighbours. A RAG index embeds your sources and retrieves pieces at query time; an LLM wiki compiles the sources into pages once and links them, so the same question tends to return the same answer. A Notion or Confluence space is written for humans and searched by humans; an LLM wiki is written to be read by an agent, and it cites the object each claim came from. Both are a durable, interlinked record, but the reader is different, and that changes how the record has to be maintained. For the storage-engine side of the same distinction, <a href="/docs/knowledge-wiki-vs-vector-database/">wiki-style knowledge vs an embedding store</a> walks through why one is content and the other is infrastructure.</p>
     <p>The failure mode is not the compile step. It is the upkeep. A wiki that only gets written when someone remembers to write it decays into a folder of half-true pages inside a quarter.</p>
   </section>
   <section class="mp-sec"><div class="mp-cta">
