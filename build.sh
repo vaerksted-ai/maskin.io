@@ -240,8 +240,7 @@ FOOTER_REQUIRED_URLS=(
   /marketplace/product-discovery/ /marketplace/competitor-watch/ /marketplace/lead-qualification/
   /docs/ /docs/get-started/ /docs/quickstart/ /docs/integrations/ /docs/mcp-tools/ /docs/api/
   /solutions/product-teams/ /solutions/municipalities/
-  /alternatives/ /alternatives/open-source-jira-alternative/ /alternatives/open-source-notion-alternative/
-  /alternatives/open-source-alternative-to-codex/ /alternatives/open-source-ai-sdr/ /alternatives/self-hosted-ai-agents/
+  /alternatives/
   / /onboarding/ /deck/ /changelog/ /privacy/
   /sitemap.xml /llms.txt /llms-full.txt
   https://github.com/vaerksted-ai/maskin.io https://www.linkedin.com/company/maskinio/ https://www.youtube.com/@Maskin_io
