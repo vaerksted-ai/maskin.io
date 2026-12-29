@@ -1,0 +1,255 @@
+@@ meta
+title: Hvad betyder MCP-native? Model Context Protocol | Maskin
+canonical: https://maskin.io/da/hvad-er-mcp-native/
+description: Hvad betyder MCP-native? Se, hvordan Maskin bruger Model Context Protocol til at forbinde værktøjer og data med en åben protokol.
+og:type: article
+og:title: Hvad betyder MCP-native? Derfor er Maskin bygget på Model Context Protocol
+og:description: MCP-native betyder, at Model Context Protocol er grundlaget for, hvordan et agentisk workspace forbinder værktøjer, data og agenter, ikke en integration, der tilføjes senere.
+og:image: https://maskin.io/og-image.png?v=2
+article:published_time: 2026-12-29T00:00:00Z
+article:modified_time: 2026-12-29T00:00:00Z
+nav_title: Hvad er MCP-native?
+order: 3
+keyword: hvad er mcp
+@@ jsonld 0
+
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://maskin.io/docs/what-is-mcp-native/#post",
+      "headline": "Hvad betyder MCP-native? Derfor er Maskin bygget på Model Context Protocol",
+      "name": "Hvad betyder MCP-native?",
+      "description": "Hvad betyder MCP-native? Se, hvordan Maskin bruger Model Context Protocol til at forbinde værktøjer og data med en åben protokol, der giver determinisme, sikkerhed og skalerbarhed.",
+      "inLanguage": "da",
+      "url": "https://maskin.io/da/hvad-er-mcp-native/",
+      "mainEntityOfPage": "https://maskin.io/da/hvad-er-mcp-native/",
+      "image": "https://maskin.io/og-image.png",
+      "datePublished": "2026-12-29T00:00:00Z",
+      "dateModified": "2026-12-29T00:00:00Z",
+      "author": {
+        "@type": "Organization",
+        "name": "Maskin",
+        "url": "https://maskin.io/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Maskin",
+        "url": "https://maskin.io/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://maskin.io/icon-512.png"
+        }
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Maskin",
+        "url": "https://maskin.io/"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Model Context Protocol"
+        },
+        {
+          "@type": "Thing",
+          "name": "MCP-native"
+        },
+        {
+          "@type": "Thing",
+          "name": "Agentisk workspace"
+        },
+        {
+          "@type": "Thing",
+          "name": "Sammensættelig infrastruktur"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Forside",
+          "item": "https://maskin.io/da/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Hvad betyder MCP-native? Derfor er Maskin bygget på Model Context Protocol",
+          "item": "https://maskin.io/da/hvad-er-mcp-native/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Skal jeg være MCP-ekspert for at bruge Maskin?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nej. MCP er den måde, workspace forbindes på under overfladen, ikke noget, du skal betjene til daglig. Din administrator forbinder de værktøjer, teamet allerede bruger, og vælger en model. Derefter arbejder agenterne via den fælles, typede backend. MCP-laget gør integrationen enkel. Det er det modsatte af et produkt, der kræver, at alle brugere kender protokollen. Hvis du senere vil tilføje et brugerdefineret værktøj, er det nyttigt at kende MCP, fordi én server gør værktøjet tilgængeligt for alle modeller."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hvilke modeller fungerer med Maskin?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "På hostede abonnementer vælger og kører Maskin modellen. Enterprise-teams kan bruge deres eget Claude-abonnement, deres egen nøgle eller et modelelement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Er MCP knyttet til én leverandør?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nej. MCP er en åben protokol, ikke en proprietær API. Enhver MCP-kompatibel klient kan oprette forbindelse til et Maskin-workspace, og enhver MCP-server kan føjes til det. Det er forskellen på et produkt, der bygger på en offentlig aftale, og et, der bygger på proprietære løsninger."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hvad er forskellen på MCP-native og blot at bruge MCP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MCP-native betyder, at produktet er bygget op omkring protokollen fra starten. Et produkt, der blot bruger MCP, føjer det til senere. Et produkt kan bruge MCP og stadig behandle det som en tilføjelse, altså én integration blandt flere, mens kernen bygger på proprietære løsninger. Et MCP-native produkt er fra starten bygget op omkring protokollen: agenter, værktøjer, triggere og den typede objektbackend forudsætter alle MCP som integrationsflade. For Maskin er det et bærende arkitekturvalg, ikke et funktionsflag. Det gør, at en instans, du selv driver, og muligheden for at flytte værktøjer hænger sammen i ét system."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Er tilgangen med sammensættelig infrastruktur sikker at bruge i produktion?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Det er den i højere grad end en simulering af en hel virksomhed, allerede i kraft af designet. Sammensættelighed giver direkte mulighed for inspektion: hver handling er en typet overgang mellem objekter i et hændelsesbaseret revisionsspor, agenter kører i isolerede sandbox-sessioner, og menneskestyrede godkendelsespunkter afgrænser flowet. Det betyder ikke, at der ingen risici er. Omkostninger og latenstid for LLM ved stor belastning samt den driftsmæssige kompleksitet ved orkestrering af sandbox-sessioner er reelle, uløste spørgsmål, som nævnes i arkitekturnoterne. Men fejlfladen er lille, afgrænset og kan revideres. Det er den egenskab, teams har brug for, før de sætter agenter til at udføre reelt arbejde."
+          }
+        }
+      ],
+      "inLanguage": "da"
+    }
+  ]
+}
+
+@@ body
+
+    <p class="doc-breadcrumb"><a href="/da/">Forside</a> / Hvad betyder MCP-native?</p>
+    <p class="eyebrow">Artikel</p>
+    <h1>Hvad betyder MCP-native? Derfor er Maskin bygget på Model Context Protocol</h1>
+    <h2>Hvad betyder MCP-native?</h2>
+    <p>MCP-native betyder, at et produkt fra starten er bygget op omkring Model Context Protocol, så agenter får adgang til værktøjer, data og handlinger gennem den ene åbne protokol i stedet for en separat integration, der tilføjes senere. I Maskin er MCP-serveren den måde, agenter forbinder sig til de værktøjer, teamet allerede bruger, og til de typede objekter i workspace. Et produkt, der først senere tilføjer en MCP-connector, bruger MCP, men er ikke MCP-native.</p>
+    <p class="lead"><strong>Et MCP-native workspace er bygget op omkring Model Context Protocol (MCP) fra den første kodelinje</strong>, protokollen er grundlaget for, hvordan agenter forbinder sig til modeller, værktøjer og hukommelse, ikke en integration, der er føjet til bagefter.</p>
+    <p>For Maskin betyder det, at MCP-serveren forbinder hele produktet: Det er sådan, agenter får adgang til de værktøjer, teamet allerede bruger, og sådan workspace forbliver åbent for enhver MCP-klient. Denne side forklarer, hvad MCP er, hvad »MCP-native« betyder for Maskins arkitektur, og hvorfor designet har betydning for determinisme, sikkerhed og skalerbarhed.</p>
+
+    <div class="callout callout--muted">
+      <div class="callout__icon" aria-hidden="true"></div>
+      <div class="callout__body">
+        <strong>Vigtigste pointer</strong>
+        <ul>
+          <li><strong>MCP er den åbne wire-protokol til AI-værktøjskald</strong>, standardmåden en model finder ud af, hvilke værktøjer og data den kan bruge, i stedet for et specialbygget forbindelsesled til hver integration.</li>
+          <li><strong>MCP-native betyder, at protokollen er fundamentet for stakken</strong>, ikke en tilføjelse. Maskins MCP-server forbinder agenter med modeller og værktøjer på grundniveau.</li>
+          <li><strong>Det giver dig én integrationsflade</strong>, én MCP-server, enhver MCP-klient og værktøjer, der kun skal tilføjes én gang i stedet for en connector til hvert par.</li>
+          <li><strong>Arkitekturen er sammensættelig infrastruktur</strong>, typede objekter, hændelsesbaserede triggere og afgrænsede flows med menneskelig godkendelse, ikke en simulering af en hel virksomhed.</li>
+          <li><strong>Det modvirker leverandørlåsning</strong>, en åben protokol holder dine værktøjer og data uafhængige af en enkelt leverandørs API.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>Hvad er MCP (Model Context Protocol)?</h2>
+    <p>MCP er en åben protokol, der standardiserer, hvordan en AI-model finder og kalder værktøjer, og hvordan værktøjerne sender kontekst tilbage. Før MCP var hver AI-integration et specialbygget forbindelsesled: en tilpasset connector til hvert værktøj, hver leverandør og hver model. Med MCP kan en agent få en liste over typede værktøjer og datakilder og ræsonnere ud fra én fælles aftale. Modellen spørger »hvad kan jeg bruge?«, og protokollen svarer med en maskinlæsbar beskrivelse af de tilgængelige værktøjer. Derefter kalder agenten dem på samme måde, uanset hvilken model eller hvilket værktøj der er i den anden ende. Værktøjer er én af tre ting, en server kan stille til rådighed. De to andre er <a href="/docs/mcp-tools-vs-resources/" hreflang="en">ressourcer og prompts</a>, som en person eller applikationen aktiverer i stedet for modellen.</p>
+    <p>I praksis betyder det, at integrationsarbejdet bliver langt mindre. I stedet for N værktøjer &times; M model-connectors bygger du én MCP-server, som enhver MCP-kompatibel klient kan bruge. MCP ligger oven på almindelige API'er i stedet for at erstatte dem, og <a href="/docs/mcp-vs-api/" hreflang="en">MCP sammenlignet med API</a> beskriver, hvornår en almindelig API er nok. Derfor er »MCP-native« ikke en kosmetisk påstand: Når protokollen er fundamentet og ikke et omslag, får hele stakken dens portabilitet. Det er netop det, der gør værktøjslaget flytbart.</p>
+
+    <h2>Hvad betyder »MCP-native« arkitektonisk for Maskin?</h2>
+    <p>For et agentisk workspace er MCP-native en egenskab ved hele stakken, ikke et enkelt modul. I Maskins tilfælde er arkitekturen bygget op omkring det på fire konkrete måder (verificeret mod <a href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener"><code>github.com/sindre-ai/maskin</code></a>-repoet, sidst korrekt 2026-08-21):</p>
+    <ul>
+      <li><strong>Agenter forbinder sig til værktøjer via MCP.</strong> MCP-serveren (<code>packages/mcp</code>, bygget på <code>@modelcontextprotocol/sdk</code>) understøtter stdio og HTTP. Den giver agenter adgang til de værktøjer, et produktteam allerede bruger, blandt andet Slack, Linear, GitHub, Intercom, PostHog, HubSpot, Gmail og Google Calendar blandt de tilsluttede aktører og hændelser. Din stak forbliver forbundet. Maskin beder dig ikke om at flytte arbejdet ind i en silo, så agenterne kan se det.</li>
+      <li><strong>Objektmodellen er typet og maskinlæsbar.</strong> Insights, bets og opgaver er alle <code>objects</code> i ét skema. De forbindes af typede relationer og vises i brugerfladen og for agenter via den samme API, »alt er en API«. Agenter fortolker ikke fritekstnoter. De læser, opretter og ændrer tilstanden på førsteklasses, typede objekter. Se <a href="/docs/concepts/" hreflang="en">grundbegreberne</a> for at læse om objektmodellen.</li>
+      <li><strong>Triggere styres af hændelser.</strong> En <code>trigger-runner</code> starter agenter efter cron-planer eller ved dataændringer. Arbejdet begynder, når et signal ændres, ikke kun når et menneske tilfældigvis beder om det.</li>
+      <li><strong>Agenter kører i isolerede sessioner.</strong> Køretidsmiljøet starter midlertidige, isolerede sandbox-miljøer med en coding-agent samt en browser-sidecar til webopgaver. Isolering er et designvalg, ikke noget, der først tilføjes bagefter som ekstra sikring. Se <a href="/docs/agents/" hreflang="en">agenter og sessioner</a>.</li>
+    </ul>
+    <p>Det sidste punkt er værd at fremhæve: MCP er protokollen, og sikkerheden ligger i sessionsmodellen. Protokollen afgør, <em>hvad en agent kan få adgang til</em>. Den isolerede session afgør, <em>hvor meget den kan påvirke, mens den arbejder</em>. Begge dele er centrale i et MCP-native design.</p>
+    <p>Der er en beslægtet grænse, som er værd at nævne, for her går teams ofte galt i byen. MCP er protokollaget, der bestemmer, <em>hvad en agent kan kalde</em>, altså de typede værktøjer og objekter, den når via forbindelsen. Det, en agent <em>indlæser og kører</em>, er en anden type byggesten: <a href="/docs/learn/agent-skills/" hreflang="en">agent skills</a> er genbrugelige funktionspakker, du skriver én gang. De gemmes som en mappe, som agenten indlæser i sin egen kontekst, når en opgave passer. Der kræves ikke et protokolkald, og de er ikke bundet til én model eller integration. Et værktøj kaldes via MCP. En skill indlæses i agenten. Begge dele er vigtige i et MCP-native design, men de er ikke det samme.</p>
+    <p>Se den tilhørende side om workspace i større skala for de fire kendetegn, altså hvordan »MCP-native« ser ud, når det gælder hele produktfladen, samt afklaringerne om markedsplads kontra kategori og AI21s »workspace-as-sandbox«: <a href="/docs/mcp-native-workspace/" hreflang="en">MCP-native workspace: en kategori, ikke en afkrydsningsboks</a>.</p>
+
+    <h2>Hvad får du ud af en åben protokol?</h2>
+    <p>Én server, enhver MCP-klient, værktøjer tilføjet én gang. Du skriver værktøjerne ind i én MCP-server, og enhver MCP-kompatibel klient kan kalde dem: brugerfladen i workspace, en agentsession, et editorprogram eller en chatapp. Tilføj et værktøj, så vises det for alle klienter på samme tid. Tilføj en klient, så får den adgang til alle værktøjerne uden en ny connector. <a href="/docs/mcp-tools/" hreflang="en">Oversigten over MCP-værktøjer</a> viser de verber, agenter kalder på hver objekttype.</p>
+    <p>Det er den tydeligste måde at se, hvad protokollen giver dig. Et lukket, leverandørhostet workspace kobler produktet til en specialbygget integration for hver klient. MCP-native vender det på hovedet: Aftalen er offentlig, så det at tilføje eller udskifte en klient kræver en konfigurationsændring i stedet for et platformsskifte. For et team, der vil kunne nå sine egne værktøjer fra flere klienter uden et connector-projekt, er det forskellen på et workspace og endnu en silo.</p>
+
+    <h2>Hvad er sammensættelig infrastruktur, og hvorfor er Maskin bygget ud fra den tilgang?</h2>
+    <p>I begyndelsen af 2026 <a href="/docs/composable-ai-agents-vs-ai-employees/" hreflang="en">delte markedet for agent-workspaces sig i to tydelige retninger</a>. Den ene er <strong>simulering af en hel virksomhed</strong>, altså produkter, der orkestrerer et organisationsdiagram af AI-medarbejdere med hver deres titel og budget, som open source-produktet <a href="/alternatives/paperclip/" hreflang="en">Paperclip</a> (omkring 95K GitHub-stjerner pr. 1. oktober 2026; Maskin har ikke kørt det i produktion og fremsætter derfor ingen påstande om dets pålidelighed). Den anden er <strong>sammensættelig infrastruktur</strong>, typede objekter, hændelsesbaserede triggere og små agenter, der starter, når data ændres, og som er sikre at køre i produktion. Maskin hører til i den sidste retning.</p>
+    <p>Maskin behandler arbejde som et flow, ikke som en enkelt prompt. En prompt producerer tekst. Et flow producerer et leveret, valideret resultat. I den sammensættelige model udfører hver agent en afgrænset, veldefineret opgave på typede objekter. Flowet afgrænses af en afslutningsbetingelse og godkendelsespunkter, hvor et menneske skal godkende. Læs mere om <a href="/da/hvad-er-et-agentisk-workspace/">hvad et agentisk workspace er</a> og <a href="/da/bet-baseret-produktplanlaegning/">produktplanlægning baseret på bets</a>.</p>
+    <p>Markedet understreger, hvorfor tidspunktet er vigtigt. Tracxn tæller omtrent 60 virksomheder inden for native AI-produktstyring, som har rejst omkring 500 mio. dollar over ti år og har én enhjørning. Markedet er ungt og formes hurtigt. Etablerede aktører satser på samme område: Atlassian åbnede sin Teamwork Graph som agentlag via Rovo og rapporterede, at 90%+ af deres enterprise cloud-kunder bruger det, samt en stigning på 7&times; i agentiske automatiseringer over seks måneder (Atlassian Team &rsquo;26, maj 2026). Notion lancerede Custom Agents og en Developer Platform i begyndelsen af 2026, og Linear udgav sin agent, der tager udgangspunkt i roadmap, kode og issues (TechCrunch, 13. maj 2026; Linear changelog, mar. 2026). Debatten handler ikke længere om, hvorvidt agenter hører hjemme i workspace. Den handler om, hvilken arkitektur der gør dem troværdige, og sammensættelig infrastruktur er svaret, der holder, når det møder produktion.</p>
+
+    <h2>Hvordan forbinder MCP-serveren agenter med din stak?</h2>
+    <p>MCP-serveren er den fælles integrationsflade. Det er den, der gør »MCP-native« til en praktisk fordel. I stedet for at vedligeholde en tilpasset connector til hvert værktøj stiller Maskin de værktøjer, teamet allerede bruger, til rådighed via protokollen. Dermed kan agenter arbejde med reelle data i stedet for skærmbilleder af dem. Se <a href="/docs/integrations/" hreflang="en">integrationer</a> for den aktuelle liste og <a href="/docs/mcp-tools/" hreflang="en">oversigten over MCP-værktøjer</a> for de verber, agenter kalder på hver objekttype:</p>
+    <ul>
+      <li><strong>Slack og Gmail</strong>, signaler vises som insights, mens samtalerne bliver, hvor de er.</li>
+      <li><strong>Linear og GitHub</strong>, kontekst fra arbejde og kode indgår i bets og opgaver, uden at teamet forlader de værktøjer, ingeniørerne allerede bruger.</li>
+      <li><strong>Intercom og HubSpot</strong>, kundesamtaler og kontaktkontekst indgår i produktbeslutninger.</li>
+      <li><strong>PostHog</strong>, produktanalyse vises som signaler, der kan starte et flow, når en måling ændrer sig.</li>
+    </ul>
+    <p>Resultatet er, at en agent ikke behøver særskilte tilladelser til hvert værktøj, fordi den kun handler via den ene typede aftale. Og fordi triggerne bygger på hændelser på den samme grundstruktur, kan en ændring i en hvilken som helst forbundet kilde, et udsving i PostHog, en supportsamtale i Intercom eller en push til en branch i GitHub, starte et flow uden at nogen beder om det. Hvis du vil forstå forskellen mellem forbindelsen og hentning af data, som dette design bygger på, gennemgår <a href="/da/mcp-vs-rag/">hvorfor MCP erstatter RAG til værktøjsadgang</a> forskellen mellem protokol og mekanisme i detaljer.</p>
+    <p>Den samme grundstruktur gælder for samlet teamhukommelse: <a href="/marketplace/knowledge-wiki/" hreflang="en">wikien findes ét sted, og agenter får adgang til den via MCP</a>. En coding-agent, en research-agent og en support-agent læser alle de samme sider under de samme godkendelsesregler, uden at nogen kopierer indhold mellem produkter.</p>
+
+    <h2>Hvordan giver sammensættelig infrastruktur determinisme, sikkerhed og skalerbarhed?</h2>
+    <p>Sammensættelighed er ikke en filosofi. Den giver tre konkrete egenskaber i produktion, som er vigtige for ethvert team, der lader agenter arbejde med reelle opgaver:</p>
+    <ul>
+      <li><strong>Determinisme.</strong> En hændelse starter en agent. Agenten handler. Resultatet er en tilstandsændring, du kan inspicere i objektmodellen og det hændelsesbaserede revisionsspor. Hver overgang registreres, så adfærden kan forklares og revideres i stedet for at være uigennemsigtig. Den samme grundstruktur understøtter <a href="/docs/agent-observability/" hreflang="en">tilgangen til agentovervågning, hvor workspace fungerer som trace</a>.</li>
+      <li><strong>Sikkerhed.</strong> Agenter kører i isolerede sandbox-sessioner, og menneskestyrede godkendelsespunkter afgrænser det lukkede flow. Protokollen bestemmer, hvad de kan få adgang til. Sandboxen bestemmer, hvor langt de kan gå. Se <a href="/docs/security/" hreflang="en">sikkerhed</a>.</li>
+      <li><strong>Skalerbarhed.</strong> Et lille team kan køre mange agenter, fordi hver agent har en afgrænset, veldefineret rolle på typede objekter. Arbejdet fordeles på mange afgrænsede flows i stedet for nogle få monolitiske agenter. Så undgår teamet at nå den grænse, hvor hver enkelt af en håndfuld agenter får så mange ansvarsområder, at det bliver svært at have tillid til dem.</li>
+    </ul>
+
+    <h2>Kom godt i gang</h2>
+    <p>Vælg et Flow fra <a href="/da/marketplace/">Marketplace</a>, for eksempel kundefeedback, markedssignaler, churn, tabte aftaler eller <a href="/marketplace/competitor-watch/" hreflang="en">konkurrentovervågning</a>, og forbind dine egne værktøjer én gang. Fordi integrationslaget er en offentlig protokol, betyder det at tilføje dit eget værktøj, at du skriver en MCP-server én gang i stedet for at bygge en specialtilpasset connector til hver klient. Kerneflowet, den typede objektmodel og det isolerede agentmiljø fungerer på samme måde på et hostet abonnement eller en instans, du selv driver. Udviklere, der vil køre det selv, kan følge <a href="/docs/get-started/self-hosted/" hreflang="en">guiden til udvikleropsætning</a>. Alle andre kan starte på et hostet abonnement og tilføje Flows fra markedspladsen.</p>
+
+    <h2>Ofte stillede spørgsmål</h2>
+    <h3>Skal jeg være MCP-ekspert for at bruge Maskin?</h3>
+    <p>Nej. MCP er den måde, workspace forbindes på under overfladen, ikke noget, du skal betjene til daglig. Din administrator forbinder de værktøjer, teamet allerede bruger, og vælger en model. Derefter arbejder agenterne via den fælles, typede backend. MCP-laget gør integrationen enkel. Det er det modsatte af et produkt, der kræver, at alle brugere kender protokollen. Hvis du senere vil tilføje et brugerdefineret værktøj, er det nyttigt at kende MCP, fordi én server gør værktøjet tilgængeligt for alle modeller.</p>
+    <h3>Hvilke modeller fungerer med Maskin?</h3>
+    <p>På hostede abonnementer vælger og kører Maskin modellen. Enterprise-teams kan bruge deres eget Claude-abonnement, deres egen nøgle eller et modelelement.</p>
+    <h3>Er MCP knyttet til én leverandør?</h3>
+    <p>Nej. MCP er en åben protokol, ikke en proprietær API. Enhver MCP-kompatibel klient kan oprette forbindelse til et Maskin-workspace, og enhver MCP-server kan føjes til det. Det er forskellen på et produkt, der bygger på en offentlig aftale, og et, der bygger på proprietære løsninger.</p>
+    <h3>Hvad er forskellen på MCP-native og blot at bruge MCP?</h3>
+    <p>MCP-native betyder, at produktet er bygget op omkring protokollen fra starten. Et produkt, der blot bruger MCP, føjer det til senere. Et produkt kan bruge MCP og stadig behandle det som en tilføjelse, altså én integration blandt flere, mens kernen bygger på proprietære løsninger. Et MCP-native produkt er fra starten bygget op omkring protokollen: agenter, værktøjer, triggere og den typede objektbackend forudsætter alle MCP som integrationsflade. For Maskin er det et bærende arkitekturvalg, ikke et funktionsflag. Det gør, at en instans, du selv driver, og muligheden for at flytte værktøjer hænger sammen i ét system.</p>
+    <h3>Er tilgangen med sammensættelig infrastruktur sikker at bruge i produktion?</h3>
+    <p>Det er den i højere grad end en simulering af en hel virksomhed, allerede i kraft af designet. Sammensættelighed giver direkte mulighed for inspektion: hver handling er en typet overgang mellem objekter i et hændelsesbaseret revisionsspor, agenter kører i isolerede sandbox-sessioner, og menneskestyrede godkendelsespunkter afgrænser flowet. Det betyder ikke, at der ingen risici er. Omkostninger og latenstid for LLM ved stor belastning samt den driftsmæssige kompleksitet ved orkestrering af sandbox-sessioner er reelle, uløste spørgsmål, som nævnes i arkitekturnoterne. Men fejlfladen er lille, afgrænset og kan revideres. Det er den egenskab, teams har brug for, før de sætter agenter til at udføre reelt arbejde.</p>
+
+    <div class="related">
+      <p class="related__title">Læs videre</p>
+      <div class="doc-cards">
+        <a class="doc-card" href="/da/hvad-er-et-agentisk-workspace/">
+          <div class="doc-card__title">Hvad er et agentisk workspace?</div>
+          <div class="doc-card__desc">Grundlaget, sådan deler mennesker og agenter ét lukket kredsløb.</div>
+          <div class="doc-card__arrow">Læs &rarr;</div>
+        </a>
+        <a class="doc-card" href="/docs/self-hosted-ai-workspace/" hreflang="en">
+          <div class="doc-card__title">Selvhostet AI-workspace</div>
+          <div class="doc-card__desc">Hvad du selv kan køre i dag, og hvor opsætningen stopper.</div>
+          <div class="doc-card__arrow">Læs &rarr;</div>
+        </a>
+        <a class="doc-card" href="/da/ai-vaerktoej-til-produktledelse/">
+          <div class="doc-card__title">AI-værktøj til produktstyring</div>
+          <div class="doc-card__desc">Derfor er den primære arbejdsenhed et bet, ikke en ticket.</div>
+          <div class="doc-card__arrow">Læs &rarr;</div>
+        </a>
+        <a class="doc-card" href="/docs/mcp-native-workspace/" hreflang="en">
+          <div class="doc-card__title">MCP-native workspace</div>
+          <div class="doc-card__desc">Kategorien et niveau højere, de fire kendetegn, der adskiller den fra en app med en MCP-integration.</div>
+          <div class="doc-card__arrow">Læs &rarr;</div>
+        </a>
+        <a class="doc-card" href="/docs/what-is-a-stateful-orchestration-substrate/" hreflang="en">
+          <div class="doc-card__title">Hvad er et stateful orkestreringslag?</div>
+          <div class="doc-card__desc">Derfor har stateless agenter brug for et fælles lager til at overdrage arbejde.</div>
+          <div class="doc-card__arrow">Læs &rarr;</div>
+        </a>
+      </div>
+    </div>
+    <div class="post-cta">
+      <h2>Forbind dine værktøjer via én protokol</h2>
+      <p>Maskin er open source under Apache 2.0 og har en guide til udvikleropsætning. Du kan også starte på et hostet abonnement. Vælg et Flow fra Marketplace, og forbind din stak én gang.</p>
+      <div class="post-cta__actions">
+        <a class="btn-primary" href="/docs/get-started/self-hosted/" hreflang="en">Læs guiden til udvikleropsætning</a>
+        <a class="btn-secondary" href="https://meshfirm.com/bookmagnus" target="_blank" rel="noopener">Book et opkald</a>
+      </div>
+    </div>

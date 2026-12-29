@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sådan bygger du et AI SDR-agentflow (MCP + Unipile) | Maskin</title>
+<meta name="description" content="Sådan bygger du et AI SDR-agentflow i Maskin med MCP + Unipile: signal, research, udkast, LinkedIn/e-mail, svarruting og afslutningsbetingelse.">
+
+<!-- Canonical -->
+<link rel="canonical" href="https://maskin.io/da/byg-en-ai-sdr-agent/">
+<link rel="alternate" hreflang="en" href="https://maskin.io/docs/how-to-build-ai-sdr-loop/">
+<link rel="alternate" hreflang="da" href="https://maskin.io/da/byg-en-ai-sdr-agent/">
+<link rel="alternate" hreflang="x-default" href="https://maskin.io/">
+
+<!-- Favicons -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0d0f13" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://maskin.io/da/byg-en-ai-sdr-agent/">
+<meta property="og:title" content="Sådan bygger du et AI SDR-agentflow i Maskin (MCP + Unipile, HITL-godkendelse af outbound)">
+<meta property="og:description" content="Guide til syv trin: signal, research, udkast, HITL-godkendelse, afsendelse via Unipile MCP, svarruting og afslutning. AI SDR-flowet som typede objekter på en delt graf. Ledsagende oversigt over alternativer til open source AI SDR.">
+<meta property="og:image" content="https://maskin.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="Maskin">
+<meta property="og:locale" content="da_DK">
+<meta property="article:published_time" content="2026-12-29T00:00:00Z">
+<meta property="article:modified_time" content="2026-12-29T00:00:00Z">
+
+<!-- Twitter / X Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@maskin_io">
+<meta name="twitter:title" content="Sådan bygger du et AI SDR-agentflow i Maskin (MCP + Unipile, HITL-godkendelse af outbound)">
+<meta name="twitter:description" content="Guide til syv trin: signal, research, udkast, HITL-godkendelse, afsendelse via Unipile MCP, svarruting og afslutning. AI SDR-flowet som typede objekter på en delt graf. Ledsagende oversigt over alternativer til open source AI SDR.">
+<meta name="twitter:image" content="https://maskin.io/og-image.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Newsreader:ital,wght@0,400;1,300;1,400;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="/docs/docs.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://maskin.io/docs/how-to-build-ai-sdr-loop/#post",
+      "headline": "Sådan bygger du et AI SDR-agentflow i Maskin (MCP + Unipile, HITL-godkendelse af outbound)",
+      "name": "Sådan bygger du et AI SDR-agentflow i Maskin",
+      "description": "Guide til syv trin, hvor du kører et AI SDR-agentflow i Maskins graf med typede objekter: signal, research, udkast, human-in-the-loop-godkendelse, afsendelse via en LinkedIn/e-mail-MCP (Unipile), svarruting og afslutningsbetingelse.",
+      "url": "https://maskin.io/da/byg-en-ai-sdr-agent/",
+      "inLanguage": "da",
+      "datePublished": "2026-12-29T00:00:00Z",
+      "dateModified": "2026-12-29T00:00:00Z",
+      "image": [
+        "https://maskin.io/og-image.png"
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "Maskin",
+        "url": "https://maskin.io/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Maskin",
+        "url": "https://maskin.io/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://maskin.io/icon-512.png"
+        }
+      },
+      "mainEntityOfPage": "https://maskin.io/da/byg-en-ai-sdr-agent/",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Maskin",
+        "url": "https://maskin.io/"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "AI SDR-agent"
+        },
+        {
+          "@type": "Thing",
+          "name": "AI SDR"
+        },
+        {
+          "@type": "Thing",
+          "name": "AI SDR-flow"
+        },
+        {
+          "@type": "Thing",
+          "name": "Human-in-the-loop-AI"
+        },
+        {
+          "@type": "Thing",
+          "name": "MCP"
+        },
+        {
+          "@type": "Thing",
+          "name": "Unipile"
+        }
+      ],
+      "keywords": "ai sdr-agent, ai sdr-flow, sådan bygger du ai sdr, mcp ai sdr, unipile mcp, hitl outbound, human in the loop salg"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Forside",
+          "item": "https://maskin.io/da/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sådan bygger du et AI SDR-agentflow i Maskin (MCP + Unipile, HITL-godkendelse af outbound)",
+          "item": "https://maskin.io/da/byg-en-ai-sdr-agent/"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "name": "Sådan bygger du et AI SDR-agentflow i Maskin",
+      "description": "Byg et AI SDR-flow, der virker, på Maskins graf med typede objekter i syv trin: signal, research, udkast, godkendelse, afsendelse, svarruting og afslutning. Brug MCP til afsenderleddet (Unipile til LinkedIn og e-mail), og kræv HITL-godkendelse af alle outbound-beskeder.",
+      "totalTime": "P1W",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Definér signalet",
+          "url": "https://maskin.io/docs/how-to-build-ai-sdr-loop/#step-1-define-the-signal",
+          "text": "Vælg én observerbar udløser for flowet: en ICP-egnet potentiel kunde, et jobskifte, en finansieringsrunde eller en konkurrents kunde, der viser aktivitet på kontoen. Registrér den som en workspace-udløser, der opretter et insight-objekt, når den aktiveres."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Kør researchtrinnet",
+          "url": "https://maskin.io/docs/how-to-build-ai-sdr-loop/#step-2-run-the-research-step",
+          "text": "Udløseren starter en agentsession, der beriger kontoen og kontakten, henter nylige offentlige signaler og skriver en hypotese om, hvorfor det er relevant nu, på insightet. Berigelses-MCP'er (Apollo, Clay, Tavily) kaldes fra sessionen. Resultater gemmes som typede metadata på objektet."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Skriv den første besked",
+          "url": "https://maskin.io/docs/how-to-build-ai-sdr-loop/#step-3-draft-the-first-touch-message",
+          "text": "Agenten skriver en outbound-besked, der er tilpasset researchen og afsenderens stemme, og opretter et opgaveobjekt med status=needs_approval, der er knyttet til insightet. Udkastet, den anvendte model og promptinput gemmes alle på opgaven."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Kræv menneskelig godkendelse",
+          "url": "https://maskin.io/docs/how-to-build-ai-sdr-loop/#step-4-gate-on-human-approval",
+          "text": "Opgavens status needs_approval udløser en afbrydelse til gennemgang hos den kontoansvarlige. Personen godkender, redigerer eller afviser. Ændringsraten (godkendelser med ændringer plus afvisninger divideret med antal udkast) måles over tid og følges. 0 % betyder rutinegodkendelser, og over 20 % betyder, at modellen ikke fungerer."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Send via en afsender-MCP (Unipile til LinkedIn eller et opvarmet e-maildomæne)",
+          "url": "https://maskin.io/docs/how-to-build-ai-sdr-loop/#step-5-send-via-a-sender-lane-mcp",
+          "text": "Når opgaven er godkendt, skifter den til sending, og agenten kalder afsender-MCP'en: Unipile til LinkedIn-DM'er, en e-mailudbyder (Postmark, Resend) til e-mail. Udbyderens svar og besked-id gemmes på opgaven, så svar kan knyttes til tråden."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
+          "name": "Rout svar som typede hændelser",
+          "url": "https://maskin.io/docs/how-to-build-ai-sdr-loop/#step-6-route-replies-as-typed-events",
+          "text": "Indgående svar registreres som hændelser på det overordnede insight og klassificeres: positivt (send til den kontoansvarlige som en mulig booket samtale), indvending (send tilbage til agenten til opfølgning), afmelding (respektér den, og undlad fremover at kontakte personen). Klassificeringen bruger samme modelruting som udkasttrinnet."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 7,
+          "name": "Angiv en afslutningsbetingelse",
+          "url": "https://maskin.io/docs/how-to-build-ai-sdr-loop/#step-7-set-a-close-condition",
+          "text": "Flowet afsluttes ved én af følgende hændelser: møde booket (succes), et tydeligt nej eller afmelding (stop), eller N kontaktforsøg uden svar (afslut). Resultatet skrives tilbage til insightet, så næste runde kan lære af det. Uden en afslutningsbetingelse bliver flowet en løbende omkostning."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Hvad er en AI SDR-agent?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En AI SDR-agent (sales development representative) er software, der udfører de gentagne dele af SDR-arbejdet: Den holder øje med købssignaler, undersøger potentielle kunder, skriver henvendelser og router svar. I modsætning til en fast sekvens (besked A på dag 1, besked B på dag 3) læser en agent, hvad der er sket med en potentiel kunde, og vælger næste trin. Den version, der fungerer i produktion, kræver, at et menneske godkender hver afsendelse: agenten skriver udkastet, og et menneske sender det."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hvordan bygger man en AI SDR-agent?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tilslut en afsenderkanal og et lager til tilstand til agentens runtime: Unipile via MCP til LinkedIn (eller et opvarmet e-maildomæne) og Maskins objektgraf til at gemme hver potentiel kundes tilstand. Byg derefter de syv trin på denne side: En udløser opretter et insight, en researchsession beriger det, agenten opretter en opgave i needs_approval, et menneske godkender, agenten sender via MCP, svar kommer tilbage som hændelser, og en skriftlig afslutningsbetingelse afslutter flowet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Findes der en open source AI SDR-agent?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ikke en, du finder på den første side med søgeresultater. Resultater for \"ai sdr\" er lister, der sammenligner SaaS med lukket kildekode. Der findes open source-projekter på GitHub, men de er endnu ikke nået frem i søgeresultaterne. Derfor bliver spørgsmålet ved med at dukke op. Maskin bruger Apache 2.0 og er MCP-native, så flowet på denne side kører på infrastruktur, du selv kontrollerer fra start til slut. Siden om open source AI SDR på https://maskin.io/alternatives/open-source-ai-sdr/ giver en kildebelagt oversigt over projekterne."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Har jeg virkelig brug for en menneskelig godkendelse af outbound?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, når outbound har betydning. Hvis en AI SDR ikke har en reel godkendelse, er problemet ikke en dårlig besked. Det er, at dit domæne ender på en blokeringsliste, fordi en enkelt regression i prompten sendte 500 beskeder med forkert tone til et segment. Human-on-the-loop med en målt ændringsrate er den operationelle forskel på et AI SDR-flow, der fungerer, og en demo. Når ændringsraten har stabiliseret sig i et sundt mellemleje, kan du stikprøvekontrollere godkendelserne (gennemgå 10 procent af udkastene i stedet for 100 procent). At sende uden gennemgang fra dag ét er sådan, OSS AI SDR'er får et dårligt ry, de ikke fortjener."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hvorfor bruge Unipile til afsenderleddet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Unipile samler LinkedIn, e-mail, WhatsApp og Slack bag én API og leverer en MCP-grænseflade. Det betyder, at outbound-afsenderen er et udskifteligt værktøjskald i stedet for fastkodet integration. For LinkedIn er alternativet specifikt en skrøbelig scrapingløsning eller at låse sig til en betalingsplatform. En API, der følger reglerne og er bygget til MCP, er forskellen på et SDR-flow, du kan stole på i produktion, og et, der ubemærket lader beskeder falde bort. E-mail kan gå gennem samme MCP eller gennem et opvarmet domæne via Postmark/Resend. Flowets form ændres ikke, kun værktøjet, som afsendelsestrinnet kalder."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hvordan adskiller det sig fra en AI SDR-SaaS med lukket kildekode?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Flowets form er den samme: signal, research, udkast, godkendelse, afsendelse, svar, afslutning. Maskin giver dig flowet som typede objekter på en delt graf, du ejer, med et revisionsspor, der er grafens egen historik. En AI SDR med lukket kildekode samler leveringsevne, prompttilpasning som en service og CRM-integration i en regning på 2.000-5.000 dollar om måneden. Når du kører flowet på Maskin, er du på OSS-siden af den forskel (omtrent 50-200 dollar om måneden i API-omkostninger), men dit team står selv for leveringsevne og afsenderens omdømme. Den ledsagende artikel om open source AI SDR giver en ærlig oversigt over de seks OSS AI SDR-projekter og hvad de hver især egner sig til."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hvor ligger flowet konkret i Maskin?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Som typede objekter og relationer. Signalet er et insight-objekt, der oprettes af en udløser. Udkastet er en opgave i needs_approval, der er knyttet til insightet. Afsendelsen er en ændring af opgaven til sending. Svaret er en hændelse på det overordnede insight. Resultatet skrives som en status på selve insightet. Det hele ligger på samme objektgraf som resten af dit workspace, så en agent kan gå fra insight til opgave, svar og resultat uden at forlade grundlaget. Et menneske kan gennemgå alle trin i flowet uden at åbne et separat værktøj."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hvilken model skal jeg bruge til at skrive udkast?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vælg den model, som dit team kan vurdere kvaliteten af. Kvaliteten af udkast afhænger mere af prompt og stemme end af rå modelkapacitet. En mellemklassemodel med en god prompt og afsenderens skrivestil som kontekst klarer sig bedre end en frontier-model med en generisk prompt. Fordi Maskin er MCP-native, er modelkaldet en workspace-konfiguration, ikke en kodeændring: Skift fra Anthropic til OpenAI uden at ændre flowets form. Brug ændringsraten som et ærligt evalueringsmål. Den rigtige model er den, der giver en sund ændringsrate i mellemlejet hos den person, der gennemgår udkastene, uanset placeringen på ranglisten."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hvordan hænger det sammen med sammenligningen af open source AI SDR?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Den ledsagende side (open source AI SDR: den ærlige oversigt) gennemgår de seks OSS AI SDR-projekter på GitHub i 2026, forskellen mellem 50-200 dollar om måneden og 2.000-5.000 dollar om måneden sammenlignet med lukket SaaS samt problemerne ved at køre outbound uden en reel godkendelse. Denne side viser, hvordan du konkret bygger det: Hvis du har accepteret flowtilgangen og vil køre den på din egen objektgraf, viser den, hvordan de syv trin sættes sammen i Maskin."
+          }
+        }
+      ],
+      "inLanguage": "da"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<nav class="docnav" id="docnav"><div class="wrap docnav__inner"><a class="docnav__logo" href="/da/"><svg width="26" height="26" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="80" height="80" rx="14" fill="#10131a"/><path d="M17 60 L17 20 L40 46 L63 20 L63 60" stroke="#ffffff" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter" fill="none"/></svg>Maskin</a><span class="docnav__spacer"></span><ul class="docnav__links"><li class="docnav__hide-sm"><a href="/da/">Forside</a></li><li><a href="/docs/" lang="en">Docs</a></li><li><a href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener" lang="en">GitHub</a></li><li class="docnav__cta-wrap"><a class="docnav__cta" href="/bookseb" target="_blank" rel="noopener" data-track="docs_book_meeting_click" data-position="nav">Book et møde</a></li><li><button class="theme-toggle" id="themeToggle" aria-label="Skift mellem lyst og mørkt tema" title="Skift mellem lyst og mørkt tema"><svg class="theme-toggle__sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><svg class="theme-toggle__moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button></li></ul></div></nav>
+
+<noscript><div class="wrap" style="padding:1rem 0"><a href="/da/">&larr; Forside</a> &middot; <a href="https://github.com/sindre-ai/maskin">GitHub</a></div></noscript>
+<div class="wrap doc-layout">
+<aside class="doc-sidebar" id="docsidebar"><nav class="doc-sidebar__group" aria-label="Dansk"><p class="doc-sidebar__title">Dansk</p><ul class="doc-sidebar__list"><li><a href="/da/">Maskin på dansk</a></li><li><a href="/da/hvad-er-en-ai-agent/">Hvad er en AI-agent?</a></li><li><a href="/da/ai-agenter/">AI-agenter</a></li><li><a href="/da/ai-automatisering/">AI-automatisering</a></li><li><a href="/da/konkurrentanalyse/">Konkurrentanalyse</a></li><li><a href="/da/taerskelvaerdier-udbud/">Tærskelværdier og udbud</a></li><li><a href="/da/ai-storskalaprojekter/">AI-storskalaprojekter</a></li><li><a href="/da/ai-vaerktoejer/">AI-værktøjer</a></li><li><a href="/da/saet-stroem/">Sæt strøm til din forretning</a></li><li><a href="/da/bogforing/">Få kvitteringer ind som udkast</a></li><li><a href="/da/producenter/">Leverandørovervågning for producenter</a></li><li><a href="/da/produktteams/">Produktindsigt for produktteams</a></li></ul></nav><nav class="doc-sidebar__group" aria-label="Dokumentation på dansk"><p class="doc-sidebar__title">Dokumentation på dansk</p><ul class="doc-sidebar__list"><li><a href="/da/hvad-er-maskin/">Hvad er Maskin?</a></li><li><a href="/da/hvad-er-et-agentisk-workspace/">Hvad er et agentisk workspace?</a></li><li><a href="/da/hvad-er-mcp-native/">Hvad er MCP-native?</a></li><li><a href="/da/digitale-medarbejdere/">Digitale medarbejdere</a></li><li><a href="/da/ansaet-en-ai-medarbejder/">Ansæt en AI-medarbejder</a></li><li><a href="/da/ai-vaerktoej-til-produktledelse/">AI-værktøj til produktledelse</a></li><li><a href="/da/bet-baseret-produktplanlaegning/">Bet-baseret produktplanlægning</a></li><li><a href="/da/bet-vs-backlog/">Bet eller backlog</a></li><li><a href="/da/claude-code-vs-cursor/">Claude Code vs Cursor</a></li><li><a href="/da/claude-code-vs-github-copilot/">Claude Code vs GitHub Copilot</a></li><li><a href="/da/mcp-vs-rag/">MCP vs RAG</a></li><li><a class="is-active" aria-current="page" href="/da/byg-en-ai-sdr-agent/">Byg en AI SDR-agent</a></li></ul></nav></aside>
+  <main class="doc-content">
+    <p class="doc-breadcrumb"><a href="/da/">Forside</a> / Sådan bygger du et AI SDR-flow</p>
+    <p class="eyebrow">Guide &middot; Salg og outbound</p>
+    <h1>Sådan bygger du et AI SDR-agentflow i Maskin (MCP + Unipile, HITL-godkendelse af outbound)</h1>
+<p class="lead"><strong>En AI SDR-agent er et flow, ikke et produkt.</strong> Syv gentagelige trin, signal, research, udkast, menneskelig godkendelse, afsendelse, svarruting og afslutning, kører på Maskins objektgraf med typede objekter. Afsenderleddet kaldes via MCP (Unipile til LinkedIn, en e-mailudbyder til e-mail), og et menneske godkender hver outbound-besked, indtil ændringsraten stabiliserer sig. Denne guide viser konkret, hvordan du bygger det. Den ærlige oversigt over OSS AI SDR-projekter og deres anvendelse findes i den ledsagende sammenligning, <a href="/alternatives/open-source-ai-sdr/" hreflang="en">Open source AI SDR: den ærlige oversigt</a>.</p>
+
+<div class="callout callout--muted">
+  <div class="callout__icon" aria-hidden="true">&#10003;</div>
+  <div class="callout__body"><strong>Vigtigste pointer</strong>
+    <ul style="margin:.5rem 0 0 1.1rem;color:var(--ink-2)">
+      <li><strong>Flowet er arbejdsenheden, ikke beskeden.</strong> Alle fejl i AI SDR, spøgelsesudkast, afsendelser uden besked og blokerede domæner, skyldes et ødelagt trin i flowet, ikke en dårlig model.</li>
+      <li><strong>Syv typede trin</strong>: signal &rarr; research &rarr; udkast &rarr; godkendelse &rarr; afsendelse &rarr; svarruting &rarr; afslutning. Hvert trin er en tilstandsovergang på et typet objekt, ikke en chatbesked.</li>
+      <li><strong>Menneskelig overvågning af outbound er et krav fra dag ét</strong>, og det ærlige måltal er <a href="/docs/learn/human-in-the-loop-ai/" hreflang="en">ændringsraten</a>: 0 % betyder rutinegodkendelser, over 20 % betyder, at modellen ikke fungerer, og reel HITL ligger i mellemlejet.</li>
+      <li><strong>MCP er afsenderleddet</strong>: Unipile til LinkedIn (og e-mail, WhatsApp og Slack via én API), Postmark/Resend til et opvarmet e-maildomæne. Skift udbyder uden at ændre flowet.</li>
+      <li><strong>Afslutningsbetingelser er afgørende.</strong> Et flow uden en skriftlig afslutningsbetingelse bliver en løbende omkostning. Hver afsendelse skal ende som møde booket (succes), tydeligt nej (stop) eller N kontaktforsøg uden svar (afslut).</li>
+      <li><strong>Læs også</strong>: Forskellen i omkostninger mellem OSS og løsninger med lukket kildekode, de seks reelle GitHub-projekter og argumenterne for flowets form findes i <a href="/alternatives/open-source-ai-sdr/" hreflang="en">Open source AI SDR</a>. Workspace-mønstret, flowet bygger på, findes i <a href="/docs/ambient-agent-workspace/" hreflang="en">Ambient agent-workspace</a>.</li>
+    </ul>
+  </div>
+</div>
+
+<h2 id="what-were-building">Det bygger du</h2>
+<p>Resultatet af denne guide er et AI SDR-flow, der virker. Det er hverken en chatbot eller et script, der sender alt, modellen skriver. Det kører på din egen Maskin-instans og sender rigtige beskeder via en rigtig afsenderkanal (Unipile til LinkedIn, et opvarmet e-maildomæne til e-mail). Et menneske godkender hver outbound-henvendelse, indtil ændringsraten har stabiliseret sig. Når flowet kører, kan du justere autonomien for hvert segment, stikprøvekontrollere godkendelser i stedet for at godkende hver besked og lade flowet køre løbende på udløsere. Den afgørende beslutning handler om flowets form, ikke modelvalget. Formen er de syv trin nedenfor.</p>
+<p>Hvert trin registreres som en tilstandsovergang på et typet objekt, insights, opgaver og hændelser, i workspace-grafen. Det er forskellen på et SDR-flow, du kan kontrollere, og et, der ligger i et chatvindue, ingen åbner igen. Hvis workspace-grafen er ny for dig, forklarer artiklen om <a href="/docs/ambient-agent-workspace/" hreflang="en">ambient agent-workspace</a>, hvorfor grafen er det femte mønster efter chat, og hvad du får i forhold til en kø med separate godkendelser.</p>
+
+<h2 id="prerequisites">Forudsætninger</h2>
+<ul>
+  <li>En kørende Maskin-instans (self-hostet under Apache 2.0 eller på en hostet plan, <a href="/docs/get-started/" hreflang="en">Kom i gang</a>).</li>
+  <li>En modelnøgle konfigureret i dit workspace (din egen adgang til Anthropic eller OpenAI, se <a href="/docs/llm/" hreflang="en">LLM og modeller</a>).</li>
+  <li>En Unipile-konto til LinkedIn-afsenderkanalen eller en Postmark/Resend-konto og et opvarmet e-maildomæne til e-mail.</li>
+  <li>En berigelsesudbyder, som din konto allerede bruger (Apollo, Clay eller Tavily er almindelige valg), tilsluttet som et MCP-værktøj, researchtrinnet kan kalde.</li>
+  <li>Et menneske, der står klar til godkendelse, indtil ændringsraten stabiliserer sig.</li>
+</ul>
+
+<h2 id="step-1-define-the-signal">Trin 1, Definér signalet</h2>
+<p>Vælg én observerbar hændelse, der starter flowet. »Alle potentielle kunder, der passer til vores ICP« er ikke et signal, men et ønske. Et signal er noget, en maskine kan se blive aktiveret. Konkrete eksempler: En konto føjes til en Clay-liste, en HubSpot-kontakt når en grænse for leadscore, en jobskiftehændelse fra LinkedIn registreres, eller en konkurrents kunde viser aktivitet på dit website i PostHog. Registrér hændelsen som en <a href="/docs/concepts/" hreflang="en">workspace-udløser</a>, der opretter et insight-objekt, når den aktiveres. Insightet indeholder rådata om signalet (kilde, tidsstempel, ID'er) og bliver ankeret for resten af flowet. Hvis signalet er en indgående formular eller en demoforespørgsel og ikke et outbound-match, så kør det først gennem <a href="/da/leadkvalificering/">flowet til kvalificering af leads</a>, så SDR-flowet kun starter på leads, et menneske har bekræftet.</p>
+<p>Et observerbart signal forhindrer <em>polling-loop-kaos</em>: fejlmønstret, hvor en ambient agent kører hvert 30. sekund og oversvømmer den, der gennemgår udkastene, med uopfordrede forslag. Brug tilstandsændringer som udløsere, ikke tid.</p>
+
+<h2 id="step-2-run-the-research-step">Trin 2, Kør researchtrinnet</h2>
+<p>Udløseren starter en agentsession for det nye insight. Sessionen beriger kontoen og kontakten, henter offentlige signaler fra de seneste 90 dage (finansiering, ansættelser, produktændringer og <a href="/marketplace/competitor-watch/" hreflang="en">konkurrenters bevægelser</a>) og skriver en hypotese om, <em>hvorfor netop nu</em>, i insightets metadata. Berigelses-MCP'er (Apollo, Clay, Tavily) er værktøjerne, sessionen kalder. Resultaterne bliver typede felter på objektet, ikke et afsnit i en chatlog.</p>
+<p>Det er vigtigt at skrive strukturerede resultater tilbage til objektet, fordi udkasttrinnet i trin 3 har brug for maskinlæsbare input for at skrive en besked, der faktisk henviser til researchen. En tekstblok er en prompt. Et typet felt er kontekst, agenten kan ræsonnere ud fra. Når du gemmer kilderne til berigelsen og tidsstemplerne på insightet, får du også et spor til compliance uden ekstra arbejde.</p>
+
+<h2 id="step-3-draft-the-first-touch-message">Trin 3, Skriv den første besked</h2>
+<p>Agenten skriver en outbound-besked, der er tilpasset researchen og afsenderens stemme. I Maskin opretter udkastet en opgave med <code>status=needs_approval</code>, knyttet til det overordnede insight via en typet relation. Opgaven indeholder beskedens tekst, den tiltænkte kanal (LinkedIn-DM eller e-mail), modtageren, den anvendte model og prompt samt de researchfelter, udkastet henviser til. Når promptinput gemmes på opgaven, bliver revisionssporet meningsfuldt. Hvis noget går galt med beskeden senere, kan du spore, hvorfor modellen skrev, som den gjorde.</p>
+<p>Det er oftest finjusteringen af stemmen, der får AI SDR-udkast til at fejle. En frontier-model med en generisk prompt skriver generiske udkast. En mellemklassemodel med afsenderens seneste tyve vellykkede åbningslinjer i prompten producerer beskeder, som den, der gennemgår dem, kan godkende uden ændringer. Gem afsenderens skriveprøver som et aktiv, som skriveagenten indsætter ved hver kørsel. Det er prompten som konfiguration, og det er noget, en AI SDR med lukket kildekode stille og roligt gør for dig til 2.000 dollar eller mere om måneden.</p>
+
+<h2 id="step-4-gate-on-human-approval">Trin 4, Kræv menneskelig godkendelse</h2>
+<p>Statussen <code>needs_approval</code> udløser en afbrydelse til gennemgang hos den kontoansvarlige. Personen godkender, redigerer og godkender eller afviser. Det er dette trin, der skiller en AI SDR, der virker, fra en demo. Hvis du springer det over, risikerer du hurtigst, at dit primære domæne havner på en blokeringsliste, fordi en enkelt regression i prompten sendte 500 beskeder med forkert tone til det forkerte segment.</p>
+<p>Hold øje med <em>ændringsraten</em>: Andelen af udkast, den, der gennemgår dem, redigerer eller afviser. Hvis den bliver ved med at være 0 %, er godkendelserne rutine (personen læser ikke beskederne, og én dårlig prompt kan skabe problemer). Hvis den bliver ved med at være over 20 %, fungerer modellen ikke (personen udfører modellens arbejde under et AI SDR-banner). Reel HITL ligger i mellemlejet og følges over tid. Artiklen <a href="/docs/learn/human-in-the-loop-ai/" hreflang="en">Human in the loop AI</a> gennemgår fejlmønstrene i detaljer. Kort fortalt gør menneskelig overvågning med en målt ændringsrate påstanden om »menneskelig gennemgang« reel i stedet for at være teater.</p>
+<p>Når ændringsraten for et segment har stabiliseret sig i et sundt mellemleje, kan du stikprøvekontrollere udkastene: Gennemgå 10 % i stedet for 100 %, sørg for, at stikprøven kan ses i revisionssporet, og øg andelen, hvis raten ændrer sig. Det er ikke en mulighed at sende uden gennemgang fra dag ét.</p>
+
+<h2 id="step-5-send-via-a-sender-lane-mcp">Trin 5, Send via en afsender-MCP (Unipile til LinkedIn eller et opvarmet e-maildomæne)</h2>
+<p>Når opgaven er godkendt, skifter den til <code>sending</code>, og agenten kalder afsender-MCP'en. Til LinkedIn bruges <strong>Unipile</strong>, en API, der følger reglerne og er bygget til MCP, og som giver adgang til LinkedIn (samt e-mail, WhatsApp og Slack) via én værktøjsgrænseflade. I et flow, der primært bruger e-mail, sendes beskeden via et opvarmet domæne gennem Postmark eller Resend. Begge dele kaldes via MCP, så flowets form ændrer sig ikke. Det er kun værktøjet, som afsendelsestrinnet kalder, der ændres. Skift udbyder med en konfigurationsændring i workspace, ikke en kodeændring.</p>
+<p>Udbyderens svar, besked-id, tråd-id og tidsstempel, gemmes på opgaven, så indgående svar kan knyttes til tråden i trin 6. Tavse fejl på dette trin kan du ikke rette op på: En afsendelse, der fejler uden en tilstandsændring, ser ud præcis som en besked, modtageren endnu ikke har åbnet. Hver afsendelse registreres som en typet hændelse på objektet, uanset om den lykkes eller fejler. Et flow, der er gået i stå, vises som en tilstand, ikke som tavshed.</p>
+<p>Leveringsevne og afsenderens omdømme er det arbejde, OSS lægger over på køberen: opvarmede domæner, administration af IP-puljer, DMARC/SPF-hygiejne og håndtering af afviste beskeder. Flowets form fritager dig ikke for det arbejde. En afsender-MCP, der følger reglerne, giver dig blot en overskuelig grænseflade at håndtere det igennem.</p>
+
+<h2 id="step-6-route-replies-as-typed-events">Trin 6, Rout svar som typede hændelser</h2>
+<p>Indgående svar kommer tilbage gennem den samme afsender-MCP (Unipile håndterer tråde med LinkedIn-DM'er og e-mailsvar; en e-mailudbyder sender e-mailsvar via webhooks). Hvert svar registreres som en hændelse på det overordnede insight og klassificeres i én af tre kategorier: <strong>positivt</strong> (send til den kontoansvarlige som en mulig booket samtale, og giv personen besked dér, hvor vedkommende arbejder), <strong>indvending</strong> (send tilbage til skriveagenten til næste opfølgning i sekvensen), <strong>afmelding</strong> (respektér den med det samme, føj personen til listen over dem, der ikke skal kontaktes, og afslut flowet som stoppet).</p>
+<p>Klassificeringen bruger samme model som udkasttrinnet, men med modtagerens historik på grafen i prompten. Det er gevinsten ved typede objekter: Klassifikatoren får den fulde kontekst uden ekstra integrationer. Gør afmeldingen til sin egen tilstandsovergang, ikke blot en etiket. Complianceområdet (CAN-SPAM, CCPA og databeskyttelsesreglerne) kan svigte ubemærket, hvis listen over personer, der ikke skal kontaktes, behandles som en eftertanke.</p>
+
+<h2 id="step-7-set-a-close-condition">Trin 7, Angiv en afslutningsbetingelse</h2>
+<p>Hvert flow skal have en defineret afslutningsbetingelse, ellers kører det for evigt, og du betaler for det. Tre typer dækker næsten alle tilfælde: <strong>møde booket</strong> (succes, flowet afsluttes som konverteret), <strong>tydeligt nej eller afmelding</strong> (stop, flowet afsluttes som undertrykt), <strong>N kontaktforsøg uden svar</strong> (afslut, flowet afsluttes som koldt, N er normalt 3-5 afhængigt af segmentet). Resultatet skrives tilbage til det overordnede insight. Et lukket flow med et registreret resultat er det, der giver næste runde noget at lære af.</p>
+<p>Et flow uden en afslutningsbetingelse er præcis det mønster, litteraturen om ambient agents advarer mod: En »spøgelsesgrænseflade«, der bliver ved med at køre, fordi ingen udtrykkeligt har stoppet den. Afslutningsbetingelsen gør et SDR-flow til afgrænset arbejde i stedet for en løbende omkostning.</p>
+
+<h2 id="operating-the-loop">Sådan bruger du flowet</h2>
+<p>Når de syv trin er sat sammen, kører flowet løbende på de udløsere, du definerede i trin 1. Tre driftsgreb er vigtige:</p>
+<ul>
+  <li><strong>Autonominiveauet for hvert segment.</strong> Ikke alle modtagergrupper kræver 100 % menneskelig godkendelse. Første henvendelse til en kold liste fra dag ét kræver det. Opfølgning på et positivt svar fra en kendt kontakt gør det sandsynligvis ikke. Angiv niveauet tydeligt på objektet i stedet for at lade det være underforstået i prompten.</li>
+  <li><strong>Ændringsraten som et ærligt evalueringsmål.</strong> Skift af model, ændringer af prompten og opdateringer af afsenderens stemme påvirker alle ændringsraten. Det er dit vurderingsgrundlag, ikke ranglisten.</li>
+  <li><strong>Andelen af resultater, der bliver til møder.</strong> Møder booket divideret med beskeder sendt, pr. segment og pr. uge. Det tal viser, om flowet faktisk skaber værdi for dit API-budget.</li>
+</ul>
+<p>Mønstret med workspace-grafen gør alle tre greb synlige uden ekstra værktøjer. Tilstanden ligger på objekterne, og revisionssporet er grafens egen historik. Hvis du kører flowet i stor skala (snesevis af parallelle flows og flere mennesker, der vurderer kvaliteten), gennemgår artiklen om <a href="/docs/ambient-agent-workspace/" hreflang="en">ambient agent-workspace</a> hele mønstret. Hvis du vil se omkostningerne ved OSS sammenlignet med løsninger med lukket kildekode og de seks reelle projekter på GitHub, kan du læse <a href="/alternatives/open-source-ai-sdr/" hreflang="en">Open source AI SDR</a>.</p>
+
+<h2 id="override-rate">Ændringsrate: Tallet, der viser, hvornår du kan lempe godkendelsen</h2>
+<p>Ændringsraten er andelen af udkast, den, der gennemgår dem, ikke sender som skrevet. Den måles på de seneste N udkast. Hver godkendelse på grafen er en hændelse, så du kan beregne raten ud fra opgavehistorikken i stedet for et separat dashboard. Følg tre tal pr. segment:</p>
+<ul>
+  <li><strong>Godkendelsesrate uden ændringer.</strong> Udkast, der godkendes uden ændringer i teksten, agenten skrev.</li>
+  <li><strong>Rate for redigering og godkendelse.</strong> Udkast, personen omformulerede inden godkendelse. Den redigerede version sendes, og det er værd at læse forskellen. Gentagne ændringer af samme formulering tyder på, at prompten bør rettes.</li>
+  <li><strong>Afvisningsrate.</strong> Udkast, der flyttes til status afvist med en kommentar. Skriveagenten kan læse sin egen afvisningshistorik ved næste kørsel. Sådan lærer flowet af afsenderens præferencer.</li>
+</ul>
+<p>De to fejlområder er dem, der beskrives i <a href="/docs/learn/human-in-the-loop-ai/" hreflang="en">Human in the loop AI</a>: En rate, der bliver ved med at være 0 %, betyder, at den, der gennemgår udkastene, er holdt op med at læse dem. En rate, der bliver ved med at være over 20 %, betyder, at modellen er problemet. Vælg din egen tærskel og måleperiode, før du går i gang (for eksempel »over 80 % godkendt uden ændringer blandt de seneste 200 udkast i et segment«), skriv det på flowet, og skift først derefter segmentet fra godkendelse af hvert udkast til stikprøvekontrol. Skift niveau ud fra tallet, ikke kalenderen, og gå tilbage, når raten ændrer sig. Agenter bør ikke godkende deres egne udkast. Kontrollér, at det er et menneske og ikke en agent, der godkender, så hver godkendelse har et navn.</p>
+
+<h2 id="common-failure-modes">Almindelige fejl, du skal holde øje med</h2>
+<ul>
+  <li><strong>Rutinegodkendelser.</strong> En ændringsrate på 0 % i en uge betyder, at personen ikke læser udkastene. Gennemfør en stikprøvekontrol, ellers kan den første dårlige prompt få problemerne til at brede sig.</li>
+  <li><strong>Afsendelser, der ikke kan ses.</strong> En afsendelsesfejl, der aldrig vises, ser ud som en modtager, der er langsom til at svare. Hver afsendelse registreres som en typet hændelse, uanset om den lykkes eller fejler, og opgaver, der er gået i stå, giver den kontoansvarlige besked.</li>
+  <li><strong>Stemmen ændrer sig.</strong> Skrivemodellen fungerer godt i to uger, men et skift af model eller prompt ændrer så langsomt stemmen. Gem afsenderens skriveprøver som et førsteklasses aktiv, udkasttrinnet indsætter, ikke som et afsnit i systemprompten, der bliver forældet.</li>
+  <li><strong>Afslutningsbetingelser mangler.</strong> Et flow uden en defineret afslutning er en løbende omkostning forklædt i hættetrøje. Hvert flow afsluttes med succes, stop eller afslutning, uden undtagelser.</li>
+  <li><strong>Afmelding som en løs etiket.</strong> Fravalg er en tilstandsovergang, ikke et tag. Hvis du overser det, indhenter complianceproblemet dig.</li>
+</ul>
+
+<h2 id="faq">Ofte stillede spørgsmål</h2>
+<h3>Hvad er en AI SDR-agent?</h3>
+<p>En AI SDR-agent (sales development representative) er software, der udfører de gentagne dele af SDR-arbejdet: Den holder øje med købssignaler, undersøger potentielle kunder, skriver henvendelser og router svar. I modsætning til en fast sekvens (besked A på dag 1, besked B på dag 3) læser en agent, hvad der er sket med en potentiel kunde, og vælger næste trin. Den version, der fungerer i produktion, kræver, at et menneske godkender hver afsendelse: agenten skriver udkastet, og et menneske sender det.</p>
+<h3>Hvordan bygger man en AI SDR-agent?</h3>
+<p>Tilslut en afsenderkanal og et lager til tilstand til agentens runtime: Unipile via MCP til LinkedIn (eller et opvarmet e-maildomæne) og Maskins objektgraf til at gemme hver potentiel kundes tilstand. Byg derefter de syv trin på denne side: En udløser opretter et insight, en researchsession beriger det, agenten opretter en opgave i <code>needs_approval</code>, et menneske godkender, agenten sender via MCP, svar kommer tilbage som hændelser, og en skriftlig afslutningsbetingelse afslutter flowet.</p>
+<h3>Findes der en open source AI SDR-agent?</h3>
+<p>Ikke en, du finder på den første side med søgeresultater. Resultater for »ai sdr« er lister, der sammenligner SaaS med lukket kildekode. Der findes open source-projekter på GitHub, men de er endnu ikke nået frem i søgeresultaterne. Derfor bliver spørgsmålet ved med at dukke op. Maskin bruger Apache 2.0 og er MCP-native, så flowet på denne side kører på infrastruktur, du selv kontrollerer fra start til slut. <a href="/alternatives/open-source-ai-sdr/" hreflang="en">Siden om open source AI SDR</a> giver en kildebelagt oversigt over projekterne.</p>
+<h3>Har jeg virkelig brug for en menneskelig godkendelse af outbound?</h3>
+<p>Ja, når outbound har betydning. Hvis en AI SDR ikke har en reel godkendelse, er problemet ikke en dårlig besked. Det er, at dit domæne ender på en blokeringsliste, fordi en enkelt regression i prompten sendte 500 beskeder med forkert tone til et segment. Menneskelig overvågning med en målt <a href="/docs/learn/human-in-the-loop-ai/" hreflang="en">ændringsrate</a> er den operationelle forskel på et AI SDR-flow, der fungerer, og en demo. Du kan stikprøvekontrollere godkendelserne (gennemgå 10 % af udkastene i stedet for 100 %), når ændringsraten har stabiliseret sig i et sundt mellemleje. Men at sende uden gennemgang fra dag ét er sådan, OSS AI SDR'er får et dårligt ry, de ikke fortjener.</p>
+<h3>Hvorfor bruge Unipile til afsenderleddet?</h3>
+<p>Unipile samler LinkedIn, e-mail, WhatsApp og Slack bag én API og leverer en MCP-grænseflade. Det betyder, at outbound-afsenderen er et udskifteligt værktøjskald i stedet for fastkodet integration. For LinkedIn er alternativet specifikt en skrøbelig scrapingløsning eller at låse sig til en betalingsplatform. En API, der følger reglerne og er bygget til MCP, er forskellen på et SDR-flow, du kan stole på i produktion, og et, der ubemærket lader beskeder falde bort. E-mail kan gå gennem samme MCP eller gennem et opvarmet domæne via Postmark/Resend. Flowets form ændres ikke, kun værktøjet, som afsendelsestrinnet kalder.</p>
+<h3>Hvordan adskiller det sig fra en AI SDR-SaaS med lukket kildekode?</h3>
+<p>Flowets form er den samme: signal, research, udkast, godkendelse, afsendelse, svar, afslutning. Maskin giver dig flowet som typede objekter på en delt graf, du ejer, med et revisionsspor, der er grafens egen historik. En AI SDR med lukket kildekode (11x, Artisan, Qualified, SalesForge, AiSDR) samler leveringsevne, prompttilpasning som en service og CRM-integration i en regning på 2.000-5.000 dollar om måneden. Når du kører flowet på Maskin, er du på OSS-siden af den forskel (omtrent 50-200 dollar om måneden i API-omkostninger), men dit team står selv for leveringsevne og afsenderens omdømme. Den ledsagende artikel, <a href="/alternatives/open-source-ai-sdr/" hreflang="en">Open source AI SDR</a>, giver en ærlig oversigt over de seks OSS AI SDR-projekter og hvad de hver især egner sig til.</p>
+<h3>Hvor ligger flowet konkret i Maskin?</h3>
+<p>Som typede objekter og relationer. Signalet er et insight-objekt, der oprettes af en udløser. Udkastet er en opgave i <code>needs_approval</code>, der er knyttet til insightet. Afsendelsen er en ændring af opgaven til <code>sending</code>. Svaret er en hændelse på det overordnede insight. Resultatet skrives som en status på selve insightet. Det hele ligger på samme objektgraf som resten af dit workspace, så en agent kan gå fra insight til opgave, svar og resultat uden at forlade grundlaget. Et menneske kan gennemgå alle trin i flowet uden at åbne et separat værktøj. Siden <a href="/docs/concepts/" hreflang="en">Grundbegreber</a> indeholder en komplet reference til objektmodellen.</p>
+<h3>Hvilken model skal jeg bruge til at skrive udkast?</h3>
+<p>Vælg den model, som dit team kan vurdere kvaliteten af. Kvaliteten af udkast afhænger mere af prompt og stemme end af rå modelkapacitet. En mellemklassemodel med en god prompt og afsenderens skriveprøver som kontekst klarer sig bedre end en frontier-model med en generisk prompt. Fordi Maskin er <a href="/da/hvad-er-mcp-native/">MCP-native</a>, er modelkaldet en workspace-konfiguration, ikke en kodeændring: Skift fra Anthropic til OpenAI uden at ændre flowets form. Brug ændringsraten som et ærligt evalueringsmål. Den rigtige model er den, der giver en sund ændringsrate i mellemlejet hos den, der gennemgår udkastene, uanset placeringen på ranglisten.</p>
+<h3>Hvordan hænger det sammen med sammenligningen af open source AI SDR?</h3>
+<p>Den ledsagende side, <a href="/alternatives/open-source-ai-sdr/" hreflang="en">Open source AI SDR: den ærlige oversigt</a>, gennemgår de seks OSS AI SDR-projekter på GitHub i 2026 (MatthewDailey/open-sdr, OpenOutreach, ZeroGTM, Signal, personizeai/revenue-os, kandksolvefast/ai-sdr-agent), forskellen mellem 50-200 dollar om måneden og 2.000-5.000 dollar om måneden sammenlignet med SaaS med lukket kildekode samt problemerne ved at køre outbound uden en reel godkendelse. Denne side viser, hvordan du konkret bygger det: Hvis du har accepteret flowtilgangen og vil køre den på din egen objektgraf, viser den, hvordan de syv trin sættes sammen i Maskin.</p>
+
+    <div class="related">
+      <p class="related__title">Læs videre</p>
+      <div class="doc-cards">
+        <a class="doc-card" href="/alternatives/open-source-ai-sdr/" hreflang="en">
+          <div class="doc-card__title">Open source AI SDR</div>
+          <div class="doc-card__desc">Den ærlige oversigt over de seks OSS AI SDR-projekter og forskellen mellem OSS og løsninger med lukket kildekode.</div>
+          <div class="doc-card__arrow">Læs &rarr;</div>
+        </a>
+        <a class="doc-card" href="/docs/ambient-agent-workspace/" hreflang="en">
+          <div class="doc-card__title">Ambient agent-workspace</div>
+          <div class="doc-card__desc">Mønstret med workspace-grafen, flowet kører på: tilstand, ikke et chatvindue.</div>
+          <div class="doc-card__arrow">Læs &rarr;</div>
+        </a>
+        <a class="doc-card" href="/docs/learn/human-in-the-loop-ai/" hreflang="en">
+          <div class="doc-card__title">Human in the loop AI</div>
+          <div class="doc-card__desc">Ændringsraten er det ærlige mål for, om godkendelsen fungerer.</div>
+          <div class="doc-card__arrow">Læs &rarr;</div>
+        </a>
+      </div>
+    </div>
+    <div class="post-cta">
+      <h2>Kør flowet på din egen objektgraf</h2>
+      <p>En AI SDR er et flow, ikke et produkt. Hvis du vil have flowet, signal, research, udkast, menneskelig godkendelse, afsendelse, svar og afslutning, som typede objekter, du kan kontrollere fra start til slut, på din egen afsenderkanal, er Maskin bygget til det. Open source under Apache 2.0. Tekniske teams kan køre det på deres egen infrastruktur eller starte på en hostet plan.</p>
+      <div class="post-cta__actions">
+        <a class="btn-primary" href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener">Self-host på GitHub</a>
+        <a class="btn-secondary" href="https://meshfirm.com/bookmagnus" target="_blank" rel="noopener">Book et møde</a>
+      </div>
+    </div>
+  
+</main>
+</div>
+
+<script src="/docs/docs.js"></script>
+</body>
+</html>

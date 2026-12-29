@@ -1,0 +1,295 @@
+@@ meta
+title: Claude Code vs GitHub Copilot: vælg efter opgave, og saml beslutninger ét sted | Maskin
+canonical: https://maskin.io/da/claude-code-vs-github-copilot/
+description: Sammenligning af Claude Code og GitHub Copilot ud fra leverandørernes egne docs. Sådan vælger du efter opgave, bruger begge og samler teamets beslutninger ét sted.
+og:type: article
+og:title: Claude Code vs GitHub Copilot: vælg efter opgave, og saml beslutninger ét sted
+og:description: Claude Code starter i terminalen, Copilot i editoren og på GitHub. Vælg efter opgaven, test begge på dit eget repo, og saml beslutninger ét sted, hvis teamet bruger begge.
+og:image: https://maskin.io/og-image-claude-code-vs-github-copilot.png
+article:published_time: 2026-12-29T00:00:00Z
+article:modified_time: 2026-12-29T00:00:00Z
+robots: noindex, follow
+nav_title: Claude Code vs GitHub Copilot
+order: 10
+keyword: claude code vs github copilot
+@@ jsonld 0
+
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://maskin.io/docs/claude-code-vs-github-copilot/#post",
+      "headline": "Claude Code vs GitHub Copilot: vælg efter opgave, og saml beslutninger ét sted",
+      "name": "Claude Code vs GitHub Copilot: vælg efter opgave, og saml beslutninger ét sted",
+      "description": "Sammenligning af Claude Code og GitHub Copilot ud fra leverandørernes egne docs. Sådan vælger du efter opgave, bruger begge og samler teamets beslutninger ét sted.",
+      "url": "https://maskin.io/da/claude-code-vs-github-copilot/",
+      "inLanguage": "da",
+      "datePublished": "2026-12-29T00:00:00Z",
+      "dateModified": "2026-12-29T00:00:00Z",
+      "image": [
+        "https://maskin.io/og-image-claude-code-vs-github-copilot.png"
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "Maskin",
+        "url": "https://maskin.io/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Maskin",
+        "url": "https://maskin.io/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://maskin.io/icon-512.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://maskin.io/da/claude-code-vs-github-copilot/"
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Maskin",
+        "url": "https://maskin.io/"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Claude Code"
+        },
+        {
+          "@type": "Thing",
+          "name": "GitHub Copilot"
+        },
+        {
+          "@type": "Thing",
+          "name": "AGENTS.md"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Forside",
+          "item": "https://maskin.io/da/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Claude Code vs GitHub Copilot: vælg efter opgave, og saml beslutninger ét sted",
+          "item": "https://maskin.io/da/claude-code-vs-github-copilot/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Hvad er bedst, Claude Code eller GitHub Copilot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ingen af dem er bedst til alle opgaver, og ingen leverandørs dokumentation giver dig en score for din kode. Claude Code er én agent, der starter i terminalen. Copilot er en produktfamilie, der starter i din editor og på GitHub. Vælg ud fra, hvor arbejdet starter, hvilken konto du allerede betaler for, hvilke editorer teamet bruger, og en test med tre opgaver på dine egne merged pull requests."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Er Claude Code bedre end GitHub Copilot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Det kan Maskin ikke sige, og denne side viser ingen benchmark, fordi resultatet afhænger af din kode, dine prompts og modelversionerne på dagen. Begge læser projektinstruktioner, forbinder til værktøjer via MCP og kan køre uden opsyn. Hvis du foretrækker en terminal eller en editor, er det en bedre grund end en rangliste."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kan man bruge Claude Code og GitHub Copilot sammen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Teams bruger begge side om side, og GitHubs side om tredjepartsagenter nævner Anthropics Claude-agent som en agent, du kan køre med et betalt Copilot-abonnement. De praktiske problemer er to sæt instruktioner, to sæt sikkerhedsregler og to historikker. Brug én fælles AGENTS.md, og gem beslutninger i en registrering, der ligger uden for begge."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Læser Claude Code og Copilot den samme instruktionsfil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ikke som standard. Copilot læser .github/copilot-instructions.md, instruktionsfiler for bestemte stier, AGENTS.md samt CLAUDE.md eller GEMINI.md i roden af repoet. Claude Code læser CLAUDE.md og læser kun AGENTS.md, hvis der ikke findes en CLAUDE.md. Hvis du vil dele én fil, skal du skrive en AGENTS.md og lade din CLAUDE.md importere den. Test det derefter i den Copilot-funktion, du bruger."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Claude Code vs Copilot CLI: Hvad er forskellen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Begge kører i en terminal, tager imod en prompt med -p og forbinder til MCP-servere. Claude Code er Anthropics agent og kører Claude-modeller. GitHubs side siger, at Copilot CLI kan skifte model med /model, hente pull requests, oprette issues og administrere workflows fra terminalen samt bruge brugerdefinerede udbydere, herunder Anthropic. GitHub siger, at alle Copilot-abonnementer omfatter CLI."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hvad er billigst, Claude Code eller GitHub Copilot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Det afhænger af dit abonnement og dit forbrug. Begge leverandører ændrer ofte abonnementer, modeller og forbrugspuljer. Claude Code kræver et Claude-abonnement, en Anthropic Console-konto eller en understøttet cloududbyder. Copilot fås i flere abonnementer, herunder Free, Pro, Pro+, Business og Enterprise. GitHub siger, at deres agenter bruger GitHub Actions-minutter og AI-kreditter. Sammenlign de aktuelle prissider med dit eget forbrug."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Har Claude Code og Copilot forbrugsgrænser?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Begge er begrænset af det abonnement eller den konto, du logger ind med. Siden viser ingen forbrugstal, fordi grænserne ofte ændres, og de sider, Maskin har læst, ikke angiver ét tal, der gælder for alle. GitHub dokumenterer sessionsgrænser for Copilots cloud-agent: 59 minutter pr. session, én pull request pr. opgave og ét repo. Hvis en grænse blokerer en lang opgave, kan det være en grund til, at teams ender med at bruge begge, og en grund til at registrere, hvilken konto der blev brugt til opgaven."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kører Maskin GitHub Copilot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nej. Maskin kører agentsessioner via Claude Code CLI eller Codex CLI. Denne side sammenligner med Copilot, fordi mange teams bruger det sammen med Claude Code, og argumentet om at samle beslutninger ét sted gælder, uanset hvilken agent der udfører arbejdet. Book et møde for at tale om, hvordan teamet kan samle beslutninger fra forskellige coding agents ét sted."
+          }
+        }
+      ],
+      "inLanguage": "da"
+    }
+  ]
+}
+
+@@ body
+    <p class="doc-breadcrumb"><a href="/da/">Forside</a> / Claude Code vs GitHub Copilot</p>
+    <p class="eyebrow">Artikel &middot; Sammenligning</p>
+    <h1>Claude Code vs GitHub Copilot: vælg efter opgave, og saml beslutninger ét sted</h1>
+<p class="lead">Valget mellem Claude Code og GitHub Copilot afhænger af, hvor du starter: Claude Code er Anthropics coding agent og starter i terminalen, mens Copilot er GitHubs suite med forslag i editoren, chat, agent mode, en cloud-agent, der åbner pull requests, og en CLI. Vælg ud fra den konto, du allerede betaler for, og test derefter begge på dit eget repo.</p>
+<p><a href="https://calendar.app.google/r4v9xQp9S2p3TVFq5" data-track="docs_book_meeting_click" data-position="top">Book et møde</a>, hvis teamet allerede bruger coding agents, og du vil have ét sted til beslutninger, ansvarlige og resultater. Du kan læse mere på siden om <a href="/da/produktteams/">produktteams</a>.</p>
+<p><em>Artiklen bygger på Anthropics <a href="https://code.claude.com/docs/en/overview" rel="noopener">Claude Code-dokumentation</a> og GitHubs Copilot-dokumentation pr. 2026-10-26. Begge produkter ændrer sig ofte, så tjek leverandørernes sider, før du stoler på en detalje. Denne side viser ingen priser, forbrugsgrænser eller benchmarkresultater. Ingen af leverandørerne giver dig et tal, der gælder for din kode, og abonnementer ændrer sig for hurtigt til en tabel her.</em></p>
+<div class="callout callout--muted"><div class="callout__icon" aria-hidden="true">&#10003;</div><div class="callout__body"><strong>Vigtigste pointer</strong><ul style="margin:.5rem 0 0 1.1rem;color:var(--ink-2)">
+<li><strong>Det er ikke den samme type produkt.</strong> Claude Code er én agent, der kører på flere platforme. Copilot er en produktfamilie: forslag i editoren, chat, agent mode i IDE'en, en cloud-agent på GitHub, en CLI og code review. De fleste svar på spørgsmålet om, hvad der er bedst, sammenligner én del af Copilot med Claude Code og overser resten.</li>
+<li><strong>Arbejdet starter forskellige steder.</strong> Claude Code starter i terminalen og kan også køre i VS Code, JetBrains, en desktop-app og på web. Copilot starter i editoren og på GitHub, hvor du kan tildele arbejde fra en issue eller en pull request.</li>
+<li><strong>Der er stort overlap.</strong> Begge læser projektinstruktioner, forbinder til værktøjer via MCP, understøtter skills og hooks og kan køre uden interaktion fra kommandolinjen.</li>
+<li><strong>Du behøver ikke vælge én.</strong> GitHub dokumenterer Claude som en tredjepartsagent, der kører med et betalt Copilot-abonnement og ifølge abonnementsoversigten er i offentlig forhåndsvisning.</li>
+<li><strong>Ingen af dem er teamets registrering af arbejdet.</strong> Hvad der blev besluttet, hvem der havde ansvaret, og om det virkede, skal gemmes et andet sted.</li>
+</ul></div></div>
+<figure style="margin:1.5rem 0">
+  <img src="/og-image-claude-code-vs-github-copilot.png" width="1200" height="630" alt="To bokse, Claude Code (terminal først, CLAUDE.md) og GitHub Copilot (editor og GitHub først, AGENTS.md), fører begge til én fælles registrering med en ansvarlig, en beslutning med begrundelse og et succeskriterium." style="width:100%;height:auto;border-radius:10px;border:1px solid var(--rule)" loading="lazy">
+  <figcaption style="font-size:.85rem;color:var(--ink-3);margin-top:.5rem">En terminalagent og en editoragent kan stadig skrive til den samme registrering.</figcaption>
+</figure>
+<h2>Claude Code vs GitHub Copilot kort fortalt</h2>
+<p>Denne tabel holder sig til det, leverandørernes egne sider oplyser. "Ikke oplyst" betyder, at den side, Maskin læste, ikke nævner det, ikke at funktionen mangler.</p>
+<div class="doc-table-wrap"><table class="doc-table">
+<thead><tr><th></th><th>Claude Code</th><th>GitHub Copilot</th></tr></thead>
+<tbody>
+<tr><td>Udvikler</td><td>Anthropic</td><td>GitHub</td></tr>
+<tr><td>Udgangspunkt</td><td>Terminal</td><td>Din editor og GitHub</td></tr>
+<tr><td>Andre steder, det kører</td><td>VS Code, JetBrains, desktop-app, web og mobil</td><td>Visual Studio Code, Visual Studio, JetBrains IDEs, Xcode, Eclipse, Vim og Neovim, Azure Data Studio samt en CLI og GitHub.com</td></tr>
+<tr><td>Log ind</td><td>Claude-abonnement eller Anthropic Console-konto. Terminalens CLI, VS Code og JetBrains understøtter også tredjepartsudbydere</td><td>GitHub-konto med et Copilot-abonnement. GitHubs abonnementsoversigt nævner syv, herunder Free, Pro, Pro+, Business og Enterprise</td></tr>
+<tr><td>Modeller</td><td>Claude-modeller fra Anthropic eller en understøttet cloududbyder</td><td>Copilot CLI skifter model med <code>/model</code> og accepterer brugerdefinerede udbydere, herunder OpenAI-kompatible, Azure OpenAI og Anthropic-endpoints</td></tr>
+<tr><td>Projektinstruktioner</td><td>CLAUDE.md. Læser AGENTS.md, hvis der ikke findes en CLAUDE.md</td><td><code>.github/copilot-instructions.md</code>, <code>.instructions.md</code>-filer for bestemte stier, AGENTS.md samt CLAUDE.md eller GEMINI.md i roden af repoet</td></tr>
+<tr><td>Ikke-interaktiv tilstand</td><td><code>claude -p</code></td><td><code>copilot -p</code></td></tr>
+<tr><td>Cloud-kørsler og kørsel uden opsyn</td><td>Claude Code på web; planlagte cloud-opgaver; GitHub Actions</td><td>Copilots cloud-agent i et midlertidigt miljø, startet fra agentpanelet, chat, issues eller pull requests</td></tr>
+<tr><td>Udvidelser</td><td>Skills, hooks, MCP, subagents, Agent SDK</td><td>MCP, brugerdefinerede instruktioner, brugerdefinerede agenter, skills og hooks</td></tr>
+<tr><td>Code review</td><td>GitHub Code Review for pull requests</td><td>Copilot code review</td></tr>
+</tbody>
+</table></div>
+<p>Kolonnen for Claude Code bygger på Anthropics sider om <a href="https://code.claude.com/docs/en/overview" rel="noopener">overblik</a> og <a href="https://code.claude.com/docs/en/memory" rel="noopener">hukommelse</a>. Copilot-kolonnen bygger på GitHubs sider om <a href="https://docs.github.com/en/copilot/get-started/what-is-github-copilot" rel="noopener">Copilot</a>, <a href="https://docs.github.com/en/copilot/concepts/agents/about-copilot-cli" rel="noopener">CLI</a>, <a href="https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent" rel="noopener">cloud-agenten</a>, <a href="https://docs.github.com/en/copilot/how-tos/configure-custom-instructions/add-repository-instructions" rel="noopener">instruktioner til repoet</a> og <a href="https://docs.github.com/en/copilot/get-started/plans" rel="noopener">abonnementer</a>. Her betyder "Copilot" hele produktfamilien. GitHubs egen oversigt viser, hvilke instruktionsfiler de enkelte Copilot-funktioner læser, men Maskin har ikke bekræftet alle kombinationer.</p>
+<h2>Sådan vælger du mellem Claude Code og Copilot efter opgave</h2>
+<p>De fleste sider besvarer spørgsmålet om, hvad der er bedst, med en score. Det spørgsmål, der afgør din arbejdsuge, er mere konkret: Hvilket værktøj passer til opgaven foran dig, når du tager højde for det, du allerede har? Gå de fem tjek igennem i rækkefølge, og stop, når et af dem afgør valget.</p>
+<ol>
+<li><strong>Hvor starter arbejdet?</strong> Hvis det starter som en GitHub-issue og skal ende som en pull request, er Copilots cloud-agent lavet til det: Du kan tildele den arbejde fra en issue, en pull request, agentpanelet eller chat, og den arbejder i et midlertidigt miljø. Hvis arbejdet starter i terminalen, eller du vil flytte en session mellem terminal, desktop og telefon, er Claude Code lavet til det. Begge kan også bruges omvendt, så dette er et udgangspunkt, ikke en fast grænse.</li>
+<li><strong>Hvilken konto betaler du allerede for?</strong> Et team med Copilot Business eller Enterprise har allerede Copilot. Et team med et Claude-abonnement har allerede Claude Code. GitHubs abonnementsoversigt siger, at alle Copilot-abonnementer omfatter Copilot CLI. Det betyder, at hvis du føjer Copilot til et Claude-team, skal du tilføje en konto, ikke gennemføre en indkøbsproces. Kør det andet værktøj i én måned, ikke ét år.</li>
+<li><strong>Hvilken editor bruger folk på teamet?</strong> Copilot har Visual Studio, JetBrains IDEs, Xcode, Eclipse og Vim eller Neovim på listen over understøttede editorer, ligesom VS Code. Claude Code nævner VS Code, JetBrains og sin egen desktop-app. Hvis en stor del af teamet bruger Xcode eller Visual Studio, så tjek Claude Code, før du beslutter dig.</li>
+<li><strong>Hvilke modeller og udbydere skal I bruge?</strong> Claude Code kører Claude-modeller. Copilot CLI lader dig skifte model og forbinde til andre udbydere, og GitHubs side om tredjepartsagenter siger, at Claude- og Codex-agenter kan køre med et betalt Copilot-abonnement. Hvis sikkerhedsteamet har godkendt én udbyder, kan det tjek alene afgøre valget.</li>
+<li><strong>Skal arbejdet køre, mens ingen holder øje?</strong> Begge har en ikke-interaktiv tilstand til scripts og CI (<code>claude -p</code> og <code>copilot -p</code>) og en cloud-mulighed. GitHub dokumenterer grænser for cloud-agenten: højst 59 minutters kørsel pr. session, én branch ad gangen, én pull request pr. opgave og ét repo. Læs de tilsvarende grænser for den måde, du vil køre Claude Code i cloud på, før du sammenligner.</li>
+</ol>
+<p>Hvis ingen af de fem punkter afgør valget, vælger du ud fra kvaliteten af resultaterne. Det eneste, der tæller som belæg, er dine egne test.</p>
+<h3>En test på dit eget repo</h3>
+<p>Direkte sammenligninger på resultatsider bruger andres kode og modelversioner, der siden er ændret. Du kan få et mere brugbart svar på en eftermiddag.</p>
+<ol>
+<li><strong>Vælg tre merged pull requests.</strong> Én lille fejlrettelse, én funktion, der ændrede flere filer, og én refaktorering. Du har allerede den reviewede og godkendte diff for hver.</li>
+<li><strong>Start hvert værktøj fra committen før merge.</strong> Giv begge den samme tickettekst og den samme instruktionsfil, så agenten er den eneste variabel. Notér, hvilken model hver kørsel brugte, fordi du kan skifte model i Copilot.</li>
+<li><strong>Vurder de samme fem ting for hver kørsel:</strong> Består testene? Hvor stor er diffen sammenlignet med den merged version? Hvad vil en reviewer påpege? Hvor længe ventede du? Hvor mange gange måtte du gribe ind?</li>
+<li><strong>Registrer resultatet som en beslutning.</strong> Skriv ned, hvilket værktøj du valgte til hvilke opgaver, og hvorfor. Om tre måneder er det den sætning, teamet vil have brug for.</li>
+</ol>
+<p>Dette er Maskins metode, ikke en måling. Maskin har ikke benchmarktestet værktøjerne mod hinanden og fremsætter ingen påstand om, hvilket der skriver bedre kode.</p>
+<h2>Kan du bruge Claude Code og Copilot sammen?</h2>
+<p>Ja, på to måder. Side om side bruger nogle Copilot i editoren, mens andre kører Claude Code, og en automatiseret opgave kører på den konto, der har plads. Indlejret siger GitHubs side om tredjepartsagenter, at Anthropics Claude-agent, som drives af Claude Agent SDK, kan køre med et eksisterende betalt Copilot-abonnement og startes fra fanen Agents, en issue eller en kommentar på en pull request. Siden siger, at agenterne bruger GitHub Actions-minutter og AI-kreditter. Abonnementsoversigten markerer tredjepartsagenter som en offentlig forhåndsvisning, der ikke er tilgængelig med Free- eller Student-abonnementerne. Tjek derfor den aktuelle status, før du bygger videre på det.</p>
+<p>Uanset hvad støder teamet på de samme problemer:</p>
+<p><strong>1. Instruktionerne glider fra hinanden.</strong> Copilot læser <code>.github/copilot-instructions.md</code>, instruktionsfiler for bestemte stier, AGENTS.md samt CLAUDE.md eller GEMINI.md i roden af repoet. Claude Code læser CLAUDE.md og læser ifølge Anthropics side om hukommelse kun AGENTS.md, hvis der ikke findes en CLAUDE.md. Et repo med en Copilot-instruktionsfil og en CLAUDE.md giver hvert værktøj forskellige instruktioner. Den enkleste løsning er én AGENTS.md, som din CLAUDE.md importerer. Siden om <a href="/docs/claude-md-vs-agents-md/" hreflang="en">CLAUDE.md vs AGENTS.md</a> gennemgår fordele og ulemper. Maskin kunne ikke bekræfte, hvilke Copilot-funktioner der følger hver fil, så test den funktion, du bruger.</p>
+<p><strong>2. Sikkerhedsreglerne ligger to steder.</strong> Anthropics side om hukommelse siger, at Claude Code behandler CLAUDE.md som kontekst, ikke som håndhævet konfiguration, og henviser til et PreToolUse-hook, der kan blokere en handling helt. Copilot har sine egne organisationspolitikker, og administratorer kan slå cloud-agenten fra for bestemte repoer. Hvis du vil have de samme begrænsninger begge steder, skal du sætte dem op og gennemgå dem to gange.</p>
+<p><strong>3. Sessionshistorikken er knyttet til hvert produkt.</strong> Hver Claude Code-session starter med et tomt kontekstvindue. Copilot-sessioner ligger i GitHub og editoren. Maskin fandt ingen dokumenteret måde at overføre historikken fra det ene værktøj til det andet på, og ingen af dem giver en tidslinje, som en kollega kan åbne.</p>
+<p><strong>4. Beslutninger forsvinder i det værktøj, der traf dem.</strong> Spørgsmålet "Hvorfor ændrede vi retry-logikken sådan?" bliver besvaret i en chat på én laptop. En session er ikke et sted at gemme en beslutning.</p>
+<p><strong>5. Forbruget fordeles på to konti.</strong> Du kan ikke ét sted se, hvor meget agenttid en funktion kostede. Læs leverandørernes aktuelle prissider for dit abonnement i stedet for at bruge en tabel, der ville være forældet, når du læste den.</p>
+<p>Kun det første problem kan løses inde i værktøjerne. De andre kræver noget, der ligger over dem.</p>
+<h2>Her ligger registreringen</h2>
+<p>Du behøver ikke et produkt til det. Du skal skrive fire ting ned et sted, der holder længere end en enkelt session, og som både værktøjerne og de mennesker, der bruger dem, kan tilgå:</p>
+<ol>
+<li><strong>En ansvarlig for hver opgave.</strong> Ét navn, på en person eller en agent, for hvert punkt.</li>
+<li><strong>En beslutning med begrundelse.</strong> Hvad du valgte, hvad du afviste, og hvem der godkendte det. Resultatet af testen med tre pull requests er en beslutning.</li>
+<li><strong>Et tydeligt succeskriterium.</strong> Hvad "færdig" betyder i termer, du kan tjekke senere. Ikke "agenten sagde, at den var færdig".</li>
+<li><strong>Links mellem punkterne.</strong> Anmodningen, der satte arbejdet i gang, beslutningen, den førte til, og ændringerne, der gennemførte den.</li>
+</ol>
+<p>Hvis hele dit workflow allerede kører gennem GitHub-issues og pull requests, dokumenterer de reelt, hvad der blev ændret, og hvem der reviewede det. Måske har du ikke brug for mere. Behovet bliver tydeligt, når arbejdet går på tværs af værktøjer, eller når begrundelsen for et valg betyder mere end diffen. De fleste trackere har ikke et felt til begrundelsen for en beslutning eller et succeskriterium. Derfor ender det i kommentarer, som ingen kan søge i. Uanset hvilket værktøj du bruger, skal registreringen være uafhængig af agenten. Agenten, der udførte arbejdet, skal være ét felt på punktet, ikke selve punktet. Så ændrer skiftet fra Copilot til Claude Code, eller brugen af begge, kun ét felt.</p>
+<h3>Et tænkt eksempel</h3>
+<p>Forestil dig et team på fire. To udviklere bruger Copilot i deres editorer, og to bruger Claude Code i terminalen. I marts beslutter en af dem at låse en library-version, fordi opgraderingen ødelægger et plugin. Begrundelsen ligger i en chat i én editor. I maj foreslår en tilbagevendende dependency-opgave, der kører på Claude Code, opgraderingen igen. Ingen kan sige, hvorfor versionen blev låst, så en person undersøger det hele igen.</p>
+<p>Hvis registreringen indeholder versionslåsningen som en beslutning med begrundelse og succeskriterium ("genovervej, når plugin'et understøtter den nye major-version"), kan det værktøj, der kører opgaven, læse samme post og springe opgraderingen over. Eksemplet er opdigtet for at vise problemet. Det er ikke en kundehistorie fra Maskin.</p>
+<h2>Sådan samler Maskin registreringen</h2>
+<p>Maskin er et open source (Apache 2.0), MCP-native workspace, hvor mennesker og agenter arbejder med fælles, typede objekter. Et signal bliver til et insight, formes til et bet med en betingelse for succes og deles op i opgaver. Hvert objekt har en ansvarlig, en person eller agent, og en kommentarsamtale. Et bet afsluttes, når den angivne betingelse er opfyldt. Objekterne er selve arbejdet, ikke en log over det.</p>
+<p>Som standard kører Maskin agentsessioner med Claude Code CLI eller med Codex CLI. Hver session kører i en isoleret sandbox. Maskin kører ikke GitHub Copilot. GitHubs dokumentation siger, at Copilots cloud-agent understøtter MCP-servere, så den kan i princippet forbinde til en vilkårlig MCP-server. Maskin har dog ikke testet Copilot med Maskin og fremsætter ikke den påstand på dine vegne. Nogle reelle begrænsninger: Du medbringer selv adgang til Anthropic eller OpenAI, lokale modeller er ikke en løsning, Maskin har valideret, og Maskin er stadig nyt. Vurdér derfor arkitekturen frem for at lægge vægt på en lang historik.</p>
+<p>Hvis du arbejder i et produktteam, der bruger coding agents, og vil se registreringen i praksis, kan du <a href="https://calendar.app.google/r4v9xQp9S2p3TVFq5" data-track="docs_book_meeting_click" data-position="mid">booke et møde</a> eller læse om Maskin til <a href="/da/produktteams/">produktteams</a>. Hvis du vil prøve det selv, kan du <a href="/docs/self-hosted-ai-workspace/" hreflang="en">self-hoste det</a>. Hvis du vil læse den længere forklaring, så se <a href="/docs/closed-loop-workspace/" hreflang="en">workspacet med et lukket kredsløb</a>.</p>
+<p>Relaterede sammenligninger: <a href="/da/claude-code-vs-cursor/">Claude Code vs Cursor</a> gennemgår alternativet, der starter i editoren, og <a href="/docs/claude-code-vs-codex/" hreflang="en">Claude Code vs Codex</a> sammenligner de nærmeste terminalagenter. <a href="/docs/agent-skills-vs-mcp-vs-cursor-rules-vs-workflows/" hreflang="en">Agent skills vs MCP vs Cursor rules vs workflows</a> gennemgår, hvor fælles instruktioner ligger. <a href="/docs/learn/agent-memory-across-sessions/" hreflang="en">Agenthukommelse på tværs af sessioner</a> handler om, hvad der overlever mellem kørsler, og <a href="/docs/learn/claude-code-for-product-managers/" hreflang="en">Claude Code for produktchefer</a> er et sted at begynde for en PM, der overvejer, hvor meget af det her der er værd at lære. Hvis du vil have et bredere overblik over open source coding agents, kan du se <a href="/alternatives/open-source-ai-coding-agent/" hreflang="en">alternativer til open source AI coding agents</a>.</p>
+<h2>En enkel beslutningsregel</h2>
+<ul>
+<li><strong>Alene, én konto, ét repo:</strong> Brug det værktøj, der allerede følger med kontoen. Kør testen med tre pull requests, før du tilføjer et abonnement mere.</li>
+<li><strong>Arbejdet starter som GitHub-issues og slutter som pull requests:</strong> Start med Copilots cloud-agent og code review. Tilføj Claude Code til lange opgaver, du styrer fra terminalen.</li>
+<li><strong>Du arbejder i terminalen eller kører opgaver fra scripts og CI:</strong> Start med Claude Code. Tilføj Copilot, hvis kollegerne foretrækker deres editor eller arbejder i Xcode eller Visual Studio.</li>
+<li><strong>Et team fordelt på begge:</strong> Opret én AGENTS.md, før du gør noget andet.</li>
+<li><strong>To eller flere personer, eller du skal forklare et valg næste kvartal:</strong> Tilføj registreringen med de fire felter. Den fungerer med begge værktøjer, og det er den del, der holder. <a href="https://calendar.app.google/r4v9xQp9S2p3TVFq5" data-track="docs_book_meeting_click" data-position="decision-rule">Book et møde</a>, hvis du vil se, hvordan Maskin gør det.</li>
+</ul>
+<h2>Ofte stillede spørgsmål</h2>
+<h3>Hvad er bedst, Claude Code eller GitHub Copilot?</h3>
+<p>Ingen af dem er bedst til alle opgaver, og ingen leverandørs dokumentation giver dig en score for din kode. Claude Code er én agent, der starter i terminalen. Copilot er en produktfamilie, der starter i din editor og på GitHub. Vælg ud fra, hvor arbejdet starter, hvilken konto du allerede betaler for, hvilke editorer teamet bruger, og en test med tre opgaver på dine egne merged pull requests.</p>
+<h3>Er Claude Code bedre end GitHub Copilot?</h3>
+<p>Det kan Maskin ikke sige, og denne side viser ingen benchmark, fordi resultatet afhænger af din kode, dine prompts og modelversionerne på dagen. Begge læser projektinstruktioner, forbinder til værktøjer via MCP og kan køre uden opsyn. Hvis du foretrækker en terminal eller en editor, er det en bedre grund end en rangliste.</p>
+<h3>Kan man bruge Claude Code og GitHub Copilot sammen?</h3>
+<p>Ja. Teams bruger begge side om side, og GitHubs side om tredjepartsagenter nævner Anthropics Claude-agent som en agent, du kan køre med et betalt Copilot-abonnement. De praktiske problemer er to sæt instruktioner, to sæt sikkerhedsregler og to historikker. Brug én fælles AGENTS.md, og gem beslutninger i en registrering, der ligger uden for begge.</p>
+<h3>Læser Claude Code og Copilot den samme instruktionsfil?</h3>
+<p>Ikke som standard. Copilot læser <code>.github/copilot-instructions.md</code>, instruktionsfiler for bestemte stier, AGENTS.md samt CLAUDE.md eller GEMINI.md i roden af repoet. Claude Code læser CLAUDE.md og læser kun AGENTS.md, hvis der ikke findes en CLAUDE.md. Hvis du vil dele én fil, skal du skrive en AGENTS.md og lade din CLAUDE.md importere den. Test det derefter i den Copilot-funktion, du bruger.</p>
+<h3>Claude Code vs Copilot CLI: Hvad er forskellen?</h3>
+<p>Begge kører i en terminal, tager imod en prompt med -p og forbinder til MCP-servere. Claude Code er Anthropics agent og kører Claude-modeller. GitHubs side siger, at Copilot CLI kan skifte model med <code>/model</code>, hente pull requests, oprette issues og administrere workflows fra terminalen samt bruge brugerdefinerede udbydere, herunder Anthropic. GitHub siger, at alle Copilot-abonnementer omfatter CLI.</p>
+<h3>Hvad er billigst, Claude Code eller GitHub Copilot?</h3>
+<p>Det afhænger af dit abonnement og dit forbrug. Begge leverandører ændrer ofte abonnementer, modeller og forbrugspuljer. Claude Code kræver et Claude-abonnement, en Anthropic Console-konto eller en understøttet cloududbyder. Copilot fås i flere abonnementer, herunder Free, Pro, Pro+, Business og Enterprise. GitHub siger, at deres agenter bruger GitHub Actions-minutter og AI-kreditter. Sammenlign de aktuelle prissider med dit eget forbrug.</p>
+<h3>Har Claude Code og Copilot forbrugsgrænser?</h3>
+<p>Begge er begrænset af det abonnement eller den konto, du logger ind med. Siden viser ingen forbrugstal, fordi grænserne ofte ændres, og de sider, Maskin har læst, ikke angiver ét tal, der gælder for alle. GitHub dokumenterer sessionsgrænser for Copilots cloud-agent: 59 minutter pr. session, én pull request pr. opgave og ét repo. Hvis en grænse blokerer en lang opgave, kan det være en grund til, at teams ender med at bruge begge, og en grund til at registrere, hvilken konto der blev brugt til opgaven.</p>
+<h3>Kører Maskin GitHub Copilot?</h3>
+<p>Nej. Maskin kører agentsessioner via Claude Code CLI eller Codex CLI. Denne side sammenligner med Copilot, fordi mange teams bruger det sammen med Claude Code, og argumentet om at samle beslutninger ét sted gælder, uanset hvilken agent der udfører arbejdet.</p>
+<p><a href="https://calendar.app.google/r4v9xQp9S2p3TVFq5" data-track="docs_book_meeting_click" data-position="bottom">Book et møde</a> for at tale om, hvordan teamet kan samle beslutninger fra forskellige coding agents ét sted.</p>
+
+    <div class="related">
+      <p class="related__title">Læs videre</p>
+      <div class="doc-cards">
+<a class="doc-card" href="/da/claude-code-vs-cursor/">
+        <div class="doc-card__title">Claude Code vs Cursor</div>
+        <div class="doc-card__desc">De samme valg efter opgave for en terminalagent og en editoragent.</div>
+        <div class="doc-card__arrow">Læs &rarr;</div>
+      </a><a class="doc-card" href="/docs/claude-code-vs-codex/" hreflang="en">
+        <div class="doc-card__title">Claude Code vs Codex</div>
+        <div class="doc-card__desc">De to terminalbaserede agenter, og hvorfor et team ender med at bruge begge.</div>
+        <div class="doc-card__arrow">Læs &rarr;</div>
+      </a><a class="doc-card" href="/da/hvad-er-et-agentisk-workspace/">
+        <div class="doc-card__title">Hvad er et agentisk workspace?</div>
+        <div class="doc-card__desc">Grundlaget: det lukkede flow på fælles, typede objekter.</div>
+        <div class="doc-card__arrow">Læs &rarr;</div>
+      </a>
+      </div>
+    </div>
+    <div class="post-cta">
+      <h2>Det er gratis at komme i gang</h2>
+      <p>Self-host Maskin i dag, eller start med et hosted-abonnement. Lad Claude Code, Codex eller begge arbejde, og saml beslutninger ét sted. Guiden om <a href="/da/hvad-er-et-agentisk-workspace/">agentisk workspace</a> og guiden til et <a href="/docs/self-hosted-ai-workspace/" hreflang="en">self-hostet AI-workspace</a> er de to bedste næste læsninger.</p>
+      <div class="post-cta__actions">
+        <a class="btn-primary" href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener">Self-host på GitHub</a>
+        <a class="btn-secondary" href="https://meshfirm.com/bookmagnus" target="_blank" rel="noopener">Book et opkald</a>
+      </div>
+    </div>
+  
