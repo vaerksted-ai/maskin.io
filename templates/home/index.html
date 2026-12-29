@@ -192,10 +192,10 @@
       <li><a href="#method">%%nav.how%%</a></li>
       <li><a href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener">GitHub</a></li>
       <li><a class="nav__login" href="/login">%%nav.login%%</a></li>
-      <li><a class="nav__signup" href="/signup">%%nav.signup%%</a></li>
+      <li><a class="nav__signup" href="%%extra.signup_href%%"%%extra.pos_nav%%>%%nav.signup%%</a></li>
     </ul>
     <div class="nav__mobile-actions">
-      <a class="nav__mobile-signup" href="/signup">%%nav.signup%%</a>
+      <a class="nav__mobile-signup" href="%%extra.signup_href%%"%%extra.pos_nav_mobile%%>%%nav.signup%%</a>
       <button class="nav__hamburger" id="navHamburger" aria-label="%%nav.open_menu%%" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
@@ -211,7 +211,7 @@
     <li><a href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener">GitHub</a></li>
     <li><a href="/login">%%nav.login%%</a></li>
   </ul>
-  <a class="nav__drawer-cta" href="/signup">%%nav.drawer_cta%%</a>
+  <a class="nav__drawer-cta" href="%%extra.signup_href%%"%%extra.pos_drawer%%>%%nav.drawer_cta%%</a>
 </nav>
 
 <!-- ═══════════════════════════════════════════════════ HERO -->
@@ -221,14 +221,14 @@
     <div class="hero__grid hero__grid--single">
       <div class="hero__copy">
         <h1 class="hero__headline">%%hero.headline%%</h1>
-        <p class="hero__sub hero__sub--solution">%%hero.sub1%%</p>
+        <p class="hero__sub hero__sub--solution">%%hero.sub1%%</p>%%extra.hero_sentence%%
         <div class="hero__actions">
-          <a class="btn-primary" href="https://maskin.io/bookseb">%%cta.book%%</a>
+          <a class="btn-primary" href="https://maskin.io/bookseb"%%extra.pos_hero%%>%%cta.book%%</a>%%extra.hero_login%%
         </div>
       </div>
     </div>
   </div>
-</section>
+</section>%%extra.doors%%
 
 <!-- ═══════════════════════════════════════════════════ PROOF STRIP -->
 <section class="proof-strip">
@@ -433,7 +433,7 @@
     <div class="reveal" style="text-align:center;max-width:640px;margin-inline:auto">
       <h2 class="section-title">%%final.title%%</h2>
       <div class="cta-actions" style="justify-content:center;margin-top:2rem">
-        <a class="btn-primary" href="https://maskin.io/bookseb">%%cta.book%%</a>
+        <a class="btn-primary" href="https://maskin.io/bookseb"%%extra.pos_bottom%%>%%cta.book%%</a>
       </div>
       <p class="cta-email-note" style="margin-top:1.25rem;font-size:.875rem;color:var(--ink-2)">%%final.email_note%%<!--email_off--><a href="mailto:ai@maskin.io" style="color:var(--accent);font-weight:500">ai@maskin.io</a><!--/email_off--></p>
       <p class="cta-founder-note">%%final.founder%%</p>

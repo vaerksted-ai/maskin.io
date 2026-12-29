@@ -117,6 +117,15 @@
     "extra.after_faq": "<section class=\"section section--linen\" id=\"las-pa-svenska\">\n  <div class=\"wrap\">\n    <div class=\"reveal\">\n      <div class=\"section-tag\">Svenska</div>\n      <h2 class=\"section-title\">Mer på svenska.</h2>\n    </div>\n    <ul class=\"jobs-list reveal\">\n      <li class=\"jobs-list__item\">\n        <span class=\"jobs-list__role\"><a href=\"/sv/ai-agenter/\">AI-agenter</a></span>\n        <span class=\"jobs-list__line\">Fem uppgifter som ett svenskt företag kan lämna till en AI-agent, var gränsen går, vem som äger vilket jobb och var du börjar.</span>\n      </li>\n    </ul>\n    <p class=\"reveal\">Resten av webbplatsen, inklusive dokumentationen, är på engelska. <a href=\"/docs/\" lang=\"en\">Gå till dokumentationen (engelska)</a>.</p>\n  </div>\n</section>\n\n",
     "extra.faq_copilot_html": "",
     "extra.faq_copilot_ld": "",
-    "extra.jobs_product": ""
+    "extra.jobs_product": "",
+    "extra.signup_href": "/signup",
+    "extra.pos_nav": "",
+    "extra.pos_nav_mobile": "",
+    "extra.pos_drawer": "",
+    "extra.pos_hero": "",
+    "extra.pos_bottom": "",
+    "extra.hero_sentence": "",
+    "extra.hero_login": "",
+    "extra.doors": ""
   }
 }
