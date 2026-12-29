@@ -15,7 +15,8 @@
     "presentation-designer": { "en": "/marketplace/presentation-designer/", "da": "/da/praesentationsdesigner/" },
     "lead-qualification": { "en": "/marketplace/lead-qualification/", "da": "/da/leadkvalificering/" },
     "outbound": { "en": "/marketplace/outbound/", "da": "/da/outbound/" },
-    "municipalities": { "en": "/solutions/municipalities/", "da": "/kommuner/" }
+    "municipalities": { "en": "/solutions/municipalities/", "da": "/kommuner/" },
+    "native-product-teams": { "en": "/solutions/product-teams/", "da": "/da/produktteams/" }
   },
   "pages": [
     {
@@ -63,6 +64,15 @@
       "lang": "da",
       "kind": "native",
       "keyword": "leverandørovervågning produktionsvirksomheder"
+    },
+    {
+      "path": "/da/produktteams/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "produktindsigt fra kundehenvendelser",
+      "lang_group": "native-product-teams",
+      "follows": "/solutions/product-teams/",
+      "checked_on": "2026-12-29"
     },
     {
       "path": "/da/ai-agenter/",
