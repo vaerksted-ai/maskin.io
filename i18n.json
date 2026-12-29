@@ -59,6 +59,12 @@
       "lang_group": "accounting"
     },
     {
+      "path": "/da/producenter/",
+      "lang": "da",
+      "kind": "native",
+      "keyword": "leverandørovervågning produktionsvirksomheder"
+    },
+    {
       "path": "/da/ai-agenter/",
       "lang": "da",
       "kind": "native",
