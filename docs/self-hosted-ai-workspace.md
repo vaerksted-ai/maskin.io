@@ -49,6 +49,7 @@ Because sessions are ephemeral and bounded, the blast radius of any single failu
 ## Where the data sits
 Maskin’s service stores workspace data in the EU, in Germany and Ireland. Where prompts are processed depends on the model provider.
 When you run the workspace yourself, the workspace data sits where you run it, and agent work still goes to the model provider. Self-running does not remove that transfer, so check that provider’s terms and regions before you commit.
+If you are a large company weighing where the data sits before a first call, [Maskin for enterprise teams](/solutions/enterprise/) says what the hosted service does and does not do.
 
 ## Who a self-hosted AI workspace is for
 Self-running suits a team that needs custody of workspace data, wants to inspect the code, and has developers who can own the setup. Your workspace, database and records stay on infrastructure you control. Agent work still goes to the model provider.
