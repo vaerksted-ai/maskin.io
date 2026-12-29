@@ -6,7 +6,7 @@ An **agentic workspace** is a shared, persistent environment where humans and AI
 > **Key takeaways**
 > - An agentic workspace is a shared surface where people and agents co-operate on persistent, typed objects — not chatbots bolted onto a document.
 > - Maskin runs a closed loop — insight → bet → task → shipped → repeat — on one shared object model.
-> - Agents act autonomously and are pulled in only when a decision needs human taste.
+> - Digital employees work on their own and answer for the outcome; a decision comes to a person only when one is needed.
 > - Open source (Apache 2.0), MCP-native, self-host or managed.
 
 ## The problem it solves
@@ -26,7 +26,7 @@ Maskin’s core Flow has four moves:
 The Flow repeats. Nothing is a one-shot session. Teams that want to stand this Flow up on their own work start with [a free 60 minute onboarding](/onboarding/) — we set up your first self-learning Flow with you, live, on your own stack. For the short buyer version of this page, with prices and when Maskin is the wrong pick, read [what is Maskin](/docs/what-is-maskin/).
 
 ## The object model: humans and agents share the same objects
-Insights, bets, and tasks are first-class typed objects owned jointly by humans and agents — not chat history. Memory persists across sessions, threads attach to the work (not to a Slack channel), and an agent’s blocker sits next to the approval needed on the same object.
+Insights, bets, and tasks are first-class typed objects, not chat history. A bet or task has an owner, and a digital employee can be that owner. Memory persists across sessions, threads attach to the work (not to a Slack channel), and an agent’s blocker sits next to the approval needed on the same object.
 This is the structural difference from a task tracker with a summariser bolted on: the **object of work** is shared, so everyone — human or agent — sees the same state.
 
 ## How it fits a product team
