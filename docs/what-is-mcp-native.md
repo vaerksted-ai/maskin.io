@@ -10,7 +10,7 @@ For Maskin, that means the MCP server is the connective tissue of the whole prod
 > - **MCP is the open wire protocol for AI tool calling** — the standard way a model learns what tools and data it can use, instead of a bespoke pipe per integration.
 > - **MCP-native means the protocol is the foundation of the stack**, not an add-on: Maskin’s MCP server connects agents to models and tools at the base layer.
 > - **It gives you one integration surface** — one MCP server, any MCP client, and tools added once instead of a connector per pair.
-> - **The architecture is composable infrastructure** — typed objects, event-driven triggers, bounded human-gated loops — not a full-company simulation.
+> - **The architecture is composable infrastructure** — typed objects, event-driven triggers, bounded loops that end on a written close condition — not a full-company simulation.
 > - **It’s the anti-lock-in move** — an open protocol keeps your tools and data independent of any one vendor’s API.
 
 ## What is MCP (the Model Context Protocol)?

@@ -4,15 +4,15 @@
 MCP and RAG are not competitors. **MCP is the wire** — a protocol an agent uses to reach tools, data, and other systems. **RAG is a retrieval mechanism** — a way of finding relevant fragments at query time. One is how an agent *calls* something; the other is how it *finds* something. For agent memory the question that actually decides your architecture is neither: it is what carries state across runs.
 > ✓
 > **Key takeaways**
-> - **MCP is a wire, RAG is a mechanism; they sit at different layers.** A head-to-head comparison produces more heat than light, which is why the top of this SERP is an architecture-choice question, not a horse race.
+> - **MCP is a wire, RAG is a mechanism; they sit at different layers.** A head-to-head comparison produces more heat than light, which is why the top search results answer an architecture-choice question, not a horse race.
 > - **Neither one carries state across runs.** MCP transports a call; RAG assembles an answer fresh each time. Both are stateless by design, so neither is "agent memory" on its own.
 > - **Retrieval is close to solved; synthesis is the frontier.** Retrieval hits ~97% recall@5 on LongMemEval, yet 54 of 65 wrong answers already had the right evidence in the top five.
-> - **They compose three ways** — RAG behind MCP, MCP on top of RAG, and both under a state layer. The demand data asks "how do MCP and RAG work together" far more than "which wins."
+> - **They compose three ways** — RAG behind MCP, MCP on top of RAG, and both under a state layer. People ask "how do MCP and RAG work together" far more than "which wins."
 > - **What persists is the substrate, not the protocol.** A typed workspace graph is a fourth place agent memory can live, alongside the context window, the vector store, and the model weights.
 > - **A warning on vocabulary:** when teams say "agent memory" they usually mean a vector database. A typed workspace graph is a control plane agents read and write — not a retrieval index.
 
 ## The short answer: "versus" is the wrong frame
-The head of this SERP is genuinely a two-way question. A thread on r/AI_Agents frames it as *what's the right fit for my use case* — not which is better. Google's autocomplete makes the same move: this query space carries `how do mcp and rag work together`, `rag through mcp`, `mcp on top of rag`, `is mcp just rag`, and `what is the relationship between mcp and rag`.
+The top search results treat this as a genuine two-way question. A thread on r/AI_Agents frames it as *what's the right fit for my use case* — not which is better. Google's autocomplete makes the same move: this query space carries `how do mcp and rag work together`, `rag through mcp`, `mcp on top of rag`, `is mcp just rag`, and `what is the relationship between mcp and rag`.
 People are not asking which one wins. They are asking how the two relate, and whether they need both. That is a structural question, and it has a structural answer.
 
 ## What MCP actually is
@@ -24,7 +24,7 @@ One more property matters for this comparison. **MCP has no opinion about what i
 
 ## What RAG actually is
 Retrieval-augmented generation is a **query-time mechanism**. You embed your sources into vectors, store them, and at question time retrieve the closest fragments, hand them to the model, and let it assemble an answer. The defining trait is that the answer is assembled fresh every time — the same question next week can return a different answer, because the retrieved set changed underneath it.
-The grown-up version, agentic RAG, lets an agent decide what to retrieve, when to re-query, and how to synthesize, instead of running a fixed top-k lookup. It is an established term: **US 1,900/mo, KD 50**, and its SERP is locked top-to-bottom by DA 77+ enterprise pages and a canonical academic paper. That tells you something about the market even if you never write for the term: **the buyer thinking about this problem thinks in vector-database vocabulary** — Weaviate, Neo4j, Qdrant, LlamaIndex — not in workspace-graph vocabulary. For the artifact-vs-storage cut behind that same vocabulary confusion, [wiki-style knowledge vs an embedding store](/docs/knowledge-wiki-vs-vector-database/) takes it one layer down.
+The grown-up version, agentic RAG, lets an agent decide what to retrieve, when to re-query, and how to synthesize, instead of running a fixed top-k lookup. It is an established term, and its search results are locked top-to-bottom by large enterprise pages and a canonical academic paper. That tells you something about the market even if you never write for the term: **the buyer thinking about this problem thinks in vector-database vocabulary** — Weaviate, Neo4j, Qdrant, LlamaIndex — not in workspace-graph vocabulary. For the artifact-vs-storage cut behind that same vocabulary confusion, [wiki-style knowledge vs an embedding store](/docs/knowledge-wiki-vs-vector-database/) takes it one layer down.
 RAG is genuinely good at one thing: open-ended recall over a large, shifting corpus, cheaply. It is stateless by design, and it is the wrong tool for holding a decision.
 
 ## The layer that actually decides it: what carries state
@@ -47,7 +47,7 @@ Read those together and the conclusion is structural. The retrieval mechanism is
 | Replaces the other? | No | No |
 
 ## They compose — the three ways they actually stack
-The reason "versus" collapses is that the two are complementary by construction. There are three honest ways to put them together, and the demand data shows people searching for all three.
+The reason "versus" collapses is that the two are complementary by construction. There are three honest ways to put them together, and people search for all three.
 **1. RAG behind MCP.** Expose your retrieval pipeline as an MCP server. Now any MCP-native agent can call search as a tool, under the same permissions and audit trail as every other call. This is the shape behind queries like `rag behind mcp` and `rag through mcp` — the retrieval mechanism becomes one tool on the wire.
 **2. MCP on top of RAG.** An agent uses the wire to reach a vector store, a search API, or a database directly, and decides for itself what to pull. Here MCP is the access layer and RAG's role shrinks to "a tool the agent learned to call." If your own code decides every call, you may not need the wire at all; see [MCP vs API](/docs/mcp-vs-api/).
 **3. Both under a state layer.** The retrieval mechanism finds things and the wire reaches things, but a shared, typed store holds what was decided. This is the only arrangement of the three where run two knows what run one did — and it is the one the "vs" question almost always hides.
