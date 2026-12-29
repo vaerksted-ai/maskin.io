@@ -76,7 +76,7 @@ The two failure bands are the ones from [Human in the loop AI](/docs/learn/human
 ## FAQ
 
 ### What is an AI SDR agent?
-An AI SDR (sales development representative) agent is software that does the repeatable parts of the SDR job: it watches for buying signals, researches the prospect, drafts outreach and routes replies. Unlike a fixed sequence (message A on day 1, message B on day 3), an agent reads what has happened to a prospect and decides the next step. The version that holds up in production has a human approve every send: the agent drafts, a person ships.
+An AI SDR (sales development representative) agent is software that does the repeatable parts of the SDR job: it watches for buying signals, researches the prospect, drafts outreach and routes replies. Unlike a fixed sequence (message A on day 1, message B on day 3), an agent reads what has happened to a prospect and decides the next step. The version that holds up in production has a person review each draft before it sends, and watches the override rate.
 
 ### How do you build an AI SDR agent?
 Connect a sender lane and a state store to your agent runtime: Unipile through MCP for LinkedIn (or a warmed email domain), and Maskin’s object graph to hold each prospect’s state. Then build the seven steps on this page: a trigger creates an insight, a research session enriches it, the agent drafts a task in `needs_approval`, a person reviews the draft, the agent sends through the MCP, replies come back as events, and a written close condition ends the loop.
@@ -107,4 +107,4 @@ Read next
 - [Human in the loop AI](/docs/learn/human-in-the-loop-ai/): Override rate is the honest metric for whether the approval gate is real.
 
 ## Run the loop on your own object graph
-An AI SDR is a loop, not a product. The digital employee holds the job of outbound prospecting and is accountable for meetings booked: the loop runs through signal, research, draft, review, send, reply routing and close — each step a state transition on an object in Maskin's typed object graph that you can audit, using Unipile for LinkedIn or a warmed email domain for email. Open source under Apache 2.0. Technical teams can run it on their own infrastructure, or start on a hosted plan.
+An AI SDR is a loop, not a product. The digital employee holds the job of outbound prospecting and is accountable for meetings booked. The loop runs through signal, research, draft, review, send, reply routing and close. Each step is a state transition on an object in Maskin's typed object graph that you can audit. Unipile handles LinkedIn and a warmed email domain handles email. Open source under Apache 2.0. Technical teams can run it on their own infrastructure, or start on a hosted plan.

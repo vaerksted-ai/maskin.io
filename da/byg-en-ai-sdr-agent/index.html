@@ -193,7 +193,7 @@
           "name": "Hvad er en AI SDR-agent?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "En AI SDR-agent (sales development representative) er software, der udfører de gentagne dele af SDR-arbejdet: Den holder øje med købssignaler, undersøger potentielle kunder, skriver henvendelser og router svar. I modsætning til en fast sekvens (besked A på dag 1, besked B på dag 3) læser en agent, hvad der er sket med en potentiel kunde, og vælger næste trin. Den version, der fungerer i produktion, kræver, at et menneske godkender hver afsendelse: agenten skriver udkastet, og et menneske sender det."
+            "text": "En AI SDR-agent (sales development representative) er software, der udfører de gentagne dele af SDR-arbejdet: Den holder øje med købssignaler, undersøger potentielle kunder, skriver henvendelser og router svar. I modsætning til en fast sekvens (besked A på dag 1, besked B på dag 3) læser en agent, hvad der er sket med en potentiel kunde, og vælger næste trin. Den version, der fungerer i produktion, lader en person gennemgå hvert udkast, før det sendes, og holder øje med ændringsraten."
           }
         },
         {
@@ -366,7 +366,7 @@
 
 <h2 id="faq">Ofte stillede spørgsmål</h2>
 <h3>Hvad er en AI SDR-agent?</h3>
-<p>En AI SDR-agent (sales development representative) er software, der udfører de gentagne dele af SDR-arbejdet: Den holder øje med købssignaler, undersøger potentielle kunder, skriver henvendelser og router svar. I modsætning til en fast sekvens (besked A på dag 1, besked B på dag 3) læser en agent, hvad der er sket med en potentiel kunde, og vælger næste trin. Den version, der fungerer i produktion, kræver, at et menneske godkender hver afsendelse: agenten skriver udkastet, og et menneske sender det.</p>
+<p>En AI SDR-agent (sales development representative) er software, der udfører de gentagne dele af SDR-arbejdet: Den holder øje med købssignaler, undersøger potentielle kunder, skriver henvendelser og router svar. I modsætning til en fast sekvens (besked A på dag 1, besked B på dag 3) læser en agent, hvad der er sket med en potentiel kunde, og vælger næste trin. Den version, der fungerer i produktion, lader en person gennemgå hvert udkast, før det sendes, og holder øje med ændringsraten.</p>
 <h3>Hvordan bygger man en AI SDR-agent?</h3>
 <p>Tilslut en afsenderkanal og et lager til tilstand til agentens runtime: Unipile via MCP til LinkedIn (eller et opvarmet e-maildomæne) og Maskins objektgraf til at gemme hver potentiel kundes tilstand. Byg derefter de syv trin på denne side: En udløser opretter et insight, en researchsession beriger det, agenten opretter en opgave i <code>needs_approval</code>, en person gennemgår udkastet, agenten sender via MCP, svar kommer tilbage som hændelser, og en skriftlig afslutningsbetingelse afslutter flowet.</p>
 <h3>Findes der en open source AI SDR-agent?</h3>
