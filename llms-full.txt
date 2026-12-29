@@ -4173,7 +4173,7 @@ None of that unmakes the frame — it just moves it from doctrine to discipline.
 Search "loop" this autumn and you also meet HubSpot's **Loop Marketing**. On 22 September 2026 HubSpot's Kipp Bodnar and Kieran Flanagan wrote in Fortune that the company was moving on from inbound and introduced Loop Marketing as "a new framework" for marketing in the AI era.[10](#fn10) It is a go-to-market framework, built for marketing teams. Loop engineering, as this page uses the term, is a general discipline for anyone who runs an AI agent: design the trigger, the tools, the check, the stopping condition and the human gate around the model instead of polishing one prompt.
 - **Loop Marketing** answers "how should a marketing organisation operate now that buyers use AI?" Its owner is a marketing leader.
 - **Loop engineering** answers "how do I make an agent run safely and usefully without me retyping the prompt?" Its owner is whoever builds or supervises the agent, in any function.
-- **Maskin loops** are the second kind: a typed workspace object with a trigger, steps, a close condition and named human gates. A marketing team could run its own feedback cycle as a Maskin loop, but that would be one use of the primitive, not the same thing.
+- **Maskin loops** are the second kind: a typed workspace object with a trigger, steps, a close condition and named human gates. A marketing team could run its own feedback cycle as a Maskin loop (the [content creation process](/marketplace/content-creation/) is one example), but that would be one use of the primitive, not the same thing.
 The collision is worth a section because of the numbers behind HubSpot's move. In the same essay HubSpot reports that its blog lost 5 million visits in a thirty-day period, while AI search usage climbed 37% and traditional search declined 11%.[10](#fn10) It is first-party data from the company that wrote much of the inbound playbook. Our reading: for anyone publishing pages, being the source an answer engine cites now matters at least as much as ranking, which is the bar [Maskin's SEO publishing loop](/marketplace/seo-publishing/) is built to.
 
 ## Maskin: loops as first-class workspace objects
@@ -6028,7 +6028,7 @@ At month end, the digital employee gathers receipts and bank lines into one draf
 ## Two jobs to keep for later
 
 ### "Run our marketing"
-That is a role, not a job. It has no one-minute check and no single owner of the outcome, because it covers too many different kinds of work. Cut it into smaller jobs instead, for example a Monday summary of what came in. The summary has a defined shape and is easier to check than a whole function.
+That is a role, not a job. It has no one-minute check and no single owner of the outcome, because it covers too many different kinds of work. Cut it into smaller jobs instead, for example a Monday summary of what came in. The summary has a defined shape and is easier to check than a whole function. For marketing, [the content creation process](/marketplace/content-creation/) shows one way to cut it up: seven steps from idea to weekly read, each piece with a source and an owner, and a review gate and the owner’s go before anything is published.
 
 ### "Negotiate with suppliers or decide discounts"
 Those jobs need judgment about your relationships and your money. A wrong output can cost more than the minute it takes to check, and nobody can check the whole decision in a minute. Not forever, just not first. Begin with recurring work where the expected result is easier to see.
@@ -6213,7 +6213,7 @@ The SEO publishing flow closes the gap between “we should write about X” and
 - **The brief becomes a publish-ready draft.** A writer produces markdown against the brief; the owner makes the final call before it moves to publish. Override rate is measurable and watched.
 - **The approved draft becomes a live page.** HTML is built with the correct docs shell, JSON-LD schema, canonical, per-page OG image, and interlinking. Sitemap, llms.txt, and llms-full.txt are updated in the same commit.
 - **The live page gets measured.** An analyst tracks indexation, snippet eligibility, and traffic against the bet checkpoints; flagged audit issues (thin content, broken schema, CWV regressions) route back into the flow as tasks.
-The result: pages ship on a cadence a human editor can supervise but not personally execute. The wedge over “prompt ChatGPT for a blog post” is the flow shape: measured rank, live registration, and a person’s call where judgement matters, not generation. If the pages are one part of a wider run of posts, the [content marketing flow](/marketplace/content-marketing/) plans, writes and publishes the weekly posts for LinkedIn, Instagram, Facebook and YouTube.
+The result: pages ship on a cadence a human editor can supervise but not personally execute. The wedge over “prompt ChatGPT for a blog post” is the flow shape: measured rank, live registration, and a person’s call where judgement matters, not generation. If the pages are one part of a wider run of posts, the [content marketing flow](/marketplace/content-marketing/) plans, writes and publishes the weekly posts for LinkedIn, Instagram, Facebook and YouTube. For how a single piece moves from idea to a weekly read, with a review gate and the owner’s go before anything goes out, see the [content creation process for a small team](/marketplace/content-creation/).
 
 ## The seven-step SEO content flow the video walks through
 1. **Signal** A keyword-whitespace insight or a weekly Ubersuggest audit finding fires. The insight becomes a typed object with a testable frame.
@@ -6535,7 +6535,7 @@ Sign in or sign up, then confirm the flow in the Maskin app.
 Social media automation for LinkedIn, Instagram, Facebook and YouTube in one Flow: find ideas, plan the week, publish, and learn from the numbers.
 
 ## The job
-Every account you run has a post on every day it is meant to post. Each post is written in that account’s own voice, goes out on its day, and is read again two days and seven days later. What the numbers show decides what the next week does more and less of. It is the weekly work behind AI LinkedIn content, extended to Instagram, Facebook and YouTube.
+Every account you run has a post on every day it is meant to post. Each post is written in that account’s own voice, goes out on its day, and is read again two days and seven days later. What the numbers show decides what the next week does more and less of. It is the weekly work behind AI LinkedIn content, extended to Instagram, Facebook and YouTube. The steps around each piece, from idea and calendar row to the review gate, the owner’s go and the weekly read, are laid out in the [content creation process](/marketplace/content-creation/).
 **Replaces:** A content calendar kept in a spreadsheet, a posting queue you fill by hand, and the weekly scramble over what to post.
 **Stays with your team:** Which accounts post, the voice each one has, and what is in and out of bounds.
 
@@ -6610,6 +6610,60 @@ Sign in or sign up, then confirm the flow in the Maskin app.
 - [Knowledge wiki flow](/marketplace/knowledge-wiki/)The team memory your posts can draw on, kept current, merged or retired.
 - [Product discovery flow](/marketplace/product-discovery/)Shipped bets and customer signal become the ideas worth posting about.
 - [Outbound flow](/marketplace/outbound/)Outreach and replies run in the same workspace as your posts.
+
+
+---
+
+> Source: https://maskin.io/marketplace/content-creation/
+
+# Content creation process for a small team
+Your team makes the editorial calls while Maskin keeps each piece moving from idea to learning.
+The weekly process runs in the [Content Marketing flow](/marketplace/content-marketing/?utm_source=internal&utm_medium=content-creation-listing&utm_campaign=marketplace).
+![Seven steps climbing toward two gates.](/marketplace/content-creation/content-creation-hero-1200x628.png)
+
+## The job
+Give every piece a clear place in the plan, a source, an owner and a path to publication and learning. Your team can see what is planned, what needs a decision and what the weekly read shows.
+**Replaces:** A spreadsheet and scattered chats.
+
+## What is different
+One calendar lists every piece across channels; the weekly read shows reach and visits by channel and names what could not be attributed.
+
+## Your team keeps, Maskin runs
+| Your team keeps | Maskin runs |
+| --- | --- |
+| The idea, its source, pillar and reader | A place to track each idea |
+| Decisions about what to plan | One calendar row per piece, with its date, channel, account and owner |
+| The call on which topics get a page | The page address, set before drafting |
+| The facts and stories behind the piece | A check that every specific in the draft traces to a source |
+| Editorial judgment and what goes out in your name | The draft, visual and review steps |
+| The decisions that follow the results | A weekly read of reach and visits by channel, including what could not be attributed |
+
+## How the flow runs
+1. Start with an idea, its source, its pillar and its reader.
+2. Every piece gets a calendar row with its date, channel, account and owner.
+3. Give the piece a slot and page address before drafting.
+4. Move the piece through drafting and the visual step.
+5. Review gate: an editor checks the piece first.
+6. Human gate: the owner gives the go. Nothing goes out in a person’s name without it. Then the piece is published.
+7. Read reach and visits by channel each week, including what could not be attributed. Use what you learn to shape the next idea.
+![Seven steps from idea to weekly read. Step 5 is the review gate, step 6 is the owner’s go, and what you learn shapes the next idea.](/marketplace/content-creation/flow.png)
+
+## A made-up example
+Made-up example: A small coffee roaster gets a customer question about grind size and turns it into a post. Calendar row: Date: May 6 (made up); Channel: Instagram; Account: Roaster account; Owner: Sam. The editor checks the post before it goes out in Sam’s name.
+Weekly read (figures made up): Instagram reach 12, visits 2; Facebook reach 8, visits 1. One visit could not be attributed.
+
+## Trust
+**Fails safely:** if there is no good idea for a slot, the slot stays empty.
+
+## Next step
+See how the [Content Marketing flow](/marketplace/content-marketing/?utm_source=internal&utm_medium=content-creation-listing&utm_campaign=marketplace) plans, writes, and measures your posts.
+
+## FAQ
+**Who checks a piece before it goes out?** An editor checks it first (the review gate). Then the owner gives the go (the human gate).
+**What belongs on the calendar?** Every piece gets a row with its date, channel, account and owner.
+**How does the weekly read work?** It shows reach and visits by channel, and names what could not be attributed.
+**What happens if a slot has no good idea?** The slot stays empty.
+**Where do the details in a piece come from?** Every specific traces to a source.
 
 
 ---

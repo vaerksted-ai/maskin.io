@@ -4,7 +4,7 @@
 Social media automation for LinkedIn, Instagram, Facebook and YouTube in one Flow: find ideas, plan the week, publish, and learn from the numbers.
 
 ## The job
-Every account you run has a post on every day it is meant to post. Each post is written in that account’s own voice, goes out on its day, and is read again two days and seven days later. What the numbers show decides what the next week does more and less of. It is the weekly work behind AI LinkedIn content, extended to Instagram, Facebook and YouTube.
+Every account you run has a post on every day it is meant to post. Each post is written in that account’s own voice, goes out on its day, and is read again two days and seven days later. What the numbers show decides what the next week does more and less of. It is the weekly work behind AI LinkedIn content, extended to Instagram, Facebook and YouTube. The steps around each piece, from idea and calendar row to the review gate, the owner’s go and the weekly read, are laid out in the [content creation process](/marketplace/content-creation/).
 **Replaces:** A content calendar kept in a spreadsheet, a posting queue you fill by hand, and the weekly scramble over what to post.
 **Stays with your team:** Which accounts post, the voice each one has, and what is in and out of bounds.
 

@@ -74,6 +74,7 @@ ORDER = [
   "marketplace/knowledge-wiki/index.html",
   "marketplace/product-discovery/index.html",
   "marketplace/content-marketing/index.html",
+  "marketplace/content-creation/index.html",
   "marketplace/product-delivery/index.html",
   "marketplace/competitor-watch/index.html",
   "marketplace/signal-intake/index.html",
