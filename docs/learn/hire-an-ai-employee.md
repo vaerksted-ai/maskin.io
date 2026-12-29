@@ -44,7 +44,7 @@ At month end, the digital employee gathers receipts and bank lines into one draf
 ## Two jobs to keep for later
 
 ### "Run our marketing"
-That is a role, not a job. It has no one-minute check and no single owner of the outcome, because it covers too many different kinds of work. Cut it into smaller jobs instead, for example a Monday summary of what came in. The summary has a defined shape and is easier to check than a whole function.
+That is a role, not a job. It has no one-minute check and no single owner of the outcome, because it covers too many different kinds of work. Cut it into smaller jobs instead, for example a Monday summary of what came in. The summary has a defined shape and is easier to check than a whole function. For marketing, [the content creation process](/marketplace/content-creation/) shows one way to cut it up: seven steps from idea to weekly read, each piece with a source and an owner, and a review gate and the owner’s go before anything is published.
 
 ### "Negotiate with suppliers or decide discounts"
 Those jobs need judgment about your relationships and your money. A wrong output can cost more than the minute it takes to check, and nobody can check the whole decision in a minute. Not forever, just not first. Begin with recurring work where the expected result is easier to see.
