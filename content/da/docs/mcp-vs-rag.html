@@ -1,0 +1,304 @@
+@@ meta
+title: MCP vs RAG: protokollen og retrieval-laget er ikke rivaler | Maskin
+canonical: https://maskin.io/da/mcp-vs-rag/
+description: MCP er forbindelsen, en agent bruger til at nå værktøjer. RAG henter tekstbidder ved forespørgsler. Ingen af dem gemmer tilstand mellem kørsler.
+og:type: article
+og:title: MCP vs RAG: protokollen og retrieval-laget er ikke rivaler
+og:description: MCP og RAG er ikke rivaler. Den ene er en protokol, den anden en retrieval-mekanisme. Agentens hukommelse afhænger af, hvad der gemmer tilstand mellem kørsler.
+og:image: https://maskin.io/og-image-mcp-vs-rag.png
+article:published_time: 2026-12-29T00:00:00Z
+article:modified_time: 2026-12-29T00:00:00Z
+robots: noindex, follow
+nav_title: MCP vs RAG
+order: 11
+keyword: mcp vs rag
+@@ jsonld 0
+
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://maskin.io/docs/mcp-vs-rag/#post",
+      "headline": "MCP vs RAG: protokollen og retrieval-laget er ikke rivaler",
+      "description": "MCP er forbindelsen, en agent bruger til at nå værktøjer. RAG henter tekstbidder ved forespørgsler. Ingen af dem gemmer tilstand mellem kørsler. Sådan fungerer de sammen, og sådan gør noget andet.",
+      "datePublished": "2026-12-29T00:00:00Z",
+      "dateModified": "2026-12-29T00:00:00Z",
+      "author": {
+        "@type": "Organization",
+        "name": "Maskin",
+        "url": "https://maskin.io/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Maskin",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://maskin.io/icon-512.png"
+        }
+      },
+      "image": "https://maskin.io/og-image-mcp-vs-rag.png",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://maskin.io/da/mcp-vs-rag/"
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Maskin",
+        "url": "https://maskin.io/"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "MCP"
+        },
+        {
+          "@type": "Thing",
+          "name": "RAG"
+        },
+        {
+          "@type": "Thing",
+          "name": "agenthukommelse"
+        }
+      ],
+      "inLanguage": "da"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Forside",
+          "item": "https://maskin.io/da/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "MCP vs RAG: protokollen og retrieval-laget er ikke rivaler",
+          "item": "https://maskin.io/da/mcp-vs-rag/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Er MCP bare endnu en RAG?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nej. MCP er en protokol, en forbindelse, som en agent bruger til at nå værktøjer og data. RAG er en retrieval-mekanisme, der sammensætter et svar af tekstbidder, når forespørgslen kommer. De hører til på forskellige lag: Den ene transporterer et kald, den anden finder indhold. Du kan eksponere RAG via MCP, og derfor bliver de ofte forvekslet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kan MCP erstatte RAG?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nej, ikke som mekanisme. MCP har ingen retrieval-funktion i sig selv, men transporterer kald. MCP kan erstatte integrationslaget for en retrieval-pipeline: Du kan eksponere en RAG-tjeneste som en MCP-server, så agenter når den via samme forbindelse som alt andet. Retrieval finder stadig sted. Det er kun adgangsvejen, der ændres."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Gør MCP RAG overflødig?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nej. De kan ikke erstatte hinanden. MCP transporterer et kald, mens RAG afgør, hvilket indhold der er relevant. En forbindelse uden en retrieval-mekanisme har stadig brug for noget, der kan svare på, hvad der er relevant. Og en retrieval-mekanisme uden en forbindelse har stadig brug for en måde, andre systemer kan nås på."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hvordan fungerer MCP og RAG sammen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "På tre måder, som kan kombineres. Læg RAG bag MCP ved at eksponere din retrieval-pipeline som en MCP-server. Læg MCP oven på RAG, når agenten bruger forbindelsen til at nå et vector store eller en søge-API direkte. Eller kør begge dele under et fælles tilstandslag, et typet datalager, der gemmer beslutninger. Det er den eneste løsning, hvor næste kørsel får gavn af den forrige."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hvornår skal du bruge MCP eller RAG?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vælg ud fra handlingen. Hvis agenten skal gøre noget i et system, den ikke ejer, for eksempel sende, opdatere, oprette eller godkende, skal du bruge MCP. Hvis den skal finde noget i et stort, omskifteligt korpus, skal du bruge RAG. Hvis begge dele gælder, som de som regel gør, skal du bruge begge og lægge et tilstandslag under dem."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hvad er forskellen på en MCP-server og RAG?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En MCP-server eksponerer værktøjer og data via Model Context Protocol. Et RAG-system er en mekanisme, der henter relevante tekstbidder, som kan underbygge et svar. En MCP-server kan være vært for et RAG-system. Serveren er grænsefladen, og retrieval-arbejdet foregår bag den."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "MCP vs RAG vs fine-tuning: Hvad er forskellen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fine-tuning indarbejder viden i modellens vægte. Det er det interne lag for hukommelse. MCP og RAG er eksterne: MCP er adgangsforbindelsen, og RAG er retrieval-mekanismen. De løser forskellige problemer på forskellige lag. Derfor er spørgsmålet om, hvilken af de tre du skal vælge, det forkerte spørgsmål."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hvad gemmer agentens hukommelse: MCP, RAG eller noget andet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hverken MCP eller RAG gør det alene. Begge er designet til at være stateless. Hukommelsen ligger i det underlag, agenten kører på: et typet datalager, der gemmer beslutninger, rettelser og artefakter mellem kørsler. MCP er måden, agenter når det på. RAG kan hente fra det. Datalageret er det, der gemmer dataene."
+          }
+        }
+      ],
+      "inLanguage": "da"
+    }
+  ]
+}
+
+@@ body
+
+    <p class="doc-breadcrumb"><a href="/da/">Forside</a> / MCP vs RAG</p>
+    <p class="eyebrow">Artikel &middot; Sammenligning</p>
+    <h1>MCP vs RAG: protokollen og retrieval-laget er ikke rivaler</h1>
+    <p class="lead">MCP og RAG konkurrerer ikke. <strong>MCP er forbindelsen</strong>, en protokol, som en agent bruger til at nå værktøjer, data og andre systemer. <strong>RAG er en retrieval-mekanisme</strong>, en måde at finde relevante tekstbidder på, når forespørgslen kommer. Den ene er måden, en agent <em>kalder</em> noget på. Den anden er måden, den <em>finder</em> noget på. Når det gælder agenthukommelse, er det afgørende spørgsmål for din arkitektur noget helt andet: Hvad gemmer tilstanden mellem kørsler?</p>
+    <div class="callout callout--muted">
+      <div class="callout__icon" aria-hidden="true">&#10003;</div>
+      <div class="callout__body">
+        <strong>Vigtigste pointer</strong>
+        <ul>
+          <li><strong>MCP er en forbindelse, RAG er en mekanisme. De hører til på forskellige lag.</strong> En direkte sammenligning skaber mere støj end klarhed. Derfor handler spørgsmålet øverst i denne SERP om valg af arkitektur, ikke om at kåre en vinder.</li>
+          <li><strong>Ingen af dem gemmer tilstand mellem kørsler.</strong> MCP transporterer et kald. RAG sammensætter et nyt svar hver gang. Begge er designet til at være stateless, så ingen af dem er i sig selv agenthukommelse.</li>
+          <li><strong>Retrieval er næsten løst. Syntese er den næste udfordring.</strong> Retrieval opnår cirka 97 % recall@5 på LongMemEval, men 54 af 65 forkerte svar havde allerede de rigtige beviser blandt de fem øverste resultater.</li>
+          <li><strong>De kan kombineres på tre måder</strong>: RAG bag MCP, MCP oven på RAG og begge dele under et tilstandslag. Data om efterspørgsel viser, at folk langt oftere spørger, hvordan MCP og RAG fungerer sammen, end hvilken der vinder.</li>
+          <li><strong>Det er underlaget, ikke protokollen, der gemmer data.</strong> En typet workspace-graf er et fjerde sted, agenthukommelse kan ligge, ud over kontekstvinduet, vector store og modellens vægte.</li>
+          <li><strong>En advarsel om begreberne:</strong> Når teams siger agenthukommelse, mener de som regel en vektordatabase. En typet workspace-graf er et kontrolplan, som agenter læser fra og skriver til, ikke et retrieval-indeks.</li>
+        </ul>
+      </div>
+    </div>
+    <h2>Kort svar: »versus« er den forkerte ramme</h2>
+    <p>Toppen af denne SERP handler reelt om et valg mellem to muligheder. En tråd på r/AI_Agents formulerer det som <em>hvad der passer bedst til min brugssituation</em>, ikke hvad der er bedst. Googles autofuldførelse peger i samme retning: Søgefeltet rummer forespørgsler som <code>how do mcp and rag work together</code>, <code>rag through mcp</code>, <code>mcp on top of rag</code>, <code>is mcp just rag</code> og <code>what is the relationship between mcp and rag</code>.</p>
+    <p>Folk spørger ikke, hvilken løsning der vinder. De spørger, hvordan de to hænger sammen, og om de har brug for begge. Det er et strukturelt spørgsmål, og det har et strukturelt svar.</p>
+    <h2>Hvad MCP egentlig er</h2>
+    <p>Model Context Protocol er en <strong>forbindelse</strong>: en standardiseret måde, hvorpå en agent kan nå et værktøj, en datakilde eller et system, den ikke ejer. Det er hverken viden eller et datalager. Protokollen sender et kald ud og sender et typet resultat tilbage.</p>
+    <p>Semantikken ligger fast. Det er værd at sige klart, fordi mange tekster vender begreberne om. En <strong>MCP-server</strong> er udbyderen, altså den, der eksponerer værktøjer og data. En <strong>MCP-klient</strong> er værtsapplikationen, som modellen kører i, og som opretter forbindelse til servere. Når et workspace kaldes MCP-native, betyder det, at workspacet eksponerer sin egen objektmodel som en MCP-server. Så kan agenter arbejde direkte med de faktiske arbejdsobjekter i stedet for en enkelt funktion, der er føjet til bagefter. <a href="/docs/mcp-tools/" hreflang="en">Værktøjerne, Maskin eksponerer via MCP</a>, er et konkret eksempel. <a href="/docs/mcp-tools-vs-resources/" hreflang="en">Værktøjer, ressourcer og prompts</a> er de tre ting, en server kan eksponere.</p>
+    <p>Protokollen udvikler sig hurtigt. <strong>Revisionen fra 2026-07-28</strong> og roadmapet fra 22. august indeholdt tilsammen den største gennemgang siden lanceringen: stateless-servere, Multi Round-Trip Requests (SEP-2322) til afklaringer midt i et kald, forhandling af <code>server/discover</code>-funktioner og lister, der kan caches. I praksis betyder det, at forbindelsen, der blev bygget til én agent i ét chatvindue, er ved at blive infrastruktur for mange agenter, der foretager mange kald.</p>
+    <p>Og der er trængsel på forbindelsen. En undersøgelse 27.-28. august af alle fjernservere i det officielle MCP Registry fandt <strong>25.289 servere, 15.329 fjern-URL'er og 8.235 servere, der var aktive</strong>. Tilsammen returnerede de 140.284 værktøjer, med et medianantal på 7 pr. server og et maksimum på 1.076. Omtrent en fjerdedel krævede adgang, og en femtedel fungerede ikke. Omkring 30 % af de aktive servere var samlet hos to operatører. Markedet er reelt, og det uløste problem er kvaliteten af udvælgelsen, ikke rækkevidden.</p>
+    <p>Én anden egenskab er vigtig i denne sammenligning. <strong>MCP tager ikke stilling til, hvad der er værd at hente.</strong> Det er transport. Protokollen transporterer et dårligt kald lige så loyalt som et godt. Som standard arver en MCP-server de rettigheder, som processen, der startede den, har. Derfor er spørgsmålet om, hvilke værktøjer agenten kan nå, et spørgsmål om tilladelser, ikke en konfigurationsdetalje.</p>
+    <h2>Hvad RAG egentlig er</h2>
+    <p>Retrieval-augmented generation er en <strong>mekanisme, der kører ved forespørgslen</strong>. Du omdanner dine kilder til vektorer, gemmer dem og henter de nærmeste tekstbidder, når der kommer et spørgsmål. Derefter sender du dem til modellen, som sammensætter et svar. Det afgørende kendetegn er, at svaret sammensættes på ny hver gang. Det samme spørgsmål kan give et andet svar næste uge, fordi de hentede tekstbidder har ændret sig.</p>
+    <p>Den mere avancerede version, agentic RAG, lader agenten selv beslutte, hvad den skal hente, hvornår den skal søge igen, og hvordan den skal sammenfatte. Den kører ikke bare et fast top-k-opslag. Det er et etableret begreb: <strong>1.900 søgninger om måneden i USA, KD 50</strong>, og SERP'en domineres fra top til bund af virksomhedssider med DA 77+ og en anerkendt akademisk artikel. Det siger noget om markedet, også selvom du aldrig skriver om begrebet: <strong>Købere, der tænker over dette problem, bruger vektordatabasens sprog</strong>, Weaviate, Neo4j, Qdrant og LlamaIndex, ikke workspace-grafens sprog. Hvis du vil forstå forskellen på artefakt og lagring, som ligger bag den samme begrebsforvirring, går <a href="/docs/knowledge-wiki-vs-vector-database/" hreflang="en">wiki-lignende viden vs. et embedding-lager</a> et lag dybere.</p>
+    <p>RAG er rigtig god til én ting: Åbne søgninger i et stort, omskifteligt korpus til en lav pris. Den er designet til at være stateless og er det forkerte værktøj til at gemme en beslutning.</p>
+    <h2>Det afgørende lag: Hvad gemmer tilstanden?</h2>
+    <p>Sæt MCP og RAG ved siden af hinanden, så dukker det egentlige spørgsmål op. Ingen af dem husker noget.</p>
+    <ul>
+      <li>MCP transporterer et kald. Når svaret kommer tilbage, er forbindelsens arbejde færdigt.</li>
+      <li>RAG henter tekstbidder. Når svaret er sammensat, er mekanismens arbejde færdigt.</li>
+    </ul>
+    <p>Ingen af dem gemmer en historik, som den anden kørsel kan læse. Hvis problemet er, at en planlagt agent vågner mandag uden at vide, hvad den besluttede fredag, <strong>løser det ikke problemet at vælge mellem MCP og RAG.</strong> Du vælger mellem to stateless-løsninger.</p>
+    <p>Forskningen viser usædvanligt tydeligt, at retrieval ikke er flaskehalsen. Retrieval har nået cirka <strong>97 % recall@5 på LongMemEval</strong>, tæt på mætning på standardbenchmarks for vidensbaser. Men <strong>54 af 65 forkerte AutoMem-svar havde de rigtige beviser blandt de fem øverste resultater.</strong> Beviserne blev hentet, men ikke sammenfattet. Et separat resultat fra juni 2026 (MemDelta) viser, hvor meget af den offentliggjorte fremgang inden for agenthukommelse der skyldes forveksling af målinger: Udskiftning af embedding-modellen alene flytter LongMemEval med +6,2 point, valg af model flytter resultaterne med ±45 point, og Mem0 matcher en enkel RAG-baseline med ordrette tekstbidder til <strong>50× prisen for at skrive data</strong>.</p>
+    <p>Set under ét peger det på en strukturel konklusion. Retrieval-mekanismen er ikke dér, du får størst effekt, og forbindelsen er ikke dér, din tilstand ligger. Noget andet skal gemme beslutningen, rettelsen og artefaktet fra kørsel til kørsel.</p>
+    <h2>Hvor de hver især hører til</h2>
+    <table>
+      <thead><tr><th>Dimension</th><th>MCP</th><th>RAG</th></tr></thead>
+      <tbody>
+        <tr><td>Hvad det er</td><td>En forbindelse: protokollen, som en agent bruger til at nå værktøjer og data</td><td>En mekanisme: retrieval af rangerede tekstbidder ved forespørgslen</td></tr>
+        <tr><td>Hvornår arbejdet sker</td><td>Når der foretages et kald: Agenten kalder et værktøj og får et typet resultat</td><td>Når der kommer en forespørgsel: Omdan til embeddings, hent og sammensæt for hver anmodning</td></tr>
+        <tr><td>Enhed for udveksling</td><td>Et typet værktøjskald og dets svar</td><td>Et rangeret sæt tekstbidder</td></tr>
+        <tr><td>Tilstand mellem kørsler</td><td>Ingen. Forbindelsen transporterer, men gemmer ikke</td><td>Ingen. Mekanismen er designet til at være stateless</td></tr>
+        <tr><td>Bedst til</td><td>At nå aktive systemer, udføre handlinger og styre adgang</td><td>Åbne søgninger i et stort, omskifteligt korpus</td></tr>
+        <tr><td>Fejltype</td><td>For mange værktøjer, ukontrolleret adgang, servere, der arver brugerens rettigheder</td><td>Støj i søgeresultaterne, forældede eller manglende tekstbidder, hentede beviser, der ikke sammenfattes</td></tr>
+        <tr><td>Erstatter den anden?</td><td>Nej</td><td>Nej</td></tr>
+      </tbody>
+    </table>
+    <h2>De kan kombineres: Tre måder, de faktisk sættes sammen på</h2>
+    <p>Grunden til, at »versus« ikke holder, er, at de to løsninger fra starten supplerer hinanden. Der er tre reelle måder at kombinere dem på, og data om efterspørgsel viser, at folk søger efter alle tre.</p>
+    <p><strong>1. RAG bag MCP.</strong> Eksponér din retrieval-pipeline som en MCP-server. Så kan enhver MCP-native agent kalde søgning som et værktøj med de samme tilladelser og samme revisionsspor som alle andre kald. Det er løsningen bag søgninger som <code>rag behind mcp</code> og <code>rag through mcp</code>. Retrieval-mekanismen bliver et af værktøjerne på forbindelsen.</p>
+    <p><strong>2. MCP oven på RAG.</strong> En agent bruger forbindelsen til at nå et vector store, en søge-API eller en database direkte og beslutter selv, hvad den skal hente. Her er MCP adgangslaget, mens RAG får en mindre rolle som et værktøj, agenten har lært at kalde. Hvis din egen kode beslutter hvert kald, har du måske slet ikke brug for forbindelsen. Se <a href="/docs/mcp-vs-api/" hreflang="en">MCP vs API</a>.</p>
+    <p><strong>3. Begge dele under et tilstandslag.</strong> Retrieval-mekanismen finder ting, og forbindelsen når ting. Et fælles, typet datalager gemmer beslutningerne. Det er den eneste af de tre løsninger, hvor kørsel nummer to ved, hvad den første gjorde. Det er også den løsning, »vs«-spørgsmålet næsten altid overser.</p>
+    <h2>Sådan vælger du til dit team</h2>
+    <p>Vurder de her spørgsmål ud fra dit konkrete problem, i den rækkefølge, der kan ændre svaret.</p>
+    <ol>
+      <li><strong>Handler opgaven om en handling eller en søgning?</strong> Hvis agenten skal <em>gøre</em> noget i et system, den ikke ejer, for eksempel sende, opdatere, oprette eller godkende, har du brug for en forbindelse. Det er MCP. Hvis den skal <em>finde</em> noget i et stort korpus, er det RAG.</li>
+      <li><strong>Skal det samme spørgsmål altid give det samme svar?</strong> Åbne undersøgelser kan godt tåle, at resultaterne ændrer sig. En beslutning, et menneske allerede har godkendt, kan ikke.</li>
+      <li><strong>Hvad skal overleve kørslen?</strong> Beslutninger, rettelser og artefakter. Hvis ingen af de tre følger med, har du bygget en stateless-pipeline med god retrieval, ikke hukommelse.</li>
+      <li><strong>Hvem styrer adgangen?</strong> Hvert værktøj, en agent kan kalde, kræver en tilladelse. Det er på forbindelsen, adgangen håndhæves. MCP-servere arver som standard rettighederne fra processen, der startede dem. Det er et sikkerhedsvalg, ikke en konfigurationsdetalje.</li>
+      <li><strong>Hvor ligger tilstanden?</strong> Hvis det ærlige svar er »i et vector store, ingen kan læse«, har du optimeret det forkerte lag.</li>
+    </ol>
+    <h2>»Vs«-spørgsmålene, der blander tre ting sammen</h2>
+    <p>Gruppen af autofuldførelsesforslag til denne søgning handler ikke kun om to ting. <code>mcp vs rag vs ai agents</code>, <code>mcp vs rag vs skills</code> og <code>mcp vs rag vs fine tuning</code> bliver alle søgt på. De kan altid besvares på samme måde: Se på lagene.</p>
+    <ul>
+      <li><strong>vs AI-agenter.</strong> Agenten er <em>aktøren</em>. MCP og RAG er ting, aktøren bruger. Det er ikke en sammenligning, men et hierarki.</li>
+      <li><strong>vs skills.</strong> En <a href="/docs/learn/agent-skills/" hreflang="en">skill</a> er en indpakket vurderingsevne, for eksempel <em>skriv en opfølgning i vores tone</em> eller <em>sammenfat et opkald med vores skabelon</em>. MCP er forbindelsen. Skills er det, agenten ved, hvordan den skal gøre, når forbindelsen er oprettet.</li>
+      <li><strong>vs fine-tuning.</strong> Fine-tuning indarbejder viden i modellens vægte, det »interne« lag for hukommelse. MCP og RAG ligger begge uden for vægtene. De er ikke rivaler til fine-tuning, men de to andre lag.</li>
+      <li><strong>vs graph RAG.</strong> Graph RAG bygger en graf ved retrieval for at forbedre søgninger, der går gennem flere led. Det er stadig en mekanisme, der kører ved forespørgslen. Det er en smartere RAG, ikke et tilstandslag.</li>
+    </ul>
+    <h2>Hvad gemmer egentlig agentens hukommelse?</h2>
+    <p>Hvis hverken forbindelsen eller retrieval-mekanismen gemmer tilstand, hvad gør så? Et svar, der går igen i arbejdet med agenthukommelse, er en <strong>typet graf</strong>: et datalager med typede objekter, der forbindes af typede relationer, og hvor oprindelsen er angivet for hvert element. Det er den model, khive, Graphiti og growmos uafhængigt er nået frem til i år: typet ontologi, typede relationer og oprindelse. Det er det fjerde sted, hukommelse kan ligge, ud over kontekstvinduet, vector store og modellens vægte.</p>
+    <p>Det er laget, Maskin er bygget op omkring. Det er værd at være præcis om det, fordi begreberne er dér, sammenligningen som regel går galt. <strong>En typet workspace-graf er et kontrolplan, som agenter læser fra og skriver til, ikke et retrieval-indeks.</strong> Objekterne er beslutninger med status, rettelser knyttet til det, de handler om, og artefakter fra kørslen. Retrieval-mekanismen kan læse fra grafen. Forbindelsen er måden, agenter når den på. Ingen af delene får dataene til at blive gemt.</p>
+    <p>Der er en kort tjekliste for lagring: <strong>beslutninger</strong> (hvad blev valgt, og hvorfor), <strong>rettelser</strong> (hvad et menneske ændrede efterfølgende) og <strong>artefakter</strong> (hvad kørslen producerede, og som stadig kan findes). Hvis blot én mangler, forbliver fejlen skjult. Kørslen bliver færdig, resultatet ser fint ud, og først flere uger senere opdager du, at agenten trygt gentager en beslutning, der allerede er truffet.</p>
+    <p>MCP og RAG er begge vigtige i det system. Agenter bruger MCP-forbindelsen til at nå grafen og værktøjerne omkring den. De kan bruge RAG til at hente grafens fastlagte viden. Men det er det underliggende, typede datalager, der svarer på spørgsmålene »Hvad ved denne agent?« og »Hvad besluttede den?«. Det er dér, agenthukommelsen faktisk ligger. Hvis du stadig skal vælge mellem de fire arkitekturer, gennemgår <a href="/docs/learn/choose-a-knowledge-layer/" hreflang="en">sådan vælger du et videnslag til dine agenter</a> beslutningen.</p>
+    <h2>Ofte stillede spørgsmål</h2>
+    <h3>Er MCP bare endnu en RAG?</h3>
+    <p>Nej. MCP er en protokol, en forbindelse, som en agent bruger til at nå værktøjer og data. RAG er en retrieval-mekanisme, der sammensætter et svar af tekstbidder, når forespørgslen kommer. De hører til på forskellige lag: Den ene transporterer et kald, den anden finder indhold. Du kan eksponere RAG via MCP, og derfor bliver de ofte forvekslet.</p>
+    <h3>Kan MCP erstatte RAG?</h3>
+    <p>Nej, ikke som mekanisme. MCP har ingen retrieval-funktion i sig selv, men transporterer kald. MCP kan erstatte <em>integrationslaget</em> for en retrieval-pipeline: Du kan eksponere en RAG-tjeneste som en MCP-server, så agenter når den via samme forbindelse som alt andet. Retrieval finder stadig sted. Det er kun adgangsvejen, der ændres.</p>
+    <h3>Gør MCP RAG overflødig?</h3>
+    <p>Nej. De kan ikke erstatte hinanden. MCP transporterer et kald, mens RAG afgør, hvilket indhold der er relevant. En forbindelse uden en retrieval-mekanisme har stadig brug for noget, der kan svare på, hvad der er relevant. Og en retrieval-mekanisme uden en forbindelse har stadig brug for en måde, andre systemer kan nås på.</p>
+    <h3>Hvordan fungerer MCP og RAG sammen?</h3>
+    <p>På tre måder, som kan kombineres. Læg RAG <em>bag</em> MCP ved at eksponere din retrieval-pipeline som en MCP-server. Læg MCP <em>oven på</em> RAG, når agenten bruger forbindelsen til at nå et vector store eller en søge-API direkte. Eller kør begge dele <em>under</em> et fælles tilstandslag, et typet datalager, der gemmer beslutninger. Det er den eneste løsning, hvor næste kørsel får gavn af den forrige.</p>
+    <h3>Hvornår skal du bruge MCP eller RAG?</h3>
+    <p>Vælg ud fra handlingen. Hvis agenten skal <em>gøre</em> noget i et system, den ikke ejer, for eksempel sende, opdatere, oprette eller godkende, skal du bruge MCP. Hvis den skal <em>finde</em> noget i et stort, omskifteligt korpus, skal du bruge RAG. Hvis begge dele gælder, som de som regel gør, skal du bruge begge og lægge et tilstandslag under dem.</p>
+    <h3>Hvad er forskellen på en MCP-server og RAG?</h3>
+    <p>En MCP-server eksponerer værktøjer og data via Model Context Protocol. Et RAG-system er en mekanisme, der henter relevante tekstbidder, som kan underbygge et svar. En MCP-server kan <em>være vært for</em> et RAG-system. Serveren er grænsefladen, og retrieval-arbejdet foregår bag den.</p>
+    <h3>MCP vs RAG vs fine-tuning: Hvad er forskellen?</h3>
+    <p>Fine-tuning indarbejder viden i modellens vægte. Det er det interne lag for hukommelse. MCP og RAG er eksterne: MCP er adgangsforbindelsen, og RAG er retrieval-mekanismen. De løser forskellige problemer på forskellige lag. Derfor er spørgsmålet om, hvilken af de tre du skal vælge, det forkerte spørgsmål.</p>
+    <h3>Hvad gemmer agentens hukommelse: MCP, RAG eller noget andet?</h3>
+    <p>Hverken MCP eller RAG gør det alene. Begge er designet til at være stateless. Hukommelsen ligger i det underlag, agenten kører på: et typet datalager, der gemmer beslutninger, rettelser og artefakter mellem kørsler. MCP er måden, agenter når det på. RAG kan hente fra det. Datalageret er det, der gemmer dataene.</p>
+    <h2>Byggestenene</h2>
+    <p>En kort note om begreberne, fordi forskellige leverandører bruger ordene forskelligt.</p>
+    <h3>Loop</h3>
+    <p>Et lukket kredsløb: Noget starter det, for eksempel et signal, en tidsplan eller et klik. Agenter udfører arbejdet, og hver agent står til ansvar for sin egen opgave. Flowet ender med et konkret resultat, ikke med <em>færdig for nu</em>. Alle opslag i Marketplace er et loop.</p>
+    <p><strong>Maskins loops gemmer typede resultater og vurderinger på tværs af værktøjer, ikke gentagen workflow-kørsel i ét produkt.</strong></p>
+    <h3>Agent</h3>
+    <p>En navngiven rolle, som en model udfører, for eksempel SEO-analytiker, research-sammenfatter eller tekstforfatter til outbound. Ikke en <em>AI-kollega</em>, men en rolle med en jobbeskrivelse, værktøjer, den kan bruge, og kontrolpunkter, den skal igennem, før arbejdet forlader workspacet.</p>
+    <h3>MCP</h3>
+    <p>Forbindelsen, en agent bruger til at nå de værktøjer, dit team allerede bruger: CRM, dokumenter, indbakke og analyseværktøjer. Hvis et menneske på dit team kan logge ind og klikke, kan en MCP-native agent få samme adgang under de samme kontrolpunkter.</p>
+    <h3>Skill</h3>
+    <p>En pakket funktion, du knytter til en agent, for eksempel <em>skriv en opfølgning i vores tone</em> eller <em>sammenfat et kundekald med vores researchskabelon</em>. Skills er genbrugelige dele af den faglige vurdering, dit team allerede opbygger uden at tænke over det.</p>
+    <div class="related">
+      <p class="related__title">Læs videre</p>
+      <div class="doc-cards">
+        <a class="doc-card" href="/docs/llm-wiki-vs-rag/" hreflang="en">
+          <div class="doc-card__title">LLM-wiki vs RAG: Hvad har dit team egentlig brug for?</div>
+          <div class="doc-card__desc">Den beslægtede sammenligning: mekanisme vs. artefakt.</div>
+          <div class="doc-card__arrow">Læs &rarr;</div>
+        </a>
+        <a class="doc-card" href="/docs/mcp-native-workspace/" hreflang="en">
+          <div class="doc-card__title">MCP-native workspace: En kategori, ikke et afkrydsningsfelt</div>
+          <div class="doc-card__desc">Hvad det betyder, at et workspace eksponerer hele sin objektmodel via forbindelsen.</div>
+          <div class="doc-card__arrow">Læs &rarr;</div>
+        </a>
+        <a class="doc-card" href="/marketplace/knowledge-wiki/" hreflang="en">
+          <div class="doc-card__title">Knowledge wiki: En wiki, dine agenter læser, før de svarer</div>
+          <div class="doc-card__desc">Den færdige løsning: et samlet artefakt, som agenten læser, når den skal svare.</div>
+          <div class="doc-card__arrow">Læs &rarr;</div>
+        </a>
+        <a class="doc-card" href="/docs/agent-skills-vs-mcp-vs-cursor-rules-vs-workflows/" hreflang="en">
+          <div class="doc-card__title">Agent skills vs MCP vs Cursor-regler vs flows</div>
+          <div class="doc-card__desc">Hvor forbindelsen ligger blandt de andre lag.</div>
+          <div class="doc-card__arrow">Læs &rarr;</div>
+        </a>
+        <a class="doc-card" href="/docs/mcp-tools/" hreflang="en">
+          <div class="doc-card__title">MCP-værktøjer i Maskin</div>
+          <div class="doc-card__desc">Værktøjerne, Maskin eksponerer via forbindelsen, grupperet efter objekttype.</div>
+          <div class="doc-card__arrow">Læs &rarr;</div>
+        </a>
+      </div>
+    </div>
+    <div class="post-cta">
+      <h2>Forbindelsen, mekanismen og underlaget</h2>
+      <p>Maskin er et MCP-native workspace, hvor en typet objektgraf, ikke en protokol eller et retrieval-indeks, gemmer beslutninger, rettelser og artefakter mellem kørsler. Open source under Apache 2.0. Tekniske teams kan køre det på deres egen infrastruktur.</p>
+      <div class="post-cta__actions">
+        <a class="btn-primary" href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener">Kør selv på GitHub</a>
+        <a class="btn-secondary" href="https://meshfirm.com/bookmagnus" target="_blank" rel="noopener">Book et møde</a>
+      </div>
+    </div>
+  

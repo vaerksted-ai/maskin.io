@@ -1,0 +1,303 @@
+@@ meta
+title: Claude Code vs Cursor: vælg efter opgaven, og saml alt ét sted | Maskin
+canonical: https://maskin.io/da/claude-code-vs-cursor/
+description: Sammenlign Claude Code og Cursor ud fra leverandørernes egne docs. Se, hvordan du vælger efter opgave, og hvad der sker, når teamet bruger begge.
+og:type: article
+og:title: Claude Code vs Cursor: vælg efter opgaven, og saml alt ét sted
+og:description: Claude Code starter i terminalen, Cursor i editoren. Vælg efter opgaven, test begge på dit eget repo, og saml beslutningerne ét sted, når teamet bruger begge.
+og:image: https://maskin.io/og-image-claude-code-vs-cursor.png
+article:published_time: 2026-12-29T00:00:00Z
+article:modified_time: 2026-12-29T00:00:00Z
+robots: noindex, follow
+nav_title: Claude Code vs Cursor
+order: 9
+keyword: claude code vs cursor
+@@ jsonld 0
+
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://maskin.io/docs/claude-code-vs-cursor/#post",
+      "headline": "Claude Code vs Cursor: vælg efter opgaven, og saml alt ét sted",
+      "name": "Claude Code vs Cursor: vælg efter opgaven, og saml alt ét sted",
+      "description": "Sammenlign Claude Code og Cursor ud fra leverandørernes egne docs. Se, hvordan du vælger efter opgave, hvad der sker, når teamet bruger begge, og hvor I samler beslutningerne.",
+      "url": "https://maskin.io/da/claude-code-vs-cursor/",
+      "inLanguage": "da",
+      "datePublished": "2026-12-29T00:00:00Z",
+      "dateModified": "2026-12-29T00:00:00Z",
+      "image": [
+        "https://maskin.io/og-image-claude-code-vs-cursor.png"
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "Maskin",
+        "url": "https://maskin.io/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Maskin",
+        "url": "https://maskin.io/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://maskin.io/icon-512.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://maskin.io/da/claude-code-vs-cursor/"
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Maskin",
+        "url": "https://maskin.io/"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Claude Code"
+        },
+        {
+          "@type": "Thing",
+          "name": "Cursor"
+        },
+        {
+          "@type": "Thing",
+          "name": "AGENTS.md"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Forside",
+          "item": "https://maskin.io/da/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Claude Code vs Cursor: vælg efter opgaven, og saml alt ét sted",
+          "item": "https://maskin.io/da/claude-code-vs-cursor/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Hvad er bedst, Claude Code eller Cursor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ingen af dem er bedst til alle opgaver, og ingen leverandørs dokumentation giver dig en score for din kode. Begge læser projektinstruktioner, opretter forbindelse til værktøjer via MCP og kan køre uden opsyn. Vælg ud fra, hvor du vil arbejde, hvilken konto du allerede betaler for, hvilke modeller du vil bruge, og en test med tre opgaver på dine egne merged pull requests."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Er Claude Code bedre end Cursor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Det kan Maskin ikke sige, og denne side viser ingen benchmark, fordi resultatet afhænger af din kode, dine prompts og modelversionerne på dagen. Claude Code starter i terminalen, og Cursor starter i editoren. Hvis du foretrækker den ene af dem, er det en bedre grund end en rangliste."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kan man bruge Claude Code og Cursor sammen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Teams bruger begge side om side, og Anthropic har på sin oversigtsside et link til at installere en Claude Code-udvidelse til Cursor, så én person kan bruge begge i samme vindue. De praktiske problemer er to sæt instruktioner, to sæt sikkerhedsbegrænsninger og to historikker. Brug én AGENTS.md, og saml beslutningerne i en registrering uden for begge værktøjer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Læser Claude Code og Cursor den samme instruktionsfil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ikke som standard. Cursor læser regler fra .cursor/rules eller en AGENTS.md. Claude Code læser CLAUDE.md og læser kun AGENTS.md, hvis der ikke findes en CLAUDE.md. Skriv en AGENTS.md, og få din CLAUDE.md til at importere den, hvis du vil dele én fil."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hvad er billigst, Claude Code eller Cursor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Det afhænger af dit abonnement, og hvor meget du bruger værktøjet. Begge leverandører ændrer ofte abonnementer, modeller og forbrugspuljer. Claude Code kræver et Claude-abonnement, en Anthropic Console-konto eller en understøttet cloududbyder. Cursors dokumentation henviser til en side om modeller og priser for de aktuelle vilkår. Sammenlign de aktuelle sider med dit eget forbrug."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Har Claude Code og Cursor forbrugsgrænser?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Begge afhænger af det abonnement eller den konto, du logger ind med. Siden viser ingen tal, fordi grænserne ændrer sig ofte, og siderne, Maskin har læst, ikke angiver ét tal, der gælder for alle. Hvis en grænse stopper en lang opgave, er det en af grundene til, at teams ender med at bruge begge. Det er også en grund til at registrere, hvilken konto der kørte opgaven."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Er Cursor eller Claude Code bedst til teams?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Anthropics prisside viser Team- og Enterprise-abonnementer, der omfatter Claude Code. Cursors side om cloud-agenter omtaler Enterprise-abonnementer med team-hooks. Se Cursors egen prisside for abonnementstyper. Det er mindre vigtigt, hvilket abonnement der passer, end hvordan teamet allerede arbejder, primært i editoren eller i terminalen. Ingen af værktøjerne giver teamet en fælles registrering af beslutninger, ansvarlige og resultater, så planlæg det særskilt. Se Claude Code-teamguiden på maskin.io/docs/learn/claude-code-team/ for at køre Claude Code på tværs af et team."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kører Maskin Cursor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nej. Maskin kører sine agentsessioner på Claude Code CLI eller Codex CLI. Denne side sammenligner Cursor, fordi mange teams bruger det sammen med Claude Code. Argumentet om en fælles registrering gælder, uanset hvilken agent der udfører arbejdet."
+          }
+        }
+      ],
+      "inLanguage": "da"
+    }
+  ]
+}
+
+@@ body
+    <p class="doc-breadcrumb"><a href="/da/">Forside</a> / Claude Code vs Cursor</p>
+    <p class="eyebrow">Artikel &middot; Sammenligning</p>
+    <h1>Claude Code vs Cursor: vælg efter opgaven, og saml alt ét sted</h1>
+<p class="lead">Claude Code er Anthropics coding agent, og den starter i terminalen. Cursor er en coding agent bygget op omkring editoren, med et kommandolinjeværktøj og cloud-agenter oveni. Vælg ud fra, hvor du vil arbejde, og hvilken konto du allerede betaler for. Test begge på dit eget repo.</p>
+<p><em>Gennemgået med udgangspunkt i Anthropics <a href="https://code.claude.com/docs/en/overview" rel="noopener">Claude Code-dokumentation</a> og Cursors <a href="https://cursor.com/docs" rel="noopener">dokumentation</a> den 2026-10-15. Begge produkter ændrer sig ofte, så tjek leverandørernes sider, før du stoler på en detalje. Denne side viser ingen priser, forbrugsgrænser eller benchmarkresultater, fordi ingen af leverandørerne giver dig et tal for din kode, og abonnementerne ændrer sig for hurtigt til en tabel her.</em></p>
+<p>Overvejer du at sammenligne Anthropics terminal-agent med OpenAIs? Den sammenligning finder du i <a href="/docs/claude-code-vs-codex/" hreflang="en">Claude Code vs Codex: vælg efter opgaven, og saml alt ét sted</a>, med de samme fem tjek og en test, du kan køre på dine egne pull requests. Se <a href="/docs/claude-cowork-vs-claude-code/" hreflang="en">Claude Cowork vs Claude Code</a>, hvis du vil læse om Anthropics andet produkt, der er målrettet dokumenter og regneark frem for en codebase.</p>
+
+<div class="callout callout--muted"><div class="callout__icon" aria-hidden="true">&#10003;</div><div class="callout__body"><strong>Vigtigste pointer</strong><ul style="margin:.5rem 0 0 1.1rem;color:var(--ink-2)">
+<li><strong>Forskellen handler om, hvor du arbejder, ikke hvad agenten kan.</strong> Claude Code starter i en terminal og kan også køre i VS Code, JetBrains, en desktop-app og på web. Cursor starter i editoren og har også et kommandolinjeværktøj og cloud-agenter.</li>
+<li><strong>Begge læser projektinstruktioner, opretter forbindelse til værktøjer via MCP og kan køre uden opsyn.</strong> Overlapningen er større, end de fleste sammenligningssider viser.</li>
+<li><strong>Konti og modeller er forskellige.</strong> Claude Code logger ind med et Claude-abonnement eller en Anthropic Console-konto og kører Claude-modeller. Cursors modelliste spænder over flere udbydere, herunder Anthropic, OpenAI og Google.</li>
+<li><strong>Du kan bruge begge uden at skifte værktøj.</strong> Anthropic udgiver en Claude Code-udvidelse med et installationslink til Cursor.</li>
+<li><strong>Ingen af værktøjerne er teamets fælles registrering.</strong> Beslutninger, ansvarlige og resultater skal registreres et andet sted.</li>
+</ul></div></div>
+
+<figure style="margin:1.5rem 0">
+  <img src="/og-image-claude-code-vs-cursor.png" width="1200" height="630" alt="To felter, Claude Code (terminal først, CLAUDE.md) og Cursor (editor først, regler eller AGENTS.md), der begge føder ind i én fælles registrering med en ansvarlig, en beslutning med begrundelse og en resultatbetingelse." style="width:100%;height:auto;border-radius:10px;border:1px solid var(--rule)" loading="lazy">
+  <figcaption style="font-size:.85rem;color:var(--ink-3);margin-top:.5rem">En terminal-agent og en editor-agent kan begge skrive til den samme registrering.</figcaption>
+</figure>
+
+<h2>Claude Code vs Cursor kort fortalt</h2>
+<p>Denne tabel holder sig til det, hver leverandør skriver på sine egne sider.</p>
+<div class="doc-table-wrap"><table class="doc-table">
+<thead><tr><th></th><th>Claude Code</th><th>Cursor</th></tr></thead>
+<tbody>
+<tr><td>Startpunkt</td><td>Terminal</td><td>Editor (desktop-app)</td></tr>
+<tr><td>Andre steder, hvor det kører</td><td>VS Code, JetBrains, desktop-app, web og mobil</td><td>Kommandolinjeværktøj (<code>agent</code>), cloud-agenter, web- og iOS-app, Slack, GitHub- og Linear-triggere</td></tr>
+<tr><td>Log ind</td><td>Claude-abonnement eller Anthropic Console-konto. Terminalens CLI, VS Code og JetBrains understøtter også cloududbydere som Amazon Bedrock, Google Cloud og Microsoft Foundry</td><td>Cursor-konto</td></tr>
+<tr><td>Modeller</td><td>Claude-modeller fra Anthropic eller via en understøttet cloududbyder</td><td>Modeller fra flere udbydere, som er angivet i Cursors docs</td></tr>
+<tr><td>Projektinstruktioner</td><td>CLAUDE.md. Læser AGENTS.md, når der ikke findes en CLAUDE.md</td><td>Regler i <code>.cursor/rules</code> eller AGENTS.md</td></tr>
+<tr><td>Tilstande</td><td>Plan mode i terminalen (Shift+Tab eller <code>--permission-mode plan</code>), plan review i VS Code-udvidelsen</td><td>Agent-, Plan- og Ask-tilstande</td></tr>
+<tr><td>Ikke-interaktiv tilstand</td><td><code>claude -p</code></td><td><code>agent -p</code></td></tr>
+<tr><td>Cloud og kørsel uden opsyn</td><td>Claude Code på web. Rutiner, der kører i cloud</td><td>Cloud-agenter i isolerede VM'er</td></tr>
+<tr><td>Udvidelser</td><td>Skills, hooks, MCP, underagenter</td><td>Plugins, skills, MCP og regler. Hooks i editor-agenten, CLI og cloud-agenter</td></tr>
+</tbody>
+</table></div>
+<p>Kolonnen for Claude Code bygger på Anthropics sider om <a href="https://code.claude.com/docs/en/overview" rel="noopener">oversigt</a>, <a href="https://code.claude.com/docs/en/memory" rel="noopener">hukommelse</a>, <a href="https://code.claude.com/docs/en/permission-modes" rel="noopener">tilladelsestilstande</a> og <a href="https://code.claude.com/docs/en/third-party-integrations" rel="noopener">udrulningsmuligheder</a>. Kolonnen for Cursor bygger på Cursors dokumentationsforside og siderne om <a href="https://cursor.com/docs/rules" rel="noopener">regler</a>, <a href="https://cursor.com/docs/cli/overview" rel="noopener">CLI</a>, <a href="https://cursor.com/docs/cloud-agent" rel="noopener">cloud-agenter</a> og <a href="https://cursor.com/docs/hooks" rel="noopener">hooks</a>.</p>
+
+<h2>Sådan vælger du mellem Claude Code og Cursor efter opgaven</h2>
+<p>De fleste sider besvarer spørgsmålet »hvad er bedst?« med en score. Det spørgsmål, der afgør din arbejdsuge, er mere konkret: Hvilket værktøj passer til opgaven foran dig? Gå de fem tjek igennem i rækkefølge, og stop, når du har fundet svaret.</p>
+<ol>
+<li><strong>Hvor vil du læse diffen?</strong> Hvis du gennemgår og redigerer i en editor hele dagen og vil have agenten i samme vindue, starter Cursor dér. Hvis du arbejder i en terminal eller vil have agenten til at arbejde, mens du laver noget andet, starter Claude Code dér. Begge kan også bruges på den anden måde, så dette er et udgangspunkt, ikke en begrænsning.</li>
+<li><strong>Hvilken konto betaler du allerede for?</strong> Et team med et Claude-abonnement har allerede adgang til Claude Code. Et team med et Cursor-abonnement har allerede Cursor. At tilføje det andet værktøj i én måned er den billigste test, du kan lave.</li>
+<li><strong>Hvilke modeller skal du bruge?</strong> Claude Code kører Claude-modeller fra Anthropic eller via en cloududbyder, som organisationen allerede bruger. Cursor angiver modeller fra flere udbydere i sine docs. Hvis sikkerhedsteamet har godkendt én udbyder, eller du vil skifte mellem modeludbydere på én opgave, er det dette tjek, der betyder mest.</li>
+<li><strong>Kører arbejdet, mens ingen holder øje?</strong> Begge har en ikke-interaktiv tilstand til scripts og CI (<code>claude -p</code> og <code>agent -p</code>) samt en cloudmulighed (Claude Code på web, Cursor cloud-agenter). Sammenlign, hvordan de godkender sig i din pipeline, og hvor de kloner dit repo.</li>
+<li><strong>Hvilke tilpasninger bruger du allerede?</strong> Begge værktøjer understøtter hooks, skills og MCP-servere i en eller anden form. Cursors regler er <code>.mdc</code>-filer med deres egen frontmatter. Hvis teamet har bygget et bibliotek til det ene værktøj, så tjek docs for det andet, før du skifter.</li>
+</ol>
+<p>Hvis ingen af de fem tjek afgør det, vælger du ud fra kvaliteten af resultatet, og kun dine egne erfaringer tæller. Vælg tre merged pull requests (en lille rettelse, en feature på tværs af flere filer og en refaktorering). Start hvert værktøj fra committet før merge med den samme tickettekst, og sammenlign diffene, testresultaterne og hvor ofte du måtte gribe ind. Det er Maskins metode, ikke en måling. Maskin har ikke benchmarktestet de to værktøjer og fremsætter ingen påstand om, hvilket af dem der skriver bedre kode.</p>
+
+<h2>Kan du bruge Claude Code og Cursor sammen?</h2>
+<p>Ja, og der er to måder. Den første er at bruge dem side om side: Nogle på teamet bruger Cursor, andre bruger Claude Code, og et automatiseret job kører på den konto, der har ledig kapacitet. Den anden er at bruge det ene inde i det andet: Anthropics oversigtsside har et link med teksten »Install for Cursor« til en Claude Code-udvidelse til VS Code, så én person kan køre Claude Code inde i Cursor.</p>
+<p>Uanset hvordan I gør, støder teamet på de samme problemer:</p>
+<p><strong>1. To sæt instruktioner glider fra hinanden.</strong> Cursor læser regler fra <code>.cursor/rules</code> eller en AGENTS.md. Claude Code læser CLAUDE.md og læser ifølge Anthropics <a href="https://code.claude.com/docs/en/memory" rel="noopener">side om hukommelse</a> kun AGENTS.md, når der ikke findes en CLAUDE.md. Et repo med en regelmappe og en CLAUDE.md giver hvert værktøj forskellige instruktioner. Den nemmeste løsning er én AGENTS.md, som Cursor læser direkte, og som din CLAUDE.md importerer (<a href="/docs/claude-md-vs-agents-md/" hreflang="en">CLAUDE.md vs AGENTS.md</a> gennemgår opsætningen). Maskin har ikke bekræftet på Cursors sider, om Cursor læser CLAUDE.md, så gå ikke ud fra det.</p>
+<p><strong>2. Sikkerhedsbegrænsningerne ligger to steder.</strong> Anthropics side om hukommelse siger, at Claude Code behandler CLAUDE.md som kontekst, ikke som en håndhævet konfiguration, og henviser til et PreToolUse-hook, hvis du vil blokere en handling helt. Cursor har sine egne indstillinger: Dets <a href="https://cursor.com/docs/cli/overview" rel="noopener">CLI-side</a> beskriver sandbox-indstillinger, og dets <a href="https://cursor.com/docs/hooks" rel="noopener">side om hooks</a> siger, at hooks gælder for editor-agenten, CLI og cloud-agenter. Hvis du vil have de samme begrænsninger begge steder, skal du sætte dem op og gennemgå dem to gange.</p>
+<p><strong>3. Sessionshistorikken er knyttet til det enkelte produkt.</strong> Hver Claude Code-session starter med et nyt kontekstvindue. Cursor giver dig mulighed for at genoptage tidligere chats fra CLI. Maskin fandt ingen dokumenteret måde at overføre historikken fra det ene værktøj til det andet på, og ingen af dem giver en tidslinje, som en kollega kan åbne. Det samme hul set fra hukommelsessiden beskrives i <a href="/docs/learn/agent-memory-across-sessions/" hreflang="en">agenthukommelse på tværs af sessioner</a>.</p>
+<p><strong>4. Beslutninger forsvinder ind i værktøjet, der traf dem.</strong> »Hvorfor ændrede vi retry-logikken sådan?« bliver besvaret i en chat på én laptop. En session er ikke et sted at gemme en beslutning.</p>
+<p><strong>5. Forbruget er fordelt på to konti.</strong> Du kan ikke ét sted se, »hvad kostede denne feature i agenttid?«. Læs leverandørernes aktuelle prissider for dit abonnement i stedet for en tabel, der ville være forældet, når du læser den her.</p>
+<p>Kun det første problem kan løses inde i værktøjerne. De andre kræver noget, der ligger over dem. Claude Codes egne eksperimentelle <a href="/docs/learn/claude-code-agent-teams/" hreflang="en">agentteams</a> rammer samme begrænsning i én session: Opgavelisten ligger i lokale filer og gælder kun for den session. Se <a href="/docs/agent-skills-vs-mcp-vs-cursor-rules-vs-workflows/" hreflang="en">agent skills vs MCP vs Cursor-regler vs workflows</a> for, hvor fælles instruktioner hører hjemme blandt de andre lag.</p>
+
+<h2>Hvad med Codex?</h2>
+<p>Codex er OpenAIs coding agent og minder mest om Claude Code: terminal først, AGENTS.md til instruktioner, MCP, skills og underagenter. De samme fem tjek gælder, når du sammenligner Codex med Cursor. Tjek af konto og modeller gør det meste af arbejdet. Læs <a href="/docs/claude-code-vs-codex/" hreflang="en">Claude Code vs Codex</a> for hele sammenligningen af Claude Code og Codex. Hvis GitHub Copilot også er på din liste, gennemgår <a href="/da/claude-code-vs-github-copilot/">Claude Code vs GitHub Copilot</a> værktøjerne ud fra editoren og GitHub.</p>
+
+<h2>Hvor hører registreringen hjemme?</h2>
+<p>Du behøver ikke et produkt til det her. Du skal skrive fire ting ned et sted, der holder længere end en enkelt session, og som både værktøjerne og personerne, der bruger dem, kan tilgå:</p>
+<ol>
+<li><strong>En ansvarlig for hver del af arbejdet.</strong> Ét navn, en person eller en agent, på hvert punkt.</li>
+<li><strong>En beslutning med begrundelse.</strong> Hvad du valgte, hvad du fravalgte, og hvem der godkendte det. Resultatet af din test med tre pull requests er en beslutning.</li>
+<li><strong>En tydelig betingelse for resultatet.</strong> Hvad »færdig« betyder i målbare termer, ikke »agenten sagde, at den var færdig«.</li>
+<li><strong>Links mellem punkterne.</strong> Anmodningen, der satte arbejdet i gang, beslutningen, den førte til, og ændringerne, der gennemførte den.</li>
+</ol>
+<p>En tracker fungerer, hvis du tilføjer de felter efter en fælles konvention. Ulempen er, at de fleste trackere ikke har et felt til begrundelsen for en beslutning eller en resultatbetingelse. Derfor ender de i kommentarer, hvor ingen kan søge i dem. Uanset hvilket værktøj du bruger, skal registreringen være uafhængig af agenten. Agenten, der udførte arbejdet, skal være ét felt på opgaven, ikke selve opgaven. Så ændrer skiftet fra Cursor til Claude Code, eller brugen af begge, kun ét felt. Hvis I bruger Claude Code på tværs af et team, så <a href="/docs/learn/claude-code-team/" hreflang="en">del opsætningen, og giv beslutningerne et hjem</a>, før den første overlevering.</p>
+
+<h3>Et eksempel</h3>
+<p>Forestil dig et team på fire. To udviklere bruger Cursor, og to bruger Claude Code. I marts beslutter en af dem at fastholde en bestemt større version af et bibliotek, fordi opgraderingen ødelægger et plugin. Begrundelsen ligger i én Cursor-chat. I maj foreslår et tilbagevendende dependency-job, der kører på Claude Code, opgraderingen igen. Ingen kan sige, hvorfor teamet fastholdt versionen, så nogen gentager undersøgelsen.</p>
+<p>Med en registrering, der gemmer fastholdelsen som en beslutning med en begrundelse og en resultatbetingelse (»vurder igen, når plugin'et understøtter den nye større version«), læser det værktøj, der kører jobbet, det samme punkt og springer opgraderingen over. Eksemplet er opdigtet for at vise problemet. Det er ikke en Maskin-kundehistorie.</p>
+
+<h2>Sådan holder Maskin styr på registreringen</h2>
+<p>Maskin er et open source-projekt (Apache 2.0) og et MCP-native <a href="/da/hvad-er-et-agentisk-workspace/">agentisk workspace</a>, hvor mennesker og agenter arbejder på delte, typede objekter. Et signal kommer ind som et insight, formes til et bet med en succeskriterie og opdeles i opgaver. Hvert objekt har en driver (en ansvarlig person eller agent) og en kommentartråd, og et bet lukkes, når dets angivne betingelse er opfyldt. Objekterne er selve arbejdet, ikke en log over det.</p>
+<p>Som standard kører Maskin agentsessioner på Claude Code CLI eller på Codex CLI, hver i en isoleret sandbox. Maskin kører ikke Cursor. Cursors dokumentation siger, at det understøtter MCP-servere, så det kan i princippet oprette forbindelse til en hvilken som helst MCP-server. Maskin har ikke testet Cursor med Maskin og fremsætter ikke den påstand på dine vegne. Et par ærlige begrænsninger: Du skal selv have adgang til Anthropic eller OpenAI, lokale modeller er ikke en løsning, Maskin har valideret, og Maskin er stadig nyt. Vurder derfor arkitekturen frem for en lang historik.</p>
+<p>Hvis du vil prøve Maskin, kan du <a href="/docs/self-hosted-ai-workspace/" hreflang="en">self-hoste det</a>. Læs <a href="/docs/closed-loop-workspace/" hreflang="en">det lukkede flow i et workspace</a> for den længere forklaring. Relaterede beslutninger: <a href="/docs/claude-md-vs-agents-md/" hreflang="en">CLAUDE.md vs AGENTS.md</a> handler om instruktionsfilen, og <a href="/docs/ai-product-workspace-vs-coding-agent/" hreflang="en">AI-produkt-workspace vs AI coding agent</a> handler om, hvordan et workspace fungerer sammen med din editor. Hvis du er product manager og vil beslutte, hvor meget af det her du skal lære, så start med <a href="/docs/learn/claude-code-for-product-managers/" hreflang="en">Claude Code for product managers</a>. Se <a href="/alternatives/open-source-ai-coding-agent/" hreflang="en">open source-alternativer til AI coding agents</a> for et bredere overblik.</p>
+
+<h2>En enkel tommelfingerregel</h2>
+<ul>
+<li><strong>Du arbejder alene med én konto og ét repo:</strong> Brug værktøjet, der allerede følger med din konto. Kør testen med tre pull requests, før du tilføjer endnu et abonnement.</li>
+<li><strong>Du gennemgår kode i editoren hele dagen:</strong> Start med Cursor. Tilføj Claude Code til lange opgaver, du vil lade køre.</li>
+<li><strong>Du arbejder i terminalen eller kører jobs i CI:</strong> Start med Claude Code. Tilføj Cursor, hvis dine kolleger foretrækker editoren.</li>
+<li><strong>Teamet er fordelt på begge værktøjer:</strong> Opret én AGENTS.md, før du gør noget andet.</li>
+<li><strong>Der er mindst to personer, eller du får brug for at forklare et valg næste kvartal:</strong> Tilføj registreringen med de fire felter. Den fungerer med begge værktøjer og er det, der holder ved.</li>
+</ul>
+
+<h2>Ofte stillede spørgsmål</h2>
+<h3>Hvad er bedst, Claude Code eller Cursor?</h3>
+<p>Ingen af dem er bedst til alle opgaver, og ingen leverandørs dokumentation giver dig en score for din kode. Begge læser projektinstruktioner, opretter forbindelse til værktøjer via MCP og kan køre uden opsyn. Vælg ud fra, hvor du vil arbejde, hvilken konto du allerede betaler for, hvilke modeller du vil bruge, og en test med tre opgaver på dine egne merged pull requests.</p>
+
+<h3>Er Claude Code bedre end Cursor?</h3>
+<p>Det kan Maskin ikke sige, og denne side viser ingen benchmark, fordi resultatet afhænger af din kode, dine prompts og modelversionerne på dagen. Claude Code starter i terminalen, og Cursor starter i editoren. Hvis du foretrækker den ene af dem, er det en bedre grund end en rangliste.</p>
+
+<h3>Kan man bruge Claude Code og Cursor sammen?</h3>
+<p>Ja. Teams bruger begge side om side, og Anthropic har på sin oversigtsside et link til at installere en Claude Code-udvidelse til Cursor, så én person kan bruge begge i samme vindue. De praktiske problemer er to sæt instruktioner, to sæt sikkerhedsbegrænsninger og to historikker. Brug én AGENTS.md, og saml beslutningerne i en registrering uden for begge værktøjer.</p>
+
+<h3>Læser Claude Code og Cursor den samme instruktionsfil?</h3>
+<p>Ikke som standard. Cursor læser regler fra .cursor/rules eller en AGENTS.md. Claude Code læser CLAUDE.md og læser kun AGENTS.md, hvis der ikke findes en CLAUDE.md. Skriv en AGENTS.md, og få din CLAUDE.md til at importere den, hvis du vil dele én fil.</p>
+
+<h3>Hvad er billigst, Claude Code eller Cursor?</h3>
+<p>Det afhænger af dit abonnement, og hvor meget du bruger værktøjet. Begge leverandører ændrer ofte abonnementer, modeller og forbrugspuljer. Claude Code kræver et Claude-abonnement, en Anthropic Console-konto eller en understøttet cloududbyder. Cursors dokumentation henviser til en side om modeller og priser for de aktuelle vilkår. Sammenlign de aktuelle sider med dit eget forbrug.</p>
+
+<h3>Har Claude Code og Cursor forbrugsgrænser?</h3>
+<p>Begge afhænger af det abonnement eller den konto, du logger ind med. Siden viser ingen tal, fordi grænserne ændrer sig ofte, og siderne, Maskin har læst, ikke angiver ét tal, der gælder for alle. Hvis en grænse stopper en lang opgave, er det en af grundene til, at teams ender med at bruge begge. Det er også en grund til at registrere, hvilken konto der kørte opgaven.</p>
+
+<h3>Er Cursor eller Claude Code bedst til teams?</h3>
+<p>Anthropics prisside viser Team- og Enterprise-abonnementer, der omfatter Claude Code. Cursors side om cloud-agenter omtaler Enterprise-abonnementer med team-hooks. Se Cursors egen prisside for abonnementstyper. Det er mindre vigtigt, hvilket abonnement der passer, end hvordan teamet allerede arbejder, primært i editoren eller i terminalen. Ingen af værktøjerne giver teamet en fælles registrering af beslutninger, ansvarlige og resultater, så planlæg det særskilt. Se <a href="/docs/learn/claude-code-team/" hreflang="en">Claude Code til teams: del kontekst, ikke seks opsætninger</a> for at køre Claude Code på tværs af et team.</p>
+
+<h3>Kører Maskin Cursor?</h3>
+<p>Nej. Maskin kører sine agentsessioner på Claude Code CLI eller Codex CLI. Denne side sammenligner Cursor, fordi mange teams bruger det sammen med Claude Code. Argumentet om en fælles registrering gælder, uanset hvilken agent der udfører arbejdet.</p>
+
+    <div class="related">
+      <p class="related__title">Læs videre</p>
+      <div class="doc-cards">
+<a class="doc-card" href="/docs/claude-code-vs-codex/" hreflang="en">
+        <div class="doc-card__title">Claude Code vs Codex</div>
+        <div class="doc-card__desc">De samme tjek til at vælge efter opgaven for de to terminalbaserede agenter, og hvorfor et team ender med at bruge begge.</div>
+        <div class="doc-card__arrow">Læs &rarr;</div>
+      </a><a class="doc-card" href="/docs/ai-product-workspace-vs-coding-agent/" hreflang="en">
+        <div class="doc-card__title">AI-produkt-workspace vs AI coding agent</div>
+        <div class="doc-card__desc">Sådan fungerer et workspace sammen med din coding agent, og hvorfor de fleste teams bruger begge.</div>
+        <div class="doc-card__arrow">Læs &rarr;</div>
+      </a><a class="doc-card" href="/da/hvad-er-et-agentisk-workspace/">
+        <div class="doc-card__title">Hvad er et agentisk workspace?</div>
+        <div class="doc-card__desc">Grundstenen: det lukkede flow på delte, typede objekter.</div>
+        <div class="doc-card__arrow">Læs &rarr;</div>
+      </a>
+      </div>
+    </div>
+    <div class="post-cta">
+      <h2>Det er gratis at komme i gang</h2>
+      <p>Self-host Maskin i dag, eller start med en hosted plan. Lad Claude Code, Codex eller begge arbejde på opgaverne, og saml beslutningerne ét sted. Guiden om <a href="/da/hvad-er-et-agentisk-workspace/">agentiske workspaces</a> og vejledningen til et <a href="/docs/self-hosted-ai-workspace/" hreflang="en">self-hostet AI-workspace</a> er de to bedste steder at læse videre.</p>
+      <div class="post-cta__actions">
+        <a class="btn-primary" href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener">Self-host på GitHub</a>
+        <a class="btn-secondary" href="https://meshfirm.com/bookmagnus" target="_blank" rel="noopener">Book en samtale</a>
+      </div>
+    </div>
+  

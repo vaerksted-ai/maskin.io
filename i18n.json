@@ -16,7 +16,19 @@
     "lead-qualification": { "en": "/marketplace/lead-qualification/", "da": "/da/leadkvalificering/" },
     "outbound": { "en": "/marketplace/outbound/", "da": "/da/outbound/" },
     "municipalities": { "en": "/solutions/municipalities/", "da": "/kommuner/" },
-    "native-product-teams": { "en": "/solutions/product-teams/", "da": "/da/produktteams/" }
+    "native-product-teams": { "en": "/solutions/product-teams/", "da": "/da/produktteams/" },
+    "docs-what-is-maskin": { "en": "/docs/what-is-maskin/", "da": "/da/hvad-er-maskin/" },
+    "docs-what-is-an-agentic-workspace": { "en": "/docs/what-is-an-agentic-workspace/", "da": "/da/hvad-er-et-agentisk-workspace/" },
+    "docs-what-is-mcp-native": { "en": "/docs/what-is-mcp-native/", "da": "/da/hvad-er-mcp-native/" },
+    "docs-digital-employees": { "en": "/docs/learn/digital-employees/", "da": "/da/digitale-medarbejdere/" },
+    "docs-hire-an-ai-employee": { "en": "/docs/learn/hire-an-ai-employee/", "da": "/da/ansaet-en-ai-medarbejder/" },
+    "docs-ai-product-management-tool": { "en": "/docs/ai-product-management-tool/", "da": "/da/ai-vaerktoej-til-produktledelse/" },
+    "docs-bet-based-product-planning": { "en": "/docs/bet-based-product-planning/", "da": "/da/bet-baseret-produktplanlaegning/" },
+    "docs-bet-vs-backlog": { "en": "/docs/bet-vs-backlog/", "da": "/da/bet-vs-backlog/" },
+    "docs-claude-code-vs-cursor": { "en": "/docs/claude-code-vs-cursor/", "da": "/da/claude-code-vs-cursor/" },
+    "docs-claude-code-vs-github-copilot": { "en": "/docs/claude-code-vs-github-copilot/", "da": "/da/claude-code-vs-github-copilot/" },
+    "docs-mcp-vs-rag": { "en": "/docs/mcp-vs-rag/", "da": "/da/mcp-vs-rag/" },
+    "docs-how-to-build-ai-sdr-loop": { "en": "/docs/how-to-build-ai-sdr-loop/", "da": "/da/byg-en-ai-sdr-agent/" }
   },
   "pages": [
     {
@@ -180,6 +192,96 @@
       "keyword": "ai værktøjer",
       "hidden": true,
       "hidden_note": "Hidden from search 30 Oct 2026 (take-down list). Redirect decision on 29 Nov 2026; remove hidden and restore the sitemap line to undo."
+    },
+    {
+      "path": "/da/hvad-er-maskin/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "hvad er maskin",
+      "lang_group": "docs-what-is-maskin"
+    },
+    {
+      "path": "/da/hvad-er-et-agentisk-workspace/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "agentisk workspace",
+      "lang_group": "docs-what-is-an-agentic-workspace"
+    },
+    {
+      "path": "/da/hvad-er-mcp-native/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "hvad er mcp",
+      "lang_group": "docs-what-is-mcp-native"
+    },
+    {
+      "path": "/da/digitale-medarbejdere/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "digitale medarbejdere",
+      "lang_group": "docs-digital-employees"
+    },
+    {
+      "path": "/da/ansaet-en-ai-medarbejder/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "ansæt en ai-medarbejder",
+      "lang_group": "docs-hire-an-ai-employee"
+    },
+    {
+      "path": "/da/ai-vaerktoej-til-produktledelse/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "ai produktledelse",
+      "lang_group": "docs-ai-product-management-tool"
+    },
+    {
+      "path": "/da/bet-baseret-produktplanlaegning/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "bet-baseret produktplanlægning",
+      "lang_group": "docs-bet-based-product-planning"
+    },
+    {
+      "path": "/da/bet-vs-backlog/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "bet eller backlog",
+      "lang_group": "docs-bet-vs-backlog"
+    },
+    {
+      "path": "/da/claude-code-vs-cursor/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "claude code vs cursor",
+      "lang_group": "docs-claude-code-vs-cursor",
+      "hidden": true,
+      "hidden_note": "Hidden from search with its English twin (approved take-down, noindex_now). To undo: reinstate the English page, then remove hidden and the robots line, and restore the sitemap and llms.txt lines."
+    },
+    {
+      "path": "/da/claude-code-vs-github-copilot/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "claude code vs github copilot",
+      "lang_group": "docs-claude-code-vs-github-copilot",
+      "hidden": true,
+      "hidden_note": "Hidden from search with its English twin (approved take-down, noindex_now). To undo: reinstate the English page, then remove hidden and the robots line, and restore the sitemap and llms.txt lines."
+    },
+    {
+      "path": "/da/mcp-vs-rag/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "mcp vs rag",
+      "lang_group": "docs-mcp-vs-rag",
+      "hidden": true,
+      "hidden_note": "Hidden from search with its English twin (approved take-down, noindex_now). To undo: reinstate the English page, then remove hidden and the robots line, and restore the sitemap and llms.txt lines."
+    },
+    {
+      "path": "/da/byg-en-ai-sdr-agent/",
+      "lang": "da",
+      "kind": "twin",
+      "keyword": "ai sdr agent",
+      "lang_group": "docs-how-to-build-ai-sdr-loop"
     },
     {
       "path": "/sv/",
