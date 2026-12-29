@@ -1,12 +1,12 @@
 > Source: https://maskin.io/docs/how-to-build-ai-sdr-loop/
 
-# How to build an AI SDR agent loop in Maskin (MCP + Unipile, HITL approval on outbound)
-**An AI SDR agent is a loop, not a product.** Seven repeatable steps — signal, research, draft, human approval, send, reply routing, close — run on Maskin's typed object graph, with the sender lane called through MCP (Unipile for LinkedIn, a mail provider for email) and a human on every outbound approval until the override rate stabilises. This guide is the concrete build side; the honest map of the OSS AI SDR repos and where each one fits sits in the companion comparison, [Open source AI SDR: the honest map](/alternatives/open-source-ai-sdr/).
+# How to build an AI SDR agent loop in Maskin (MCP + Unipile)
+**An AI SDR agent is a loop, not a product.** Seven repeatable steps — signal, research, draft, review, send, reply routing, close — run on Maskin's typed object graph. The sender lane runs through MCP (Unipile for LinkedIn, a mail provider for email), and each step is a state transition on a typed object you can audit. This guide is the concrete build side; the honest map of the OSS AI SDR repos and where each one fits sits in the companion comparison, [Open source AI SDR: the honest map](/alternatives/open-source-ai-sdr/).
 > ✓
 > **Key takeaways**
 > - **The unit of work is the loop, not the message.** Every AI SDR failure mode — ghost drafts, silent sends, blacklisted domains — is a broken step in the loop, not a bad model.
-> - **Seven typed steps**: signal → research → draft → approval → send → reply routing → close. Each step is a state transition on a typed object, not a chat message.
-> - **Human-on-the-loop on outbound is non-negotiable at day one**, and the honest metric is [override rate](/docs/learn/human-in-the-loop-ai/): 0% is rubber-stamping, above 20% is a broken model, real HITL sits in the middle band.
+> - **Seven typed steps**: signal → research → draft → review → send → reply routing → close. Each step is a state transition on a typed object, not a chat message.
+> - **The honest quality metric is the [override rate](/docs/learn/human-in-the-loop-ai/)**: the share of drafts that are edited or rejected before sending. 0% means nobody is checking the drafts, above 20% means a broken model, and the middle band is healthy.
 > - **MCP is the sender lane**: Unipile for LinkedIn (and email, WhatsApp, Slack behind one API), Postmark/Resend for a warmed email domain. Swap providers without touching the loop.
 > - **Close conditions are load-bearing.** A loop without a written close condition is a cost leak; every send should map to one of meeting-booked (win), explicit-no (drop), or N-touches-without-response (exit).
 > - **Companion reading**: the OSS-vs-closed cost split, the six real GitHub repos, and the loop-shape argument live in [Open source AI SDR](/alternatives/open-source-ai-sdr/). The workspace pattern this loop runs on lives in [Ambient agent workspace](/docs/ambient-agent-workspace/).

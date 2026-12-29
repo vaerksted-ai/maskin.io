@@ -23,8 +23,8 @@
 <!-- Open Graph -->
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://maskin.io/da/byg-en-ai-sdr-agent/">
-<meta property="og:title" content="Sådan bygger du et AI SDR-agentflow i Maskin (MCP + Unipile, HITL-godkendelse af outbound)">
-<meta property="og:description" content="Guide til syv trin: signal, research, udkast, HITL-godkendelse, afsendelse via Unipile MCP, svarruting og afslutning. AI SDR-flowet som typede objekter på en delt graf. Ledsagende oversigt over alternativer til open source AI SDR.">
+<meta property="og:title" content="Sådan bygger du et AI SDR-agentflow i Maskin (MCP + Unipile)">
+<meta property="og:description" content="Fra outbound-prospektering til bookede møder: et AI SDR-agentflow i syv trin, typede objekter på en delt graf og afsendelse via Unipile MCP. Ledsagende oversigt over alternativer til open source AI SDR.">
 <meta property="og:image" content="https://maskin.io/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -36,8 +36,8 @@
 <!-- Twitter / X Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@maskin_io">
-<meta name="twitter:title" content="Sådan bygger du et AI SDR-agentflow i Maskin (MCP + Unipile, HITL-godkendelse af outbound)">
-<meta name="twitter:description" content="Guide til syv trin: signal, research, udkast, HITL-godkendelse, afsendelse via Unipile MCP, svarruting og afslutning. AI SDR-flowet som typede objekter på en delt graf. Ledsagende oversigt over alternativer til open source AI SDR.">
+<meta name="twitter:title" content="Sådan bygger du et AI SDR-agentflow i Maskin (MCP + Unipile)">
+<meta name="twitter:description" content="Fra outbound-prospektering til bookede møder: et AI SDR-agentflow i syv trin, typede objekter på en delt graf og afsendelse via Unipile MCP. Ledsagende oversigt over alternativer til open source AI SDR.">
 <meta name="twitter:image" content="https://maskin.io/og-image.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -53,9 +53,9 @@
     {
       "@type": "BlogPosting",
       "@id": "https://maskin.io/docs/how-to-build-ai-sdr-loop/#post",
-      "headline": "Sådan bygger du et AI SDR-agentflow i Maskin (MCP + Unipile, HITL-godkendelse af outbound)",
+      "headline": "Sådan bygger du et AI SDR-agentflow i Maskin (MCP + Unipile)",
       "name": "Sådan bygger du et AI SDR-agentflow i Maskin",
-      "description": "Guide til syv trin, hvor du kører et AI SDR-agentflow i Maskins graf med typede objekter: signal, research, udkast, human-in-the-loop-godkendelse, afsendelse via en LinkedIn/e-mail-MCP (Unipile), svarruting og afslutningsbetingelse.",
+      "description": "Guide i syv trin til at køre et AI SDR-agentflow på Maskins graf med typede objekter: signal, research, udkast, gennemgang, afsendelse via en LinkedIn/e-mail-MCP (Unipile), svarruting og afslutningsbetingelse.",
       "url": "https://maskin.io/da/byg-en-ai-sdr-agent/",
       "inLanguage": "da",
       "datePublished": "2026-12-29T00:00:00Z",
@@ -123,7 +123,7 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Sådan bygger du et AI SDR-agentflow i Maskin (MCP + Unipile, HITL-godkendelse af outbound)",
+          "name": "Sådan bygger du et AI SDR-agentflow i Maskin (MCP + Unipile)",
           "item": "https://maskin.io/da/byg-en-ai-sdr-agent/"
         }
       ]
@@ -131,7 +131,7 @@
     {
       "@type": "HowTo",
       "name": "Sådan bygger du et AI SDR-agentflow i Maskin",
-      "description": "Byg et AI SDR-flow, der virker, på Maskins graf med typede objekter i syv trin: signal, research, udkast, godkendelse, afsendelse, svarruting og afslutning. Brug MCP til afsenderleddet (Unipile til LinkedIn og e-mail), og kræv HITL-godkendelse af alle outbound-beskeder.",
+      "description": "Byg et AI SDR-flow, der virker, på Maskins graf med typede objekter i syv trin: signal, research, udkast, gennemgang, afsendelse, svarruting, afslutning, med MCP til afsenderleddet (Unipile til LinkedIn og e-mail).",
       "totalTime": "P1W",
       "step": [
         {
@@ -277,16 +277,16 @@
   <main class="doc-content">
     <p class="doc-breadcrumb"><a href="/da/">Forside</a> / Sådan bygger du et AI SDR-flow</p>
     <p class="eyebrow">Guide &middot; Salg og outbound</p>
-    <h1>Sådan bygger du et AI SDR-agentflow i Maskin (MCP + Unipile, HITL-godkendelse af outbound)</h1>
-<p class="lead"><strong>En AI SDR-agent er et flow, ikke et produkt.</strong> Syv gentagelige trin, signal, research, udkast, menneskelig godkendelse, afsendelse, svarruting og afslutning, kører på Maskins objektgraf med typede objekter. Afsenderleddet kaldes via MCP (Unipile til LinkedIn, en e-mailudbyder til e-mail), og et menneske godkender hver outbound-besked, indtil ændringsraten stabiliserer sig. Denne guide viser konkret, hvordan du bygger det. Den ærlige oversigt over OSS AI SDR-projekter og deres anvendelse findes i den ledsagende sammenligning, <a href="/alternatives/open-source-ai-sdr/" hreflang="en">Open source AI SDR: den ærlige oversigt</a>.</p>
+    <h1>Sådan bygger du et AI SDR-agentflow i Maskin (MCP + Unipile)</h1>
+<p class="lead"><strong>En AI SDR-agent er et flow, ikke et produkt.</strong> Syv gentagelige trin: signal, research, udkast, gennemgang, afsendelse, svarruting og afslutning, kører på Maskins objektgraf med typede objekter. Afsenderleddet kører via MCP (Unipile til LinkedIn, en e-mailudbyder til e-mail), og hvert trin er en tilstandsovergang på et typet objekt, du kan revidere. Denne guide viser den konkrete opbygning; den ærlige oversigt over OSS AI SDR-projekter og hvor de passer ind, findes i den ledsagende sammenligning, <a href="/alternatives/open-source-ai-sdr/" hreflang="en">Open source AI SDR: den ærlige oversigt</a>.</p>
 
 <div class="callout callout--muted">
   <div class="callout__icon" aria-hidden="true">&#10003;</div>
   <div class="callout__body"><strong>Vigtigste pointer</strong>
     <ul style="margin:.5rem 0 0 1.1rem;color:var(--ink-2)">
       <li><strong>Flowet er arbejdsenheden, ikke beskeden.</strong> Alle fejl i AI SDR, spøgelsesudkast, afsendelser uden besked og blokerede domæner, skyldes et ødelagt trin i flowet, ikke en dårlig model.</li>
-      <li><strong>Syv typede trin</strong>: signal &rarr; research &rarr; udkast &rarr; godkendelse &rarr; afsendelse &rarr; svarruting &rarr; afslutning. Hvert trin er en tilstandsovergang på et typet objekt, ikke en chatbesked.</li>
-      <li><strong>Menneskelig overvågning af outbound er et krav fra dag ét</strong>, og det ærlige måltal er <a href="/docs/learn/human-in-the-loop-ai/" hreflang="en">ændringsraten</a>: 0 % betyder rutinegodkendelser, over 20 % betyder, at modellen ikke fungerer, og reel HITL ligger i mellemlejet.</li>
+      <li><strong>Syv typede trin</strong>: signal &rarr; research &rarr; udkast &rarr; gennemgang &rarr; afsendelse &rarr; svarruting &rarr; afslutning. Hvert trin er en tilstandsovergang på et typet objekt, ikke en chatbesked.</li>
+      <li><strong>Det ærlige kvalitetsmål er <a href="/docs/learn/human-in-the-loop-ai/" hreflang="en">ændringsraten</a></strong>: andelen af udkast, der redigeres eller afvises før afsendelse. 0 % betyder, at ingen tjekker udkastene, over 20 % betyder, at modellen ikke fungerer, og midterområdet er sundt.</li>
       <li><strong>MCP er afsenderleddet</strong>: Unipile til LinkedIn (og e-mail, WhatsApp og Slack via én API), Postmark/Resend til et opvarmet e-maildomæne. Skift udbyder uden at ændre flowet.</li>
       <li><strong>Afslutningsbetingelser er afgørende.</strong> Et flow uden en skriftlig afslutningsbetingelse bliver en løbende omkostning. Hver afsendelse skal ende som møde booket (succes), tydeligt nej (stop) eller N kontaktforsøg uden svar (afslut).</li>
       <li><strong>Læs også</strong>: Forskellen i omkostninger mellem OSS og løsninger med lukket kildekode, de seks reelle GitHub-projekter og argumenterne for flowets form findes i <a href="/alternatives/open-source-ai-sdr/" hreflang="en">Open source AI SDR</a>. Workspace-mønstret, flowet bygger på, findes i <a href="/docs/ambient-agent-workspace/" hreflang="en">Ambient agent-workspace</a>.</li>

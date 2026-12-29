@@ -1,7 +1,7 @@
 > Source: https://maskin.io/docs/ai-product-management-tool/
 
 # AI product management tool: not a task tracker
-**What is an AI product management tool for a team that plans with agents?** Maskin is an AI product management tool for teams that plan with agents, linking learning to shipped work. Agents capture signal, run bets and gather evidence; humans keep judgement and approve moves needing taste. Outcomes are measured against win conditions to shape the next bet.
+**What is an AI product management tool for a team that plans with agents?** Maskin lets teams hire digital employees for product planning, linking learning to shipped work. They capture signal, run bets and gather evidence; they are accountable for outcomes. Outcomes are measured against win conditions to shape the next bet.
 An **AI product management tool** is only worth adopting if it closes the loop between what you learn and what you ship. Most installed tools do not — they bolt generative-AI summaries onto the same task tracker and call it done. An AI product management tool that answers “what does the AI do?” with “it writes summaries” is a tracker with a narrator, not a loop. Maskin is built the other way: raw insight becomes a testable bet, jointly owned by humans and agents, and the loop closes when it ships. If you want AI that captures signal, decides what matters, runs the work, and validates the outcome — not AI that summarises your old backlog — this is what to look for.
 This piece is the tier-2 leg of the [three tiers of AI-native work](/docs/three-tiers-ai-native-work/) framework — the tier whose object of work is a ticket and whose terminal event is a status column moving to done.
 > ✓
@@ -26,12 +26,12 @@ The result is that “the AI” is a layer on top, while the object of work neve
 There is a single diagnostic — the closure diagnostic — that separates the two: can the system tell you whether the work succeeded? A tracker-with-narrator can tell you a ticket moved to done. A loop can tell you a bet met its win condition or did not — and then act on the difference.
 
 ## The bet object: insight, win condition, lineage
-Maskin’s unit of work is the bet. A bet is a testable hypothesis with a clear win condition, shaped from raw insight and owned by a human and agents together. Agents bring the signal and the execution; humans bring taste and the approval. The position of the human is explicit: in a closed loop on outcomes, a small team keeps the judgement while a fleet of agents does the closing — the human stops being the bottleneck on the work and becomes the judge of the outcome.
+Maskin’s unit of work is the bet. A bet is a testable hypothesis with a clear win condition, shaped from raw insight and owned by a human and agents together. Digital employees bring the signal and the execution, and the one that owns the bet’s win condition is accountable for the outcome.
 The difference from a ticket is concrete. A ticket is a description without a definition of success, so nothing in the system can tell whether working it was a win. A bet carries its win condition, its appetite, and its lineage back to the insight it was shaped from. That lineage is what makes the loop learnable: when a bet ships, the outcome is measured, the requester is notified, and the next bet is shaped from the result. The bet is a first-class, typed object in a unified model where insights, bets, and tasks are all objects connected by typed relationships — the same model that lets agents actually work them.
-This is where the loop closes. Nightly automation and event-driven triggers bring work in; agents run the shaped bets; validation measures the outcome; humans approve the moves that need taste. The tracker-with-narrator cannot do any of this because its object of work was never built to be worked by an agent.
+This is where the loop closes. Nightly automation and event-driven triggers bring work in; digital employees run the shaped bets; validation measures the outcome and closes the loop. The tracker-with-narrator cannot do any of this because its object of work was never built to be worked by an agent.
 
 ## How an AI product management tool runs the loop
-Here is what closing the loop looks like in practice rather than in a demo. Maskin’s loop is its product core: insight — bet — task — feedback, driven by triggers and closed by validation, with human-promote gates that keep a human in control of the decisions that need judgement.
+Here is what closing the loop looks like in practice rather than in a demo. Maskin’s loop is its product core: insight — bet — task — feedback, driven by triggers and closed by validation, with digital employees running the shaped bets.
 - **Triggers bring work in.** Connect sources — Slack, Intercom, PostHog, HubSpot, Reddit, X, LinkedIn, and [competitor changelogs](/loops/competitive-intelligence/) — and the loop reacts when the data changes, instead of waiting for a meeting.
 - **Marketplace loops wire the agents.** Ready-made loops cover [customer feedback](/loops/ai-customer-feedback-loop/), market signals, churn and expansion, lost deals, roadmaps (through the [product discovery Flow](/marketplace/product-discovery/)), and [competitive intelligence](/marketplace/competitor-watch/), so the agents run the capture and synthesis you would otherwise do manually.
 - **Validation is built in.** When a bet ships, its outcome is measured against the win condition and the requester is notified. The loop stops when it is done rather than running until someone notices.
@@ -49,7 +49,7 @@ The incumbents’ pivot is the clearest validation of the thesis. In 2026, Atlas
 | Decisions | Prioritisation ceremony | Bets shaped from insight, explicitly |
 | Execution | Humans, with AI co-pilot | Humans and agents on the same object model |
 | Validation | Ticket moved to done | Outcome measured against win condition |
-| Who owns work | A human owner | Jointly owned human + agent, human keeps taste |
+| Who owns work | A human owner | Jointly owned by a human and digital employees |
 | Open source | Rarely | Apache 2.0, auditable |
 
 ## Why open source matters here
@@ -73,7 +73,7 @@ Yes. The bet object is the operational expression of the anti-backlog doctrine p
 Yes. The hosted plan starts with a free trial of 14 days or 50 kr of usage, whichever ends first, with a card at sign-up. Paid plans are per user, in kroner excluding VAT: Starter at 179 kr, Standard at 349 kr and Pro at 995 kr per user a month, Ultra at 4,995 kr a month for three users plus 1,295 kr per extra user, and Enterprise on request. There is no lock-in beyond your own data, because the core is Apache 2.0 and runs on your infrastructure if you want it to.
 
 ### What does Maskin’s AI actually do?
-The AI runs the mechanical parts of the loop so humans do not have to. It captures signal from your connected sources via triggers, synthesises raw insight, drafts shaped bets, executes the work with agents, and gathers evidence for validation. Humans keep the taste decisions — which bets deserve the cycle, which outcomes actually matter, which moves get approved. The split is deliberate: agents do the closing, humans keep the judgement.
+Digital employees run the loop: they capture signal from your connected sources via triggers, synthesise raw insight, draft shaped bets, execute the work, and gather evidence for validation. Each bet is measured against its win condition, and whoever owns it is accountable for the outcome. That connects source activity to shipped work and informs the next bet.
 
 ## Where to go next
 This piece is the tier-2 leg of the trilogy hub, [The three tiers of AI-native work — the closure diagnostic](/docs/three-tiers-ai-native-work/), which runs the same diagnostic across all three tiers of AI-native work.
