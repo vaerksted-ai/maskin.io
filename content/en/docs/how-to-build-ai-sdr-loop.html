@@ -28,7 +28,7 @@ shell.tail: t1
       "@id": "https://maskin.io/docs/how-to-build-ai-sdr-loop/#post",
       "headline": "How to build an AI SDR agent loop in Maskin (MCP + Unipile)",
       "name": "How to build an AI SDR agent loop in Maskin",
-      "description": "Seven-step build guide for running an AI SDR agent loop inside Maskin's typed object graph: signal, research, draft, human-in-the-loop approval, send via a LinkedIn/email MCP (Unipile), reply routing, and close condition.",
+      "description": "Seven-step build guide for running an AI SDR agent loop inside Maskin's typed object graph: signal, research, draft, review, send via a LinkedIn/email MCP (Unipile), reply routing, and close condition.",
       "url": "https://maskin.io/docs/how-to-build-ai-sdr-loop/",
       "inLanguage": "en",
       "datePublished": "2026-09-03T00:00:00Z",
@@ -95,8 +95,8 @@ shell.tail: t1
         {
           "@type": "HowToStep",
           "position": 4,
-          "name": "Gate on human approval",
-          "url": "https://maskin.io/docs/how-to-build-ai-sdr-loop/#step-4-gate-on-human-approval",
+          "name": "Review each draft",
+          "url": "https://maskin.io/docs/how-to-build-ai-sdr-loop/#step-4-review-each-draft",
           "text": "The task's needs_approval status raises a review interrupt to the account owner. They approve, edit, or reject. The override rate (approvals-with-edits + rejections divided by drafts) is measured over time and watched &mdash; 0% means rubber-stamping, above 20% means the model is broken."
         },
         {
@@ -138,7 +138,7 @@ shell.tail: t1
           "name": "How do you build an AI SDR agent?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Connect a sender lane and a state store to your agent runtime: Unipile through MCP for LinkedIn (or a warmed email domain), and Maskin’s object graph to hold each prospect’s state. Then build the seven steps on this page: a trigger creates an insight, a research session enriches it, the agent drafts a task in needs_approval, a human approves, the agent sends through the MCP, replies come back as events, and a written close condition ends the loop."
+            "text": "Connect a sender lane and a state store to your agent runtime: Unipile through MCP for LinkedIn (or a warmed email domain), and Maskin’s object graph to hold each prospect’s state. Then build the seven steps on this page: a trigger creates an insight, a research session enriches it, the agent drafts a task in needs_approval, a person reviews the draft, the agent sends through the MCP, replies come back as events, and a written close condition ends the loop."
           }
         },
         {
@@ -170,7 +170,7 @@ shell.tail: t1
           "name": "How is this different from a closed AI SDR SaaS?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The loop shape is the same &mdash; signal, research, draft, approval, send, reply, close. What Maskin gives you is the loop as typed objects on a shared graph you own, with an audit trail that is the graph's own history. A closed AI SDR bundles deliverability, prompt-tuning-as-a-service, and CRM plumbing into a 2,000-5,000 USD per month bill; running the loop on Maskin puts you on the OSS side of that split (roughly 50-200 USD per month in API costs) but pushes deliverability and sender-reputation work onto your team. The honest map of the six OSS AI SDR repos and where each fits is in the companion piece on open-source AI SDR."
+            "text": "The loop shape is the same &mdash; signal, research, draft, review, send, reply, close. What Maskin gives you is the loop as typed objects on a shared graph you own, with an audit trail that is the graph's own history. A closed AI SDR bundles deliverability, prompt-tuning-as-a-service, and CRM plumbing into a 2,000-5,000 USD per month bill; running the loop on Maskin puts you on the OSS side of that split (roughly 50-200 USD per month in API costs) but pushes deliverability and sender-reputation work onto your team. The honest map of the six OSS AI SDR repos and where each fits is in the companion piece on open-source AI SDR."
           }
         },
         {
@@ -224,7 +224,7 @@ shell.tail: t1
 </div>
 
 <h2 id="what-were-building">What we&rsquo;re building</h2>
-<p>The output of this guide is a working AI SDR loop &mdash; not a chatbot, not a script that sends whatever the model generates &mdash; running on your own Maskin instance, sending real messages through a real sender lane (Unipile for LinkedIn, a warmed email domain for email), with a human approving every outbound touch until the override rate has stabilised. Once the loop is up, you can raise the autonomy dial per segment, sample the approval instead of gating every message, and let the loop run continuously on triggers. The load-bearing decision is the loop shape, not the model choice, and the seven steps below are the shape.</p>
+<p>The output of this guide is a working AI SDR loop &mdash; not a chatbot, not a script that sends whatever the model generates &mdash; where a digital employee holds the job of outbound prospecting and is accountable for meetings booked. It runs on Maskin's typed object graph, with each step a state transition on an object you can audit, and sends through a real sender lane (Unipile for LinkedIn, a warmed email domain for email). Once the loop is up, you can review a sample of drafts instead of every draft and let the loop run continuously on triggers. The load-bearing decision is the loop shape, not the model choice, and the seven steps below are the shape.</p>
 <p>Every step lands as a state transition on a typed object &mdash; insights, tasks, events &mdash; on the workspace graph. That&rsquo;s the difference between an SDR loop you can audit and one that lives in a chat window nobody reopens. If the workspace-graph frame is new, the <a href="/docs/ambient-agent-workspace/">ambient agent workspace</a> piece has the full argument for why the graph is the fifth post-chat pattern and what it buys you over a queue of discrete approvals.</p>
 
 <h2 id="prerequisites">Prerequisites</h2>
@@ -248,7 +248,7 @@ shell.tail: t1
 <p>The agent drafts an outbound message calibrated to the research and to the sender&rsquo;s voice. In Maskin the draft creates a task in <code>status=needs_approval</code>, linked back to its parent insight with a typed relationship, and carrying: the message body, the intended channel (LinkedIn DM, email), the intended recipient, the model and prompt used, and the research fields the draft cited. Storing the prompt inputs on the task is what makes the audit trail meaningful &mdash; when a message goes sideways later, you can walk back to why the model wrote what it wrote.</p>
 <p>Voice tuning is where most AI SDR drafts fail. A frontier model prompted generically writes generic drafts; a mid-tier model prompted with the sender&rsquo;s last twenty successful opens produces messages a reviewer will approve without editing. Keep the sender&rsquo;s writing samples as a stored asset the drafting agent injects on every run &mdash; that&rsquo;s prompt-as-configuration, and it&rsquo;s the piece a closed AI SDR is quietly doing for you at $2k+/mo.</p>
 
-<h2 id="step-4-gate-on-human-approval">Step 4 &mdash; Gate on human approval</h2>
+<h2 id="step-4-review-each-draft">Step 4 &mdash; Review each draft</h2>
 <p>The <code>needs_approval</code> status raises a review interrupt to the account owner. They approve, edit-then-approve, or reject. This is the step that separates a working AI SDR from a demo, and skipping it is the shortest path to your primary domain landing on a blacklist because one prompt regression sent 500 off-tone messages to the wrong segment.</p>
 <p>The metric to watch is the <em>override rate</em>: the fraction of drafts the reviewer edits or rejects. Stuck at 0% is rubber-stamping (the reviewer isn&rsquo;t reading; one bad prompt away from disaster). Stuck above 20% is a broken model (the reviewer is doing the model&rsquo;s job under an AI SDR banner). Real HITL sits in the middle band and is watched over time. The <a href="/docs/learn/human-in-the-loop-ai/">Human in the loop AI</a> piece walks the failure modes in detail; the short version is that human-on-the-loop with a measured override rate is what makes the &ldquo;human review&rdquo; claim real rather than theatre.</p>
 <p>Once the override rate has stabilised in a healthy middle band for a segment, sampling is fine &mdash; review 10% of drafts rather than 100%, keep the sample audit-visible, raise it if the rate drifts. Sending unreviewed at day one is not.</p>
@@ -297,7 +297,7 @@ shell.tail: t1
 <h3>What is an AI SDR agent?</h3>
 <p>An AI SDR (sales development representative) agent is software that does the repeatable parts of the SDR job: it watches for buying signals, researches the prospect, drafts outreach and routes replies. Unlike a fixed sequence (message A on day 1, message B on day 3), an agent reads what has happened to a prospect and decides the next step. The version that holds up in production has a human approve every send: the agent drafts, a person ships.</p>
 <h3>How do you build an AI SDR agent?</h3>
-<p>Connect a sender lane and a state store to your agent runtime: Unipile through MCP for LinkedIn (or a warmed email domain), and Maskin&rsquo;s object graph to hold each prospect&rsquo;s state. Then build the seven steps on this page: a trigger creates an insight, a research session enriches it, the agent drafts a task in <code>needs_approval</code>, a human approves, the agent sends through the MCP, replies come back as events, and a written close condition ends the loop.</p>
+<p>Connect a sender lane and a state store to your agent runtime: Unipile through MCP for LinkedIn (or a warmed email domain), and Maskin&rsquo;s object graph to hold each prospect&rsquo;s state. Then build the seven steps on this page: a trigger creates an insight, a research session enriches it, the agent drafts a task in <code>needs_approval</code>, a person reviews the draft, the agent sends through the MCP, replies come back as events, and a written close condition ends the loop.</p>
 <h3>Is there an open-source AI SDR agent?</h3>
 <p>Not one you will find on the first page of search results. Results for &ldquo;ai sdr&rdquo; are closed-source SaaS comparison lists. Open-source projects exist on GitHub but have not reached search results yet, which is why the question keeps getting asked. Maskin is Apache 2.0 and MCP-native, so the loop on this page runs on infrastructure you control end to end. The <a href="/alternatives/open-source-ai-sdr/">open source AI SDR page</a> maps the repo landscape with sources.</p>
 <h3>Do I really need a human approval gate on outbound?</h3>
@@ -305,7 +305,7 @@ shell.tail: t1
 <h3>Why Unipile for the sender lane?</h3>
 <p>Unipile exposes LinkedIn, email, WhatsApp and Slack behind a single API and ships an MCP surface, which means the outbound sender is a swappable tool call rather than hard-coded plumbing. For LinkedIn specifically the alternative is a fragile scrape or a paid platform lock-in; a compliant, MCP-shaped API is the difference between an SDR loop you can trust in production and one that will silently drop messages. Email can go through the same MCP or through a warmed domain via Postmark/Resend &mdash; the loop shape does not change, only the tool the send step calls.</p>
 <h3>How is this different from a closed AI SDR SaaS?</h3>
-<p>The loop shape is the same &mdash; signal, research, draft, approval, send, reply, close. What Maskin gives you is the loop as typed objects on a shared graph you own, with an audit trail that is the graph&rsquo;s own history. A closed AI SDR (11x, Artisan, Qualified, SalesForge, AiSDR) bundles deliverability, prompt-tuning-as-a-service, and CRM plumbing into a $2,000-$5,000/mo bill; running the loop on Maskin puts you on the OSS side of that cost split (roughly $50-$200/mo in API costs) but pushes deliverability and sender-reputation work onto your team. The honest map of the six OSS AI SDR repos and where each one fits is in the companion piece, <a href="/alternatives/open-source-ai-sdr/">Open source AI SDR</a>.</p>
+<p>The loop shape is the same &mdash; signal, research, draft, review, send, reply, close. What Maskin gives you is the loop as typed objects on a shared graph you own, with an audit trail that is the graph&rsquo;s own history. A closed AI SDR (11x, Artisan, Qualified, SalesForge, AiSDR) bundles deliverability, prompt-tuning-as-a-service, and CRM plumbing into a $2,000-$5,000/mo bill; running the loop on Maskin puts you on the OSS side of that cost split (roughly $50-$200/mo in API costs) but pushes deliverability and sender-reputation work onto your team. The honest map of the six OSS AI SDR repos and where each one fits is in the companion piece, <a href="/alternatives/open-source-ai-sdr/">Open source AI SDR</a>.</p>
 <h3>Where does the loop actually live in Maskin?</h3>
 <p>As typed objects and relationships. The signal is an insight object created by a trigger; the draft is a task in <code>needs_approval</code> linked to the insight; the send is a task transition to <code>sending</code>; the reply is an event on the parent insight; the outcome is a status write on the insight itself. All of it lives on the same object graph as the rest of the workspace, so an agent can walk from insight to task to reply to outcome without leaving the substrate, and a human can review any step of any loop without opening a separate tool. The <a href="/docs/concepts/">Core concepts</a> page has the full object-model reference.</p>
 <h3>What model should I use for the drafting step?</h3>
@@ -335,7 +335,7 @@ shell.tail: t1
     </div>
     <div class="post-cta">
       <h2>Run the loop on your own object graph</h2>
-      <p>An AI SDR is a loop, not a product. If you want the loop &mdash; signal, research, draft, human approval, send, reply, close &mdash; on typed objects you can audit end-to-end, on your own sender lane, that&rsquo;s what Maskin is aimed at. Open source under Apache 2.0. Technical teams can run it on their own infrastructure, or start on a hosted plan.</p>
+      <p>An AI SDR is a loop, not a product. The digital employee holds the job of outbound prospecting and is accountable for meetings booked: the loop runs through signal, research, draft, review, send, reply routing and close &mdash; each step a state transition on an object in Maskin's typed object graph that you can audit, using Unipile for LinkedIn or a warmed email domain for email. Open source under Apache 2.0. Technical teams can run it on their own infrastructure, or start on a hosted plan.</p>
       <div class="post-cta__actions">
         <a class="btn-primary" href="https://github.com/sindre-ai/maskin" target="_blank" rel="noopener">Self-host on GitHub</a>
         <a class="btn-secondary" href="https://meshfirm.com/bookmagnus" target="_blank" rel="noopener">Book a call</a>
