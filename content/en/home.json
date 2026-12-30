@@ -20,7 +20,7 @@
     "ld.faq1.q": "Do we need to be technical?",
     "ld.faq1.a": "No. You explain the job in plain words. The Maskin Team does the setup.",
     "ld.faq2.q": "What if it gets something wrong?",
-    "ld.faq2.a": "You set how much each agent can do alone. Agents with read and write access to Slack or LinkedIn send directly by default, and you can set any agent to ask first, so a person approves the exact text before it goes out, or to be blocked. Agents with read-only access cannot send.",
+    "ld.faq2.a": "You set how much each agent can do alone. Agents with read and write access to Slack or LinkedIn send directly by default. Agents with read-only access cannot send.",
     "ld.faq3.q": "Is this just a chatbot?",
     "ld.faq3.a": "No. A chatbot answers questions. A digital employee holds a job, owns its outcome and runs it inside a Flow.",
     "ld.faq5.q": "How does this compare to Productboard or roadmap tools?",
@@ -37,7 +37,7 @@
     "nav.drawer_cta": "Sign up →",
     "hero.headline": "Hire digital employees.<br>Get the work <em>done</em>.",
     "hero.sub1": "Hire a digital employee for one job, like following up with leads that went quiet. It is accountable for the result.",
-    "cta.book": "Book a call",
+    "cta.book": "Book a meeting",
     "proof.text": "The Maskin Team runs its own sales follow-up, marketing and product work with digital employees, every day.",
     "method.tag": "How it works",
     "method.title": "Hire digital employees for specific jobs.",
@@ -93,7 +93,7 @@
     "faq.1.q": "Do we need to be technical?",
     "faq.1.a": "No. You explain the job in plain words. The Maskin Team does the setup.",
     "faq.2.q": "What if it gets something wrong?",
-    "faq.2.a": "You set how much each agent can do alone. Agents with read and write access to Slack or LinkedIn send directly by default, and you can set any agent to ask first, so a person approves the exact text before it goes out, or to be blocked. Agents with read-only access cannot send.",
+    "faq.2.a": "You set how much each agent can do alone. Agents with read and write access to Slack or LinkedIn send directly by default. Agents with read-only access cannot send.",
     "faq.3.q": "Is this just a chatbot?",
     "faq.3.a": "No. A chatbot answers questions. A digital employee holds a job, owns its outcome and runs it inside a Flow.",
     "faq.5.q": "How does this compare to Productboard or roadmap tools?",
@@ -124,8 +124,8 @@
     "extra.pos_drawer": "",
     "extra.pos_hero": "",
     "extra.pos_bottom": "",
-    "extra.hero_sentence": "",
-    "extra.hero_login": "",
-    "extra.doors": ""
+    "extra.hero_sentence": "\n        <p class=\"hero__sub hero__sub--solution\">Each digital employee holds one job, answers for an outcome, and works inside a Flow of your business.</p>",
+    "extra.hero_login": "\n          <a class=\"btn-secondary\" href=\"/login\">Log in</a>",
+    "extra.doors": "\n\n<!-- ═══════════════════════════════════════════════════ DOORS -->\n<section class=\"section\" id=\"doors\">\n  <div class=\"wrap\">\n    <ul class=\"jobs-list reveal\">\n      <li class=\"jobs-list__item\">\n        <span class=\"jobs-list__role\"><a href=\"/solutions/product-teams/\">For product companies</a></span>\n        <span class=\"jobs-list__line\">Choose the next product bets with evidence.</span>\n      </li>\n      <li class=\"jobs-list__item\">\n        <span class=\"jobs-list__role\"><a href=\"/solutions/makers/\">For makers</a></span>\n        <span class=\"jobs-list__line\">Know when a supplier changes a data sheet.</span>\n      </li>\n      <li class=\"jobs-list__item\">\n        <span class=\"jobs-list__role\"><a href=\"/solutions/enterprise/\">For large enterprises</a></span>\n        <span class=\"jobs-list__line\">Competitor and market watch run outside your network.</span>\n      </li>\n    </ul>\n  </div>\n</section>"
   }
 }
