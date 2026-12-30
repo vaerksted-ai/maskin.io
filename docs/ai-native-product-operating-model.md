@@ -2,7 +2,7 @@
 
 # The AI-native product operating model: how the SVPG model evolves for AI-native product teams
 An AI-native product operating model is a way to organize product work so empowered teams and AI agents can use shared context to solve customer problems and deliver outcomes. It extends the product model Marty Cagan describes and keeps its empowered teams. The change is in how teams curate evidence, make decisions, preserve intent, and govern recurring agent work.
-[Book a meeting](https://meshfirm.com/bookmagnus) Bring one current product bet and we will trace where its signal, evidence and continuity hold up and where they do not.
+[Book a meeting](https://maskin.io/bookseb) Bring one current product bet and we will trace where its signal, evidence and continuity hold up and where they do not.
 > ✓
 > **Key takeaways**
 > - Keep the empowered trio as the default, and bring in specialists when the problem requires them.
@@ -35,7 +35,7 @@ These are connected tests of whether the team can gather relevant signals ([Sign
 > ✓
 > **Run the three tests on one of your own bets**
 > Bring one current bet to a meeting and we will trace its signal, evidence and continuity with you, and show you where the trail breaks.
-> [Book a meeting](https://meshfirm.com/bookmagnus)
+> [Book a meeting](https://maskin.io/bookseb)
 
 ## What changes in practice
 **Teams:** The product manager, designer and tech lead form the default stable core. That core owns a problem space and pulls in specialists such as data, security, legal, domain or ML experts when the problem needs their expertise. Almosafer’s LLM search bet brought in ML and domain experts; Kaiser Permanente’s Get Care Now brought in legal and clinical operations.

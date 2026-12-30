@@ -52,7 +52,7 @@ Monday: The Results tab shows a brief based on linked evidence, with what is unk
 
 ## Install this Flow in your workspace
 Sign in or sign up, then confirm the Flow in the Maskin app.
-[Install this Flow](/install/customer-voice-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+[Install this Flow](/install/customer-voice-loop) [Book a walkthrough](https://maskin.io/bookseb)
 
 ## Read next
 - [Product discovery Flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.

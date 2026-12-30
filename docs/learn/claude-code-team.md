@@ -3,7 +3,7 @@
 # Claude Code team: how to share context and decisions, not six private setups
 **How do you use Claude Code as a team, and not as six people with six private setups?** Move three things out of private laptops: the setup (settings, skills, hooks), the context (what Claude should know about the project) and the record (who owns what, what was decided and why). The first two travel in your repository. The third needs a home you pick on purpose.
 This guide is for the CTO or head of engineering whose developers each run Claude Code with a private setup, and who needs shared context, owners, and decisions. It includes a one-week checklist and a decision record you can copy. Maskin appears as one option for where that record lives.
-[Book a meeting](https://meshfirm.com/bookmagnus) Bring your current Claude Code setup and a recent decision your team lost, and we will show where the record should live.
+[Book a meeting](https://maskin.io/bookseb) Bring your current Claude Code setup and a recent decision your team lost, and we will show where the record should live.
 This guide covers how people and Claude Code work together. It does not cover plans, seats or prices. For those, start with Anthropic’s own page, [Use Claude Code with your Team or Enterprise plan](https://support.claude.com/en/articles/11845131-use-claude-code-with-your-team-or-enterprise-plan).
 *Read against [Anthropic’s Claude Code docs](https://code.claude.com/docs/en/settings) on 2026-10-15. The product changes often, so check the docs for the version you run before relying on any detail below.*
 > ✓

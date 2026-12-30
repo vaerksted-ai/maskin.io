@@ -81,7 +81,7 @@ function card(f0, loc) {
   const attrs = `data-flow="${esc(f.id)}" data-status="${f.status}" data-group="${esc(f.group)}" data-jobs="${f.jobs.join(' ')}" data-teams="${esc(f.teams.join('|'))}" data-kind="${f.kind ? 'agent' : 'flow'}" data-rank="${f.rank}"`;
   const action = ready
     ? `<div class="loop-install" data-loop-install="${esc(f.install.slug)}" data-install-position="index"><a class="hub-btn" href="${esc(f.install.href)}" data-install-link data-install-slug="${esc(f.install.slug)}" aria-label="${esc(ui.installAria.replace('{title}', f.title))}">${esc(ui.install)}</a></div>`
-    : `<a class="hub-btn hub-btn--ghost" href="https://meshfirm.com/bookmagnus" target="_blank" rel="noopener">${esc(ui.book)}</a>`;
+    : `<a class="hub-btn hub-btn--ghost" href="https://maskin.io/bookseb" target="_blank" rel="noopener">${esc(ui.book)}</a>`;
   const status = `<span class="hub-label ${ready ? 'hub-label--on' : 'hub-label--soon'}">${esc(ready ? ui.available : ui.soon)}</span>`;
   const labels = f.kind
     ? `<span class="hub-card__labels"><span class="hub-label hub-label--agent">${esc(f.kind)}</span>${status}</span>`

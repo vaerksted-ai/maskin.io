@@ -4,7 +4,7 @@
 An AI product workspace and an AI coding agent occupy two different tiers of the stack, and telling them apart is the difference between choosing the right tool and buying the wrong one twice. A coding agent (Claude Code, Codex, Cursor, OpenClaw, Hermes) is a runtime that turns a task into a change request and terminates when a pull request merges. An AI product workspace is a control plane one tier up: the unit of work is a shaped bet with a win condition, and the loop terminates when a shipped change is measured against the outcome it was meant to move. Both are agentic, both are useful, and picking correctly comes down to a single diagnostic: what does the system have to see to call the work done?
 This piece is the tier-1 leg of the [three tiers of AI-native work](/docs/three-tiers-ai-native-work/) framework. It is the tier whose object of work is a coding task and whose terminal event is a merged PR.
 For CTOs and heads of product whose developers already run coding agents, this page compares a coding-agent control plane with an AI product workspace. Use one question to test what each tier can see, a side-by-side table to compare them, and guidance on when to run both.
-[Book a meeting](https://meshfirm.com/bookmagnus) Bring one recently shipped change nobody measured and see how its win condition and outcome check would sit next to it.
+[Book a meeting](https://maskin.io/bookseb) Bring one recently shipped change nobody measured and see how its win condition and outcome check would sit next to it.
 > ✓
 > **Key takeaways**
 > - **A coding agent’s unit of work is a task; its terminal event is a merged PR.** The object model is a ticket, and “done” is code shipped, whether or not the shipped code moved anything.

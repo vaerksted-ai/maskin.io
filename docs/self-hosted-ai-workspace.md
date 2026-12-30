@@ -5,7 +5,7 @@ A **self-hosted AI workspace** runs on infrastructure you control, so the worksp
 The useful question is not whether a workspace can be self-hosted at all, but what you can run yourself today and where that stops. The code is public: clone it, install it with pnpm, bring up Docker for the sandboxed sessions, and connect Claude to the instance over MCP. That gives a developer a working workspace. What it does not give you is a production deployment with support, an upgrade path or a tested way to move data in and out.
 > ?
 > **Need to run it inside your own walls?**
-> Talk to the Maskin Team before you plan a deployment. [Book a call](https://meshfirm.com/bookmagnus) and we will go through what your team would run today and what is not supported yet.
+> Talk to the Maskin Team before you plan a deployment. [Book a call](https://maskin.io/bookseb) and we will go through what your team would run today and what is not supported yet.
 > ✓
 > **Key takeaways**
 > - Maskin is open source under Apache 2.0. A developer setup guide exists. There is no production guide or support.

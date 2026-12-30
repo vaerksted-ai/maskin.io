@@ -51,7 +51,7 @@ The failure mode is not the compile step. It is the upkeep. A wiki that only get
 
 ## Install this flow in your workspace
 Sign in or sign up, then confirm the flow in the Maskin app.
-[Install this flow](/install/knowledge-wiki-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+[Install this flow](/install/knowledge-wiki-loop) [Book a walkthrough](https://maskin.io/bookseb)
 
 ## Read next
 - [Product discovery flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.

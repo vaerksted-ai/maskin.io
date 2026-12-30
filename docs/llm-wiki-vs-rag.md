@@ -3,7 +3,7 @@
 # LLM wiki vs RAG: which one your team actually needs
 **An LLM wiki and RAG are not competitors.** RAG embeds your sources and retrieves fragments at query time, assembling an answer fresh on every request. An LLM wiki compiles those sources into interlinked pages ahead of time, so an agent reads a stable artifact a human can audit. The wiki can feed a retrieval pipeline, and most teams end up running both — for different jobs.
 This page is for a CTO or head of engineering choosing how agents should read team knowledge from internal documents, tickets, and decisions. It explains the structural difference between retrieval and a compiled wiki, what a preregistered 2026 study found, and a ten-question test you can run on your own corpus before choosing RAG, a wiki, or both.
-[Book a meeting](https://meshfirm.com/bookmagnus) Bring your ten questions. We’ll score them together and read what the results point to.
+[Book a meeting](https://maskin.io/bookseb) Bring your ten questions. We’ll score them together and read what the results point to.
 > ✓
 > **Key takeaways**
 > - **RAG is a retrieval mechanism; an LLM wiki is a compiled artifact.** They sit at different layers, which is why comparing them head-to-head produces more heat than light.

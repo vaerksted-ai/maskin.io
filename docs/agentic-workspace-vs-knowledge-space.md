@@ -4,7 +4,7 @@
 An **agentic workspace** and a **knowledge space** look adjacent on a category slide and are actually two different tiers of tool. A knowledge space — Obsidian, Mem, Confluence, Raft — owns capture and retrieval. It stores what you know: notes, pages, and a linked graph of them, made searchable so future-you can find them. An agentic workspace sits downstream of that. The object of work is not a note — it is an insight that becomes a shaped bet with a win condition, and closes on a validated outcome. Both tiers are real, both are useful, and picking the right one depends on the honest answer to the closure diagnostic: can the tool tell you whether the work succeeded?
 This piece is the tier-3 leg of the [three tiers of AI-native work](/docs/three-tiers-ai-native-work/) framework — the tier whose object of work is a note and whose terminal event is someone opening it.
 This page is for heads of product whose team keeps its notes and decisions in a knowledge tool and wants to know whether that is enough. It gives a four-question check you can run on your last three decisions, and says when to run both tiers.
-[Book a meeting](https://meshfirm.com/bookmagnus) Bring one decision your team made last quarter and see where its owner, win condition and outcome check would live.
+[Book a meeting](https://maskin.io/bookseb) Bring one decision your team made last quarter and see where its owner, win condition and outcome check would live.
 > ✓
 > **Key takeaways**
 > - **Knowledge spaces own capture.** The object of work is a note, a page, or a linked graph of them.

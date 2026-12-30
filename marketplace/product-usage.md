@@ -55,7 +55,7 @@ Friday: Brightlane’s team decides whether to add mobile tracking.
 
 ## Install this Flow in your workspace
 Sign in or sign up, then confirm the Flow in the Maskin app.
-[Install this Flow](/install/product-usage-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+[Install this Flow](/install/product-usage-loop) [Book a walkthrough](https://maskin.io/bookseb)
 
 ## Read next
 - [Product discovery Flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.

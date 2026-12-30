@@ -73,7 +73,7 @@ Yes. The weekly reads use the numbers each platform gives back through the conne
 
 ## Install this flow in your workspace
 Sign in or sign up, then confirm the flow in the Maskin app.
-[Install this flow](/install/content-marketing-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+[Install this flow](/install/content-marketing-loop) [Book a walkthrough](https://maskin.io/bookseb)
 
 ## Read next
 - [Knowledge wiki flow](/marketplace/knowledge-wiki/)The team memory your posts can draw on, kept current, merged or retired.
