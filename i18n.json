@@ -17,6 +17,7 @@
     "outbound": { "en": "/marketplace/outbound/", "da": "/da/outbound/" },
     "municipalities": { "en": "/solutions/municipalities/", "da": "/kommuner/" },
     "native-product-teams": { "en": "/solutions/product-teams/", "da": "/da/produktteams/" },
+    "makers": { "en": "/solutions/makers/", "da": "/da/producenter/" },
     "docs-what-is-maskin": { "en": "/docs/what-is-maskin/", "da": "/da/hvad-er-maskin/" },
     "docs-what-is-an-agentic-workspace": { "en": "/docs/what-is-an-agentic-workspace/", "da": "/da/hvad-er-et-agentisk-workspace/" },
     "docs-what-is-mcp-native": { "en": "/docs/what-is-mcp-native/", "da": "/da/hvad-er-mcp-native/" },
@@ -74,8 +75,11 @@
     {
       "path": "/da/producenter/",
       "lang": "da",
-      "kind": "native",
-      "keyword": "leverandørovervågning produktionsvirksomheder"
+      "kind": "twin",
+      "keyword": "leverandørovervågning produktionsvirksomheder",
+      "lang_group": "makers",
+      "follows": "/solutions/makers/",
+      "checked_on": "2026-12-30"
     },
     {
       "path": "/da/produktteams/",
