@@ -36,7 +36,7 @@ You hire a digital employee, the Supplier Manager, for one job: keep what you kn
 
 ## Install this Flow in your workspace
 Sign in or sign up, then confirm the Flow in the Maskin app. Or [start your workspace](/signup).
-[Install the Flow](/install/supplier-watch-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+[Install the Flow](/install/supplier-watch-loop) [Book a walkthrough](https://maskin.io/bookseb)
 
 ## Read next
 - [Competitor Watch Flow](/marketplace/competitor-watch/)One sourced briefing every week on what your competitors did.

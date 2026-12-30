@@ -55,7 +55,7 @@ Example for fictional Brightlane, project software for architects.
 
 ## Install this Flow in your workspace
 Sign in or sign up, then confirm the Flow in the Maskin app.
-[Install this Flow](/install/product-release-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+[Install this Flow](/install/product-release-loop) [Book a walkthrough](https://maskin.io/bookseb)
 
 ## Read next
 - [Product delivery Flow](/marketplace/product-delivery/)Bets in, verified code out.

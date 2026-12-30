@@ -61,7 +61,7 @@ Example briefing, week of 21 December, for a fictional company, Brightlane (proj
 
 ## Install this flow in your workspace
 Sign in or sign up, then confirm the flow in the Maskin app.
-[Install this flow](/install/market-competitor-watch-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+[Install this flow](/install/market-competitor-watch-loop) [Book a walkthrough](https://maskin.io/bookseb)
 
 ## Read next
 - [Product discovery flow](/marketplace/product-discovery/)Interviews, tickets, and reviews land as typed insight, and the flow closes when a shaped bet ships against them.

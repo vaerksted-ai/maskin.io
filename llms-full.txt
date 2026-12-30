@@ -20,12 +20,12 @@ Because agents read and write the same objects your team does, context compounds
 
 ## Two ways to run it
 Pick the path that fits how you want to operate.
-- [Managed hosting](https://meshfirm.com/bookmagnus): We run Maskin for you on our shared cloud, so there is nothing to install or operate. We're onboarding design-partner teams now.
+- [Managed hosting](https://maskin.io/bookseb): We run Maskin for you on our shared cloud, so there is nothing to install or operate. We're onboarding design-partner teams now.
 - [Self-hosted setup](/docs/get-started/self-hosted/): Run your own Maskin instance and connect Claude to it over MCP. Run your own Maskin instance from the open-source repo.
-> The setup guide covers the **self-hosted** version. For managed hosting, [book a meeting](https://meshfirm.com/bookmagnus) with the founders.
+> The setup guide covers the **self-hosted** version. For managed hosting, [book a meeting](https://maskin.io/bookseb) with the founders.
 
 ## Next steps
-- Set up your own instance → [Self-hosted setup](/docs/get-started/self-hosted/) (on managed hosting, [book a meeting](https://meshfirm.com/bookmagnus) instead)
+- Set up your own instance → [Self-hosted setup](/docs/get-started/self-hosted/) (on managed hosting, [book a meeting](https://maskin.io/bookseb) instead)
 - Then try it hands-on → [Quickstart tutorial](/docs/quickstart/): empty instance to an agent doing real work in about ten minutes, all driven from Claude
 - Understand the model → [Core concepts](/docs/concepts/)
 - See what agents can do → [MCP tools](/docs/mcp-tools/) and [Agents & sessions](/docs/agents/)
@@ -38,7 +38,7 @@ Pick the path that fits how you want to operate.
 
 # Self-hosted setup
 Run your own Maskin instance and connect Claude — Code or Desktop — to it over MCP, so you can drive a workspace from inside Claude.
-> This guide is for the **self-hosted** version of Maskin — connecting Claude to a Maskin instance you run yourself. Want us to host it instead? [Book a meeting](https://meshfirm.com/bookmagnus).
+> This guide is for the **self-hosted** version of Maskin — connecting Claude to a Maskin instance you run yourself. Want us to host it instead? [Book a meeting](https://maskin.io/bookseb).
 
 ## Prerequisites
 - **Claude Code** or **Claude Desktop** installed.
@@ -997,7 +997,7 @@ A **self-hosted AI workspace** runs on infrastructure you control, so the worksp
 The useful question is not whether a workspace can be self-hosted at all, but what you can run yourself today and where that stops. The code is public: clone it, install it with pnpm, bring up Docker for the sandboxed sessions, and connect Claude to the instance over MCP. That gives a developer a working workspace. What it does not give you is a production deployment with support, an upgrade path or a tested way to move data in and out.
 > ?
 > **Need to run it inside your own walls?**
-> Talk to the Maskin Team before you plan a deployment. [Book a call](https://meshfirm.com/bookmagnus) and we will go through what your team would run today and what is not supported yet.
+> Talk to the Maskin Team before you plan a deployment. [Book a call](https://maskin.io/bookseb) and we will go through what your team would run today and what is not supported yet.
 > ✓
 > **Key takeaways**
 > - Maskin is open source under Apache 2.0. A developer setup guide exists. There is no production guide or support.
@@ -1185,7 +1185,7 @@ On a self-hosted instance, saving your own Anthropic key fails with *"This works
 **Is Maskin open source?** Yes — Apache 2.0, on [GitHub](https://github.com/sindre-ai/maskin).
 **Can I use models other than Claude?** Agent sessions run Claude Code by default, or Codex, on your own Anthropic or OpenAI access. Enterprise workspaces can also point sessions at their own Anthropic-compatible endpoint, using their own key. Local models are not a path we have validated. See [LLM & models](/docs/llm/).
 **Where do I see what a run cost?** Each session records token usage and `totalCostUsd` — see [Agents & sessions](/docs/agents/).
-**Do I have to self-host?** No — managed hosting is available. [Book a meeting](https://meshfirm.com/bookmagnus).
+**Do I have to self-host?** No — managed hosting is available. [Book a meeting](https://maskin.io/bookseb).
 **Still stuck?** Open an issue on [GitHub](https://github.com/sindre-ai/maskin), or [contact Maskin support](/support/). For security reports, email the contact on the [Security](/docs/security/) page instead.
 
 
@@ -1436,7 +1436,7 @@ Self-host Maskin today, or start on a hosted plan. The three tier-comparison spo
 An AI product workspace and an AI coding agent occupy two different tiers of the stack, and telling them apart is the difference between choosing the right tool and buying the wrong one twice. A coding agent (Claude Code, Codex, Cursor, OpenClaw, Hermes) is a runtime that turns a task into a change request and terminates when a pull request merges. An AI product workspace is a control plane one tier up: the unit of work is a shaped bet with a win condition, and the loop terminates when a shipped change is measured against the outcome it was meant to move. Both are agentic, both are useful, and picking correctly comes down to a single diagnostic: what does the system have to see to call the work done?
 This piece is the tier-1 leg of the [three tiers of AI-native work](/docs/three-tiers-ai-native-work/) framework. It is the tier whose object of work is a coding task and whose terminal event is a merged PR.
 For CTOs and heads of product whose developers already run coding agents, this page compares a coding-agent control plane with an AI product workspace. Use one question to test what each tier can see, a side-by-side table to compare them, and guidance on when to run both.
-[Book a meeting](https://meshfirm.com/bookmagnus) Bring one recently shipped change nobody measured and see how its win condition and outcome check would sit next to it.
+[Book a meeting](https://maskin.io/bookseb) Bring one recently shipped change nobody measured and see how its win condition and outcome check would sit next to it.
 > ✓
 > **Key takeaways**
 > - **A coding agent’s unit of work is a task; its terminal event is a merged PR.** The object model is a ticket, and “done” is code shipped, whether or not the shipped code moved anything.
@@ -1992,7 +1992,7 @@ Self-host Maskin today, or start on a hosted plan. Run Claude Code or Codex on t
 An **agentic workspace** and a **knowledge space** look adjacent on a category slide and are actually two different tiers of tool. A knowledge space — Obsidian, Mem, Confluence, Raft — owns capture and retrieval. It stores what you know: notes, pages, and a linked graph of them, made searchable so future-you can find them. An agentic workspace sits downstream of that. The object of work is not a note — it is an insight that becomes a shaped bet with a win condition, and closes on a validated outcome. Both tiers are real, both are useful, and picking the right one depends on the honest answer to the closure diagnostic: can the tool tell you whether the work succeeded?
 This piece is the tier-3 leg of the [three tiers of AI-native work](/docs/three-tiers-ai-native-work/) framework — the tier whose object of work is a note and whose terminal event is someone opening it.
 This page is for heads of product whose team keeps its notes and decisions in a knowledge tool and wants to know whether that is enough. It gives a four-question check you can run on your last three decisions, and says when to run both tiers.
-[Book a meeting](https://meshfirm.com/bookmagnus) Bring one decision your team made last quarter and see where its owner, win condition and outcome check would live.
+[Book a meeting](https://maskin.io/bookseb) Bring one decision your team made last quarter and see where its owner, win condition and outcome check would live.
 > ✓
 > **Key takeaways**
 > - **Knowledge spaces own capture.** The object of work is a note, a page, or a linked graph of them.
@@ -2408,7 +2408,7 @@ In Maskin, an agent’s system prompt and skills apply in every session it runs,
 # LLM wiki vs RAG: which one your team actually needs
 **An LLM wiki and RAG are not competitors.** RAG embeds your sources and retrieves fragments at query time, assembling an answer fresh on every request. An LLM wiki compiles those sources into interlinked pages ahead of time, so an agent reads a stable artifact a human can audit. The wiki can feed a retrieval pipeline, and most teams end up running both — for different jobs.
 This page is for a CTO or head of engineering choosing how agents should read team knowledge from internal documents, tickets, and decisions. It explains the structural difference between retrieval and a compiled wiki, what a preregistered 2026 study found, and a ten-question test you can run on your own corpus before choosing RAG, a wiki, or both.
-[Book a meeting](https://meshfirm.com/bookmagnus) Bring your ten questions. We’ll score them together and read what the results point to.
+[Book a meeting](https://maskin.io/bookseb) Bring your ten questions. We’ll score them together and read what the results point to.
 > ✓
 > **Key takeaways**
 > - **RAG is a retrieval mechanism; an LLM wiki is a compiled artifact.** They sit at different layers, which is why comparing them head-to-head produces more heat than light.
@@ -2715,7 +2715,7 @@ The full object graph, the whole MCP surface, in your own boundary. Apache 2.0, 
 
 # The AI-native product operating model: how the SVPG model evolves for AI-native product teams
 An AI-native product operating model is a way to organize product work so empowered teams and AI agents can use shared context to solve customer problems and deliver outcomes. It extends the product model Marty Cagan describes and keeps its empowered teams. The change is in how teams curate evidence, make decisions, preserve intent, and govern recurring agent work.
-[Book a meeting](https://meshfirm.com/bookmagnus) Bring one current product bet and we will trace where its signal, evidence and continuity hold up and where they do not.
+[Book a meeting](https://maskin.io/bookseb) Bring one current product bet and we will trace where its signal, evidence and continuity hold up and where they do not.
 > ✓
 > **Key takeaways**
 > - Keep the empowered trio as the default, and bring in specialists when the problem requires them.
@@ -2748,7 +2748,7 @@ These are connected tests of whether the team can gather relevant signals ([Sign
 > ✓
 > **Run the three tests on one of your own bets**
 > Bring one current bet to a meeting and we will trace its signal, evidence and continuity with you, and show you where the trail breaks.
-> [Book a meeting](https://meshfirm.com/bookmagnus)
+> [Book a meeting](https://maskin.io/bookseb)
 
 ## What changes in practice
 **Teams:** The product manager, designer and tech lead form the default stable core. That core owns a problem space and pulls in specialists such as data, security, legal, domain or ML experts when the problem needs their expertise. Almosafer’s LLM search bet brought in ML and domain experts; Kaiser Permanente’s Get Care Now brought in legal and clinical operations.
@@ -4310,7 +4310,7 @@ Maskin carries decisions, corrections, and artifacts on a typed object graph eve
 # Claude Code for product managers: what it covers, and where a team record takes over
 Claude Code works for product managers as a file-based assistant. It reads your notes, interview transcripts and specs from a folder, drafts PRDs, research syntheses and stakeholder updates, and reaches Slack or Linear over MCP. It covers solo work well. It stops where a second person needs your decisions, their reasons, and a later check on whether they worked.
 This guide is for heads of product whose PMs each use Claude Code on their own laptop. It covers what Claude Code can do for PM work, where it stops, and a record checklist your team can copy, with Maskin as one option for where that record lives.
-[Book a meeting](https://meshfirm.com/bookmagnus) Bring one product decision a PM made with Claude Code whose reason is now lost, and see where its owner, reason and outcome check would live.
+[Book a meeting](https://maskin.io/bookseb) Bring one product decision a PM made with Claude Code whose reason is now lost, and see where its owner, reason and outcome check would live.
 *Read against [Anthropic's Claude Code docs](https://code.claude.com/docs/en/overview), the [product-management plugin README](https://github.com/anthropics/knowledge-work-plugins/blob/main/product-management/README.md) and Anthropic's post on [how its own teams use Claude Code](https://claude.com/blog/how-anthropic-teams-use-claude-code) on 8 October 2026. Anthropic ships changes weekly, so check the docs for the version you run.*
 > ✓
 > **Key takeaways**
@@ -4571,7 +4571,7 @@ Self-host Maskin today, or start on a hosted plan. Run Claude Code, Codex or bot
 # Claude Code team: how to share context and decisions, not six private setups
 **How do you use Claude Code as a team, and not as six people with six private setups?** Move three things out of private laptops: the setup (settings, skills, hooks), the context (what Claude should know about the project) and the record (who owns what, what was decided and why). The first two travel in your repository. The third needs a home you pick on purpose.
 This guide is for the CTO or head of engineering whose developers each run Claude Code with a private setup, and who needs shared context, owners, and decisions. It includes a one-week checklist and a decision record you can copy. Maskin appears as one option for where that record lives.
-[Book a meeting](https://meshfirm.com/bookmagnus) Bring your current Claude Code setup and a recent decision your team lost, and we will show where the record should live.
+[Book a meeting](https://maskin.io/bookseb) Bring your current Claude Code setup and a recent decision your team lost, and we will show where the record should live.
 This guide covers how people and Claude Code work together. It does not cover plans, seats or prices. For those, start with Anthropic’s own page, [Use Claude Code with your Team or Enterprise plan](https://support.claude.com/en/articles/11845131-use-claude-code-with-your-team-or-enterprise-plan).
 *Read against [Anthropic’s Claude Code docs](https://code.claude.com/docs/en/settings) on 2026-10-15. The product changes often, so check the docs for the version you run before relying on any detail below.*
 > ✓
@@ -6469,7 +6469,7 @@ The failure mode is not the compile step. It is the upkeep. A wiki that only get
 
 ## Install this flow in your workspace
 Sign in or sign up, then confirm the flow in the Maskin app.
-[Install this flow](/install/knowledge-wiki-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+[Install this flow](/install/knowledge-wiki-loop) [Book a walkthrough](https://maskin.io/bookseb)
 
 ## Read next
 - [Product discovery flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.
@@ -6605,7 +6605,7 @@ Yes. The weekly reads use the numbers each platform gives back through the conne
 
 ## Install this flow in your workspace
 Sign in or sign up, then confirm the flow in the Maskin app.
-[Install this flow](/install/content-marketing-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+[Install this flow](/install/content-marketing-loop) [Book a walkthrough](https://maskin.io/bookseb)
 
 ## Read next
 - [Knowledge wiki flow](/marketplace/knowledge-wiki/)The team memory your posts can draw on, kept current, merged or retired.
@@ -6834,7 +6834,7 @@ Example briefing, week of 21 December, for a fictional company, Brightlane (proj
 
 ## Install this flow in your workspace
 Sign in or sign up, then confirm the flow in the Maskin app.
-[Install this flow](/install/market-competitor-watch-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+[Install this flow](/install/market-competitor-watch-loop) [Book a walkthrough](https://maskin.io/bookseb)
 
 ## Read next
 - [Product discovery flow](/marketplace/product-discovery/)Interviews, tickets, and reviews land as typed insight, and the flow closes when a shaped bet ships against them.
@@ -6891,7 +6891,7 @@ Amber steps are human approvals.
 
 ## Install this flow in your workspace
 Sign in or sign up, then confirm the flow in the Maskin app.
-[Install this flow](/install/signal-intake-flow) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+[Install this flow](/install/signal-intake-flow) [Book a walkthrough](https://maskin.io/bookseb)
 
 ## Example week
 Example summary, Monday sweep, for a fictional company, Brightlane (project software for architects).
@@ -6966,7 +6966,7 @@ The team sends the room schedule and marks the commitment done.
 
 ## Install this Flow in your workspace
 Sign in or sign up, then confirm the Flow in the Maskin app.
-[Install this Flow](/install/meeting-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+[Install this Flow](/install/meeting-loop) [Book a walkthrough](https://maskin.io/bookseb)
 
 ## Read next
 - [Customer voice Flow](/marketplace/customer-voice/)Customer messages filed as written findings, never replied to.
@@ -7026,7 +7026,7 @@ It saves it as a knowledge page called “Design style”, so the next deck star
 
 ## Install this agent in your workspace
 Sign in or sign up, then confirm the agent in the Maskin app. Or [start your workspace](/signup).
-[Install this agent](/install/presentation-designer) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+[Install this agent](/install/presentation-designer) [Book a walkthrough](https://maskin.io/bookseb)
 
 ## Read next
 - [Content marketing Flow](/marketplace/content-marketing/)Weekly posts for LinkedIn, Instagram, Facebook and YouTube, from idea to measured result.
@@ -7074,7 +7074,7 @@ You hire a digital employee, the Supplier Manager, for one job: keep what you kn
 
 ## Install this Flow in your workspace
 Sign in or sign up, then confirm the Flow in the Maskin app. Or [start your workspace](/signup).
-[Install the Flow](/install/supplier-watch-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+[Install the Flow](/install/supplier-watch-loop) [Book a walkthrough](https://maskin.io/bookseb)
 
 ## Read next
 - [Competitor Watch Flow](/marketplace/competitor-watch/)One sourced briefing every week on what your competitors did.
@@ -7138,7 +7138,7 @@ Monday: The Results tab shows a brief based on linked evidence, with what is unk
 
 ## Install this Flow in your workspace
 Sign in or sign up, then confirm the Flow in the Maskin app.
-[Install this Flow](/install/customer-voice-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+[Install this Flow](/install/customer-voice-loop) [Book a walkthrough](https://maskin.io/bookseb)
 
 ## Read next
 - [Product discovery Flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.
@@ -7207,7 +7207,7 @@ Example for fictional Brightlane, project software for architects.
 
 ## Install this Flow in your workspace
 Sign in or sign up, then confirm the Flow in the Maskin app.
-[Install this Flow](/install/product-release-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+[Install this Flow](/install/product-release-loop) [Book a walkthrough](https://maskin.io/bookseb)
 
 ## Read next
 - [Product delivery Flow](/marketplace/product-delivery/)Bets in, verified code out.
@@ -7276,7 +7276,7 @@ Friday: Brightlane’s team decides whether to add mobile tracking.
 
 ## Install this Flow in your workspace
 Sign in or sign up, then confirm the Flow in the Maskin app.
-[Install this Flow](/install/product-usage-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+[Install this Flow](/install/product-usage-loop) [Book a walkthrough](https://maskin.io/bookseb)
 
 ## Read next
 - [Product discovery Flow](/marketplace/product-discovery/)What customers and the market say, grouped into opportunities with the evidence behind each.

@@ -46,7 +46,7 @@ It saves it as a knowledge page called “Design style”, so the next deck star
 
 ## Install this agent in your workspace
 Sign in or sign up, then confirm the agent in the Maskin app. Or [start your workspace](/signup).
-[Install this agent](/install/presentation-designer) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+[Install this agent](/install/presentation-designer) [Book a walkthrough](https://maskin.io/bookseb)
 
 ## Read next
 - [Content marketing Flow](/marketplace/content-marketing/)Weekly posts for LinkedIn, Instagram, Facebook and YouTube, from idea to measured result.

@@ -53,7 +53,7 @@ The team sends the room schedule and marks the commitment done.
 
 ## Install this Flow in your workspace
 Sign in or sign up, then confirm the Flow in the Maskin app.
-[Install this Flow](/install/meeting-loop) [Book a walkthrough](https://meshfirm.com/bookmagnus)
+[Install this Flow](/install/meeting-loop) [Book a walkthrough](https://maskin.io/bookseb)
 
 ## Read next
 - [Customer voice Flow](/marketplace/customer-voice/)Customer messages filed as written findings, never replied to.

@@ -4,7 +4,7 @@
 **Bet-based product planning** is the anti-backlog doctrine: a team plans in a few shaped bets, each a bounded piece of work with an explicit win condition, runs each inside a fixed cycle, and measures the outcome before choosing the next. The loop is insight → bet → execution → validation → repeat.
 This page is for a head of product or CPO whose backlog keeps growing and no longer helps the team decide what matters. It gives you four steps for replacing a queue of tickets with a small set of bounded bets, plus a five-minute check you can run on your next candidate before it enters a cycle.
 You do not need to rebuild your planning process first. Bring one real backlog item to a meeting, and we will shape it into a bet with an owner, appetite and win condition. Book a meeting with the button below.
-[Book a meeting](https://meshfirm.com/bookmagnus) Bring one backlog item to shape into a bet with an owner, appetite and win condition; nothing needs installing.
+[Book a meeting](https://maskin.io/bookseb) Bring one backlog item to shape into a bet with an owner, appetite and win condition; nothing needs installing.
 > ✓
 > **Key takeaways**
 > - **Bet-based product planning means planning in shaped bets — bounded work with a clear win condition — instead of a running backlog:** the loop is insight → bet → execution → validation → repeat.
