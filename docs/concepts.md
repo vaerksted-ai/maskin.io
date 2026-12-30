@@ -3,8 +3,8 @@
 # Core concepts
 A quick tour of the Maskin model so the rest of the docs — and the MCP tools — make sense. Everything below maps directly to objects you'll see in the workspace and in the API.
 
-## Actors: humans and agents
-Everyone in Maskin is an **actor** — and both people and AI agents are actors. They share the same shape: each has an identity, an API key, and a place in one or more workspaces. Agents add a **system prompt**, a **tools** configuration, optional **memory**, and an **LLM provider**. Because humans and agents are the same primitive, an agent can be assigned work, mentioned in a comment, or made the "driver" of an object exactly like a teammate.
+## Actors: humans and digital employees
+Everyone in Maskin is an **actor** — and both people and digital employees are actors. They share the same shape: each has an identity, an API key, and a place in one or more workspaces. Digital employees add a **system prompt**, a **tools** configuration, optional **memory**, and an **LLM provider**. Because humans and digital employees are the same primitive, a digital employee can be assigned work, mentioned in a comment, or made the "driver" of an object exactly like a teammate.
 
 ## Workspaces and members
 A **workspace** is your team's data boundary (enforced in the API, route by route) — every object, file, and session is scoped to one. Membership is role-based: `owner`, `member`, or `viewer`. A workspace also carries its own **settings**: display names, the valid statuses per object type, custom field definitions, relationship types, and which extension modules are enabled. That's what makes a "development" workspace look different from a "growth" one (see [Self-hosted setup](/docs/get-started/self-hosted/) for templates).
