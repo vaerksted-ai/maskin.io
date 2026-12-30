@@ -49,7 +49,7 @@ The incumbents’ pivot is the clearest validation of the thesis. In 2026, Atlas
 | Decisions | Prioritisation ceremony | Bets shaped from insight, explicitly |
 | Execution | Humans, with AI co-pilot | Humans and agents on the same object model |
 | Validation | Ticket moved to done | Outcome measured against win condition |
-| Who owns work | A human owner | Jointly owned by a human and digital employees |
+| Who owns work | A human owner | A digital employee, accountable for the outcome |
 | Open source | Rarely | Apache 2.0, auditable |
 
 ## Why open source matters here
