@@ -1,12 +1,12 @@
 > Source: https://maskin.io/docs/what-is-an-agentic-workspace/
 
 # What is an agentic workspace?
-An **agentic workspace** is a shared, persistent environment where humans and AI agents work together on the same typed objects — insights, bets, tasks — instead of each person running their own private AI chat. It is the category Maskin is built around (see [MCP-native workspace](/docs/what-is-mcp-native/) and [the AI product-management angle](/docs/ai-product-management-tool/) for the adjacent views).
+An **agentic workspace** is a persistent environment where digital employees hold specific jobs and run them on typed objects (insights, bets, tasks), instead of each person running their own private AI chat. It is the category Maskin is built around (see [MCP-native workspace](/docs/what-is-mcp-native/) and [the AI product-management angle](/docs/ai-product-management-tool/) for the adjacent views).
 > ✓
 > **Key takeaways**
-> - An agentic workspace is a shared surface where people and agents co-operate on persistent, typed objects — not chatbots bolted onto a document.
+> - An agentic workspace is a persistent environment where digital employees run jobs on typed objects, not chatbots bolted onto a document.
 > - Maskin runs a closed loop — insight → bet → task → shipped → repeat — on one shared object model.
-> - Agents act autonomously and are pulled in only when a decision needs human taste.
+> - Digital employees run Flows and answer for outcomes.
 > - Open source (Apache 2.0), MCP-native, self-host or managed.
 
 ## The problem it solves
@@ -25,12 +25,12 @@ Maskin’s core Flow has four moves:
 4. **Shipped + validated** — when it goes live the loop closes: outcomes are measured and the customer or requester who prompted it is notified.
 The Flow repeats. Nothing is a one-shot session. Teams that want to stand this Flow up on their own work start with [a free 60 minute onboarding](/onboarding/) — we set up your first self-learning Flow with you, live, on your own stack. For the short buyer version of this page, with prices and when Maskin is the wrong pick, read [what is Maskin](/docs/what-is-maskin/).
 
-## The object model: humans and agents share the same objects
-Insights, bets, and tasks are first-class typed objects owned jointly by humans and agents — not chat history. Memory persists across sessions, threads attach to the work (not to a Slack channel), and an agent’s blocker sits next to the approval needed on the same object.
+## The object model: digital employees work on typed objects
+Insights, bets, and tasks are first-class typed objects, not chat history, and a digital employee owns a bet and answers for its outcome in the Flow. Memory persists across sessions, threads attach to the work (not to a Slack channel), and an agent’s blocker sits on the same object.
 This is the structural difference from a task tracker with a summariser bolted on: the **object of work** is shared, so everyone — human or agent — sees the same state.
 
 ## How it fits a product team
-Small teams operate many agents through an abstraction layer and get pulled in only for decisions that need a human. Pre-built Flows handle the rest (see [AI product management tool](/docs/ai-product-management-tool/) and [Bet-based product planning](/docs/bet-based-product-planning/)):
+Small teams operate many digital employees through an abstraction layer, and pre-built Flows handle the rest (see [AI product management tool](/docs/ai-product-management-tool/) and [Bet-based product planning](/docs/bet-based-product-planning/)):
 - **[Customer feedback](/loops/ai-customer-feedback-loop/)** — feedback from Slack/Intercom becomes an insight, then a bet, then a shipped change, with the customer notified.
 - **Market signals** — Reddit, X, LinkedIn and forums are monitored, synthesised into insights and turned into bets.
 - **Churn & expansion** — usage drops and error spikes are watched; [at-risk account alerts](/docs/at-risk-account-alerts/) arrive with full context and a prepared recovery plan.
