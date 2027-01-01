@@ -256,7 +256,7 @@ FOOTER_DA_REQUIRED_URLS=(
   /da/ /da/marketplace/ /da/bogforing/ /da/leverandoerovervaagning/ /da/kundernes-stemme/ /da/moedeindsigt/
   /da/leadkvalificering/ /da/outbound/ /da/produktudgivelse/ /da/produktanalytik/ /da/praesentationsdesigner/
   /da/ai-automatisering/ /da/ai-agenter/ /da/konkurrentanalyse/ /da/taerskelvaerdier-udbud/ /da/ai-storskalaprojekter/
-  /da/saet-stroem/ /kommuner/ /privacy/ /sitemap.xml
+  /da/saet-stroem/ /da/persondata-modtagere/ /kommuner/ /privacy/ /sitemap.xml
   https://github.com/vaerksted-ai/maskin.io https://www.linkedin.com/company/maskinio/ https://www.youtube.com/@Maskin_io
 )
 for u in "${FOOTER_DA_REQUIRED_URLS[@]}"; do
